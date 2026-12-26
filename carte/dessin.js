@@ -3,7 +3,7 @@
 const Dessin = (() => {
 const U = 40, P = (x, y, z = 0) => [(x-y)*U, (x+y)*U*.58-z*U*.84];
 const TEINTES = { ...Object.fromEntries(RESEAU.couches.map(c => [c.id, c.teinte])), gris: ['#5D4A6B', '#CFC3D8'] };
-const RUE = [6.4, 12.6], origine = ([i, j]) => [.8+i*6.2, .8+j*6.2], LARG = 21.4, PROF = 19;
+const RUE = [6.4, 12.6], RUEY = [...RUE, 18.8], origine = ([i, j]) => [.8+i*6.2, .8+j*6.2], LARG = 21.4, PROF = 25.2;
 
 /* ---------- Couleurs : une teinte remplace toutes les couleurs d'un lieu, selon leur clarté ---------- */
 let teinte = null;
@@ -66,7 +66,7 @@ const herbe = (x, y, c = '#CDE6C3') => { ajoute(-99, sol(x, y, 5, 5, c)); };
 function pancarte(x, y, c) { ajoute(x+y+1.2, trait([P(x, y), P(x, y, 1.15)], '#5F5069', 3)+trait([P(x+.8, y), P(x+.8, y, 1.15)], '#5F5069', 3)+mg(y, x-.1, .55, 1, .62, '#FFFFFF')+mg(y, x-.1, .55, 1, .16, c)+poly([P(x+.18, y, .8), P(x+.4, y, 1.08), P(x+.62, y, .8)], c)); }
 function boites(x, y) { for (let i = 0; i < 3; i++) ajoute(x+y+.6+i*.01, trait([P(x+i*.32+.12, y), P(x+i*.32+.12, y, .5)], '#5F5069', 2)+mg(y, x+i*.32, .45, .25, .3, i === 1 ? '#D2502B' : '#3F5F86')); }
 
-/* ---------- Les huit lieux, chacun dans une case de 5 sur 5 ---------- */
+/* ---------- Les lieux, chacun dans une case de 5 sur 5 ---------- */
 const DESSIN = {
   campus(x, y) {
     herbe(x, y); ajoute(-98, sol(x+2.1, y+2.4, .7, 2.6, '#EADFCB')+sol(x+.4, y+2.9, 4.2, .6, '#EADFCB'));
@@ -158,6 +158,29 @@ const DESSIN = {
     ajoute(x+y+9.3, trait([P(x+4.5, y+4.6), P(x+4.5, y+4.6, .5)], '#5F5069', 4)); bloc(x+4.32, y+4.42, .36, .4, .3, '#3F5F86', { z: .48, k: x+y+9.4, toit: '#5B7FA6', plus: () => mg(y+4.82, x+4.38, .56, .24, .15, '#FFFFFF')+md(x+4.68, y+4.5, .62, .05, .4, '#D2502B')+md(x+4.68, y+4.5, .86, .24, .17, '#D2502B') });
     bloc(x+4.4, y+1.5, .3, .45, .42, '#E9EDF0', { toit: '#BFC8CE', plus: () => md(x+4.7, y+1.58, .08, .28, .26, '#5E6D7A') });
   },
+  coop(x, y) {
+    herbe(x, y, '#D2E8C4'); ajoute(-98, sol(x+1.95, y+2, .5, 1.2, '#EADFCB')+sol(x+3.35, y+2, .5, 1.2, '#EADFCB')+sol(x+.4, y+2.9, 4.2, .62, '#EADFCB')+sol(x+2.5, y+3.5, .5, 1.5, '#EADFCB'));
+    /* Deux immeubles bas et une cour partagée : la coopérative et sa salle ouverte, le HLM et sa fenêtre éclairée. */
+    const f = y+2, r = (a, z, w, h, c) => mg(f, x+a, z, w, h, c), tete = (a, z, c, n = 3.7) => rond(x+a, f, z, n, c), piece = (a, z, w, h, c, b) => r(a-.05, z-.05, w+.1, h+.1, b)+r(a, z, w, h, c);
+    const gens = [['#D2502B', '#C98F62'], ['#2468D8', '#8A5A2B'], ['#F2B705', '#E3B48F'], ['#7B4FB0', '#C98F62'], ['#1F8A66', '#8A5A2B']];
+    const salle = () => piece(.6, .1, 1.3, .84, '#FFEFC4', '#FFF8EA')+r(.98, .68, .54, .18, '#FFFFFF')+r(1.03, .78, .3, .03, '#8E3BB8')+r(1.03, .72, .4, .03, '#A797B2')
+      +trait([P(x+1.52, f, .5), P(x+1.6, f, .82)], '#F2B705', 3.4)+rond(x+1.605, f, .85, 2, '#E3B48F')
+      +gens.map(([c, p], i) => r(.68+i*.235, .26, .17, .22, c)+tete(.765+i*.235, .56, p, 3.5)).join('')+r(.64, .3, 1.22, .06, '#9A6B4B')+r(.74, .1, .05, .2, '#7A5137')+r(1.7, .1, .05, .2, '#7A5137')+r(1.02, .36, .14, .02, '#FFFFFF')+r(1.3, .36, .14, .02, '#FFFFFF');
+    bloc(x+.4, y+.5, 2.15, 1.5, 1.95, '#E3A85B', { fen: [0, 3, 2], rebord: 1, toit: '#F6E3C4', plus: () => salle()+r(2.06, 0, .36, .72, '#7C3626')+r(2.12, .36, .24, .26, '#FFE08A')+[.62, 1.24, 1.86].map(a => r(a, 1.18, .42, .44, a === 1.24 ? LUM : FEN)+r(a-.06, 1.12, .54, .1, '#FFFFFF')).join('') });
+    const entree = () => r(3.3, 0, .64, .86, '#F4EFF7')+r(3.38, 0, .48, .76, '#2468D8')+r(3.44, .3, .36, .38, '#CFE3F2')+r(3.98, .34, .16, .28, '#2A1539')+[.4, .48, .56].map(z => r(4.01, z-.02, .1, .035, '#F2B705')).join('');
+    const calcul = () => piece(3.02, 1.02, .86, .62, '#FFEFC4', '#FFFFFF')+r(3.12, 1.14, .24, .24, '#D2502B')+tete(3.24, 1.46, '#8A5A2B')+r(3.02, 1.02, .86, .14, '#9A6B4B')+r(3.52, 1.13, .24, .36, '#2A1539')+r(3.55, 1.38, .18, .08, '#BFE3C8')+[0, 1, 2].flatMap(i => [0, 1].map(j => r(3.55+i*.064, 1.18+j*.09, .045, .06, '#FFFFFF'))).join('');
+    bloc(x+2.85, y+.5, 1.75, 1.5, 1.95, '#7F9DB5', { fen: [0, 3, 2], rebord: 1, toit: '#D3DFE8', plus: () => entree()+calcul()+r(4.08, 1.12, .36, .44, FEN)+r(2.98, .3, .24, .4, LUM)+r(4.26, .3, .22, .4, FEN) });
+    bloc(x+3.22, y+2, .8, .3, .07, '#5B7FA6', { z: .9, k: x+y+4.9 });
+    /* Le babillard, avec ses papiers à détacher. */
+    const g = y+3.9, b = (a, z, w, h, c) => mg(g, x+a, z, w, h, c);
+    ajoute(x+y+5.2, trait([P(x+.58, g), P(x+.58, g, 1)], '#5F5069', 3)+trait([P(x+1.52, g), P(x+1.52, g, 1)], '#5F5069', 3)+b(.5, .42, 1.1, .68, '#7A5A44')+b(.55, .47, 1, .58, '#E3C79A')+b(.61, .56, .34, .42, '#FFFFFF')+b(.65, .88, .26, .05, '#1F8A66')+b(.65, .79, .2, .03, '#A797B2')+[0, 1, 2, 3].map(i => b(.625+i*.078, .5, .055, .08, '#FFFFFF')).join('')+b(1.03, .72, .22, .26, '#F2B705')+b(1.3, .56, .2, .4, '#FFFFFF')+b(1.33, .86, .14, .05, '#8E3BB8')+b(1.33, .77, .11, .03, '#A797B2'));
+    /* Deux voisins assis sur le banc. */
+    const h = y+4, q = (a, z, w, l, c) => mg(h, x+a, z, w, l, c), assis = (a, c, p) => q(a, .24, .24, .32, c)+q(a+.02, .02, .08, .24, '#3F5F86')+q(a+.14, .02, .08, .24, '#3F5F86')+rond(x+a+.12, h, .66, 4.4, p);
+    ajoute(x+y+7.5, `<g opacity=".16">${sol(x+3.02, h-.02, 1.05, .22, '#2A1539')}</g>`+q(3, .4, 1, .12, '#9A6B4B')+q(3.04, 0, .06, .24, '#5F5069')+q(3.9, 0, .06, .24, '#5F5069')+q(3, .2, 1, .07, '#7A5137')+assis(3.14, '#7B4FB0', '#8A5A2B')+assis(3.58, '#D2502B', '#E3B48F'));
+    arbre(x+4.6, y+3.9, .95); arbre(x+.4, y+4.6, .7, '#6BB277'); arbre(x+2.1, y+4.5, .6); arbre(x+4.75, y+2.5, .6, '#6BB277');
+  },
+  /* Un terrain libre, en attente d'un lieu. */
+  libre(x, y) { herbe(x, y, '#C6E2B9'); for (const [a, b, s] of [[.7, .8, .9], [3.9, .7, 1], [4.4, 3.2, .7], [1.1, 4.1, .8]]) (b > 3 ? sapin : arbre)(x+a, y+b, s); },
   parc(x, y) {
     herbe(x, y, '#BFE0B6'); ajoute(-98, sol(x+1, y+1.4, 3, 2, '#F3FAFF')+trait([P(x+1, y+1.4), P(x+4, y+1.4), P(x+4, y+3.4), P(x+1, y+3.4), P(x+1, y+1.4)], '#FFFFFF', 5)+trait([P(x+2.5, y+1.4), P(x+2.5, y+3.4)], '#D2502B', 1.5)+trait([P(x+1.7, y+1.4), P(x+1.7, y+3.4)], '#2468D8', 1.5)+trait([P(x+3.3, y+1.4), P(x+3.3, y+3.4)], '#2468D8', 1.5));
     for (const [a, b, s] of [[.4, .5, 1], [1.8, .5, .8], [4.5, .6, .9], [.4, 4.4, .8], [2.6, 4.5, .9], [4.6, 4.3, 1]]) (a > 2 ? sapin : arbre)(x+a, y+b, s);
@@ -167,10 +190,10 @@ function caseSvg(type, cs, t, z = 0) { teinte = t; pile = []; DESSIN[type](...cs
 function terrain(t) {
   teinte = t; pile = []; const e = 1;
   let s = poly([P(0, PROF), P(LARG, PROF), P(LARG, PROF, -e), P(0, PROF, -e)], '#A9835F')+poly([P(LARG, 0), P(LARG, PROF), P(LARG, PROF, -e), P(LARG, 0, -e)], '#86654A')+sol(0, 0, LARG, PROF, '#B5D9A9');
-  s += poly([P(19.7, 0), P(LARG, 0), P(LARG, PROF), P(19.3, PROF), P(19.8, 13), P(19.2, 8)], '#5CA9D6')+trait([P(20.5, 2), P(20.4, 5)], '#CDE9F7')+trait([P(20.7, 9), P(20.6, 11.500)], '#CDE9F7')+trait([P(20.3, 14.5), P(20.4, 16.500)], '#CDE9F7');
-  for (const r of RUE) { s += sol(r-.6, 0, 1.2, PROF, '#8E8199')+sol(0, r-.6, 19.4, 1.2, '#8E8199'); }
-  for (const r of RUE) { const p = 'stroke-dasharray="9 11"'; s += trait([P(r, .3), P(r, PROF-.3)], '#EDE6F1', 1.6, p)+trait([P(.3, r), P(19, r)], '#EDE6F1', 1.6, p); }
-  auto(RUE[0]+.05, 9.2, '#F2B705', 1); auto(8.6, RUE[1]+.03, '#D2502B'); auto(RUE[1]-.5, 3.3, '#FFFFFF', 1); auto(14.6, RUE[0]-.5, '#14805E');
+  s += poly([P(19.7, 0), P(LARG, 0), P(LARG, PROF), P(19.5, PROF), P(19.2, 21), P(19.4, 17), P(19.8, 13), P(19.2, 8)], '#5CA9D6')+trait([P(20.5, 2), P(20.4, 5)], '#CDE9F7')+trait([P(20.7, 9), P(20.6, 11.500)], '#CDE9F7')+trait([P(20.3, 14.5), P(20.4, 16.500)], '#CDE9F7')+trait([P(20.6, 20), P(20.5, 22.500)], '#CDE9F7');
+  for (const r of RUE) s += sol(r-.6, 0, 1.2, PROF, '#8E8199'); for (const r of RUEY) s += sol(0, r-.6, 19.4, 1.2, '#8E8199');
+  const p = 'stroke-dasharray="9 11"'; for (const r of RUE) s += trait([P(r, .3), P(r, PROF-.3)], '#EDE6F1', 1.6, p); for (const r of RUEY) s += trait([P(.3, r), P(19, r)], '#EDE6F1', 1.6, p);
+  auto(RUE[0]+.05, 9.2, '#F2B705', 1); auto(8.6, RUE[1]+.03, '#D2502B'); auto(RUE[1]-.5, 3.3, '#FFFFFF', 1); auto(14.6, RUE[0]-.5, '#14805E'); auto(3.4, RUEY[2]+.03, '#7B4FB0');
   s += pile.map(p => p[1]).join(''); teinte = null; return s;
 }
 /* Au loin : une capitale, une tour de l'horloge, des tours de bureaux. */
@@ -186,5 +209,5 @@ function horizon() {
   <path d="M-2600 ${b+190}C-1700 ${b+30} -1100 ${b+90} -500 ${b+10}S500 ${b-30} 1000 ${b+20} 2000 ${b+60} 2800 ${b+110}V3000H-2600Z" fill="#311A43"/>`;
 }
 
-return { U, P, RUE, LARG, PROF, origine, poly, trait, sombre, sol, caseSvg, terrain, horizon };
+return { U, P, RUE, RUEY, LARG, PROF, origine, poly, trait, sombre, sol, caseSvg, terrain, horizon };
 })();

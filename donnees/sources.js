@@ -520,5 +520,77 @@
   "organisme": "Protecteur du citoyen",
   "url": "https://protecteurducitoyen.qc.ca/fr/porter-plainte/sante-services-sociaux",
   "relue": true
+ },
+ "hlm-programme": {
+  "titre": "Programme de logement sans but lucratif (HLM)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/aides-financieres-au-logement/programme-logement-sans-but-lucratif",
+  "relue": true
+ },
+ "logement-subventionne": {
+  "titre": "Demander un logement subventionné",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/besoin-logement/logement-subventionne",
+  "relue": true
+ },
+ "supplement-loyer": {
+  "titre": "À propos du Programme de supplément au loyer Québec",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/aides-financieres-au-logement/programme-supplement-loyer-quebec/a-propos-du-programme",
+  "relue": true
+ },
+ "allocation-logement": {
+  "titre": "Programme Allocation-logement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/aides-financieres-au-logement/programme-allocation-logement",
+  "relue": true
+ },
+ "aide-loyer-urgence": {
+  "titre": "Aide au loyer et aide d’urgence",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/besoin-logement/aide-loyer-urgence",
+  "relue": true
+ },
+ "recherche-logement": {
+  "titre": "Recherche de logement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/besoin-logement/recherche-de-logement",
+  "relue": true
+ },
+ "coop-roles": {
+  "titre": "Rôles et responsabilités dans la gestion d’une coopérative",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/administrer-cooperative/gouvernance/roles-responsabilites",
+  "relue": true
+ },
+ "coop-propriete": {
+  "titre": "Propriété des biens dans une coopérative",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/administrer-cooperative/gouvernance/propriete-biens",
+  "relue": true
+ },
+ "tal-coop": {
+  "titre": "Bail d’un logement dans une coopérative (PDF)",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/sites/default/files/Ajustement-bail-coop.pdf",
+  "relue": true
+ },
+ "tal-coop-decisions": {
+  "titre": "Résumés de décisions : logement à loyer modique et coopératives",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/resumes-decisions-logement-loyer-modique",
+  "relue": true
+ },
+ "comites-abitibi": {
+  "titre": "Aide à l’Association des locataires de l’Abitibi-Témiscamingue (2019)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/soutien-aux-organismes-communautaires-une-premiere-aide-de-plus-de-88-000-pour-la-defense-des-droits-des-locataires-en-abitibi-temiscamingue",
+  "relue": true
+ },
+ "comites-montreal": {
+  "titre": "Aide à quatre organismes de défense des droits, région de Montréal (2019)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/soutien-aux-organismes-communautaires-une-premiere-aide-de-pres-de-400-000-pour-quatre-organismes-de-defense-des-droits-de-la-region-de-montreal",
+  "relue": true
  }
 };

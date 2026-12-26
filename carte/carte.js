@@ -1,11 +1,12 @@
 /* La carte : caméra (glisser, zoomer, viser un lieu), couches superposées et étiquettes.
    Elle lit Registre et Calques, dessine avec Dessin, et signale les gestes par Carte.sur. Elle ne connaît pas les panneaux. */
 const Carte = (() => {
-const { P, U, RUE, LARG, PROF, origine, poly, trait, sombre, sol, caseSvg, terrain, horizon } = Dessin, { LIEUX, HORIZON, parCouche, lieu } = Registre;
+const { P, U, RUE, RUEY, LARG, PROF, origine, poly, trait, sombre, sol, caseSvg, terrain, horizon } = Dessin, { LIEUX, HORIZON, parCouche, lieu } = Registre;
 const $ = id => document.getElementById(id), scene = $('scene'), svg = $('dessin'), etiq = $('etiquettes'), reperes = $('reperes');
 const NS = 'http://www.w3.org/2000/svg', esc = t => t.replace(/&/g, '&amp;').replace(/« /g, '«\u00A0').replace(/ »/g, '\u00A0»');
 const R = .74, PLAN = 6.6, SEUIL = 1.75;                      /* taille d'un plan de lieu ; écart entre les plans de la ville ; zoom où les objets apparaissent */
-const HAUT = { campus: 3.5, immeuble: 3.2, residence: 2.2, ecole: 1.8, garderie: 1.8, pharmacie: 2.35, centre: 1.9, maison: 1.8 };
+const HAUT = { campus: 3.5, immeuble: 3.2, residence: 2.2, ecole: 1.8, garderie: 1.8, pharmacie: 2.35, centre: 1.9, maison: 1.8, coop: 2 };
+const COTE = { coop: .6, centre: .25 };                          /* noms décalés vers la gauche, pour ne pas toucher leur voisin */
 const calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const VIDE = { lieu: null, objet: null, chemin: null, force: null, quebec: false, region: null };
 let vue = { ...VIDE }, marges = { l: 0, r: 0, t: 0, b: 0 }, W = 0, H = 0, cam = null, ajuste = 1, libre = false, lev = 1, img = 0, foyer = null;
@@ -28,19 +29,19 @@ function plaque(l, c, z) {
 const TRI = [...LIEUX].sort((a, b) => a.case[0]+a.case[1]-b.case[0]-b.case[1]);
 function planVille(c) {
   const k = parCouche[c].plan, [a, b, d, e] = [P(0, 0), P(LARG, 0), P(LARG, PROF), P(0, PROF)];
-  return `<path d="M${a}L${b}L${d}L${e}Z" fill="${k}" opacity=".42"/><path d="M${e}L${d}L${b}" fill="none" stroke="${k}" stroke-width="7"/>${RUE.map(r => trait([P(r, 0), P(r, PROF)], k, 16, 'opacity=".45"')+trait([P(0, r), P(LARG, r)], k, 16, 'opacity=".45"')).join('')}${TRI.filter(l => Calques.presentes(l).includes(c)).map(l => `<g data-lieu="${l.id}">${caseSvg(l.id, origine(l.case), c)}</g>`).join('')}`;
+  return `<path d="M${a}L${b}L${d}L${e}Z" fill="${k}" opacity=".42"/><path d="M${e}L${d}L${b}" fill="none" stroke="${k}" stroke-width="7"/>${RUE.map(r => trait([P(r, 0), P(r, PROF)], k, 16, 'opacity=".45"')).join('')}${RUEY.map(r => trait([P(0, r), P(LARG, r)], k, 16, 'opacity=".45"')).join('')}${TRI.filter(l => Calques.presentes(l).includes(c)).map(l => `<g data-lieu="${l.id}">${caseSvg(l.id, origine(l.case), c)}</g>`).join('')}`;
 }
 
 /* ---------- Trajet dans les rues (un seul à la fois) ---------- */
 function rueEntre(a, b) {
-  const y = l => origine(l.case)[1]+2.5, rx = l => RUE[l.case[0] === 0 ? 0 : 1], [ax, bx] = [rx(a), rx(b)], t = RUE[Math.max(a.case[1], b.case[1]) === 2 ? 1 : 0], bord = l => l.case[0] === 2 ? .9 : -.9;
+  const y = l => origine(l.case)[1]+2.5, rx = l => RUE[l.case[0] === 0 ? 0 : 1], [ax, bx] = [rx(a), rx(b)], t = RUEY[Math.max(0, Math.max(a.case[1], b.case[1])-1)], bord = l => l.case[0] === 2 ? .9 : -.9;
   return [[ax+bord(a), y(a)], [ax, y(a)], ...(ax === bx ? [] : [[ax, t], [bx, t]]), [bx, y(b)], [bx+bord(b), y(b)]];
 }
 const trajet = () => vue.chemin && vue.chemin !== vue.lieu ? rueEntre(lieu(vue.chemin), lieu(vue.lieu)).map(p => P(...p)) : null;
 
 /* ---------- Caméra ---------- */
 const etroit = () => W-marges.l-marges.r < 620;
-function cadreVille() { const g = P(0, PROF)[0], d = P(LARG, 0)[0], n = eclatee() ? Calques.allumees().length : 0; return etroit() && !n ? [g+90, -110, d-110, P(LARG, PROF, -1)[1]] : [g, (n ? 0 : -210)-n*PLAN*U*.84, d, P(LARG, PROF, -1)[1]]; }
+function cadreVille() { const g = P(0, PROF)[0], d = P(LARG, 0)[0], n = eclatee() ? Calques.allumees().length : 0; return etroit() && !n ? [g+180, -110, d-150, P(LARG, PROF, -1)[1]] : [g, (n ? 0 : -210)-n*PLAN*U*.84, d, P(LARG, PROF, -1)[1]]; }
 function cible(large) {
   etiq.classList.toggle('serre', etroit());
   const l = !large && vue.lieu && lieu(vue.lieu); let b;
@@ -57,7 +58,7 @@ function mesurer() { W = scene.clientWidth; H = scene.clientHeight; if (W) svg.s
 /* Le lieu dont on montre les objets : celui qu'on a choisi ou, si l'on zoome assez, celui qui est au centre. */
 function auFoyer() {
   if (vue.quebec) return null; if (vue.lieu) return eclatee() ? null : vue.lieu; if (eclatee() || cam.s < SEUIL) return null;
-  const cx = (marges.l+W-marges.r)/2, cy = (marges.t+H-marges.b)/2; let m = null, d0 = 260*cam.s;
+  const cx = (marges.l+W-marges.r)/2, cy = (marges.t+H-marges.b)/2; let m = null, d0 = 360*cam.s;
   for (const l of LIEUX) { const [x, y] = origine(l.case), p = P(x+2.5, y+2.5), d = Math.hypot(cam.x+cam.s*p[0]-cx, (cam.y+cam.s*p[1]-cy)*1.7); if (d < d0) { d0 = d; m = l.id; } } return m;
 }
 const place = (e, x, y) => { e.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) translate(${e.dataset.a || '-50%'}, ${e.dataset.v || '-100%'})`; };
@@ -122,7 +123,7 @@ function contenir() { /* on ne perd jamais la ville de vue */
 function dessiner() {
   if (vue.quebec) { svg.innerHTML = `<g id="monde">${Quebec.dessiner(eclatee(), vue.region)}</g>`; return; }
   const l = vue.lieu && lieu(vue.lieu), ecl = eclatee(), on = Calques.allumees(), zone = !l && !ecl && on.length === 1 ? on[0] : null, op = zone ? Calques.etat.couches[zone].opacite : 1;
-  const cases = [...LIEUX, { id: 'parc', case: [1, 1] }].sort((a, b) => a.case[0]+a.case[1]-b.case[0]-b.case[1]);
+  const cases = [...LIEUX, { id: 'parc', case: [1, 1] }, ...RESEAU.terrains.map(c => ({ id: 'libre', case: c }))].sort((a, b) => a.case[0]+a.case[1]-b.case[0]-b.case[1]);
   const uneCase = q => { if (l && q.id === l.id) return ''; const o = origine(q.case); if (!zone) return caseSvg(q.id, o, null)+(q.st && !ecl ? bande(q) : ''); return q.st && Calques.presentes(q).includes(zone) ? (op < 1 ? caseSvg(q.id, o, null) : '')+`<g opacity="${op}">${caseSvg(q.id, o, zone)}</g>` : caseSvg(q.id, o, 'gris'); };
   let s = `<g id="monde">${ecl && !l ? '' : horizon()}<g ${l ? 'opacity=".45"' : ''}>${terrain(zone && 'gris')}${cases.map(q => `<g ${q.st ? `data-lieu="${q.id}"` : ''}>${uneCase(q)}</g>`).join('')}</g>`;
   if (l) {
@@ -146,7 +147,7 @@ function etiqueter() {
       const [x, y] = origine(f.case), milieu = P(2.5, 2.5)[0], vus = f.objets.map(o => ({ ...o, on: o.st.filter(k => vue.force ? vue.objet === o.id : Calques.visible(k)) })).filter(o => o.on.length || o.id === vue.objet).map(o => ({ ...o, u: P(o.pos[0], o.pos[1])[0]-milieu })).sort((a, b) => a.u-b.u), moitie = Math.ceil(vus.length/2);
       h = vus.map((o, i) => { const cs = Registre.ids.filter(c => o.on.some(k => k[0] === c)); return `<a class="nom objet" href="#lieu-${f.id}--${o.id}" data-cote="${i < moitie ? 'g' : 'd'}" ${vue.objet === o.id ? 'aria-current="true"' : ''} ${pos(P(x+o.pos[0], y+o.pos[1], o.pos[2]))}><span>${esc(o.nom)}</span>${puces(cs)}</a>`; }).join('');
     }
-    if (!l && Calques.etat.etiquettes) h += LIEUX.filter(q => q.id !== foyer).map(q => { const [x, y] = origine(q.case), cs = Calques.presentes(q); return `<a class="nom ${cs.length ? '' : 'sans'}" href="#lieu-${q.id}" ${pos(P(x+2.3, y+2.3, ({ pharmacie: 2.4, ecole: 2.4 })[q.id] ?? HAUT[q.id]+.35))}><span class="long">${q.nom.length > 20 ? q.court : q.nom}</span><span class="court" aria-hidden="true">${q.court || q.nom}</span>${puces(cs)}</a>`; }).join('')+`<a class="nom loin" href="#horizon" ${pos([600, -30])}>${HORIZON.nom}</a>`;
+    if (!l && Calques.etat.etiquettes) h += LIEUX.filter(q => q.id !== foyer).map(q => { const [x, y] = origine(q.case), cs = Calques.presentes(q); return `<a class="nom ${cs.length ? '' : 'sans'}" href="#lieu-${q.id}" ${pos(P(x+2.3-(COTE[q.id] || 0), y+2.3+(COTE[q.id] || 0), ({ pharmacie: 2.4, ecole: 2.4, garderie: 2.6 })[q.id] ?? HAUT[q.id]+.35))}><span class="long">${q.nom.length > 20 ? q.court : q.nom}</span><span class="court" aria-hidden="true">${q.court || q.nom}</span>${puces(cs)}</a>`; }).join('')+`<a class="nom loin" href="#horizon" ${pos([600, -30])}>${HORIZON.nom}</a>`;
   }
   etiq.innerHTML = h;
 }

@@ -299,5 +299,29 @@
   "sources": [
    "protecteur"
   ]
+ },
+ {
+  "de": "F:budget",
+  "vers": "L:hlm",
+  "texte": "En HLM, le loyer correspond à 25 % du revenu total du ménage. Il se calcule sur l’année avant le nouveau bail.",
+  "sources": [
+   "hlm-programme"
+  ]
+ },
+ {
+  "de": "F:transferts",
+  "vers": "L:allocation-logement",
+  "texte": "L’allocation-logement est de l’argent public versé à des ménages. Québec et la Société canadienne d’hypothèques et de logement la financent ensemble.",
+  "sources": [
+   "allocation-logement"
+  ]
+ },
+ {
+  "de": "D:repondre-a-un-avis",
+  "vers": "L:cooperatives",
+  "texte": "En coopérative aussi, un avis de modification du bail demande une réponse dans le mois. Ne pas répondre, c’est accepter.",
+  "sources": [
+   "tal-coop"
+  ]
  }
 ];

@@ -8,8 +8,11 @@ RESEAU.lieux = [
  { id: 'pharmacie', nom: 'Pharmacie', case: [2, 1], phrase: 'Des médicaments, des conseils, et une assurance pour les payer.', gares: [1, 2, 30], plus: ['S:pharmaciens', 'S:sante-mentale', 'S:prevention', 'S:carte-soleil', 'S:info-811'] },
  { id: 'residence', nom: 'Résidence pour aînés', court: 'Résidence', case: [0, 2], phrase: 'Un logement, des services et une contribution à prévoir.', gares: [3, 18, 31, 32], plus: [] },
  { id: 'centre', nom: 'Centre communautaire', court: 'Centre', case: [1, 2], phrase: 'Un coup de main quand la vie, le logement ou un litige devient difficile.', gares: [19], plus: ['D:information-juridique', 'D:aide-juridique'] },
+ { id: 'coop', nom: 'Coopérative et HLM', court: 'Coop et HLM', case: [1, 3], phrase: 'Se loger autrement : payer selon son revenu, ou décider avec ses voisins.', gares: [37, 38, 39], plus: ['L:supplement-au-loyer', 'L:comites-logement', 'L:chercher-un-logement', 'D:discrimination', 'S:sante-mentale', 'S:services-sociaux'] },
  { id: 'maison', nom: 'Maison', case: [2, 2], phrase: 'Acheter, emprunter, puis pouvoir y rester longtemps.', gares: [8, 9, 10, 17, 33, 34, 35], plus: ['D:petites-creances'] }
 ];
+/* Terrains libres : la ville s'agrandira ici (hôtel de ville, maison de rang). */
+RESEAU.terrains = [[0, 3], [2, 3]];
 /* Ce qui se décide ailleurs : dessiné au loin, derrière la municipalité. */
 RESEAU.horizon = { nom: 'À l’horizon', phrase: 'Budgets, ministères et marchés : ça se décide loin d’ici, mais ça se sent partout en ville.', gares: [0, 7, 36], plus: ['D:acces-information', 'F:politique-monetaire', 'F:marches', 'S:ministere', 'E:ministere-de-l-education'] };
 /* Dans quel lieu se passe chaque étape des parcours de vies.js. Les parcours absents d'ici attendent

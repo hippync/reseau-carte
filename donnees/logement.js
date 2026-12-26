@@ -428,7 +428,26 @@
    "ligne": 2,
    "x": 860,
    "y": 290,
-   "cote": "h"
+   "cote": "h",
+   "motsCles": "association de locataires défense droits organisme communautaire 211 aide",
+   "question": "Qui défend les locataires près de chez moi ?",
+   "definition": "Des organismes communautaires qui défendent les droits des locataires. Selon l’endroit, on dit « comité logement » ou « association de locataires ».",
+   "points": [
+    "Certains couvrent un quartier, d’autres une région, comme l’Association des locataires de l’Abitibi-Témiscamingue.",
+    "Un comité ne tranche pas un litige : c’est le rôle du Tribunal administratif du logement."
+   ],
+   "reperes": {
+    "preuves": "Le bail, les avis reçus, les photos et les messages.",
+    "delai": null,
+    "contact": "Le 211, qui peut donner une liste d’organismes de sa région.",
+    "cout": null
+   },
+   "verifie": "2026-12-26",
+   "sources": [
+    "comites-abitibi",
+    "comites-montreal",
+    "recherche-logement"
+   ]
   },
   {
    "id": "hlm",
@@ -437,15 +456,57 @@
    "x": 580,
    "y": 880,
    "cote": "d",
-   "motsCles": "loyer modique subventionné office",
-   "question": "Combien paie-t-on ?",
-   "definition": "Des logements à loyer modique pour des ménages à faible revenu.",
-   "points": [
-    "Le loyer correspond à 25 % du revenu."
-   ],
+   "motsCles": "loyer modique subventionné office habitation 25 % faible revenu demande liste attente",
    "verifie": "2026-12-26",
+   "question": "Combien paie-t-on, et comment en demander un ?",
+   "definition": "Des logements à loyer modique pour des ménages à faible revenu. Le loyer correspond à 25 % du revenu total du ménage, chauffage compris.",
+   "points": [
+    "Le revenu qui compte est celui de l’année avant le nouveau bail.",
+    "Des frais peuvent s’ajouter, par exemple pour l’électricité, le stationnement ou un climatiseur.",
+    "Une personne victime de violence conjugale, ou dont le logement a été détruit par un sinistre, peut être placée en priorité sur la liste."
+   ],
+   "reperes": {
+    "preuves": "Une copie de la demande et de chaque réponse reçue.",
+    "delai": "L’office d’habitation renseigne sur l’attente et sur les étapes.",
+    "contact": "L’office d’habitation du secteur où l’on veut vivre.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Trouver le bon office d’habitation. C’est celui qui gère les logements de la municipalité où l’on veut vivre. Dans le Grand Montréal, n’importe quel office du territoire peut recevoir la demande.",
+     "Demander le formulaire et la liste des documents à fournir. Plusieurs offices offrent la demande en ligne.",
+     "Vérifier les critères : un faible revenu, la citoyenneté canadienne ou la résidence permanente, vivre au Québec, et pouvoir répondre à ses besoins essentiels, seul ou avec de l’aide. Il faut aussi avoir habité au moins 12 des 24 derniers mois au Québec, ou sur le territoire de l’office si son règlement le prévoit. D’autres critères peuvent s’appliquer.",
+     "Regarder la liste des HLM vacants. Pour ces logements, un revenu au-dessus du maximum peut être accepté, de façon exceptionnelle. Les revenus les plus bas passent en premier."
+    ],
+    "exemple": "Un ménage a gagné 24 000 $ l’année avant son bail. Le quart, c’est 6 000 $ par année, donc 500 $ par mois, chauffage compris. Si l’électricité n’est pas incluse, elle s’ajoute.",
+    "confondre": [
+     [
+      "Coopérative",
+      "On y est locataire et membre : on vote sur la vie de l’immeuble."
+     ],
+     [
+      "Supplément au loyer",
+      "La même part du revenu, 25 %, mais dans un logement privé, une coopérative ou un organisme sans but lucratif."
+     ],
+     [
+      "Allocation-logement",
+      "Un montant qui aide à payer un loyer. Ce n’est pas un logement."
+     ]
+    ],
+    "mots": [
+     [
+      "Office d’habitation",
+      "L’organisme qui gère les HLM d’un secteur et qui reçoit les demandes."
+     ],
+     [
+      "Logement subventionné",
+      "Un logement dont une partie du coût est payée par un programme. Il en existe deux types : le HLM et le supplément au loyer."
+     ]
+    ]
+   },
    "sources": [
-    "aides-logement"
+    "hlm-programme",
+    "logement-subventionne"
    ]
   },
   {
@@ -455,7 +516,62 @@
    "x": 580,
    "y": 693,
    "cote": "d",
-   "motsCles": "coop"
+   "motsCles": "coop membre assemblée vote parts locataire administrateur bail",
+   "question": "Peut-on être locataire et décider avec les autres ?",
+   "definition": "Un immeuble qui appartient à une coopérative. Ses membres y louent leur logement et participent aux décisions. En assemblée, chaque membre a un vote.",
+   "points": [
+    "L’immeuble appartient à la coopérative, pas aux membres. Un membre possède des parts, pas son logement.",
+    "La coopérative et le membre sont liés par un bail, comme un propriétaire et son locataire.",
+    "La Loi sur les coopératives a changé le 24 février 2026. Québec.ca avertit que ses pages ne reflètent peut-être pas encore ces changements."
+   ],
+   "reperes": {
+    "preuves": "Le bail, le règlement de la coopérative et les avis reçus.",
+    "delai": "Un mois pour répondre à un avis de modification du bail. Ne pas répondre, c’est accepter.",
+    "contact": "La coopérative. Pour le bail : le Tribunal administratif du logement, 1 800 683-2245.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Trouver des coopératives dans le Répertoire des organismes, sur Québec.ca, et demander à chacune comment devenir membre.",
+     "Lire le bail avant de signer, surtout la section F. Si la case « membre » est cochée, ni la coopérative ni le locataire ne peut demander au Tribunal de fixer le loyer.",
+     "Participer à l’assemblée générale. On y choisit les grandes orientations et on y élit le conseil d’administration. Tout membre peut se porter candidat.",
+     "Répondre aux avis. Si la case est cochée, le membre qui refuse une hausse doit quitter le logement à la fin du bail. Le Tribunal peut quand même trancher d’autres demandes, comme une diminution de loyer.",
+     "Ne pas partir trop vite si on cesse d’être membre. En 2021, le Tribunal a conclu qu’un bail ne prend pas fin pour cette seule raison. Chaque cas reste différent."
+    ],
+    "exemple": "Camille est membre d’une coopérative, et la case « membre » est cochée dans son bail. Un avis annonce une hausse. Camille a un mois pour répondre, et refuser voudrait dire partir à la fin du bail. Camille demande donc des explications au conseil avant de répondre.",
+    "confondre": [
+     [
+      "HLM",
+      "Le loyer y est fixé selon le revenu. Un logement de coopérative peut aussi être subventionné, grâce au supplément au loyer."
+     ],
+     [
+      "Copropriété",
+      "On y est propriétaire de son appartement. En coopérative, on en est locataire."
+     ]
+    ],
+    "mots": [
+     [
+      "Part sociale",
+      "Un titre émis par la coopérative pour former son capital."
+     ],
+     [
+      "Assemblée générale",
+      "La réunion des membres. Elle fixe les grandes orientations, mais ne peut pas refaire chaque décision du conseil."
+     ],
+     [
+      "Conseil d’administration",
+      "Les personnes élues par les membres pour administrer la coopérative."
+     ]
+    ]
+   },
+   "verifie": "2026-12-26",
+   "sources": [
+    "coop-roles",
+    "coop-propriete",
+    "tal-coop",
+    "tal-coop-decisions",
+    "logement-subventionne"
+   ]
   },
   {
    "id": "supplement-au-loyer",
@@ -464,13 +580,24 @@
    "x": 640,
    "y": 530,
    "cote": "d",
-   "motsCles": "PSL subventionné",
-   "question": "Peut-on payer moins ailleurs qu’en HLM ?",
-   "definition": "Un programme qui permet à des ménages à faible revenu d’habiter un logement privé ou une coopérative, avec un loyer semblable à celui d’un HLM.",
-   "points": [],
+   "motsCles": "PSL PSLQ subventionné coopérative privé 25 %",
    "verifie": "2026-12-26",
+   "question": "Peut-on payer moins ailleurs qu’en HLM ?",
+   "definition": "Un programme qui permet à des ménages à faible revenu d’habiter un logement privé, une coopérative ou un organisme sans but lucratif, avec un loyer semblable à celui d’un HLM.",
+   "points": [
+    "Le loyer correspond à 25 % du revenu total. Selon les services compris dans le bail, des frais peuvent s’ajouter.",
+    "Le programme paie la différence entre cette part et le loyer convenu avec le propriétaire.",
+    "Un volet vise des situations critiques, comme se retrouver sans logement ou vivre de la violence familiale ou conjugale."
+   ],
+   "reperes": {
+    "preuves": "Une copie de la demande et de chaque réponse reçue.",
+    "delai": null,
+    "contact": "L’office d’habitation de sa région, ou une coopérative.",
+    "cout": null
+   },
    "sources": [
-    "aides-logement"
+    "supplement-loyer",
+    "logement-subventionne"
    ]
   },
   {
@@ -480,13 +607,52 @@
    "x": 815,
    "y": 500,
    "cote": "h",
-   "motsCles": "aide loyer faible revenu",
-   "question": "Mon loyer prend trop de place. Quelle aide ?",
-   "definition": "Une aide financière pour des ménages à faible revenu qui consacrent une part trop importante de leur budget au logement.",
-   "points": [],
+   "motsCles": "aide loyer faible revenu 170 $ revenu québec 50 ans famille enfants fraude texto",
    "verifie": "2026-12-26",
+   "question": "Mon loyer prend trop de place. Quelle aide ?",
+   "definition": "Une aide financière pour des ménages à faible revenu dont le loyer prend une part trop importante du budget. Elle peut aller jusqu’à 170 $ par mois.",
+   "points": [
+    "Elle vise les personnes seules de 50 ans ou plus, les couples dont au moins une personne a 50 ans ou plus, et les familles avec au moins un enfant à charge.",
+    "Revenu Québec reçoit les demandes et suit les dossiers.",
+    "Un texto annonce un dépôt de la Société d’habitation du Québec ? C’est une fraude. Elle n’écrit jamais par texto au sujet de ce programme."
+   ],
+   "reperes": {
+    "preuves": "Le bail, les preuves de paiement du loyer et les lettres reçues.",
+    "delai": null,
+    "contact": "Revenu Québec : 1 855 291-6467 sans frais, 418 266-1016 à Québec, 514 940-1481 à Montréal.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Regarder si on fait partie d’un des groupes visés : 50 ans ou plus, ou famille avec un enfant à charge.",
+     "Vérifier les critères et trouver le formulaire sur le site de Revenu Québec, ou par téléphone.",
+     "Suivre son dossier au même endroit."
+    ],
+    "exemple": "Un parent seul vit avec un enfant à charge dans un logement privé. Son revenu est faible et le loyer prend une grande part du budget. Ce parent fait partie des groupes visés et peut faire une demande. Au maximum, 170 $ par mois donnent 2 040 $ sur douze mois. Le montant accordé peut être plus bas.",
+    "confondre": [
+     [
+      "HLM et supplément au loyer",
+      "Le loyer lui-même est ramené à 25 % du revenu. Ici, on reçoit un montant pour aider à payer."
+     ],
+     [
+      "Aide d’urgence",
+      "Sans logement trouvé avant un déménagement ? La municipalité ou le service d’aide à la recherche de logement peut informer sur une aide pour l’hébergement temporaire, le déménagement et l’entreposage."
+     ]
+    ],
+    "mots": [
+     [
+      "Admissible",
+      "Qui répond aux critères d’un programme. Seul Revenu Québec peut le confirmer ici."
+     ],
+     [
+      "Société d’habitation du Québec",
+      "L’organisme public qui finance ce programme avec la Société canadienne d’hypothèques et de logement."
+     ]
+    ]
+   },
    "sources": [
-    "aides-logement"
+    "allocation-logement",
+    "aide-loyer-urgence"
    ]
   },
   {

@@ -8,16 +8,13 @@ Projet indépendant, sans lien avec le gouvernement du Québec. Information édu
 
 | Carte | État |
 | --- | --- |
-| Municipalité | Ici, à la racine. Lieux révisés : immeuble, maison, pharmacie, école. À réviser : campus, garderie, résidence, centre communautaire. |
-| Finance | Copiée dans `finance/`. L’original reste en ligne : <https://hippync.github.io/carte-finance/>. |
-| Santé | Copiée dans `sante/`. L’original reste en ligne : <https://hippync.github.io/carte-sante/>. |
-| Éducation, Logement, Droits | Fiches courtes dans `donnees/`. Cartes complètes à construire. |
+| Municipalité | Ici, à la racine. Neuf lieux et deux terrains libres. Lieux révisés : immeuble, maison, pharmacie, école, coopérative et HLM. À réviser : campus, garderie, résidence, centre communautaire. |
+| Finance | Ici, dans `finance/`. |
+| Santé | Ici, dans `sante/`. |
+| Logement | Dans la municipalité même. Une fiche peut avoir une suite, « Tout lire », ouverte dans le même panneau : HLM, coopératives, allocation-logement. À faire : hôtel de ville, maison de rang, sujets de l'immeuble et de la maison. |
+| Éducation, Droits | Fiches courtes dans `donnees/`. |
 
-Les deux copies gardent l'historique de leur dépôt. Pour reprendre une mise à jour faite dans un original :
-
-```bash
-git subtree pull --prefix=sante https://github.com/hippync/carte-sante main
-```
+Tout se trouve dans ce dépôt : aucune carte ne renvoie vers un autre site du projet.
 
 ## Organisation
 
@@ -38,6 +35,17 @@ Les données ne connaissent pas l'interface, la carte ne connaît pas les pannea
 ## Mettre à jour les chiffres des régions
 
 `donnees/quebec.js` est fabriqué par `outils/regions.py` à partir de fichiers de Données Québec (CC-BY 4.0) ; `donnees/indicateurs.js` décrit chaque chiffre, son calcul et ses limites.
+
+## Ajouter un lieu
+
+1. `donnees/lieux.js` : sa case, sa phrase, ses liens (`gares`) et ses autres sujets (`plus`). Une case libre se trouve dans `RESEAU.terrains`.
+2. `donnees/objets.js` : les endroits visibles du dessin, et pourquoi chaque sujet s'y trouve.
+3. `carte/dessin.js` : son dessin. `carte/carte.js` : sa hauteur (`HAUT`).
+4. `node outils/verifier.mjs`
+
+## Écrire « Tout lire »
+
+Dans la fiche, ajouter `complet` : `etapes`, `exemple` (inventé, et présenté comme tel), `confondre` et `mots` (paires titre, texte).
 
 ## Ajouter une couche
 

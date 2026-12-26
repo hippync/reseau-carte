@@ -150,3 +150,8 @@ main { flex: 1; min-height: 0; display: flex; } .plan { flex: 1; position: relat
 @media (max-width: 379px) { .serre .nom .puces, .titre p { display: none; } .serre .nom.objet { max-width: 100px; } .entete { padding-inline: 12px; } }
 @media (max-height: 620px) and (min-width: 761px) { .legende .fine, .titre p, .calques .avis { display: none; } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation: none !important; } }
+
+/* « Tout lire » : la fiche complète, dépliée dans le panneau */
+.complet > summary { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 18px; border-radius: 12px; border: 2px solid var(--texte); font-weight: 700; cursor: pointer; list-style: none; } .complet > summary::-webkit-details-marker { display: none; } .complet > summary:hover { background: #F7F3F9; } .complet .ouvert, .complet[open] .ferme { display: none; } .complet[open] .ouvert { display: inline; }
+.complet > div { display: grid; gap: 14px; padding-top: 16px; } .complet ol { display: grid; gap: 14px; counter-reset: pas; } .complet ol li { counter-increment: pas; position: relative; padding-left: 40px; } .complet ol li::before { content: counter(pas); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--texte); color: #fff; display: grid; place-items: center; font: 700 15px/1 var(--titre); padding-top: 2px; }
+.complet .exemple { background: #F7F3F9; border-radius: 12px; padding: 14px 16px; } .complet .exemple h3 { margin: 0 0 6px; } .complet dl { display: grid; gap: 12px; margin: 0; } .complet dt { font-weight: 700; } .complet dd { margin: 2px 0 0; }

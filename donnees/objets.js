@@ -60,6 +60,17 @@ RESEAU.objets = {
   { id: 'salle', nom: 'La salle commune', pos: [1.2, 3, .55], phrase: 'On y vient chercher du soutien près de chez soi.', st: ['S:services-sociaux', 'L:itinerance'] },
   { id: 'juriste', nom: 'La table du juriste', pos: [3.5, 3, .55], phrase: 'Des juristes desservent des organismes communautaires. On peut demander si celui de son coin en accueille un.', st: ['D:information-juridique', 'D:aide-juridique'] }
  ],
+ coop: [
+  { id: 'salle', nom: 'La salle commune de la coop', pos: [1.27, 2, .92], phrase: 'Une main se lève. Ici, les membres votent sur la vie de leur immeuble.', st: ['L:cooperatives', 'D:repondre-a-un-avis'],
+    raisons: { 'L:cooperatives': 'Autour de cette table, on est locataire et on décide avec les autres.', 'D:repondre-a-un-avis': 'Un avis de hausse peut venir de sa propre coopérative. Il demande une réponse, lui aussi.' } },
+  { id: 'entree', nom: 'L’entrée du HLM', pos: [3.62, 2, .98], phrase: 'Avant de passer cette porte, il y a une demande à faire à un office d’habitation.', st: ['L:hlm'] },
+  { id: 'calcul', nom: 'La fenêtre et la calculatrice', pos: [3.45, 2, 1.72], phrase: 'On refait les comptes : combien reste-t-il une fois le loyer payé ?', st: ['L:allocation-logement', 'L:supplement-au-loyer', 'F:budget', 'F:transferts'],
+    raisons: { 'L:allocation-logement': 'Quand le loyer prend trop de place dans le calcul, une aide existe pour certains ménages.', 'L:supplement-au-loyer': 'Le même calcul qu’en HLM, dans un logement privé ou une coopérative.', 'F:budget': 'Le loyer est souvent la première ligne du calcul.', 'F:transferts': 'Une partie de ce calcul peut venir de l’argent public.' } },
+  { id: 'babillard', nom: 'Le babillard de la cour', pos: [1.05, 3.9, 1.12], phrase: 'Des papiers à détacher, des numéros à noter : à qui demander de l’aide.', st: ['L:comites-logement', 'L:chercher-un-logement', 'D:discrimination'],
+    raisons: { 'L:comites-logement': 'L’affiche d’un groupe qui défend les locataires du coin.', 'L:chercher-un-logement': 'Une annonce entre voisins, et l’adresse d’un service gratuit d’aide à la recherche.', 'D:discrimination': 'Un refus à cause de ses enfants ou de son revenu d’aide sociale, ça se dénonce.' } },
+  { id: 'banc', nom: 'Le banc des voisins', pos: [3.5, 4, .72], phrase: 'On se connaît, on prend des nouvelles. Ça compte aussi, un voisin.', st: ['S:sante-mentale', 'S:services-sociaux'],
+    raisons: { 'S:sante-mentale': 'Parler à un voisin peut faire du bien. Si ça ne suffit pas, le 811, option 2, répond jour et nuit.', 'S:services-sociaux': 'Difficulté de famille, d’argent ou de logement : cette aide-là existe, même sans être malade.' } }
+ ],
  maison: [
   { id: 'pancarte', nom: 'L’annonce « À vendre »', pos: [2.5, 4.75, .9], phrase: 'Bien avant la visite, il y a l’argent mis de côté et le dossier de crédit.', st: ['F:epargne', 'L:mise-de-fonds', 'F:credit'],
     raisons: { 'F:epargne': 'Le montant de départ se prépare souvent des années avant la pancarte.', 'L:mise-de-fonds': 'Le prix payé pour la maison détermine le minimum à fournir soi-même.', 'F:credit': 'Avant de prêter pour cette maison, le prêteur consulte le dossier de crédit.' } },

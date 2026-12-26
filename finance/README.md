@@ -2,7 +2,7 @@
 
 Une carte interactive, dessinée comme un plan de métro, pour explorer le monde de la finance avec des exemples du Québec : 36 stations, 6 lignes et 76 correspondances.
 
-**Voir la carte : https://hippync.github.io/carte-finance/**
+**Voir la carte : https://hippync.github.io/reseau-carte/finance/**
 
 ## Les six lignes
 
