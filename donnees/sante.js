@@ -1,0 +1,1717 @@
+(window.RESEAU ??= {}).sante = {
+ "nom": "Santé",
+ "statut": "en-ligne",
+ "adresse": "https://hippync.github.io/carte-sante/",
+ "resume": "Soins, santé mentale, droits, accès.",
+ "lignes": [
+  {
+   "nom": "Ma santé",
+   "couleur": "#00A79D",
+   "trace": [
+    [
+     250,
+     900
+    ],
+    [
+     250,
+     170
+    ],
+    [
+     330,
+     90
+    ],
+    [
+     600,
+     90
+    ]
+   ]
+  },
+  {
+   "nom": "Première ligne",
+   "couleur": "#2F7DE1",
+   "trace": [
+    [
+     700,
+     490
+    ],
+    [
+     700,
+     630
+    ],
+    [
+     630,
+     700
+    ],
+    [
+     470,
+     700
+    ],
+    [
+     400,
+     770
+    ],
+    [
+     400,
+     850
+    ],
+    [
+     470,
+     920
+    ],
+    [
+     720,
+     920
+    ]
+   ]
+  },
+  {
+   "nom": "Hôpital et spécialités",
+   "couleur": "#E0457B",
+   "trace": [
+    [
+     1490,
+     450
+    ],
+    [
+     1030,
+     450
+    ],
+    [
+     960,
+     520
+    ],
+    [
+     960,
+     610
+    ],
+    [
+     1030,
+     680
+    ],
+    [
+     1230,
+     680
+    ]
+   ]
+  },
+  {
+   "nom": "Soins dans la durée",
+   "couleur": "#8A5BD6",
+   "trace": [
+    [
+     540,
+     800
+    ],
+    [
+     1330,
+     800
+    ],
+    [
+     1400,
+     730
+    ],
+    [
+     1400,
+     580
+    ]
+   ]
+  },
+  {
+   "nom": "Organisation et argent",
+   "couleur": "#E5A50A",
+   "trace": [
+    [
+     1010,
+     180
+    ],
+    [
+     460,
+     180
+    ],
+    [
+     390,
+     250
+    ],
+    [
+     390,
+     310
+    ],
+    [
+     450,
+     370
+    ],
+    [
+     860,
+     370
+    ]
+   ]
+  },
+  {
+   "nom": "Grands enjeux",
+   "couleur": "#F26B38",
+   "trace": [
+    [
+     1240,
+     920
+    ],
+    [
+     1550,
+     920
+    ],
+    [
+     1620,
+     850
+    ],
+    [
+     1620,
+     300
+    ],
+    [
+     1550,
+     230
+    ],
+    [
+     1240,
+     230
+    ]
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "prevention",
+   "nom": "Prévention",
+   "ligne": 0,
+   "x": 250,
+   "y": 900,
+   "cote": "g",
+   "question": "Que peut-on faire avant de tomber malade ?",
+   "definition": "Tout ce qui réduit le risque de tomber malade ou d’aller moins bien : habitudes de vie, liens sociaux, sécurité et milieux de vie sains.",
+   "motsCles": "Habitudes de vie, sommeil, activité physique, tabac, santé publique, bien-être",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "La santé publique au Québec",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/sante-publique-quebec/a-propos-sante-publique-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Conseils et prévention",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/conseils-et-prevention",
+     "relue": true
+    },
+    {
+     "titre": "S’informer sur la santé mentale",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/sante-mentale/s-informer-sur-sante-mentale-et-troubles-mentaux",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "depistage",
+   "nom": "Dépistage et vaccins",
+   "ligne": 0,
+   "x": 250,
+   "y": 800,
+   "cote": "g",
+   "question": "Quels examens et quels vaccins existent quand on se sent bien ?",
+   "definition": "Des tests et des vaccins proposés à des groupes précis de la population, même sans symptôme.",
+   "motsCles": "Mammographie, test VPH, cancer colorectal, grippe, COVID, ITSS, rendez-vous, Clic Santé",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Dépistage et offre de tests",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/conseils-et-prevention/depistage-et-offre-de-tests-de-porteur",
+     "relue": true
+    },
+    {
+     "titre": "Programme de dépistage du cancer du sein",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/conseils-et-prevention/depistage-et-offre-de-tests-de-porteur/programme-quebecois-de-depistage-du-cancer-du-sein",
+     "relue": true
+    },
+    {
+     "titre": "Vaccination",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/conseils-et-prevention/vaccination",
+     "relue": true
+    },
+    {
+     "titre": "Points de service locaux",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/point-service-local",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "info-811",
+   "nom": "811, santé et social",
+   "ligne": 0,
+   "x": 250,
+   "y": 700,
+   "cote": "g",
+   "question": "À qui parler quand on ne sait pas où aller ?",
+   "definition": "Une ligne téléphonique gratuite et confidentielle qui offre trois services différents selon l’option choisie.",
+   "motsCles": "Appeler, infirmière, téléphone, conseil, Info-Social, détresse, suicide, option 1, option 2, option 3",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Info-Santé 811",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource/info-sante-811",
+     "relue": true
+    },
+    {
+     "titre": "Info-Social 811",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource/info-social-811",
+     "relue": true
+    },
+    {
+     "titre": "Guichet d’accès à la première ligne",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource/guichet-acces-premiere-ligne",
+     "relue": true
+    },
+    {
+     "titre": "811 en ligne",
+     "organisme": "Santé Québec",
+     "url": "https://811.sante.quebec/",
+     "relue": true
+    },
+    {
+     "titre": "Ressources d’aide par besoin",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/sante-mentale/trouver-aide-et-soutien-en-sante-mentale/trouver-ressource-aide-et-soutien-en-sante-mentale/ressources-aide-et-soutien-sante-mentale-par-besoin",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "carte-soleil",
+   "nom": "Carte d’assurance maladie",
+   "ligne": 0,
+   "x": 250,
+   "y": 280,
+   "cote": "g",
+   "question": "À quoi donne droit la carte soleil ?",
+   "definition": "La preuve que vous êtes couvert par le régime public d’assurance maladie, administré par la RAMQ.",
+   "motsCles": "RAMQ, inscription, renouvellement, nouvel arrivant, délai de carence, NAM",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Assurance maladie : espace citoyens",
+     "organisme": "RAMQ",
+     "url": "https://www.ramq.gouv.qc.ca/fr/citoyens",
+     "relue": false
+    },
+    {
+     "titre": "Conditions d’admissibilité (page en anglais)",
+     "organisme": "RAMQ",
+     "url": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+     "relue": false
+    },
+    {
+     "titre": "Régimes d’assurance maladie et médicaments",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/regimes-dassurance/assurance-maladie-assurance-medicaments",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "dossier",
+   "nom": "Dossier de santé",
+   "ligne": 0,
+   "x": 400,
+   "y": 90,
+   "cote": "h",
+   "question": "Où sont vos résultats, et qui peut les voir ?",
+   "definition": "L’ensemble des renseignements sur votre santé : notes, résultats, médicaments, images, services reçus.",
+   "motsCles": "Carnet santé, résultats, DSN, DSQ, Votre Santé, confidentialité, prise de sang",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Carnet santé Québec",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/vos-informations-de-sante/carnet-sante-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Dossier santé Québec",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/vos-informations-de-sante/dossier-sante-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Loi sur les renseignements de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/vos-informations-de-sante/loi-renseignements-sante-services-sociaux",
+     "relue": true
+    },
+    {
+     "titre": "Transformation numérique",
+     "organisme": "Santé Québec",
+     "url": "https://sante.quebec/a-propos/transformation-numerique/",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "droits",
+   "nom": "Droits et consentement",
+   "ligne": 0,
+   "x": 600,
+   "y": 90,
+   "cote": "h",
+   "question": "Que pouvez-vous demander, refuser ou contester ?",
+   "definition": "Les règles qui protègent toute personne qui reçoit des soins : être informée, décider, être respectée et pouvoir se plaindre.",
+   "motsCles": "Plainte, refus, consentement, confidentialité, commissaire, Protecteur du citoyen, anglais, deuxième avis",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Régime d’examen des plaintes",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/droits-recours-et-plaintes/regime-d-examen-des-plaintes",
+     "relue": true
+    },
+    {
+     "titre": "Faire une plainte",
+     "organisme": "Santé Québec",
+     "url": "https://sante.quebec/a-propos/faire-une-plainte/",
+     "relue": true
+    },
+    {
+     "titre": "Plaintes en santé et services sociaux",
+     "organisme": "Protecteur du citoyen",
+     "url": "https://protecteurducitoyen.qc.ca/fr/porter-plainte/sante-services-sociaux",
+     "relue": true
+    },
+    {
+     "titre": "Loi sur la protection des personnes dont l’état mental présente un danger",
+     "organisme": "LégisQuébec",
+     "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-38.001",
+     "relue": false
+    },
+    {
+     "titre": "Services aux personnes d’expression anglaise",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/droits-recours-et-plaintes/services-population-expression-anglaise",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "medecin",
+   "nom": "Médecin de famille",
+   "ligne": 1,
+   "x": 700,
+   "y": 490,
+   "cote": "d",
+   "question": "À quoi sert un suivi, et comment trouver quelqu’un ?",
+   "definition": "Le médecin qui vous suit dans le temps, pour l’ensemble de votre santé.",
+   "motsCles": "GAMF, omnipraticien, inscription, liste d’attente, rendez-vous, suivi",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Guichet d’accès à un médecin de famille",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource/guichet-acces-medecin-famille",
+     "relue": true
+    },
+    {
+     "titre": "Partenaires du système de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/partenaires-sante-services-sociaux-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Carnet santé Québec",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/vos-informations-de-sante/carnet-sante-quebec",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "gmf",
+   "nom": "GMF et cliniques",
+   "ligne": 1,
+   "x": 700,
+   "y": 590,
+   "cote": "d",
+   "question": "En quoi un GMF diffère-t-il d’une clinique ordinaire ?",
+   "definition": "Un groupe de médecine de famille réunit des médecins et d’autres professionnels qui se partagent le suivi des patients inscrits.",
+   "motsCles": "Clinique, sans rendez-vous, équipe, GMF-U, GMF-A, GMF-R, super-clinique",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "GMF, GMF-U et super-cliniques",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/gmf-gmf-u-et-super-clinique",
+     "relue": true
+    },
+    {
+     "titre": "Partenaires du système de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/partenaires-sante-services-sociaux-quebec",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "gap",
+   "nom": "GAP",
+   "ligne": 1,
+   "x": 480,
+   "y": 700,
+   "cote": "h",
+   "question": "Que faire quand on n’a pas de médecin de famille ?",
+   "definition": "Le Guichet d’accès à la première ligne aide les personnes sans médecin de famille ni IPS à trouver le bon service.",
+   "motsCles": "Sans médecin, orphelin, 811 option 3, rendez-vous, guichet",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Guichet d’accès à la première ligne",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource/guichet-acces-premiere-ligne",
+     "relue": true
+    },
+    {
+     "titre": "Info-Santé 811",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource/info-sante-811",
+     "relue": true
+    },
+    {
+     "titre": "Trouver de l’aide en santé mentale",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/sante-mentale/trouver-aide-et-soutien-en-sante-mentale",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "ips",
+   "nom": "IPS",
+   "ligne": 1,
+   "x": 400,
+   "y": 820,
+   "cote": "d",
+   "question": "Qu’est-ce qu’une infirmière praticienne spécialisée peut faire ?",
+   "definition": "Une infirmière ou un infirmier avec une formation universitaire avancée, qui peut diagnostiquer, prescrire et suivre des patients.",
+   "motsCles": "Infirmière praticienne, superinfirmière, prescription, IPSPL, clinique IPS",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Services offerts par les IPS",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/infirmieres-praticiennes-specialisees/services-offerts-par-les-infirmieres-praticiennes-specialisees",
+     "relue": true
+    },
+    {
+     "titre": "Guichet d’accès à un médecin de famille",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource/guichet-acces-medecin-famille",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "pharmaciens",
+   "nom": "Pharmaciens",
+   "ligne": 1,
+   "x": 540,
+   "y": 920,
+   "cote": "b",
+   "question": "Que peut-on régler directement à la pharmacie ?",
+   "definition": "Des spécialistes du médicament, accessibles près de chez vous, qui peuvent aussi évaluer et traiter certains problèmes.",
+   "points": [
+    "Depuis le 9 décembre 2026, ils peuvent en faire plus : évaluer et traiter des problèmes courants, comme une infection urinaire, et ajuster ou ajouter un médicament pour une maladie déjà diagnostiquée, comme le diabète ou l’anxiété généralisée.",
+    "Ces services arrivent peu à peu, et pas partout en même temps. Avant de vous déplacer, consultez le site de votre pharmacie ou appelez.",
+    "La plupart sont gratuits, mais certains entraînent des frais. Le médicament prescrit se paie selon votre assurance."
+   ],
+   "motsCles": "Pharmacie, ordonnance, prescrire, renouvellement, vaccin, infection urinaire, loi 67",
+   "verifie": "2026-12-26",
+   "sources": [
+    {
+     "titre": "Services des pharmaciens",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/pharmaciens",
+     "relue": true
+    },
+    {
+     "titre": "Partenaires du système de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/partenaires-sante-services-sociaux-quebec",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "clsc",
+   "nom": "CLSC",
+   "ligne": 1,
+   "x": 720,
+   "y": 920,
+   "cote": "b",
+   "question": "À quoi sert un CLSC ?",
+   "definition": "Le centre local de services communautaires offre des soins et des services sociaux de proximité à la population de son territoire.",
+   "motsCles": "Prise de sang, pansement, travailleuse sociale, quartier, sans rendez-vous, Aire ouverte, grossesse",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "CLSC",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/clsc",
+     "relue": true
+    },
+    {
+     "titre": "Aire ouverte",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource/aire-ouverte",
+     "relue": true
+    },
+    {
+     "titre": "Services de sage-femme",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/services-de-sage-femme",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "urgence",
+   "nom": "Urgence et triage",
+   "ligne": 2,
+   "x": 1490,
+   "y": 450,
+   "cote": "b",
+   "question": "Pourquoi quelqu’un arrivé après vous passe-t-il avant ?",
+   "definition": "Le service de l’hôpital qui reçoit les situations graves, physiques ou mentales, qui ne peuvent pas attendre.",
+   "motsCles": "911, ambulance, crise, AVC, attente, civière, priorité, danger",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Quand consulter à l’urgence",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/services-de-sante-et-services-sociaux-de-premiere-ligne/quand-consulter-a-lurgence",
+     "relue": true
+    },
+    {
+     "titre": "Quand consulter à l’urgence",
+     "organisme": "Santé Québec",
+     "url": "https://sante.quebec/aide-et-ressources/quand-consulter-urgence/",
+     "relue": true
+    },
+    {
+     "titre": "Situation dans les urgences",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/donnees-systeme-sante-quebecois-services/situation-urgences",
+     "relue": true
+    },
+    {
+     "titre": "Coût du transport en ambulance",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/services-prehospitaliers-urgence/cout-transport-ambulancier",
+     "relue": true
+    },
+    {
+     "titre": "Priorité des appels ambulanciers",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/services-prehospitaliers-urgence/priorite-appels-services-ambulanciers",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "specialistes",
+   "nom": "Médecins spécialistes",
+   "ligne": 2,
+   "x": 1290,
+   "y": 450,
+   "cote": "h",
+   "question": "Comment obtient-on un rendez-vous avec un spécialiste ?",
+   "definition": "Des médecins formés dans un domaine précis : cœur, peau, os, cerveau, santé mentale et bien d’autres.",
+   "motsCles": "Référence, CRDS, dermatologue, psychiatre, orthopédiste, cardiologue, consultation",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Accès priorisé aux services spécialisés",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/professionnels/acces-priorise-services-specialises",
+     "relue": true
+    },
+    {
+     "titre": "Partenaires du système de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/partenaires-sante-services-sociaux-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Étapes pour obtenir des soins en santé mentale",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/sante-mentale/trouver-aide-et-soutien-en-sante-mentale/etapes-pour-obtenir-soins-et-services-en-sante-mentale",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "imagerie",
+   "nom": "Imagerie et laboratoires",
+   "ligne": 2,
+   "x": 1090,
+   "y": 450,
+   "cote": "h",
+   "question": "À quoi servent les examens, et qui les paie ?",
+   "definition": "Les prises de sang, radiographies, échographies, scanners et autres examens qui aident à comprendre un problème.",
+   "motsCles": "Prise de sang, radiographie, IRM, scan, échographie, résultat, laboratoire, résonance",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Carnet santé Québec",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/vos-informations-de-sante/carnet-sante-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Frais accessoires",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/regimes-dassurance/frais-accessoires",
+     "relue": true
+    },
+    {
+     "titre": "Points de service locaux",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/point-service-local",
+     "relue": true
+    },
+    {
+     "titre": "Services couverts",
+     "organisme": "RAMQ",
+     "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/assurance-maladie/connaitre-services-couverts",
+     "relue": false
+    }
+   ]
+  },
+  {
+   "id": "chirurgie",
+   "nom": "Chirurgie",
+   "ligne": 2,
+   "x": 960,
+   "y": 560,
+   "cote": "d",
+   "question": "Que se passe-t-il entre « il faut opérer » et l’opération ?",
+   "definition": "Les interventions faites au bloc opératoire, d’un geste d’une heure à une opération majeure.",
+   "motsCles": "Opération, bloc opératoire, genou, hanche, cataracte, anesthésie, liste d’attente",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Accès aux services spécialisés",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/donnees-systeme-sante-quebecois-services/acces-aux-services-medicaux-specialises",
+     "relue": true
+    },
+    {
+     "titre": "Régime d’examen des plaintes",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/droits-recours-et-plaintes/regime-d-examen-des-plaintes",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "hospitalisation",
+   "nom": "Hospitalisation",
+   "ligne": 2,
+   "x": 1040,
+   "y": 680,
+   "cote": "hd",
+   "question": "Que se passe-t-il quand on doit rester à l’hôpital ?",
+   "definition": "Un séjour pour recevoir des soins et une surveillance que l’on ne peut pas avoir autrement.",
+   "motsCles": "Séjour, chambre, congé, psychiatrie, accouchement, admission",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Hospitalisation à domicile",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/hospitalisation-domicile",
+     "relue": true
+    },
+    {
+     "titre": "Missions des établissements",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/mission-etablissements-sante-services-sociaux-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Loi sur la protection des personnes dont l’état mental présente un danger",
+     "organisme": "LégisQuébec",
+     "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-38.001",
+     "relue": false
+    }
+   ]
+  },
+  {
+   "id": "recherche",
+   "nom": "Recherche et enseignement",
+   "ligne": 2,
+   "x": 1230,
+   "y": 680,
+   "cote": "b",
+   "question": "Pourquoi y a-t-il des étudiants et des chercheurs à l’hôpital ?",
+   "definition": "La mission universitaire du réseau : former la relève et améliorer les soins par la recherche.",
+   "motsCles": "CHU, étudiant, résident, essai clinique, étude, université, éthique",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Centre d’accès pour la recherche",
+     "organisme": "Santé Québec",
+     "url": "https://sante.quebec/aide-et-ressources/centre-dacces-la-recherche/",
+     "relue": true
+    },
+    {
+     "titre": "Structure du système de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/structure-systeme-sante-services-sociaux-quebec",
+     "relue": true
+    },
+    {
+     "titre": "GMF, GMF-U et super-cliniques",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/gmf-gmf-u-et-super-clinique",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "sante-mentale",
+   "nom": "Santé mentale",
+   "ligne": 3,
+   "x": 540,
+   "y": 800,
+   "cote": "h",
+   "question": "Vers qui se tourner quand le moral ne va pas ?",
+   "definition": "Les services pour prévenir, traiter et accompagner la détresse et les troubles mentaux, à tout âge.",
+   "motsCles": "Anxiété, dépression, psychologue, thérapie, crise, suicide, burnout, dépendance, stress",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Étapes pour obtenir des soins en santé mentale",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/sante-mentale/trouver-aide-et-soutien-en-sante-mentale/etapes-pour-obtenir-soins-et-services-en-sante-mentale",
+     "relue": true
+    },
+    {
+     "titre": "Ressources d’aide par besoin",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/sante-mentale/trouver-aide-et-soutien-en-sante-mentale/trouver-ressource-aide-et-soutien-en-sante-mentale/ressources-aide-et-soutien-sante-mentale-par-besoin",
+     "relue": true
+    },
+    {
+     "titre": "Info-Social 811",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource/info-social-811",
+     "relue": true
+    },
+    {
+     "titre": "Trouver de l’aide en santé mentale",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/sante-mentale/trouver-aide-et-soutien-en-sante-mentale",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "domicile",
+   "nom": "Soins à domicile",
+   "ligne": 3,
+   "x": 720,
+   "y": 800,
+   "cote": "h",
+   "question": "Quelle aide peut-on recevoir pour rester chez soi ?",
+   "definition": "Des soins et de l’aide au quotidien, donnés à la maison à une personne en perte d’autonomie, malade ou en convalescence.",
+   "motsCles": "Maintien à domicile, préposé, chèque emploi-service, AAD, aîné, bain, repas",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Services de soutien à domicile",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/inaptitude-perte-autonomie/services-soutien-domicile",
+     "relue": true
+    },
+    {
+     "titre": "CLSC",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/clsc",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "readaptation",
+   "nom": "Réadaptation",
+   "ligne": 3,
+   "x": 1040,
+   "y": 800,
+   "cote": "b",
+   "question": "Comment retrouve-t-on ses capacités ?",
+   "definition": "Les services qui aident à retrouver des capacités perdues, ou à vivre autrement avec une limitation.",
+   "motsCles": "Physiothérapie, physio, ergothérapie, orthophonie, dépendance, rétablissement, CNESST, SAAQ",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Missions des établissements",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/mission-etablissements-sante-services-sociaux-quebec",
+     "relue": true
+    },
+    {
+     "titre": "CLSC",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/clsc",
+     "relue": true
+    },
+    {
+     "titre": "Étapes pour obtenir des soins en santé mentale",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/sante-mentale/trouver-aide-et-soutien-en-sante-mentale/etapes-pour-obtenir-soins-et-services-en-sante-mentale",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "hebergement",
+   "nom": "CHSLD et hébergement",
+   "ligne": 3,
+   "x": 1240,
+   "y": 800,
+   "cote": "h",
+   "question": "Où vivre quand rester chez soi n’est plus possible ?",
+   "definition": "Des milieux de vie qui offrent un logement, de l’aide et des soins, selon le degré d’autonomie.",
+   "motsCles": "CHSLD, RPA, résidence, maison des aînés, RI, placement, coût",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Missions des établissements",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/mission-etablissements-sante-services-sociaux-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Maisons des aînés et maisons alternatives",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/maisons-aines-et-maisons-alternatives",
+     "relue": true
+    },
+    {
+     "titre": "Structure du système de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/structure-systeme-sante-services-sociaux-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Hébergement en établissement public (page en anglais)",
+     "organisme": "RAMQ",
+     "url": "https://www.ramq.gouv.qc.ca/en/citizens/aid-programs/accommodation-a-public-facility",
+     "relue": false
+    }
+   ]
+  },
+  {
+   "id": "services-sociaux",
+   "nom": "Services sociaux",
+   "ligne": 3,
+   "x": 1400,
+   "y": 680,
+   "cote": "d",
+   "question": "Qui aide quand le problème n’est pas médical ?",
+   "definition": "Le soutien offert pour les difficultés familiales, financières, relationnelles ou de logement, et l’appui aux proches.",
+   "motsCles": "Travailleur social, proche aidant, DPJ, itinérance, violence, répit, famille, deuil",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Personnes proches aidantes",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/personne-proche-aidante",
+     "relue": true
+    },
+    {
+     "titre": "Missions des établissements",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/mission-etablissements-sante-services-sociaux-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Info-Social 811",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource/info-social-811",
+     "relue": true
+    },
+    {
+     "titre": "Partenaires du système de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/partenaires-sante-services-sociaux-quebec",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "palliatifs",
+   "nom": "Soins palliatifs",
+   "ligne": 3,
+   "x": 1400,
+   "y": 580,
+   "cote": "d",
+   "question": "Que peut-on offrir quand on ne peut plus guérir ?",
+   "definition": "Des soins qui visent le confort et la qualité de vie d’une personne atteinte d’une maladie qui limite sa vie, et de ses proches.",
+   "motsCles": "Fin de vie, aide médicale à mourir, AMM, DMA, douleur, confort, deuil",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Soins palliatifs",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/soins-de-fin-de-vie/soins-palliatifs/description",
+     "relue": true
+    },
+    {
+     "titre": "Aide médicale à mourir : exigences",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/soins-de-fin-de-vie/aide-medicale-a-mourir/exigences-requises",
+     "relue": true
+    },
+    {
+     "titre": "Demande anticipée d’aide médicale à mourir",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/soins-de-fin-de-vie/aide-medicale-a-mourir/demande-anticipe-aide-medicale-mourir",
+     "relue": true
+    },
+    {
+     "titre": "Directives médicales anticipées",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/soins-de-fin-de-vie/directives-medicales-anticipees",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "ministere",
+   "nom": "Ministère",
+   "ligne": 4,
+   "x": 1010,
+   "y": 180,
+   "cote": "h",
+   "question": "Qui fixe les priorités du système ?",
+   "definition": "Le ministère de la Santé, de la Prévention et des Aînés décide des orientations, des règles et du budget.",
+   "motsCles": "MSSS, MSPA, ministre, politique, loi, gouvernement, orientation",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Structure du système de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/structure-systeme-sante-services-sociaux-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Conseil des ministres",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/premier-ministre/equipe/conseil-des-ministres",
+     "relue": true
+    },
+    {
+     "titre": "Rôle de Santé Québec",
+     "organisme": "Santé Québec",
+     "url": "https://sante.quebec/a-propos/notre-role/",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "sante-quebec",
+   "nom": "Santé Québec",
+   "ligne": 4,
+   "x": 800,
+   "y": 180,
+   "cote": "h",
+   "question": "Qui fait fonctionner le réseau au quotidien ?",
+   "definition": "La société d’État qui coordonne les services publics et emploie le personnel du réseau.",
+   "motsCles": "CISSS, CIUSSS, réforme, abolition, établissement, employeur, gouvernance",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Structure du système de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/structure-systeme-sante-services-sociaux-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Rôle de Santé Québec",
+     "organisme": "Santé Québec",
+     "url": "https://sante.quebec/a-propos/notre-role/",
+     "relue": true
+    },
+    {
+     "titre": "L’avenir de Santé Québec, novembre 2026",
+     "organisme": "Radio-Canada (média)",
+     "url": "https://ici.radio-canada.ca/article/info/2300984/sante-quebec-gouvernement-abolition-haute-direction",
+     "relue": false
+    }
+   ]
+  },
+  {
+   "id": "ramq",
+   "nom": "RAMQ",
+   "ligne": 4,
+   "x": 390,
+   "y": 280,
+   "cote": "d",
+   "question": "Que paie l’assurance publique, et que ne paie-t-elle pas ?",
+   "definition": "La Régie de l’assurance maladie du Québec administre l’assurance maladie et le régime public d’assurance médicaments.",
+   "motsCles": "Assurance, remboursement, dentiste, lunettes, prime, franchise, médicaments, couvert",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Tarifs de l’assurance médicaments, juillet 2026",
+     "organisme": "RAMQ, sur Québec.ca",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/ajustement-des-tarifs-pour-les-personnes-couvertes-par-le-regime-public-dassurance-medicaments-71515",
+     "relue": true
+    },
+    {
+     "titre": "Régimes d’assurance maladie et médicaments",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/regimes-dassurance/assurance-maladie-assurance-medicaments",
+     "relue": true
+    },
+    {
+     "titre": "Services couverts",
+     "organisme": "RAMQ",
+     "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/assurance-maladie/connaitre-services-couverts",
+     "relue": false
+    },
+    {
+     "titre": "Services d’optométrie (page en anglais)",
+     "organisme": "RAMQ",
+     "url": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/optometric-services",
+     "relue": false
+    },
+    {
+     "titre": "Régime canadien de soins dentaires",
+     "organisme": "Gouvernement du Canada",
+     "url": "https://www.canada.ca/fr/services/prestations/dentaire/regime-soins-dentaires.html",
+     "relue": false
+    }
+   ]
+  },
+  {
+   "id": "financement",
+   "nom": "Financement",
+   "ligne": 4,
+   "x": 540,
+   "y": 370,
+   "cote": "h",
+   "question": "D’où vient l’argent de la santé ?",
+   "definition": "L’argent des impôts, des taxes, des cotisations et des transferts fédéraux, qui paie la plus grande partie des soins.",
+   "motsCles": "Impôts, budget, Ottawa, transfert, milliards, dépenses, FSS",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Ressources financières du système de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/donnees-systeme-sante-quebecois-services/ressources-financieres-systeme-sante-services-sociaux",
+     "relue": true
+    },
+    {
+     "titre": "Régimes d’assurance maladie et médicaments",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/regimes-dassurance/assurance-maladie-assurance-medicaments",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "remuneration",
+   "nom": "Rémunération",
+   "ligne": 4,
+   "x": 700,
+   "y": 370,
+   "cote": "h",
+   "question": "Comment les professionnels sont-ils payés ?",
+   "definition": "Les façons de payer les personnes qui soignent : à l’acte, à l’heure, par patient suivi ou à salaire.",
+   "motsCles": "Salaire, médecin, acte, capitation, FMOQ, FMSQ, loi 2, entente",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Partenaires du système de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/partenaires-sante-services-sociaux-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Entente de principe de décembre 2025, version vulgarisée",
+     "organisme": "FMOQ (syndicat médical)",
+     "url": "https://fmoq.s3.us-east-1.amazonaws.com/affaires-syndicales/PL2/Entente-de-principe_11122025_vulgarisee.pdf",
+     "relue": true
+    },
+    {
+     "titre": "Rôle de Santé Québec",
+     "organisme": "Santé Québec",
+     "url": "https://sante.quebec/a-propos/notre-role/",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "public-prive",
+   "nom": "Public et privé",
+   "ligne": 4,
+   "x": 860,
+   "y": 370,
+   "cote": "h",
+   "question": "Le privé, est-ce toujours payant ? Le public, toujours gratuit ?",
+   "definition": "Deux questions différentes : qui offre le service, et qui le paie.",
+   "motsCles": "Gratuit, payant, clinique privée, non participant, assurance, frais",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Médecins non participants au régime",
+     "organisme": "Santé Québec",
+     "url": "https://sante.quebec/aide-et-ressources/devenir-non-participant-au-regime-dassurance-maladie/",
+     "relue": true
+    },
+    {
+     "titre": "Structure du système de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/structure-systeme-sante-services-sociaux-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Frais accessoires",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/regimes-dassurance/frais-accessoires",
+     "relue": true
+    },
+    {
+     "titre": "Coût du transport en ambulance",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/services-prehospitaliers-urgence/cout-transport-ambulancier",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "vieillissement",
+   "nom": "Vieillissement",
+   "ligne": 5,
+   "x": 1240,
+   "y": 920,
+   "cote": "b",
+   "question": "Que change une population plus âgée ?",
+   "definition": "La hausse de la part des personnes de 65 ans et plus, qui transforme les besoins de santé.",
+   "motsCles": "Aînés, 65 ans, démographie, alzheimer, retraite, isolement",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Part des 65 ans et plus",
+     "organisme": "Institut de la statistique du Québec",
+     "url": "https://statistique.quebec.ca/vitrine/vieillissement/themes/population/effectifs-proportions-groupes-age",
+     "relue": true
+    },
+    {
+     "titre": "Services de soutien à domicile",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/inaptitude-perte-autonomie/services-soutien-domicile",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "main-doeuvre",
+   "nom": "Main-d’œuvre",
+   "ligne": 5,
+   "x": 1450,
+   "y": 920,
+   "cote": "b",
+   "question": "Pourquoi manque-t-on de personnel ?",
+   "definition": "L’écart entre les besoins de soins et le nombre de personnes formées, disponibles et prêtes à rester.",
+   "motsCles": "Pénurie, infirmière, agence, épuisement, temps supplémentaire, recrutement",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Fin du recours aux agences de placement",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/gouvernement/travailler-gouvernement/sante-services-sociaux/fin-recours-services-agences-placement-personnel-reseau-sante-services-sociaux",
+     "relue": true
+    },
+    {
+     "titre": "Ressources humaines du réseau",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/donnees-systeme-sante-quebecois-services/ressources-humaines",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "acces",
+   "nom": "Accès et attente",
+   "ligne": 5,
+   "x": 1620,
+   "y": 450,
+   "cote": "ag",
+   "question": "Pourquoi attend-on, et pour quoi au juste ?",
+   "definition": "Le temps et les obstacles entre un besoin de soins et le service reçu.",
+   "motsCles": "Liste d’attente, délai, civière, engorgement, télésanté, indicateur",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Quand consulter à l’urgence",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/services-de-sante-et-services-sociaux-de-premiere-ligne/quand-consulter-a-lurgence",
+     "relue": true
+    },
+    {
+     "titre": "Accès aux services spécialisés",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/donnees-systeme-sante-quebecois-services/acces-aux-services-medicaux-specialises",
+     "relue": true
+    },
+    {
+     "titre": "Situation dans les urgences",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/donnees-systeme-sante-quebecois-services/situation-urgences",
+     "relue": true
+    },
+    {
+     "titre": "Télésanté",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/telesante/description",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "nom": "IA et données",
+   "ligne": 5,
+   "x": 1620,
+   "y": 330,
+   "cote": "g",
+   "question": "Que change l’intelligence artificielle dans les soins ?",
+   "definition": "L’usage de données et d’algorithmes pour aider à soigner, à organiser les services et à faire de la recherche.",
+   "motsCles": "Intelligence artificielle, algorithme, scribe, données, confidentialité, numérique",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Transcription par intelligence artificielle",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/professionnels/programme-transcription-intelligence-artificielle",
+     "relue": true
+    },
+    {
+     "titre": "Loi sur les renseignements de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/vos-informations-de-sante/loi-renseignements-sante-services-sociaux",
+     "relue": true
+    },
+    {
+     "titre": "Transformation numérique",
+     "organisme": "Santé Québec",
+     "url": "https://sante.quebec/a-propos/transformation-numerique/",
+     "relue": true
+    },
+    {
+     "titre": "Centre d’accès pour la recherche",
+     "organisme": "Santé Québec",
+     "url": "https://sante.quebec/aide-et-ressources/centre-dacces-la-recherche/",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "medicaments",
+   "nom": "Médicaments",
+   "ligne": 5,
+   "x": 1450,
+   "y": 230,
+   "cote": "h",
+   "question": "Comment un nouveau médicament arrive-t-il jusqu’à vous ?",
+   "definition": "Le parcours d’un traitement, de son autorisation à son remboursement.",
+   "motsCles": "Générique, biosimilaire, prix, INESSS, Santé Canada, ordonnance, innovation",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Évaluation des médicaments (page en anglais)",
+     "organisme": "INESSS",
+     "url": "https://www.inesss.qc.ca/en/themes/medicaments/evaluation-process-and-criteria.html",
+     "relue": true
+    },
+    {
+     "titre": "Tarifs de l’assurance médicaments, juillet 2026",
+     "organisme": "RAMQ, sur Québec.ca",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/ajustement-des-tarifs-pour-les-personnes-couvertes-par-le-regime-public-dassurance-medicaments-71515",
+     "relue": true
+    },
+    {
+     "titre": "Médicaments biosimilaires",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/medicaments/medicaments-biosimilaires",
+     "relue": true
+    }
+   ]
+  },
+  {
+   "id": "inegalites",
+   "nom": "Inégalités",
+   "ligne": 5,
+   "x": 1240,
+   "y": 230,
+   "cote": "h",
+   "question": "Pourquoi la santé dépend-elle aussi de l’adresse et du revenu ?",
+   "definition": "Des écarts de santé évitables entre groupes et entre régions, liés aux conditions de vie.",
+   "motsCles": "Pauvreté, régions, Nunavik, Premières Nations, Inuits, équité, logement, revenu",
+   "verifie": "2026-12-25",
+   "sources": [
+    {
+     "titre": "Politique gouvernementale de prévention en santé (PDF)",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://publications.msss.gouv.qc.ca/msss/fichiers/2023/23-297-01W.pdf",
+     "relue": true
+    },
+    {
+     "titre": "La santé publique au Québec",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/sante-publique-quebec/a-propos-sante-publique-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Structure du système de santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/structure-systeme-sante-services-sociaux-quebec",
+     "relue": true
+    }
+   ]
+  }
+ ],
+ "liens": [
+  [
+   "carte-soleil",
+   "ramq"
+  ],
+  [
+   "info-811",
+   "gap"
+  ],
+  [
+   "medecin",
+   "remuneration"
+  ],
+  [
+   "clsc",
+   "domicile"
+  ],
+  [
+   "hospitalisation",
+   "readaptation"
+  ],
+  [
+   "hebergement",
+   "vieillissement"
+  ],
+  [
+   "acces",
+   "urgence"
+  ],
+  [
+   "prevention",
+   "inegalites"
+  ],
+  [
+   "prevention",
+   "sante-mentale"
+  ],
+  [
+   "prevention",
+   "clsc"
+  ],
+  [
+   "depistage",
+   "medecin"
+  ],
+  [
+   "depistage",
+   "pharmaciens"
+  ],
+  [
+   "depistage",
+   "imagerie"
+  ],
+  [
+   "info-811",
+   "sante-mentale"
+  ],
+  [
+   "info-811",
+   "urgence"
+  ],
+  [
+   "info-811",
+   "services-sociaux"
+  ],
+  [
+   "carte-soleil",
+   "public-prive"
+  ],
+  [
+   "carte-soleil",
+   "urgence"
+  ],
+  [
+   "dossier",
+   "ia"
+  ],
+  [
+   "dossier",
+   "imagerie"
+  ],
+  [
+   "dossier",
+   "gmf"
+  ],
+  [
+   "dossier",
+   "sante-quebec"
+  ],
+  [
+   "droits",
+   "sante-quebec"
+  ],
+  [
+   "droits",
+   "chirurgie"
+  ],
+  [
+   "droits",
+   "hospitalisation"
+  ],
+  [
+   "droits",
+   "palliatifs"
+  ],
+  [
+   "medecin",
+   "specialistes"
+  ],
+  [
+   "medecin",
+   "sante-mentale"
+  ],
+  [
+   "medecin",
+   "acces"
+  ],
+  [
+   "gmf",
+   "public-prive"
+  ],
+  [
+   "gmf",
+   "services-sociaux"
+  ],
+  [
+   "gmf",
+   "recherche"
+  ],
+  [
+   "gap",
+   "acces"
+  ],
+  [
+   "gap",
+   "sante-mentale"
+  ],
+  [
+   "ips",
+   "main-doeuvre"
+  ],
+  [
+   "ips",
+   "sante-mentale"
+  ],
+  [
+   "ips",
+   "depistage"
+  ],
+  [
+   "pharmaciens",
+   "medicaments"
+  ],
+  [
+   "pharmaciens",
+   "ramq"
+  ],
+  [
+   "pharmaciens",
+   "hebergement"
+  ],
+  [
+   "clsc",
+   "services-sociaux"
+  ],
+  [
+   "clsc",
+   "sante-mentale"
+  ],
+  [
+   "clsc",
+   "sante-quebec"
+  ],
+  [
+   "urgence",
+   "sante-mentale"
+  ],
+  [
+   "urgence",
+   "hebergement"
+  ],
+  [
+   "specialistes",
+   "sante-mentale"
+  ],
+  [
+   "specialistes",
+   "remuneration"
+  ],
+  [
+   "specialistes",
+   "acces"
+  ],
+  [
+   "imagerie",
+   "public-prive"
+  ],
+  [
+   "imagerie",
+   "ia"
+  ],
+  [
+   "chirurgie",
+   "acces"
+  ],
+  [
+   "chirurgie",
+   "readaptation"
+  ],
+  [
+   "chirurgie",
+   "main-doeuvre"
+  ],
+  [
+   "hospitalisation",
+   "domicile"
+  ],
+  [
+   "hospitalisation",
+   "sante-mentale"
+  ],
+  [
+   "hospitalisation",
+   "financement"
+  ],
+  [
+   "recherche",
+   "medicaments"
+  ],
+  [
+   "recherche",
+   "ia"
+  ],
+  [
+   "recherche",
+   "main-doeuvre"
+  ],
+  [
+   "sante-mentale",
+   "public-prive"
+  ],
+  [
+   "sante-mentale",
+   "inegalites"
+  ],
+  [
+   "domicile",
+   "vieillissement"
+  ],
+  [
+   "domicile",
+   "main-doeuvre"
+  ],
+  [
+   "readaptation",
+   "public-prive"
+  ],
+  [
+   "hebergement",
+   "ramq"
+  ],
+  [
+   "services-sociaux",
+   "inegalites"
+  ],
+  [
+   "services-sociaux",
+   "vieillissement"
+  ],
+  [
+   "palliatifs",
+   "hospitalisation"
+  ],
+  [
+   "palliatifs",
+   "vieillissement"
+  ],
+  [
+   "ministere",
+   "acces"
+  ],
+  [
+   "ministere",
+   "medicaments"
+  ],
+  [
+   "ministere",
+   "prevention"
+  ],
+  [
+   "sante-quebec",
+   "main-doeuvre"
+  ],
+  [
+   "sante-quebec",
+   "ia"
+  ],
+  [
+   "financement",
+   "vieillissement"
+  ],
+  [
+   "financement",
+   "medicaments"
+  ],
+  [
+   "ramq",
+   "medicaments"
+  ],
+  [
+   "remuneration",
+   "main-doeuvre"
+  ],
+  [
+   "inegalites",
+   "carte-soleil"
+  ]
+ ]
+};

@@ -1,1 +1,45 @@
-# reseau-carte
+# La municipalité en couches
+
+Carte interactive éducative : cinq couches (Finance, Éducation, Santé, Logement, Droits) posées sur une petite ville inventée. Aucune dépendance, aucun serveur : ouvrir `index.html`.
+
+Projet indépendant, sans lien avec le gouvernement du Québec. Information éducative seulement : ni diagnostic, ni conseil financier ou juridique.
+
+## Où en sont les cartes
+
+| Carte | État |
+| --- | --- |
+| Municipalité | Ici, à la racine. Lieux révisés : immeuble, maison, pharmacie, école. À réviser : campus, garderie, résidence, centre communautaire. |
+| Finance | En ligne : <https://hippync.github.io/carte-finance/>. À copier dans `finance/`. |
+| Santé | En ligne : <https://hippync.github.io/carte-sante/>. À copier dans `sante/`. |
+| Éducation, Logement, Droits | Fiches courtes dans `donnees/`. Cartes complètes à construire. |
+
+## Organisation
+
+| Dossier | Rôle |
+| --- | --- |
+| `donnees/` | Le contenu seulement. `couches.js` est le registre des couches, `objets.js` dit où chaque sujet se passe dans chaque lieu. |
+| `noyau/registre.js` | Relie couches, sujets, lieux, objets et gares. |
+| `noyau/calques.js` | L'état des couches (visibilité, opacité, sous-catégories, filtre, isolement, favoris). Mémorisé dans le navigateur. Seul endroit qui le modifie. |
+| `carte/dessin.js` | Le dessin des lieux en SVG. |
+| `carte/quebec.js` | L'échelle du Québec : 17 régions colorées par une couche, ou une feuille par couche. |
+| `carte/carte.js` | Caméra, superposition, étiquettes, repères, trajet. |
+| `interface/` | Panneau des couches et légende, panneau des propriétés, recherche. |
+| `app.js` | Adresses (`#lieu-maison`, `#lieu-maison--toit`, `#d-vice-cache`, `#finance`, `#finance-1`, `#quebec`, `#region-06`…), gestes, mise en place. |
+
+Les données ne connaissent pas l'interface, la carte ne connaît pas les panneaux, et les panneaux passent par `Calques` pour tout changement.
+
+## Mettre à jour les chiffres des régions
+
+`donnees/quebec.js` est fabriqué par `outils/regions.py` à partir de fichiers de Données Québec (CC-BY 4.0) ; `donnees/indicateurs.js` décrit chaque chiffre, son calcul et ses limites.
+
+## Ajouter une couche
+
+1. Créer `donnees/ma-couche.js` (nom, statut, resume, lignes, stations) et le charger dans `index.html`.
+2. Ajouter une entrée dans `donnees/couches.js`.
+3. Facultatif : un indicateur régional dans `donnees/indicateurs.js` et `outils/regions.py`.
+4. Placer ses sujets : `donnees/lieux.js` (quel lieu) et `donnees/objets.js` (quel objet).
+5. `node outils/verifier.mjs`
+
+## Règles de contenu
+
+Information éducative seulement. Un fait vient d'une page officielle, avec sa date de vérification. Un délai n'est écrit que si la page le donne. Aucune statistique réelle sur la ville inventée. Un sujet non rédigé porte la mention « prévue ».

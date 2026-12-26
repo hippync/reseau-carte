@@ -1,0 +1,524 @@
+(window.RESEAU ??= {}).sources = {
+ "garde": {
+  "titre": "Portail d’inscription aux services de garde",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/garderies-et-services-de-garde/portail-inscription/parents/preparer-inscription",
+  "relue": true
+ },
+ "garde-tarifs": {
+  "titre": "Tarifs des services de garde",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/garderies-et-services-de-garde/tarifs",
+  "relue": true
+ },
+ "ecole-publique": {
+  "titre": "Inscription à l’école publique",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/inscription-scolaire/ecole-publique",
+  "relue": true
+ },
+ "formation-pro": {
+  "titre": "Formation professionnelle",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/formation-professionnelle-education-adultes/la-formation-professionnelle",
+  "relue": true
+ },
+ "prets-bourses": {
+  "titre": "Programme de prêts et bourses",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/prets-bourses-temps-plein/programme",
+  "relue": true
+ },
+ "universite": {
+  "titre": "Étudier à l’université",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/universite/etudier/a-propos",
+  "relue": true
+ },
+ "complementaires": {
+  "titre": "Services éducatifs complémentaires",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/accompagnement-soutien-eleves/services-educatifs-complementaires/a-propos",
+  "relue": true
+ },
+ "francais": {
+  "titre": "Apprendre le français",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/apprendre-le-francais",
+  "relue": true
+ },
+ "budget-depenses": {
+  "titre": "Stratégie de gestion des dépenses 2026-2027 (PDF)",
+  "organisme": "Secrétariat du Conseil du trésor",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/secretariat-du-conseil-du-tresor/publications-adm/budgets/2026-2027/1_strategie_gestion_depenses.pdf",
+  "relue": true
+ },
+ "reee": {
+  "titre": "C’est payant de planifier les études d’un enfant",
+  "organisme": "Emploi et Développement social Canada",
+  "url": "https://www.canada.ca/fr/emploi-developpement-social/services/aide-financiere-etudiants/epargne-etudes/reee/payant-planifier.html",
+  "relue": true
+ },
+ "rap": {
+  "titre": "Régime d’accession à la propriété",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/est-regime-accession-a-propriete.html",
+  "relue": true
+ },
+ "celiapp": {
+  "titre": "CELIAPP",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete.html",
+  "relue": true
+ },
+ "mise-de-fonds": {
+  "titre": "Combien faut-il pour une mise de fonds",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/combien-mise-de-fonds.html",
+  "relue": true
+ },
+ "choisir-hypotheque": {
+  "titre": "Choisir la bonne hypothèque",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/choisir-hypotheque.html",
+  "relue": true
+ },
+ "interet-hypotheque": {
+  "titre": "Intérêt des hypothèques",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/interet-hypotheques.html",
+  "relue": true
+ },
+ "dossier-credit": {
+  "titre": "Principes de base des dossiers et des cotes de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dossier-pointage-credit/dossier-cote-credit-base.html",
+  "relue": true
+ },
+ "compte-bancaire": {
+  "titre": "Ouvrir un compte de banque",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/activites-bancaires/ouvrir-compte-banque.html",
+  "relue": true
+ },
+ "aide-recherche": {
+  "titre": "Aide à la recherche de logement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/besoin-logement",
+  "relue": true
+ },
+ "bail": {
+  "titre": "Bail",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/bail",
+  "relue": true
+ },
+ "loyer": {
+  "titre": "Paiement du loyer",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/etre-locataire/paiement-du-loyer",
+  "relue": true
+ },
+ "depot-garantie": {
+  "titre": "Exiger un dépôt de garantie est illégal",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/exiger-un-depot-de-garantie-est-illegal",
+  "relue": true
+ },
+ "colocation": {
+  "titre": "Colocation",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/colocation",
+  "relue": true
+ },
+ "etudiants": {
+  "titre": "Étudiants locataires",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/etre-locataire/etudiants",
+  "relue": true
+ },
+ "obligations-locateur": {
+  "titre": "Droits et obligations du locateur",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/etre-locateur/droits-et-obligations-du-locateur",
+  "relue": true
+ },
+ "reparations": {
+  "titre": "Réparations urgentes et nécessaires",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/le-logement/reparations-urgentes-et-necessaires",
+  "relue": true
+ },
+ "moisissures": {
+  "titre": "Problèmes de santé causés par les moisissures",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/sante/problemes-de-sante/a-z/problemes-de-sante-causes-par-les-moisissures",
+  "relue": true
+ },
+ "aides-logement": {
+  "titre": "Aides financières au logement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/aides-financieres-au-logement",
+  "relue": true
+ },
+ "rpa": {
+  "titre": "Résidences privées pour aînés",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/residences-privees-aines",
+  "relue": true
+ },
+ "itinerance": {
+  "titre": "Plan d’action interministériel en itinérance",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/gouvernement/ministeres-organismes/sante-services-sociaux/publications/plan-action-itinerance",
+  "relue": true
+ },
+ "charpentier": {
+  "titre": "Charpentiers-menuisiers : le métier",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/72310-charpentiers-menuisiers-charpentieres-menuisieres",
+  "relue": true
+ },
+ "renoclimat-apercu": {
+  "titre": "Aperçu du programme Rénoclimat",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/apercu-programme-renoclimat",
+  "relue": true
+ },
+ "renoclimat-conditions": {
+  "titre": "Conditions d’admissibilité au programme Rénoclimat",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/conditions",
+  "relue": true
+ },
+ "renoclimat-evaluation": {
+  "titre": "Évaluations énergétiques Rénoclimat",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/evaluation-energetique",
+  "relue": true
+ },
+ "rbq-inspection": {
+  "titre": "Faire inspecter une propriété",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/achat-ou-construction-dune-propriete/faire-inspecter-une-propriete/",
+  "relue": true
+ },
+ "rbq-certificat": {
+  "titre": "Certificat d’inspecteur en bâtiments d’habitation",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/inspecteur-preachat/obtenir-un-certificat-dinspecteur-en-batiments-dhabitation/",
+  "relue": true
+ },
+ "bnq-norme": {
+  "titre": "Nouvelle norme pour des pratiques uniformes d’inspection de bâtiments d’habitation",
+  "organisme": "Bureau de normalisation du Québec",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/nouvelle-norme-pour-des-pratiques-uniformes-dinspection-de-batiments-dhabitation-42512",
+  "relue": true
+ },
+ "adaptation": {
+  "titre": "Programme d’adaptation de domicile",
+  "organisme": "Société d’habitation du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/construction-renovation/adapter-etablissement-domicile-personnes-handicapees/programme-adaptation-domicile",
+  "relue": true
+ },
+ "info-social": {
+  "titre": "Info-Social 811",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/sante/trouver-une-ressource/info-social-811",
+  "relue": true
+ },
+ "vaccins": {
+  "titre": "Vaccination en milieu scolaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/sante/conseils-et-prevention/vaccination/vaccination-en-milieu-scolaire",
+  "relue": true
+ },
+ "medicaments": {
+  "titre": "Tarifs de l’assurance médicaments, juillet 2026",
+  "organisme": "RAMQ, sur Québec.ca",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/ajustement-des-tarifs-pour-les-personnes-couvertes-par-le-regime-public-dassurance-medicaments-71515",
+  "relue": true
+ },
+ "regimes": {
+  "titre": "Assurance maladie et assurance médicaments",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/regimes-dassurance/assurance-maladie-assurance-medicaments",
+  "relue": true
+ },
+ "hebergement": {
+  "titre": "Hébergement en établissement public (page en anglais)",
+  "organisme": "RAMQ",
+  "url": "https://www.ramq.gouv.qc.ca/en/citizens/aid-programs/accommodation-a-public-facility",
+  "relue": false
+ },
+ "domicile": {
+  "titre": "Services de soutien à domicile",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/inaptitude-perte-autonomie/services-soutien-domicile",
+  "relue": true
+ },
+ "missions": {
+  "titre": "Missions des établissements",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/mission-etablissements-sante-services-sociaux-quebec",
+  "relue": true
+ },
+ "structure": {
+  "titre": "Structure du système de santé",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/structure-systeme-sante-services-sociaux-quebec",
+  "relue": true
+ },
+ "sage-femme": {
+  "titre": "Services de sage-femme",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/services-de-sage-femme",
+  "relue": true
+ },
+ "admissibilite": {
+  "titre": "Conditions d’admissibilité à l’assurance maladie (page en anglais)",
+  "organisme": "RAMQ",
+  "url": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+  "relue": false
+ },
+ "aire-ouverte": {
+  "titre": "Aire ouverte",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/sante/trouver-une-ressource/aire-ouverte",
+  "relue": true
+ },
+ "stagiaires": {
+  "titre": "Protection des stagiaires en milieu de travail (2022)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/adoption-du-projet-de-loi-no-14-le-quebec-fait-un-pas-historique-pour-la-protection-des-stagiaires-en-milieu-de-travail-38215",
+  "relue": true
+ },
+ "opc-annulation": {
+  "titre": "Annuler un achat fait auprès d’un vendeur itinérant",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/vente-itinerante/annulation",
+  "relue": true
+ },
+ "opc-itinerant": {
+  "titre": "Vendeur itinérant : quand faut-il se méfier ?",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/vente-itinerante",
+  "relue": true
+ },
+ "union-parentale": {
+  "titre": "L’union parentale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/mariage-union/union-parentale/a-propos",
+  "relue": true
+ },
+ "union-parentale-faq": {
+  "titre": "Union parentale : foire aux questions (PDF)",
+  "organisme": "Ministère de la Justice",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/justice/publications/couple-famille/campagne-up/FAQ_UnionParentale_VF.pdf",
+  "relue": true
+ },
+ "residence-conjoints": {
+  "titre": "Conjoints de fait et résidence familiale (en anglais)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/en/famille-et-soutien-aux-personnes/couple-famille/mariage-union-civile-ou-union-de-fait/de-facto-union/protections/breakdown-de-facto-union/family-residence",
+  "relue": true
+ },
+ "cdpdj-plainte": {
+  "titre": "Porter plainte pour discrimination ou harcèlement",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/porter-plainte/je-veux/porter-plainte-pour-discrimination-ou-harcelement",
+  "relue": true
+ },
+ "cdpdj-logement": {
+  "titre": "Vos droits dans le logement",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/vos-droits/droits/dans-le-logement",
+  "relue": true
+ },
+ "cdpdj-annonces": {
+  "titre": "Louer un logement, ce n’est pas passer une audition (2021)",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/louer-un-logement-ce-nest-pas-passer-une-audition-la-commission-des-droits-de-la-personne-et-des-droits-de-la-jeunesse-veut-sensibiliser-les-proprietaires",
+  "relue": true
+ },
+ "violences-campus": {
+  "titre": "Violences à caractère sexuel : guide pour les établissements (PDF)",
+  "organisme": "Ministère de l’Enseignement supérieur",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/soutien-etablissements/Violences-caractere-sexuel-Guide.pdf",
+  "relue": true
+ },
+ "aide-agression": {
+  "titre": "Aide aux personnes victimes d’agression sexuelle",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/agression-sexuelle-aide-ressources/organismes-d-aide-aux-victimes",
+  "relue": true
+ },
+ "maltraitance-aide": {
+  "titre": "Maltraitance : aide et ressources",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/maltraitance-aines-personnes-vulnerables/services-aide-ressources",
+  "relue": true
+ },
+ "maltraitance-loi": {
+  "titre": "Loi contre la maltraitance envers les aînés",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/maltraitance-aines-personnes-vulnerables/loi",
+  "relue": true
+ },
+ "tal-hausse": {
+  "titre": "Augmentation de loyer",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/reconduction-du-bail-et-fixation-de-loyer/augmentation-de-loyer",
+  "relue": true
+ },
+ "tal-pourcentages": {
+  "titre": "Pourcentages applicables aux critères de fixation de loyer",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/reconduction-du-bail-et-fixation-de-loyer/pourcentages-applicables-aux-criteres-de-fixation-de-loyer",
+  "relue": true
+ },
+ "tal-eviction": {
+  "titre": "Éviction pour subdivision, agrandissement ou changement d’affectation",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/droit-du-locateur-de-mettre-fin-au-bail/eviction-pour-subdivision-agrandissement-substantiel-ou-changement-d-affection-d-un-logement",
+  "relue": true
+ },
+ "tal-avis": {
+  "titre": "Modification du bail : avis et réponse",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/reconduction-du-bail-et-fixation-de-loyer/modification-d-une-condition-du-bail",
+  "relue": true
+ },
+ "tal-reprise": {
+  "titre": "Reprise de logement",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/droit-du-locateur-de-mettre-fin-au-bail/reprise-de-logement",
+  "relue": true
+ },
+ "creances": {
+  "titre": "Petites créances",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances",
+  "relue": true
+ },
+ "creances-delai": {
+  "titre": "Délai pour déposer une poursuite",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/poursuivre/delai-deposer-poursuite",
+  "relue": true
+ },
+ "mise-en-demeure": {
+  "titre": "Mise en demeure",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/poursuivre/etapes-demande/mise-en-demeure",
+  "relue": true
+ },
+ "creances-mediation": {
+  "titre": "Médiation et arbitrage aux petites créances",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/mediation-arbitrage-petites-creances",
+  "relue": true
+ },
+ "creances-seances": {
+  "titre": "Séances d’information sur les petites créances",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/seances-information",
+  "relue": true
+ },
+ "creances-cout": {
+  "titre": "Coût des procédures aux petites créances",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/cout-procedures",
+  "relue": true
+ },
+ "juristes-communautaires": {
+  "titre": "Des juristes au sein d’organismes communautaires (2026)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/des-juristes-pour-renforcer-lacces-a-la-justice-au-sein-dorganismes-communautaires-71923",
+  "relue": true
+ },
+ "justice-proximite": {
+  "titre": "Centres de justice de proximité dans toutes les régions (2025)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/inauguration-du-centre-de-justice-de-proximite-de-labitibi-temiscamingue-66797",
+  "relue": true
+ },
+ "guide-aines": {
+  "titre": "Programmes et services pour les aînés, édition 2025 (PDF)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/services_quebec/Guide_Aines_FR_2025.pdf",
+  "relue": true
+ },
+ "protecteur-eleve": {
+  "titre": "Protecteur national de l’élève",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/gouvernement/ministeres-organismes/protecteur-national-eleve",
+  "relue": true
+ },
+ "intimidation-ecole": {
+  "titre": "Intimidation à l’école",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/intimidation/intimidation-ecole",
+  "relue": true
+ },
+ "ophq-parcours": {
+  "titre": "Parcours scolaire d’un enfant handicapé : guide pour les parents (2025)",
+  "organisme": "Office des personnes handicapées du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/org/ophq/Administration/Guides/Guide-parcours-scolaire_acc.pdf",
+  "relue": true
+ },
+ "plainte-ecole": {
+  "titre": "Porter plainte sur un service scolaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/droits-eleve/porter-plainte",
+  "relue": true
+ },
+ "plainte-garde": {
+  "titre": "Plaintes et commentaires sur les services de garde",
+  "organisme": "Ministère de la Famille",
+  "url": "https://www.quebec.ca/gouvernement/ministeres-organismes/famille/plaintes-recours/plaintes-commentaires",
+  "relue": true
+ },
+ "opq-plainte": {
+  "titre": "Porter plainte contre un pharmacien",
+  "organisme": "Ordre des pharmaciens du Québec",
+  "url": "https://www.opq.org/protection-du-public/porter-plainte/",
+  "relue": true
+ },
+ "opq-droits": {
+  "titre": "Droits du patient et droits du pharmacien",
+  "organisme": "Ordre des pharmaciens du Québec",
+  "url": "https://www.opq.org/protection-du-public/votre-pharmacien-et-vous/vos-questions-des-reponses/droits-du-patient-et-droits-du-pharmacien/",
+  "relue": true
+ },
+ "recours-ordres": {
+  "titre": "Recours disciplinaires contre un membre d’un ordre",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/emploi/informer-metier-profession/ordres-professionnels/porter-plainte-contre-membre-ordre/recours-disciplinaires",
+  "relue": true
+ },
+ "acces-information": {
+  "titre": "Accès à l’information",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/acces-information",
+  "relue": true
+ },
+ "protecteur": {
+  "titre": "Le Protecteur du citoyen peut-il vous aider ?",
+  "organisme": "Protecteur du citoyen",
+  "url": "https://protecteurducitoyen.qc.ca/fr/le-protecteur-du-citoyen-peut-il-vous-aider",
+  "relue": true
+ },
+ "protecteur-faq": {
+  "titre": "Questions fréquentes sur les plaintes (en anglais)",
+  "organisme": "Protecteur du citoyen",
+  "url": "https://protecteurducitoyen.qc.ca/en/advice/faq/complaints",
+  "relue": true
+ },
+ "protecteur-sante": {
+  "titre": "Plaintes en santé et services sociaux",
+  "organisme": "Protecteur du citoyen",
+  "url": "https://protecteurducitoyen.qc.ca/fr/porter-plainte/sante-services-sociaux",
+  "relue": true
+ }
+};
