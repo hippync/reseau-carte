@@ -115,6 +115,13 @@
     ]
    },
    {
+    "station": "L:notaire",
+    "texte": "On signe. La vente et l’hypothèque sont ensuite inscrites au Registre foncier.",
+    "sources": [
+     "registre-foncier"
+    ]
+   },
+   {
     "station": "F:politique-monetaire",
     "texte": "Si le taux est variable, il peut bouger pendant le terme.",
     "sources": [

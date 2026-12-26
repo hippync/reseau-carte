@@ -22,6 +22,7 @@ const aller = h => { if (location.hash.slice(1) === h) aiguiller(); else locatio
 function lireAdresse() {
   let h; try { h = decodeURIComponent(location.hash.slice(1)); } catch { h = ''; }
   const [, id, ob] = /^lieu-([a-z]+)(?:--([a-z]+))?$/.exec(h) || [], l = lieu(id); if (l) return { h, type: 'lieu', l, o: l.objets.find(o => o.id === ob) };
+  if (h === 'l-discrimination') h = 'd-discrimination';           /* ancienne fiche : elle vit dans Droits */
   if (h === 'quebec') return { h, type: 'quebec' }; const rg = /^region-(\d\d)$/.exec(h) && Registre.region(h.slice(7)); if (rg) return { h, type: 'region', r: rg };
   const k = cleDe(h); if (k) return { h, type: 'station', k }; const v = VIES.find(q => 'vie-'+q.id === h); if (v) return { h, type: 'vie', v };
   const [, cle, n] = /^([a-z]+)(?:-(\d))?$/.exec(h) || [], C = COUCHES.find(q => q.cle === cle); if (C && (!n || C.lignes[n-1])) return { h, type: n ? 'ligne' : 'couche', C, i: n-1 };

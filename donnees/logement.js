@@ -231,7 +231,63 @@
    "ligne": 0,
    "x": 263,
    "y": 720,
-   "cote": "h"
+   "cote": "h",
+   "motsCles": "assurance locataire feu dégât d’eau vol biens responsabilité civile franchise sinistre AMF",
+   "question": "L’assurance du propriétaire protège-t-elle mes meubles ?",
+   "definition": "En général, non : elle couvre l’immeuble. L’assurance habitation du locataire vise ses propres biens, et sa responsabilité s’il cause un dommage à quelqu’un d’autre.",
+   "points": [
+    "Après un sinistre, un propriétaire n’a pas l’obligation légale de reloger ses locataires.",
+    "Un règlement d’immeuble peut exiger une assurance responsabilité. En 2019, le Tribunal administratif du logement a jugé une telle clause valable.",
+    "L’aide du gouvernement après un sinistre est un dernier recours. Elle ne remplace pas une assurance."
+   ],
+   "reperes": {
+    "preuves": "Le contrat d’assurance, des photos de ses biens et les factures importantes.",
+    "delai": null,
+    "contact": "Son assureur. Pour comprendre ses droits : l’Autorité des marchés financiers.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Faire le tour du logement et photographier ce qu’on possède.",
+     "Demander ce qui est couvert, ce qui est exclu et combien il reste à payer soi-même.",
+     "Relire le bail et le règlement de l’immeuble : une assurance y est peut-être exigée.",
+     "Prévenir son assureur quand on déménage ou quand sa situation change.",
+     "Après un sinistre, appeler d’abord son assureur, avant toute demande d’aide au gouvernement."
+    ],
+    "exemple": "Un feu parti de chez un voisin abîme deux logements. Dans le premier, la personne est assurée : son assureur l’indemnise, puis réclame à celui du voisin. Dans le second, sans assurance, il faut réclamer soi-même à l’assureur du voisin. Si le voisin n’est pas assuré non plus, aucun assureur ne prend le dossier en charge.",
+    "confondre": [
+     [
+      "Assurance prêt hypothécaire",
+      "Elle s’ajoute au prêt quand la mise de fonds est de moins de 20 %. Elle ne protège pas les meubles."
+     ],
+     [
+      "Assurance de l’immeuble",
+      "Celle du propriétaire ou du syndicat de copropriété. Elle ne remplace pas la sienne."
+     ]
+    ],
+    "mots": [
+     [
+      "Franchise",
+      "La part des dommages qu’on paie soi-même."
+     ],
+     [
+      "Responsabilité civile",
+      "L’obligation de réparer le tort causé à quelqu’un d’autre."
+     ],
+     [
+      "Exclusion",
+      "Ce que le contrat ne couvre pas."
+     ]
+    ]
+   },
+   "verifie": "2026-12-26",
+   "sources": [
+    "shq-sinistre",
+    "aide-sinistre",
+    "tal-bail-decisions",
+    "canada-locataire",
+    "amf-habitation"
+   ]
   },
   {
    "id": "demenager",
@@ -240,7 +296,63 @@
    "x": 430,
    "y": 720,
    "cote": "h",
-   "motsCles": "déménagement"
+   "motsCles": "déménagement déménageur camion changement adresse 1er juillet acompte boîtes contrat",
+   "question": "Qui prévenir quand on change d’adresse ?",
+   "definition": "Un service en ligne du gouvernement du Québec prévient sept organismes d’un seul coup. Il reste ensuite les autres, comme l’école, la banque et l’assureur.",
+   "points": [
+    "Les sept : Revenu Québec, la Régie de l’assurance maladie, la Société de l’assurance automobile, Retraite Québec, Élections Québec, la CNESST et le ministère du Travail, de l’Emploi et de la Solidarité sociale.",
+    "Avec un déménageur, on demande toujours un contrat écrit. Mieux vaut ne pas donner d’acompte, ou une très petite somme.",
+    "Le déménageur ne peut pas exiger plus que le prix prévu au contrat."
+   ],
+   "reperes": {
+    "preuves": "Le contrat, la facture et des photos des meubles avant le départ.",
+    "delai": "Dès que possible pour le gouvernement. Dans les 30 jours après le déménagement pour l’Aide financière aux études.",
+    "contact": "Pour l’adresse : le Service québécois de changement d’adresse. Pour un déménageur : l’Office de la protection du consommateur.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Vérifier la date de fin de son bail avant de réserver quoi que ce soit.",
+     "Comparer les déménageurs et demander un contrat écrit : tarif, date et heure, nombre de personnes, taille du camion, calcul du total et frais possibles.",
+     "Payer avec prudence. Si le contrat est conclu par téléphone ou par Internet, une avance ne peut être demandée que par carte de crédit.",
+     "Donner sa nouvelle adresse au gouvernement, puis à l’école, à la banque, à l’assureur et à l’employeur.",
+     "Si aucun logement n’est trouvé à temps, appeler le service d’aide à la recherche de logement ou la municipalité. Une aide existe pour l’hébergement temporaire et l’entreposage."
+    ],
+    "exemple": "Un déménageur annonce 40 $ l’heure. Le jour venu, trois personnes arrivent et réclament 40 $ chacune, donc 120 $ l’heure. Ce détail devait être dit avant de conclure le contrat. On peut refuser le surplus, ou payer en écrivant « sous protestation » et réclamer ensuite.",
+    "confondre": [
+     [
+      "Éviction",
+      "Quand une éviction est permise, le propriétaire paie des frais raisonnables de déménagement. Un départ choisi reste à ses propres frais."
+     ],
+     [
+      "Annuler un contrat",
+      "Il n’existe pas de droit général de changer d’idée dans les 10 jours. On signe donc quand on est décidé."
+     ]
+    ],
+    "mots": [
+     [
+      "Acompte",
+      "Une somme payée d’avance."
+     ],
+     [
+      "Compte en fidéicommis",
+      "Un compte où l’argent des clients est gardé à part, pour les protéger si l’entreprise ferme."
+     ],
+     [
+      "Sous protestation",
+      "Une mention qui dit qu’on paie, mais qu’on conteste le montant."
+     ]
+    ]
+   },
+   "verifie": "2026-12-26",
+   "sources": [
+    "changement-adresse",
+    "changement-adresse-details",
+    "opc-demenagement",
+    "opc-demenagement-frais",
+    "aide-loyer-urgence",
+    "tal-eviction"
+   ]
   },
   {
    "id": "mise-de-fonds",
@@ -317,7 +429,62 @@
    "x": 865,
    "y": 110,
    "cote": "h",
-   "motsCles": "maison achat acte"
+   "motsCles": "acte de vente achat maison signature registre foncier titres hypothèque quittance certificat de localisation",
+   "question": "Que fait le notaire quand on achète ?",
+   "definition": "Il conseille les parties, rédige et conserve le contrat de vente, puis fait généralement inscrire la vente et l’hypothèque au Registre foncier. C’est un officier public reconnu par l’État.",
+   "points": [
+    "L’hypothèque doit obligatoirement être faite par un notaire. Il conseille l’acheteur, le vendeur et le prêteur, sans prendre parti.",
+    "Un certificat de localisation est nécessaire. Un arpenteur-géomètre le produit, et le vendeur le fournit généralement.",
+    "L’argent de la vente passe par son compte en fidéicommis. Le notaire paie d’abord les dettes liées à la propriété, puis remet le reste au vendeur."
+   ],
+   "reperes": {
+    "preuves": "La promesse d’achat, le certificat de localisation et une copie de l’acte signé.",
+    "delai": null,
+    "contact": "La Chambre des notaires du Québec.",
+    "cout": "Non précisé dans les pages lues. Demandez un prix détaillé avant de choisir."
+   },
+   "complet": {
+    "etapes": [
+     "Choisir un notaire et demander ce que son prix comprend.",
+     "Lui remettre la promesse d’achat, les papiers du prêt et les documents qu’il demande.",
+     "Le notaire examine les titres : le vendeur est-il bien le propriétaire, et a-t-il le droit de vendre ?",
+     "Lire les documents avant le rendez-vous et poser ses questions avant de signer.",
+     "Le notaire fait inscrire la vente et l’hypothèque au Registre foncier. C’est la preuve publique qu’on est propriétaire."
+    ],
+    "exemple": "Un couple achète une maison. Avant la signature, le certificat de localisation montre que le cabanon dépasse chez le voisin. Le notaire explique ce que cela change. Le couple règle la question avec le vendeur avant de signer, et non après.",
+    "confondre": [
+     [
+      "Inspecteur en bâtiments",
+      "Il regarde l’état de la maison. Le notaire regarde les droits et les papiers."
+     ],
+     [
+      "Arpenteur-géomètre",
+      "Il décrit le terrain et les constructions dans le certificat de localisation."
+     ]
+    ],
+    "mots": [
+     [
+      "Acte de vente",
+      "Le contrat signé devant le notaire."
+     ],
+     [
+      "Registre foncier",
+      "Le registre public des droits sur les propriétés."
+     ],
+     [
+      "Quittance",
+      "Le document où le prêteur déclare que tout a été remboursé. Un notaire ou un avocat peut ensuite faire retirer l’hypothèque du registre."
+     ]
+    ]
+   },
+   "verifie": "2026-12-26",
+   "sources": [
+    "metier-notaire",
+    "registre-foncier",
+    "certificat-localisation",
+    "fin-hypotheque",
+    "educaloi-notaire"
+   ]
   },
   {
    "id": "copropriete",
@@ -326,7 +493,59 @@
    "x": 1000,
    "y": 212,
    "cote": "d",
-   "motsCles": "condo"
+   "motsCles": "condo condominium syndicat charges communes frais fonds de prévoyance carnet entretien attestation toit",
+   "question": "Que vérifier avant d’acheter un condo ?",
+   "definition": "En copropriété divise, on possède son appartement et, avec les autres, les parties communes, comme la structure et les corridors. Ensemble, les copropriétaires forment un syndicat.",
+   "points": [
+    "Le fonds de prévoyance paie les réparations majeures des parties communes. Une étude recommande combien y verser.",
+    "Le syndicat remet au vendeur une attestation sur l’état de la copropriété : l’argent du fonds, les travaux prévus d’ici dix ans, les litiges.",
+    "De nouvelles règles s’appliquent à tous les syndicats depuis le 14 août 2025. Ils ont trois ans et un jour pour obtenir un carnet d’entretien et une première étude du fonds."
+   ],
+   "reperes": {
+    "preuves": "L’attestation, les états financiers et la déclaration de copropriété.",
+    "delai": "Le syndicat a 15 jours pour remettre l’attestation au vendeur qui la demande.",
+    "contact": "Le vendeur, qui la demande au syndicat.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Demander l’attestation au vendeur, avant de décider.",
+     "Comparer l’argent du fonds de prévoyance avec le montant recommandé par l’étude, si elle est faite.",
+     "Regarder les charges des trois dernières années, le budget, les travaux à venir et les litiges.",
+     "Lire la déclaration de copropriété. Elle fixe les règles de vie et le partage des dépenses.",
+     "Pour un condo neuf, faire déposer l’acompte dans un compte en fidéicommis tenu par un membre d’un ordre autorisé, comme un notaire ou un avocat."
+    ],
+    "exemple": "Deux condos coûtent le même prix. Le premier demande 200 $ par mois, mais son fonds est presque vide et le toit est à refaire. Le second demande 320 $ par mois, et son fonds suit l’étude. Le premier semble moins cher. Pourtant, ses contributions devront augmenter : le syndicat a au plus dix ans pour remettre le fonds à niveau.",
+    "confondre": [
+     [
+      "Coopérative",
+      "On y est locataire et membre. En copropriété, on est propriétaire de son appartement."
+     ],
+     [
+      "Copropriété indivise",
+      "Un autre régime, avec ses propres précautions. Cette fiche parle seulement de la copropriété divise."
+     ]
+    ],
+    "mots": [
+     [
+      "Syndicat de copropriété",
+      "Le groupe formé par tous les copropriétaires. Rien à voir avec le travail."
+     ],
+     [
+      "Charges communes",
+      "Ce que chacun verse pour l’entretien et la gestion de l’immeuble."
+     ],
+     [
+      "Carnet d’entretien",
+      "La liste des travaux faits et à faire sur les 25 prochaines années."
+     ]
+    ]
+   },
+   "verifie": "2026-12-26",
+   "sources": [
+    "regles-copropriete",
+    "guide-copropriete"
+   ]
   },
   {
    "id": "taxes-municipales",
@@ -344,7 +563,62 @@
    "x": 330,
    "y": 590,
    "cote": "d",
-   "motsCles": "TAL régie plainte"
+   "motsCles": "TAL régie du logement juge audience conciliation demande litige propriétaire locataire recours frais",
+   "question": "À qui s’adresser quand on ne s’entend plus ?",
+   "definition": "Au Tribunal administratif du logement. Il tranche les litiges entre propriétaires et locataires. On dépose une demande, puis les deux parties peuvent être entendues.",
+   "points": [
+    "La conciliation est gratuite et volontaire : on cherche un accord avec l’aide d’un conciliateur. Il faut d’abord avoir déposé une demande.",
+    "Un risque pour la santé ou la sécurité rend la demande urgente. Il faut l’écrire clairement dans le formulaire.",
+    "Les dossiers et les audiences sont publics, sauf si un juge en décide autrement."
+   ],
+   "reperes": {
+    "preuves": "Le bail, les avis, les photos, les messages et la preuve d’envoi de la demande.",
+    "delai": "45 jours après le dépôt pour prouver au Tribunal que la demande a été envoyée à l’autre partie, et pour remettre la liste des pièces.",
+    "contact": "Le Tribunal administratif du logement : 1 800 683-2245.",
+    "cout": "94 $ pour la plupart des demandes, depuis le 1er novembre 2026. Pour fixer ou réduire un loyer : 60 $, 72 $ ou 94 $ selon le loyer. Aucuns frais avec l’aide financière de dernier recours."
+   },
+   "complet": {
+    "etapes": [
+     "Remplir le formulaire du Tribunal, en ligne, au bureau ou par la poste. Bien décrire les raisons : la demande est classée selon ce qui y est écrit.",
+     "Envoyer une copie à l’autre partie d’une façon qui laisse une preuve : courrier recommandé, messagerie ou huissier.",
+     "Remettre au Tribunal la preuve d’envoi et la liste des pièces dans les 45 jours. Pour une fixation de loyer, la liste des pièces n’est pas demandée.",
+     "Essayer la conciliation, si les deux parties le veulent. Un accord évite l’audience.",
+     "Préparer ses preuves et se présenter. Le Tribunal peut décider même si une personne est absente. Il faut donc lui signaler tout changement d’adresse."
+    ],
+    "exemple": "En janvier, le chauffage de Noor ne marche plus, malgré plusieurs messages au propriétaire. Noor garde les messages, dépose une demande et explique le risque pour la santé de son bébé. La demande est classée urgente. Noor envoie une copie par courrier recommandé et garde le reçu.",
+    "confondre": [
+     [
+      "Comité logement",
+      "Il informe et défend les locataires. Il ne rend pas de décision."
+     ],
+     [
+      "Conciliation",
+      "La solution vient des deux parties. À l’audience, c’est le Tribunal qui décide."
+     ]
+    ],
+    "mots": [
+     [
+      "Notification",
+      "L’envoi officiel de la demande à l’autre partie, avec une preuve."
+     ],
+     [
+      "Pièces",
+      "Les documents et les photos qui appuient ce qu’on dit."
+     ],
+     [
+      "Audience",
+      "Le moment où le Tribunal entend les parties."
+     ]
+    ]
+   },
+   "verifie": "2026-12-26",
+   "sources": [
+    "tal-depot",
+    "tal-frais",
+    "tal-preparation",
+    "tal-conciliation",
+    "tal-role"
+   ]
   },
   {
    "id": "reparations",
@@ -413,14 +687,6 @@
     "tal-reprise",
     "tal-eviction"
    ]
-  },
-  {
-   "id": "discrimination",
-   "nom": "Discrimination",
-   "ligne": 2,
-   "x": 706,
-   "y": 290,
-   "cote": "h"
   },
   {
    "id": "comites-logement",
@@ -879,10 +1145,6 @@
   [
    "allocation-logement",
    "bail"
-  ],
-  [
-   "discrimination",
-   "chercher-un-logement"
   ]
  ]
 };

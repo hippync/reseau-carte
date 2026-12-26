@@ -592,5 +592,131 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/nouvelles/actualites/details/soutien-aux-organismes-communautaires-une-premiere-aide-de-pres-de-400-000-pour-quatre-organismes-de-defense-des-droits-de-la-region-de-montreal",
   "relue": true
+ },
+ "tal-frais": {
+  "titre": "Frais exigibles, à compter du 1er novembre 2026",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/depot-d-une-demande/frais-exigibles",
+  "relue": true
+ },
+ "tal-preparation": {
+  "titre": "Préparation à une audience",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/audience/preparation-a-une-audience",
+  "relue": true
+ },
+ "tal-conciliation": {
+  "titre": "Conciliation entre locateur et locataire",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/conciliation-entre-locateur-et-locataire/",
+  "relue": true
+ },
+ "tal-role": {
+  "titre": "Mise au rôle d’une demande",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/depot-d-une-demande/mise-au-role-d-une-demande",
+  "relue": true
+ },
+ "tal-depot": {
+  "titre": "Dépôt d’une demande",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/depot-d-une-demande/",
+  "relue": true
+ },
+ "tal-bail-decisions": {
+  "titre": "Résumés de décisions : conditions du bail",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/resume-conditions-du-bail",
+  "relue": true
+ },
+ "changement-adresse": {
+  "titre": "Changement d’adresse et déménagement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/changement-adresse-demenagement",
+  "relue": true
+ },
+ "changement-adresse-details": {
+  "titre": "Donner sa nouvelle adresse au gouvernement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/changement-adresse-demenagement/comment-donner-votre-nouvelle-adresse-au-gouvernement",
+  "relue": true
+ },
+ "opc-demenagement": {
+  "titre": "Conseils avant le déménagement",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/habitation-renovation/demenagement/conseils",
+  "relue": true
+ },
+ "opc-demenagement-frais": {
+  "titre": "Facturation de frais non prévus",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/habitation-renovation/demenagement/facturation",
+  "relue": true
+ },
+ "aide-sinistre": {
+  "titre": "Aide financière aux propriétaires et locataires lors d’un sinistre",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/securite-situations-urgence/urgences-sinistres-risques-naturels/obtenir-aide-sinistre/aide-financiere-proprietaires-locataires",
+  "relue": true
+ },
+ "shq-sinistre": {
+  "titre": "Accompagnement des locataires lors d’un sinistre (PDF)",
+  "organisme": "Société d’habitation du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/org/shq/Espacepartenaires/programmes/HLM/assurances/Assurances-Accompagnement-Relocalisation-Locataires.pdf",
+  "relue": true
+ },
+ "amf-habitation": {
+  "titre": "Assurance habitation",
+  "organisme": "Autorité des marchés financiers",
+  "url": "https://lautorite.qc.ca/en/general-public/insurance/home-insurance",
+  "relue": false
+ },
+ "canada-locataire": {
+  "titre": "Se préparer aux inondations quand on est locataire",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/floods/flood-risk/be-a-flood-ready-renter.html",
+  "relue": false
+ },
+ "regles-copropriete": {
+  "titre": "Règles de gestion des copropriétés divises",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/achat-vente/condos-coproprietes/mesures-coproprietes",
+  "relue": true
+ },
+ "guide-copropriete": {
+  "titre": "Guide explicatif : copropriété divise (PDF)",
+  "organisme": "Société d’habitation du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/org/shq/Documents/publications/Guide-Explicatif-Mesures-Copropriete-Divise.pdf",
+  "relue": true
+ },
+ "metier-notaire": {
+  "titre": "Le métier de notaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/en/employment/learn-trade-occupation/exploring-trades-occupations/41101.042-notaries",
+  "relue": true
+ },
+ "registre-foncier": {
+  "titre": "Inscrire une transaction au Registre foncier",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/information-fonciere/registre-foncier/inscrire-transaction",
+  "relue": true
+ },
+ "certificat-localisation": {
+  "titre": "Certificat de localisation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/achat-vente/certificat-localisation",
+  "relue": true
+ },
+ "fin-hypotheque": {
+  "titre": "Fin d’une hypothèque",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/achat-vente/fin-hypotheque",
+  "relue": true
+ },
+ "educaloi-notaire": {
+  "titre": "Immobilier : le rôle du notaire",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/immobilier-role-notaire/",
+  "relue": true
  }
 };

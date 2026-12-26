@@ -323,5 +323,37 @@
   "sources": [
    "tal-coop"
   ]
+ },
+ {
+  "de": "D:repondre-a-un-avis",
+  "vers": "L:tribunal-du-logement",
+  "texte": "Si un locataire refuse une reprise de logement, ou ne répond pas, c’est au propriétaire de s’adresser au Tribunal et de prouver son projet.",
+  "sources": [
+   "tal-reprise"
+  ]
+ },
+ {
+  "de": "F:protection",
+  "vers": "L:assurance-habitation",
+  "texte": "L’aide du gouvernement après un sinistre est un dernier recours. Elle ne remplace pas un contrat d’assurance.",
+  "sources": [
+   "aide-sinistre"
+  ]
+ },
+ {
+  "de": "S:carte-soleil",
+  "vers": "L:demenager",
+  "texte": "Le service de changement d’adresse prévient aussi la Régie de l’assurance maladie, qui doit pouvoir écrire pour le renouvellement de la carte.",
+  "sources": [
+   "changement-adresse"
+  ]
+ },
+ {
+  "de": "F:budget",
+  "vers": "L:copropriete",
+  "texte": "Une partie des frais de condo sert aux grosses réparations à venir. L’étude du fonds de prévoyance aide à fixer ce montant.",
+  "sources": [
+   "regles-copropriete"
+  ]
  }
 ];

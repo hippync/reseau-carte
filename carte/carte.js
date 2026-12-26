@@ -5,7 +5,7 @@ const { P, U, RUE, RUEY, LARG, PROF, origine, poly, trait, sombre, sol, caseSvg,
 const $ = id => document.getElementById(id), scene = $('scene'), svg = $('dessin'), etiq = $('etiquettes'), reperes = $('reperes');
 const NS = 'http://www.w3.org/2000/svg', esc = t => t.replace(/&/g, '&amp;').replace(/« /g, '«\u00A0').replace(/ »/g, '\u00A0»');
 const R = .74, PLAN = 6.6, SEUIL = 1.75;                      /* taille d'un plan de lieu ; écart entre les plans de la ville ; zoom où les objets apparaissent */
-const HAUT = { campus: 3.5, immeuble: 3.2, residence: 2.2, ecole: 1.8, garderie: 1.8, pharmacie: 2.35, centre: 1.9, maison: 1.8, coop: 2 };
+const HAUT = { campus: 3.5, immeuble: 3.6, residence: 2.2, ecole: 1.8, garderie: 1.8, pharmacie: 2.35, centre: 1.9, maison: 1.8, coop: 2 };
 const COTE = { coop: .6, centre: .25 };                          /* noms décalés vers la gauche, pour ne pas toucher leur voisin */
 const calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const VIDE = { lieu: null, objet: null, chemin: null, force: null, quebec: false, region: null };
@@ -67,7 +67,7 @@ const place = (e, x, y) => { e.style.transform = `translate(${x.toFixed(1)}px, $
 function ranger(ordre, gauche, points, haut, bas) {
   const PAS = 4, n = Math.max(1, Math.ceil((bas-haut)/PAS)+60); let avant = null, h0 = 0; const suivi = [];
   for (const o of ordre) {
-    const g = gauche(o), bx = Math.max(g, Math.min(g+o.w, o.x)), gene = points.filter(r => r.x > g-9 && r.x < g+o.w+9), ici = new Array(n), d = Math.ceil((h0+8)/PAS); let min = Infinity, rang = -1;
+    const g = gauche(o), bx = Math.max(g, Math.min(g+o.w, o.x)), gene = points.filter(r => r.x > g-9 && r.x < g+o.w+9), ici = new Array(n), d = Math.ceil((h0+(etroit() ? 4 : 8))/PAS); let min = Infinity, rang = -1;
     for (let i = 0; i < n; i++) {
       const p = haut+i*PAS; let passe = 0; if (avant) { const k = i-d; if (k >= 0 && avant[k].c < min) { min = avant[k].c; rang = k; } passe = min; }
       const by = bx === o.x ? (o.y < p ? p : p+o.h) : p+o.h/2; ici[i] = { c: passe+Math.hypot(bx-o.x, by-o.y)+(p+o.h > bas ? 900 : 0)+(gene.some(r => r.y > p-9 && r.y < p+o.h+9) ? 400 : 0), de: rang, m: { o, g, p, bx, by } };
@@ -144,7 +144,7 @@ function etiqueter() {
   } else {
     const f = foyer && lieu(foyer);
     if (f) {
-      const [x, y] = origine(f.case), milieu = P(2.5, 2.5)[0], vus = f.objets.map(o => ({ ...o, on: o.st.filter(k => vue.force ? vue.objet === o.id : Calques.visible(k)) })).filter(o => o.on.length || o.id === vue.objet).map(o => ({ ...o, u: P(o.pos[0], o.pos[1])[0]-milieu })).sort((a, b) => a.u-b.u), moitie = Math.ceil(vus.length/2);
+      const [x, y] = origine(f.case), milieu = P(2.5, 2.5)[0], vus = f.objets.map(o => ({ ...o, on: o.st.filter(k => vue.force ? vue.objet === o.id : Calques.visible(k)) })).filter(o => o.on.length || o.id === vue.objet).map(o => ({ ...o, u: P(o.pos[0], o.pos[1])[0]-milieu })).sort((a, b) => a.u-b.u), moitie = vus.length > 6 ? Math.floor(vus.length/2) : Math.ceil(vus.length/2);
       h = vus.map((o, i) => { const cs = Registre.ids.filter(c => o.on.some(k => k[0] === c)); return `<a class="nom objet" href="#lieu-${f.id}--${o.id}" data-cote="${i < moitie ? 'g' : 'd'}" ${vue.objet === o.id ? 'aria-current="true"' : ''} ${pos(P(x+o.pos[0], y+o.pos[1], o.pos[2]))}><span>${esc(o.nom)}</span>${puces(cs)}</a>`; }).join('');
     }
     if (!l && Calques.etat.etiquettes) h += LIEUX.filter(q => q.id !== foyer).map(q => { const [x, y] = origine(q.case), cs = Calques.presentes(q); return `<a class="nom ${cs.length ? '' : 'sans'}" href="#lieu-${q.id}" ${pos(P(x+2.3-(COTE[q.id] || 0), y+2.3+(COTE[q.id] || 0), ({ pharmacie: 2.4, ecole: 2.4, garderie: 2.6 })[q.id] ?? HAUT[q.id]+.35))}><span class="long">${q.nom.length > 20 ? q.court : q.nom}</span><span class="court" aria-hidden="true">${q.court || q.nom}</span>${puces(cs)}</a>`; }).join('')+`<a class="nom loin" href="#horizon" ${pos([600, -30])}>${HORIZON.nom}</a>`;

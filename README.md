@@ -11,7 +11,7 @@ Projet indépendant, sans lien avec le gouvernement du Québec. Information édu
 | Municipalité | Ici, à la racine. Neuf lieux et deux terrains libres. Lieux révisés : immeuble, maison, pharmacie, école, coopérative et HLM. À réviser : campus, garderie, résidence, centre communautaire. |
 | Finance | Ici, dans `finance/`. |
 | Santé | Ici, dans `sante/`. |
-| Logement | Dans la municipalité même. Une fiche peut avoir une suite, « Tout lire », ouverte dans le même panneau : HLM, coopératives, allocation-logement. À faire : hôtel de ville, maison de rang, sujets de l'immeuble et de la maison. |
+| Logement | Dans la municipalité même. Une fiche peut avoir une suite, « Tout lire », ouverte dans le même panneau : HLM, coopératives, allocation-logement, Tribunal, déménager, assurance, copropriété, notaire. À faire : hôtel de ville, maison de rang, grands enjeux. |
 | Éducation, Droits | Fiches courtes dans `donnees/`. |
 
 Tout se trouve dans ce dépôt : aucune carte ne renvoie vers un autre site du projet.

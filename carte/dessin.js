@@ -54,6 +54,11 @@ function enfant(x, y, c, peau) {
   const [a, b] = P(x, y);
   ajoute(x+y, `<g><ellipse cx="${a+3}" cy="${b}" rx="7" ry="3" fill="#2A1539" opacity=".18"/><path d="M${a-2} ${b}V${b-7}M${a+2} ${b}V${b-7}" stroke="${col('#3F5F86')}" stroke-width="3"/><rect x="${a-4.5}" y="${b-17}" width="9" height="11" rx="3" fill="${col(c)}"/><circle cx="${a}" cy="${b-21}" r="4.6" fill="${col(peau)}"/></g>`);
 }
+/* Un adulte debout. « objet » : du SVG ajouté dans sa main, le repère étant à ses pieds. */
+function adulte(x, y, c, peau, objet = '', z = 0, k = x+y) {
+  const [a, b] = P(x, y, z);
+  ajoute(k, `<g transform="translate(${a} ${b})"><ellipse cx="4" cy="0" rx="8" ry="3.4" fill="#2A1539" opacity=".18"/><path d="M-2.6 0V-11M2.6 0V-11" stroke="${col('#3F5F86')}" stroke-width="3.6"/><rect x="-5.6" y="-24" width="11.2" height="15" rx="3.6" fill="${col(c)}"/><circle cx="0" cy="-28.500" r="5" fill="${col(peau)}"/>${objet}</g>`);
+}
 function auto(x, y, c, sens = 0, l = 1) {
   const w = sens ? .5 : l, d = sens ? l : .5;
   ajoute(x+w/2+y+d/2, mg(y+d, x, .1, w, .22, c)+md(x+w, y, .1, d, .22, sombre(c, .25))+sol(x, y, w, d, mele(c, '#FFFFFF', .2), .32)
@@ -110,7 +115,18 @@ const DESSIN = {
     ajoute(-97, sol(x+1.72, y+4.4, .44, .6, '#EFE6DA'));
     bloc(x+.5, y+.4, 2.2, 1.6, 3.15, '#E8DCCB', { fen: [4, 3, 4], rebord: 1, plus: () => balcons(x+.5, y+2, 2.2, 4)()+allumee(x+.78, y+2, 1.8) });
     bloc(x+.5, y+2.9, 2.2, 1.5, 2.35, '#B9705A', { fen: [4, 3, 3], rebord: 1, toit: '#E3D3C4', plus: () => balcons(x+.5, y+4.4, 2.2, 3)()+entree(x+1.72, y+4.4)+humide(x+2.7, y+2.9) });
-    auto(x+3.5, y+.9, '#4C8FD0'); auto(x+3.5, y+2, '#F3F0F5'); auto(x+3.5, y+3.1, '#D2502B'); arbre(x+4.8, y+4.7, .7); pancarte(x+3.1, y+4.75, '#C4451F'); boites(x+.6, y+4.65);
+    auto(x+3.5, y+3.35, '#D2502B');
+    /* Le camion de déménagement, portes ouvertes, et des boîtes au sol. */
+    const c = y+2.1, k = (a, z, w, h, t) => mg(c, x+a, z, w, h, t), carton = (a, z, w, h) => k(a, z, w, h, '#D9A066')+k(a+w*.42, z, w*.16, h, '#B9804A');
+    bloc(x+3.55, y+.35, .8, .5, .62, '#7B4FB0', { z: .1, k: x+y+4.4, plus: () => md(x+4.35, y+.42, .38, .34, .24, '#2F4A6B') });
+    bloc(x+3.45, y+.85, 1, 1.25, 1.02, '#F4EFF7', { z: .14, k: x+y+5.6, plus: () => k(3.51, .2, .88, .9, '#4A3560')+carton(3.55, .2, .4, .34)+carton(3.98, .2, .36, .44)+carton(3.58, .55, .3, .26)+k(3.96, .66, .3, .06, '#1F8A66')+k(4.06, .72, .06, .2, '#1F8A66')+k(3.98, .9, .22, .12, '#F2B705')+md(x+4.45, y+1.1, .5, .75, .3, '#7B4FB0')+k(3.55, 0, .16, .16, '#2A1539')+k(4.2, 0, .16, .16, '#2A1539') });
+    for (const [a, b, h] of [[3.34, 2.5, .3], [3.72, 2.62, .22]]) bloc(x+a, y+b, .32, .28, h, '#D9A066', { toit: '#EBC08B', plus: () => mg(y+b+.28, x+a+.13, 0, .06, h, '#B9804A') });
+    adulte(x+4.35, y+2.62, '#1F8A66', '#8A5A2B', `<rect x="-9" y="-22" width="13" height="10" fill="${col('#D9A066')}"/><path d="M-2.500 -22v10" stroke="${col('#B9804A')}" stroke-width="2"/>`);
+    /* Le toit de la tour : une partie refaite, des rouleaux et deux personnes au travail. */
+    ajoute(x+y+2.9, sol(x+.75, y+.75, 1.15, 1, '#5F5069', 3.16)+[.95, 1.15, 1.35, 1.55].map(b => trait([P(x+.75, y+b, 3.17), P(x+1.9, y+b, 3.17)], '#8E8199', 1.4)).join('')+trait([P(x+2.05, y+.75, 3.2), P(x+2.05, y+1.35, 3.2)], '#2A1539', 9)+trait([P(x+2.3, y+.8, 3.2), P(x+2.3, y+1.4, 3.2)], '#4A3560', 9));
+    const casque = `<path d="M-5.500 -30a5.500 5.500 0 0 1 11 0z" fill="${col('#F2B705')}"/>`;
+    adulte(x+1.15, y+1.2, '#D2502B', '#C98F62', casque, 3.16, x+y+3); adulte(x+1.75, y+1.65, '#D2502B', '#8A5A2B', casque+`<path d="M5 -17L13 -3" stroke="${col('#7A5137')}" stroke-width="2.4"/><path d="M9 -3h8" stroke="${col('#2A1539')}" stroke-width="3.4"/>`, 3.16, x+y+3.1); arbre(x+4.8, y+4.7, .7); pancarte(x+3.1, y+4.75, '#C4451F'); boites(x+.6, y+4.65);
+    ajoute(x+y+6, mg(y+4.66, x+.8, .62, .56, .38, '#8E3BB8')+mg(y+4.66, x+.825, .645, .51, .33, '#FFFFFF')+poly([P(x+.825, y+4.66, .975), P(x+1.335, y+4.66, .975), P(x+1.08, y+4.66, .8)], '#E6D3F0')+rond(x+1.08, y+4.66, .81, 2.2, '#C4451F'));
   },
   pharmacie(x, y) {
     herbe(x, y); ajoute(-98, sol(x+.4, y+2.75, 4.2, 1.95, '#D9D0DE')+[1.4, 2.4, 3.4].map(k => trait([P(x+k, y+3.65), P(x+k, y+4.6)], '#FFFFFF')).join(''));
@@ -154,6 +170,9 @@ const DESSIN = {
     const a = x+1.27, b = x+1.83, main = q => trait([P(q, f+.08, .5), P(q, f+.45, .5), P(q, f+1.5, .34)], '#2468D8', 2.6)+[[.08, .16], [.45, .16], [.98, .08], [1.5, 0]].map(([v, z]) => trait([P(q, f+v, z), P(q, f+v, z+.34)], '#2468D8', 2)).join('');
     ajoute(x+y+4.9, main(a)+poly([P(a, f, .16), P(b, f, .16), P(b, f+.45, .16), P(a, f+.45, .16)], '#EDE7F0')+poly([P(a, f+.45, .16), P(b, f+.45, .16), P(b, f+1.5, 0), P(a, f+1.5, 0)], '#D8CFDE')+poly([P(b, f, 0), P(b, f, .16), P(b, f+.45, .16), P(b, f+1.5, 0)], '#9C91A6')+main(b));
     auto(x+3.4, y+2.9, '#2468D8', 1); arbre(x+4.6, y+3.2, 1.05); arbre(x+.45, y+3.6, .8, '#6BB277'); sapin(x+4.6, y+.5, .9); pancarte(x+2.1, y+4.75, '#C4451F');
+    /* La remise des clés : une personne avec le dossier, l'autre qui reçoit la clé. */
+    adulte(x+2.35, y+3.72, '#5B2A78', '#C98F62', `<rect x="-11" y="-21" width="9" height="12" fill="${col('#FFFFFF')}"/><path d="M-9 -18h5M-9 -15h5M-9 -12h3" stroke="${col('#8E3BB8')}" stroke-width="1.500"/><path d="M4 -20L12 -23" stroke="${col('#5B2A78')}" stroke-width="3.6" stroke-linecap="round"/><circle cx="15" cy="-24" r="3.4" fill="none" stroke="${col('#F2B705')}" stroke-width="2.6"/><path d="M15 -20.500v8M15 -13h3.500M15 -16h3" stroke="${col('#F2B705')}" stroke-width="2.4"/>`);
+    adulte(x+2.85, y+3.3, '#1F8A66', '#8A5A2B', `<path d="M-4 -20L-10 -18" stroke="${col('#1F8A66')}" stroke-width="3.6" stroke-linecap="round"/>`);
     /* La boîte aux lettres, drapeau levé, au bord de la rue. */
     ajoute(x+y+9.3, trait([P(x+4.5, y+4.6), P(x+4.5, y+4.6, .5)], '#5F5069', 4)); bloc(x+4.32, y+4.42, .36, .4, .3, '#3F5F86', { z: .48, k: x+y+9.4, toit: '#5B7FA6', plus: () => mg(y+4.82, x+4.38, .56, .24, .15, '#FFFFFF')+md(x+4.68, y+4.5, .62, .05, .4, '#D2502B')+md(x+4.68, y+4.5, .86, .24, .17, '#D2502B') });
     bloc(x+4.4, y+1.5, .3, .45, .42, '#E9EDF0', { toit: '#BFC8CE', plus: () => md(x+4.7, y+1.58, .08, .28, .26, '#5E6D7A') });
