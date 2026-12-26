@@ -446,7 +446,8 @@ function aller(cle) { if (decodeURIComponent(location.hash.slice(1)) === cle) ai
 
 function aiguiller() {
   const cle = decodeURIComponent(location.hash.slice(1));
-  const surCarte = cle === 'carte' || cle.startsWith('carte-') || cle.startsWith('trajet-');
+  /* Une fiche passe d'abord : « carte-soleil » commence par « carte- », mais ce n'est pas une vue de la carte. */
+  const surCarte = !STATION[cle] && (cle === 'carte' || cle.startsWith('carte-') || cle.startsWith('trajet-'));
   const s = STATION[cle];
   if (glossaire.matches(':popover-open')) glossaire.hidePopover();
   if (dialogue.open) dialogue.close();

@@ -1,7 +1,7 @@
 (window.RESEAU ??= {}).finance = {
  "nom": "Finance",
  "statut": "en-ligne",
- "adresse": "https://hippync.github.io/carte-finance/",
+ "adresse": "finance/",
  "resume": "Budget, crédit, impôts, budget de l’État.",
  "lignes": [
   {

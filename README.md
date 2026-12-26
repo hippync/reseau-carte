@@ -9,14 +9,21 @@ Projet indépendant, sans lien avec le gouvernement du Québec. Information édu
 | Carte | État |
 | --- | --- |
 | Municipalité | Ici, à la racine. Lieux révisés : immeuble, maison, pharmacie, école. À réviser : campus, garderie, résidence, centre communautaire. |
-| Finance | En ligne : <https://hippync.github.io/carte-finance/>. À copier dans `finance/`. |
-| Santé | En ligne : <https://hippync.github.io/carte-sante/>. À copier dans `sante/`. |
+| Finance | Copiée dans `finance/`. L’original reste en ligne : <https://hippync.github.io/carte-finance/>. |
+| Santé | Copiée dans `sante/`. L’original reste en ligne : <https://hippync.github.io/carte-sante/>. |
 | Éducation, Logement, Droits | Fiches courtes dans `donnees/`. Cartes complètes à construire. |
+
+Les deux copies gardent l'historique de leur dépôt. Pour reprendre une mise à jour faite dans un original :
+
+```bash
+git subtree pull --prefix=sante https://github.com/hippync/carte-sante main
+```
 
 ## Organisation
 
 | Dossier | Rôle |
 | --- | --- |
+| `finance/`, `sante/` | Les cartes complètes, autonomes. Le bouton « Fiche complète » y mène. |
 | `donnees/` | Le contenu seulement. `couches.js` est le registre des couches, `objets.js` dit où chaque sujet se passe dans chaque lieu. |
 | `noyau/registre.js` | Relie couches, sujets, lieux, objets et gares. |
 | `noyau/calques.js` | L'état des couches (visibilité, opacité, sous-catégories, filtre, isolement, favoris). Mémorisé dans le navigateur. Seul endroit qui le modifie. |

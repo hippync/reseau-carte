@@ -1,7 +1,7 @@
 (window.RESEAU ??= {}).sante = {
  "nom": "Santé",
  "statut": "en-ligne",
- "adresse": "https://hippync.github.io/carte-sante/",
+ "adresse": "sante/",
  "resume": "Soins, santé mentale, droits, accès.",
  "lignes": [
   {
