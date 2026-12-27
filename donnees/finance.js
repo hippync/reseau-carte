@@ -1,7 +1,7 @@
 (window.RESEAU ??= {}).finance = {
  "nom": "Finance",
  "statut": "en-ligne",
- "resume": "Budget, crédit, impôts, budget de l’État.",
+ "resume": "Budget, crédit, impôts, épargne.",
  "lignes": [
   {
    "nom": "Finances personnelles",
@@ -63,8 +63,8 @@
    ],
    "encre": "#3469A8",
    "borne": [
-    215,
-    674
+    645,
+    565
    ],
    "question": "Qui fait circuler l’argent et qui surveille ?",
    "resume": "Le système financier relie ceux qui ont de l’argent disponible à ceux qui en ont besoin. Il fixe aussi des prix, déplace les paiements et répartit les risques. Des règles existent parce que la confiance peut disparaître très vite."

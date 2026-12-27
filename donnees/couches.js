@@ -7,3 +7,5 @@ RESEAU.couches = [
  { id: 'L', lettre: 'L', cle: 'logement', couleur: '#C4451F', sur: '#FFFFFF', pale: '#FBD5C6', signe: 'M3.500 11.500 12 4l8.500 7.500M6 9.500V20h12V9.500M10 20v-6h4v6' },
  { id: 'D', lettre: 'D', cle: 'droits', couleur: '#8E3BB8', sur: '#FFFFFF', pale: '#EFD9F8', signe: 'M12 3.500V20M7.500 20h9M5 7h14M5 7l-3 7.500h6zM19 7l-3 7.500h6z' }
 ];
+/* Les lignes « Pour aller plus loin » : des sujets utiles, mais pas pour la vie de tous les jours. Leur tracé est plus pâle, et elles passent à la fin de la liste. */
+RESEAU.plusLoin = { F: [1, 2, 3, 4, 5], E: [5], S: [4, 5], L: [5], D: [] };

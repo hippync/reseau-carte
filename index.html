@@ -26,14 +26,16 @@
 
 <main id="contenu" tabindex="-1">
   <section class="accueil" id="accueil">
-    <div class="intro"><h1 tabindex="-1">Comprendre la vie au Québec</h1><p>Des réponses simples sur l’argent, l’école, la santé, le logement et vos droits.</p>
+    <div class="intro"><h1 tabindex="-1">Comprendre la vie au Québec</h1><p>Des réponses simples, dans vos mots.</p>
+      <button type="button" class="demande" data-act="recherche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><span>Quelle est votre question ?</span></button>
       <ol class="mode">
         <li><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M8 33l26 10v-8L8 25z" fill="#C8441B"/><path d="M34 43l20-8v-8l-20 8z" fill="#97330F"/><path d="M4 23l26 10v-8L4 15z" fill="#2468D8"/><path d="M30 33l20-8v-8l-20 8z" fill="#184C9F"/><path d="M8 13l26 10v-8L8 5z" fill="#14805E" /><path d="M34 23l20-8V7l-20 8z" fill="#0D5C43"/><path d="M8 5l20-4 26 6-20 8z" fill="#D9CCE3"/></svg><span><b>1.</b> Choisissez un thème</span></li>
-        <li><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M2 17H62" stroke="#2468D8" stroke-width="8"/><circle cx="29" cy="17" r="9.500" fill="#FFF35C" stroke="#241330" stroke-width="5"/><path d="M29 20c0-4 6-4 6 0v9l10 2.500c3 .8 4 2.500 3.600 5L47 45H32l-7-9c-2-3 1.500-5.500 4-3z" fill="#fff" stroke="#241330" stroke-width="2.500" stroke-linejoin="round"/></svg><span><b>2.</b> Touchez un rond</span></li>
+        <li><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M2 17H62" stroke="#2468D8" stroke-width="8"/><circle cx="29" cy="17" r="9.500" fill="#FFF35C" stroke="#241330" stroke-width="5"/><path d="M29 20c0-4 6-4 6 0v9l10 2.500c3 .8 4 2.500 3.600 5L47 45H32l-7-9c-2-3 1.500-5.500 4-3z" fill="#fff" stroke="#241330" stroke-width="2.500" stroke-linejoin="round"/></svg><span><b>2.</b> Touchez un sujet</span></li>
         <li><svg viewBox="0 0 64 48" aria-hidden="true"><rect x="14" y="2" width="36" height="44" rx="5" fill="#fff" stroke="#241330" stroke-width="2.500"/><path d="M21 12h16" stroke="#241330" stroke-width="5" stroke-linecap="round"/><path d="M21 22h22M21 29h22M21 36h14" stroke="#9A8AA6" stroke-width="3" stroke-linecap="round"/></svg><span><b>3.</b> Lisez la réponse</span></li>
       </ol></div>
-    <div class="tour" id="tour"></div>
     <ul class="etages" id="etages"></ul>
+    <div class="cas"><h2>Ça vous arrive ?</h2><ul id="cas"></ul></div>
+    <div class="tour" id="tour"></div>
     <p class="urgence"><span>Urgence : <b>911</b></span> <span>Santé : <b>811</b></span> <span>Idées suicidaires : <b>1 866 APPELLE</b> (277-3553)</span><br>Information éducative, projet indépendant. <a href="#sources">Sources et limites</a></p>
   </section>
 
@@ -42,10 +44,10 @@
       <div class="tete" id="tete" data-hors-carte></div>
       <svg id="dessin" aria-hidden="true" focusable="false"></svg>
       <div id="etiquettes" role="group" aria-label="Lignes et sujets"></div>
-      <div class="zoom" role="group" aria-label="Zoom" data-hors-carte><button type="button" data-zoom="1.4" aria-label="Zoomer">+</button><button type="button" data-zoom=".714" aria-label="Dézoomer">−</button><button type="button" id="recentrer" data-act="recentrer" aria-label="Voir toute la carte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button></div>
+      <div class="zoom" id="zoom" role="group" aria-label="Zoom" data-hors-carte><button type="button" data-zoom="1.4" aria-label="Zoomer">+</button><button type="button" data-zoom=".714" aria-label="Dézoomer">−</button><button type="button" id="recentrer" data-act="recentrer" aria-label="Voir toute la carte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>Toute la carte</span></button></div>
     </section>
     <section class="fiche" id="fiche" aria-label="Fiche" hidden>
-      <div class="poignee"><button type="button" class="agrandir" data-act="agrandir" aria-expanded="false" aria-label="Agrandir la fiche"></button><button type="button" class="ico" data-act="fermer" aria-label="Fermer et revenir à la carte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Fermer</span></button></div>
+      <div class="poignee"><div class="ou" id="ou"></div><button type="button" class="agrandir" data-act="agrandir" aria-expanded="false" aria-label="Agrandir la fiche"></button><button type="button" class="ico" data-act="fermer" aria-label="Fermer et revenir à la carte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Fermer</span></button></div>
       <div class="corps-fiche" id="corps-fiche"></div>
     </section>
   </div>
@@ -55,7 +57,7 @@
 <dialog id="recherche" aria-label="Rechercher">
   <form method="dialog" class="barre">
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg>
-    <input id="champ" type="search" placeholder="Bail, REEE, 811, plainte…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="resultats" aria-autocomplete="list" aria-label="Chercher un sujet">
+    <input id="champ" type="search" placeholder="Quelle est votre question ?" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="resultats" aria-autocomplete="list" aria-label="Chercher un sujet">
     <button type="submit" formnovalidate>Fermer</button>
   </form>
   <div id="resultats" role="listbox" aria-label="Résultats"></div>
@@ -78,6 +80,7 @@
 <script src="donnees/portes.js"></script>
 <script src="donnees/glossaire.js"></script>
 <script src="donnees/couches.js"></script>
+<script src="donnees/questions.js"></script>
 <script src="noyau/registre.js"></script>
 <script src="noyau/glossaire.js"></script>
 <script src="interface/commun.js"></script>

@@ -1,7 +1,7 @@
 (window.RESEAU ??= {}).education = {
  "nom": "Éducation",
  "statut": "en-preparation",
- "resume": "Petite enfance, école, études, soutien.",
+ "resume": "Garderie, école, cégep, études.",
  "lignes": [
   {
    "nom": "Petite enfance",
@@ -61,8 +61,8 @@
    ],
    "encre": "#1864AB",
    "borne": [
-    1000,
-    118
+    880,
+    290
    ]
   },
   {
@@ -96,8 +96,8 @@
    ],
    "encre": "#237032",
    "borne": [
-    1090,
-    412
+    1290,
+    150
    ]
   },
   {
@@ -2429,7 +2429,7 @@
    "x": 1470,
    "y": 90,
    "cote": "h",
-   "motsCles": "AFE, aide financière aux études, dette étudiante, bourse, cégep, université, formation professionnelle, code permanent, rembourser, intérêts, parents, autonome, simulateur",
+   "motsCles": "AFE, aide financière aux études, prêt étudiant, dette étudiante, bourse, cégep, université, formation professionnelle, code permanent, rembourser, intérêts, parents, autonome, simulateur",
    "question": "Comment payer mes études avec les prêts et bourses ?",
    "definition": "C’est une aide du gouvernement pour étudier à temps plein. Le prêt se rembourse après les études. La bourse, non.",
    "points": [

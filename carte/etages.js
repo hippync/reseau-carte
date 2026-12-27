@@ -1,7 +1,7 @@
 /* L'accueil : un immeuble fermé, un étage par carte. Viser un étage ouvre l'immeuble à cet endroit : son plancher est la vraie carte, vue en biais.
    Entrer : ce plancher se redresse jusqu'à prendre exactement la place de la carte. Revenir : le mouvement inverse, puis l'immeuble se referme. */
 const Etages = (() => {
-const { COUCHES } = Registre, { P, sombre, sol, mg, md, boite, enseigne, panneau, aPlat, arbre, adulte } = Dessin, { calme, signe } = UI, n = COUCHES.length;
+const { COUCHES } = Registre, { P, sombre, sol, mg, md, boite, enseigne, panneau, aPlat, arbre, adulte } = Dessin, { calme, etroit, signe } = UI, n = COUCHES.length;
 /* Le plancher a les proportions d'une carte : ECH unités de carte par case. PAS : un étage, dalle comprise. */
 const [X0, Y0, X1, Y1] = Champ.SOL, ECH = 240, L = (X1-X0)/ECH, l = (Y1-Y0)/ECH, DALLE = .13, MUR = 1.2, PAS = DALLE+MUR, ECART = 88, TERRAIN = .9;
 const accueil = document.getElementById('accueil'), dalle = z => `<g class="dalle">${boite(0, 0, z, L, l, DALLE, '#FFFFFF', '#CFC2D8')+sol(0, 0, L, l, z+DALLE, '#FFFFFF')}</g>`;
@@ -39,15 +39,9 @@ function ouvrir(id) {
 }
 /* On voit l'étage s'ouvrir avant d'y entrer. S'il est déjà ouvert, on entre tout de suite. */
 function entrer(id) {
-  const deja = ouvert === id && performance.now() > verrou, va = () => { location.hash = COUCHES.find(C => C.id === id).cle; }; ouvrir(id); if (calme()) return va();
-  const monte = remonter(); if (deja && !monte) va(); else setTimeout(va, monte ? 520 : 340);
+  const deja = ouvert === id && performance.now() > verrou, va = () => { location.hash = COUCHES.find(C => C.id === id).cle; }; if (calme() || etroit()) return va();      /* sur une seule colonne, l'immeuble est souvent hors de l'écran */
+  ouvrir(id); if (deja) va(); else setTimeout(va, 340);
 }
-/* Au téléphone, l'immeuble peut être plus haut que l'écran : on remonte pour le voir s'ouvrir. */
-function remonter() {
-  const y = accueil.scrollTop; if (y < 1 || svg.parentNode.getBoundingClientRect().top >= accueil.getBoundingClientRect().top) return false;
-  const t0 = performance.now(), pas = t => { const u = Math.min(1, Math.max(0, t-t0)/380); accueil.scrollTop = y*(1-u)**3; if (u < 1) requestAnimationFrame(pas); }; requestAnimationFrame(pas); return true;
-}
-
 /* ---------- De l'immeuble à la carte, et retour ---------- */
 const net = f => { accueil.classList.add('net'); f(); svg.getBoundingClientRect(); accueil.classList.remove('net'); };
 /* z : la place de la carte à l'écran [échelle, x, y]. Le plancher va de l'une à l'autre dans le dessin même : rien n'est échangé en route. */

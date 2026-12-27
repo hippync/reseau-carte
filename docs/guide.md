@@ -16,10 +16,10 @@ Le site est fait de fichiers simples : aucune dépendance, aucun serveur, aucune
 ## L’idée : trois gestes
 
 1. **L’accueil** : un immeuble fermé, un étage par carte. Viser un étage l’ouvre : son plancher est la vraie carte, vue en biais. On entre, et ce plancher se redresse pour devenir la carte. Le bouton « Immeuble », ou dézoomer jusqu’au bout, fait le chemin inverse. D’une carte à l’autre, on prend l’ascenseur, dans l’ordre des étages.
-2. **La carte** : six lignes, une station par sujet. Un trait blanc bordé de noir est une correspondance : on change de ligne.
-3. **La fiche** : la réponse courte, puis « Tout lire ». Une station essentielle montre des chapitres à la place.
+2. **La carte** : six lignes, une station par sujet. Au repos, seuls les noms des lignes et des stations essentielles sont écrits. Les autres apparaissent en zoomant, en choisissant une ligne ou en survolant un point. Un trait blanc bordé de noir est une correspondance : on change de ligne. Au téléphone, on arrive sur la liste des sujets ; « Voir la carte » montre la carte.
+3. **La fiche** : la réponse courte, le délai et à qui parler, « Quoi faire », puis « Tout lire ». Une station essentielle montre des chapitres à la place. Le coût, les papiers à garder, les sujets liés et les sources sont repliés en bas.
 
-L’accueil explique ces trois gestes avec trois dessins : choisissez un thème, touchez un rond, lisez la réponse.
+L’accueil commence par la recherche (« Quelle est votre question ? »), puis explique ces trois gestes avec trois dessins : choisissez un thème, touchez un sujet, lisez la réponse. « Ça vous arrive ? » mène à cinq situations courantes.
 
 Avant d’ajouter une page, un bouton ou un réglage, se demander s’il tient dans ces trois gestes.
 
@@ -38,7 +38,7 @@ Les sujets sont dans `donnees/<carte>.js`. Pour remplir « Tout lire », ajouter
 
 | Champ | Contenu |
 | --- | --- |
-| `etapes` | Quoi faire, dans l’ordre |
+| `etapes` | Quoi faire, dans l’ordre. Si la plupart commencent par un verbe à l’infinitif (« Lire l’avis »), elles s’affichent sous « Quoi faire », hors de « Tout lire ». Sinon, elles expliquent un mécanisme et restent dedans. |
 | `exemple` | Une petite histoire inventée |
 | `confondre` | Des paires : ce qu’on mélange souvent, et la différence |
 | `mots` | Des paires : le mot, puis son explication |
@@ -70,6 +70,8 @@ Un sujet a sa ligne (`ligne`), sa position (`x`, `y`, dans un monde d’environ 
 
 Un lien s’écrit `[un, autre, raison]`. La raison s’affiche dans la fiche. Avec un `1` à la fin, `[un, autre, raison, 1]`, il devient une correspondance dessinée. Elle relie deux lignes différentes, et chaque ligne en a au moins une.
 
+À la fin de `donnees/couches.js`, `plusLoin` nomme les lignes moins utiles tous les jours. Elles sont plus pâles sur la carte et passent sous « Pour aller plus loin » dans la liste.
+
 ## Vérifier et publier
 
 ```bash
@@ -82,7 +84,7 @@ La commande dit si tout est cohérent. Regarder ensuite la page sur ordinateur e
 
 | Fichier | Rôle |
 | --- | --- |
-| `donnees/` | Le contenu seulement. `couches.js` liste les cartes, dans l’ordre des étages. `portes.js` remplit « Où consulter ? ». `sources.js` liste les sources. |
+| `donnees/` | Le contenu seulement. `couches.js` liste les cartes, dans l’ordre des étages. `portes.js` remplit « Où consulter ? ». `questions.js` contient les cinq situations de l’accueil et les synonymes de la recherche (« job » vaut « emploi »). `sources.js` liste les sources. |
 | `noyau/registre.js` | Relie les sujets, les lignes et les correspondances. |
 | `noyau/glossaire.js` | Souligne et explique les mots difficiles dans les fiches. |
 | `carte/dessin.js`, `carte/etages.js` | Les formes en relief, puis l’immeuble de l’accueil. Ses planchers viennent de `champ.js` : modifier une carte change son étage. |
@@ -92,7 +94,7 @@ La commande dit si tout est cohérent. Regarder ensuite la page sur ordinateur e
 | `outils/verifier.mjs` | La vérification du contenu. |
 | `finance/`, `sante/` | Redirections des anciennes adresses. |
 
-Les adresses : `#finance` (une carte), `#finance-2` (une ligne), `#finance-liste` (la liste), `#f-budget` (un sujet).
+Les adresses : `#finance` (une carte, ou sa liste au téléphone), `#finance-carte` (la carte, même au téléphone), `#finance-liste` (la liste), `#finance-2` (une ligne), `#f-budget` (un sujet).
 
 ## Règles de design
 

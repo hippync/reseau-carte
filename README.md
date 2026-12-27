@@ -8,7 +8,7 @@ Cinq cartes, comme des plans de métro. Chaque station répond à une question, 
 
 ### [Ouvrir le site : hippync.github.io/reseau-carte](https://hippync.github.io/reseau-carte/)
 
-<a href="https://hippync.github.io/reseau-carte/"><img src="docs/images/accueil.webp" width="860" alt="L’accueil du site : le mode d’emploi en trois étapes, les cinq thèmes et un immeuble de cinq étages."></a>
+<a href="https://hippync.github.io/reseau-carte/"><img src="docs/images/accueil.webp" width="860" alt="L’accueil du site : un champ « Quelle est votre question ? », les cinq thèmes, un immeuble de cinq étages et cinq situations courantes."></a>
 
 </div>
 
@@ -27,10 +27,10 @@ Les **170 sujets** sont écrits et montrent leurs sources, avec la date de véri
 ## Comment ça marche
 
 1. **Choisissez un thème.** Finance, Éducation, Santé, Logement ou Droits. Chaque thème a sa carte.
-2. **Touchez un rond.** Chaque rond est un sujet. Les plus gros sont les plus importants.
+2. **Touchez un sujet.** Sur ordinateur, chaque rond de la carte est un sujet ; les plus gros sont les plus importants. Sur téléphone, c’est une liste, et la carte est à un bouton.
 3. **Lisez la réponse.** La réponse courte est en haut. Le reste s’ouvre au besoin.
 
-On peut aussi chercher un mot, ou ouvrir la liste des sujets.
+On peut aussi écrire sa question comme on la dirait : « j’ai perdu mon job », « mon loyer augmente ».
 
 <div align="center">
 <img src="docs/images/carte.webp" width="860" alt="La carte Éducation : six lignes de couleur. Cinq stations ont un plus gros point et un nom en gras.">
@@ -49,7 +49,7 @@ Cinq par carte. Elles ont un plus gros point et un nom en gras. Leur fiche est p
 | **Droits** | [Victimes d’un crime](https://hippync.github.io/reseau-carte/#d-victimes-d-un-crime) · [Répondre à un avis](https://hippync.github.io/reseau-carte/#d-repondre-a-un-avis) · [Dettes](https://hippync.github.io/reseau-carte/#d-dettes-et-recouvrement) · [Salaire impayé](https://hippync.github.io/reseau-carte/#d-salaire-impaye) · [Information juridique](https://hippync.github.io/reseau-carte/#d-information-juridique) |
 
 <div align="center">
-<img src="docs/images/telephone.webp" width="760" alt="Sur téléphone : la carte Logement, la fiche Bail, puis un chapitre de la fiche Crédit.">
+<img src="docs/images/telephone.webp" width="760" alt="Sur téléphone : la liste des sujets de Logement, la fiche Bail, puis un chapitre de la fiche Crédit.">
 </div>
 
 ## Pour tout le monde
