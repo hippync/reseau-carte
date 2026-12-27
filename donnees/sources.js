@@ -952,5 +952,95 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/pret-temps-partiel/conditions-admissibilite",
   "relue": true
+ },
+ "ecole-privee": {
+  "titre": "Inscription à l’école privée",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/inscription-scolaire/ecole-privee",
+  "relue": true
+ },
+ "prive-obligations": {
+  "titre": "Obligations des établissements d’enseignement privés",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/obligations-etablissements-enseignement-prives",
+  "relue": true
+ },
+ "prive-regles": {
+  "titre": "Règles budgétaires des écoles privées subventionnées 2026-2027 (PDF)",
+  "organisme": "Ministère de l’Éducation nationale",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/financement/Regles-budgetaires-prive-26-27.pdf",
+  "relue": true
+ },
+ "trouver-ecole": {
+  "titre": "Trouver un organisme scolaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/trouver-organisme-scolaire",
+  "relue": true
+ },
+ "conseil-etablissement": {
+  "titre": "Conseils d’établissement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/gouvernance-scolaire/conseil-etablissement",
+  "relue": true
+ },
+ "conseil-pouvoirs": {
+  "titre": "Cahier des membres d’un conseil d’établissement (PDF)",
+  "organisme": "Ministère de l’Éducation nationale",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/Centre_de_services_scolaire/Cahier_membre_direction_etablissement.pdf",
+  "relue": true
+ },
+ "gouvernance-scolaire": {
+  "titre": "Gouvernance scolaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/gouvernance-scolaire/gouvernance-scolaire",
+  "relue": true
+ },
+ "css-administration": {
+  "titre": "Conseil d’administration d’un centre de services scolaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/gouvernance-scolaire/conseil-administration",
+  "relue": true
+ },
+ "elections-scolaires": {
+  "titre": "Élections scolaires",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/gouvernance-scolaire/elections-scolaires",
+  "relue": true
+ },
+ "taxe-scolaire": {
+  "titre": "Taxe scolaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/financement/taxe-scolaire",
+  "relue": true
+ },
+ "finances-scolaires": {
+  "titre": "Responsabilités en matière de ressources financières",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/financement/ressources-financieres",
+  "relue": true
+ },
+ "transport-scolaire": {
+  "titre": "Transport scolaire et gratuité",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/gratuite-services-milieu-scolaire/transport-scolaire",
+  "relue": true
+ },
+ "ministere-education": {
+  "titre": "Ministère de l’Éducation nationale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/gouvernement/ministeres-organismes/education",
+  "relue": true
+ },
+ "ministere-plainte": {
+  "titre": "Formuler une plainte auprès du ministère de l’Éducation nationale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/gouvernement/ministeres-organismes/education/plaintes-recours/plaintes",
+  "relue": true
+ },
+ "ministere-coordonnees": {
+  "titre": "Coordonnées du ministère de l’Éducation nationale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/gouvernement/ministeres-organismes/education/coordonnees-structure/generales",
+  "relue": true
  }
 };

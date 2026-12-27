@@ -1302,7 +1302,111 @@
    "x": 150,
    "y": 650,
    "cote": "d",
-   "motsCles": "école privée"
+   "motsCles": "école privée publique collège privé subventionnée agréée frais admission permis comparer",
+   "question": "Quelle différence entre l’école publique et l’école privée ?",
+   "definition": "Surtout le prix et l’admission. L’école publique est gratuite, et l’adresse donne une place dans une école de bassin. L’école privée choisit ses règles d’admission et demande des frais.",
+   "points": [
+    "Les deux suivent le Programme de formation de l’école québécoise.",
+    "Une école privée doit avoir un permis. Certaines reçoivent aussi une subvention de l’État.",
+    "Un élève du privé peut lui aussi s’adresser au Protecteur national de l’élève."
+   ],
+   "reperes": {
+    "preuves": "Au public : en général le certificat de naissance et une preuve de résidence. Au privé : ce que l’école demande.",
+    "delai": "Au public, l’inscription à la maternelle se fait en général de janvier à mars. Au privé, chaque école fixe ses dates.",
+    "contact": "Public : le centre de services scolaire. Privé : l’école elle-même.",
+    "cout": "Public : gratuit, sauf certains services. Privé : le montant change d’une école à l’autre."
+   },
+   "complet": {
+    "etapes": [
+     "Trouver son école de bassin auprès du centre de services scolaire.",
+     "Pour le privé, vérifier que l’école est reconnue par le Ministère.",
+     "Demander à l’école privée ses règles d’admission et ses dates.",
+     "Demander par écrit le total des frais pour l’année : cours, matériel, repas, garde, transport.",
+     "Comparer ce qui compte pour l’enfant : le trajet, le soutien offert, les projets, les amis."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Trois sortes d’écoles",
+      "colonnes": [
+       "École",
+       "Qui paie",
+       "Comment entrer"
+      ],
+      "lignes": [
+       [
+        "Publique",
+        "L’État. Les parents paient seulement certains services et du matériel.",
+        "Par l’école de bassin, ou par une demande hors bassin"
+       ],
+       [
+        "Privée subventionnée",
+        "L’État en partie, et les parents",
+        "Selon les règles de l’école"
+       ],
+       [
+        "Privée non subventionnée",
+        "Les parents, sans cette subvention",
+        "Selon les règles de l’école"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "La subvention de base aux écoles privées",
+      "sous": "Par élève, en 2026-2027. D’autres montants peuvent s’ajouter.",
+      "colonnes": [
+       "Niveau",
+       "Montant versé à l’école"
+      ],
+      "lignes": [
+       [
+        "Maternelle 5 ans",
+        "5 360 $"
+       ],
+       [
+        "Primaire",
+        "4 852 $"
+       ],
+       [
+        "Secondaire",
+        "6 210 $"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une famille hésite entre l’école de bassin et un collège privé. Elle demande au collège le total des frais, repas et transport compris. Elle visite ensuite les deux écoles avec leur enfant.",
+    "confondre": [
+     [
+      "École privée et projet particulier",
+      "Une école publique peut aussi offrir un programme de sport, d’arts ou de langues. Des frais peuvent s’ajouter."
+     ],
+     [
+      "Permis et agrément",
+      "Le permis donne le droit d’enseigner. L’agrément donne droit à des subventions."
+     ]
+    ],
+    "mots": [
+     [
+      "Agrément",
+      "L’autorisation qui permet à une école privée de recevoir des subventions de l’État."
+     ],
+     [
+      "École de bassin",
+      "L’école publique liée à une adresse."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "ecole-publique",
+    "ecole-privee",
+    "prive-obligations",
+    "prive-regles",
+    "gratuite-regles",
+    "trouver-ecole",
+    "plainte-ecole"
+   ]
   },
   {
    "id": "conseil-d-etablissement",
@@ -1310,7 +1414,86 @@
    "ligne": 4,
    "x": 330,
    "y": 870,
-   "cote": "h"
+   "cote": "h",
+   "motsCles": "CÉ parents assemblée générale septembre projet éducatif vote école comité de parents représentant",
+   "question": "Comment un parent peut-il influencer les décisions de l’école ?",
+   "definition": "En se présentant au conseil d’établissement. Des parents, du personnel, des élèves et des gens du milieu y prennent des décisions pour l’école.",
+   "points": [
+    "L’élection des parents a lieu à l’assemblée générale, au début de l’année scolaire.",
+    "Le conseil approuve les frais demandés aux parents et les règles de conduite.",
+    "La présidence revient toujours à un parent."
+   ],
+   "reperes": {
+    "preuves": "L’avis de convocation à l’assemblée et les procès-verbaux du conseil.",
+    "delai": "L’avis arrive au moins 4 jours avant l’assemblée. Le conseil est formé au plus tard le 30 septembre.",
+    "contact": "La direction de l’école.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Lire l’avis de convocation. Il indique combien de postes de parents sont libres.",
+     "Poser sa candidature à l’assemblée générale. Le mandat d’un parent dure 2 ans.",
+     "Suivre la formation obligatoire du Ministère.",
+     "Participer à au moins 5 séances par année, et lire les documents avant.",
+     "Pour siéger aussi au comité de parents du centre de services scolaire, se présenter à la même assemblée."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Ce que le conseil peut faire",
+      "colonnes": [
+       "Pouvoir",
+       "Ce que ça veut dire",
+       "Exemples"
+      ],
+      "lignes": [
+       [
+        "Adopter",
+        "Le conseil peut modifier le texte avant de voter.",
+        "Projet éducatif, plan contre l’intimidation, budget de l’école"
+       ],
+       [
+        "Approuver",
+        "Le conseil dit oui ou non. Pour un changement, il retourne la proposition.",
+        "Frais demandés aux parents, règles de conduite, temps par matière, sorties"
+       ],
+       [
+        "Donner son avis",
+        "Le conseil est consulté, mais ne décide pas.",
+        "Manuels scolaires, critères pour choisir la direction"
+       ]
+      ]
+     }
+    ],
+    "exemple": "La direction propose une sortie de 60 $ par élève. Des parents du conseil trouvent le prix trop élevé. Le conseil refuse la proposition. La direction revient plus tard avec une sortie moins chère.",
+    "confondre": [
+     [
+      "Conseil d’établissement et comité de parents",
+      "Le conseil s’occupe d’une école. Le comité réunit des parents de toutes les écoles du centre de services scolaire."
+     ],
+     [
+      "Conseil et plainte",
+      "Le conseil ne règle pas la situation d’un seul enfant. Pour cela, il faut parler à l’école, puis suivre les étapes d’une plainte."
+     ]
+    ],
+    "mots": [
+     [
+      "Projet éducatif",
+      "Le document qui fixe les buts d’une école pour la réussite des élèves."
+     ],
+     [
+      "Comité de parents",
+      "Un groupe formé d’un parent par école, qui parle au nom des parents au centre de services scolaire."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "conseil-etablissement",
+    "conseil-pouvoirs",
+    "gouvernance-scolaire",
+    "gratuite-regles"
+   ]
   },
   {
    "id": "centre-de-services-scolaire",
@@ -1319,7 +1502,113 @@
    "x": 600,
    "y": 870,
    "cote": "b",
-   "motsCles": "commission scolaire CSS"
+   "motsCles": "commission scolaire CSS anglophone conseil d’administration taxe scolaire transport autobus école de bassin responsable des plaintes",
+   "question": "À quoi sert le centre de services scolaire ?",
+   "definition": "Il soutient les écoles publiques d’un territoire. Il répartit les élèves, organise le transport et gère l’argent, les bâtiments et le personnel.",
+   "points": [
+    "On l’appelle pour trouver son école de bassin, inscrire un enfant ou régler une question d’autobus.",
+    "Il remplace les commissions scolaires du réseau francophone depuis 2020. Le réseau anglophone a gardé les siennes.",
+    "Il est payé surtout par le gouvernement du Québec et par la taxe scolaire."
+   ],
+   "reperes": {
+    "preuves": "Une preuve de résidence, pour l’école de bassin et le transport.",
+    "delai": "Pour une plainte à la deuxième étape, il a 15 jours ouvrables pour répondre par écrit.",
+    "contact": "Le centre de son territoire. L’outil « Trouver un organisme scolaire » de Québec.ca aide à le repérer.",
+    "cout": "Le transport du matin et du soir est gratuit pour les élèves qui y ont droit. Celui du midi peut être payant."
+   },
+   "complet": {
+    "etapes": [
+     "Trouver son centre de services scolaire avec la carte de Québec.ca.",
+     "Lui demander l’école de bassin liée à son adresse.",
+     "Pour une école hors bassin, remplir le formulaire du centre. La place n’est pas garantie d’une année à l’autre.",
+     "En cas de désaccord, parler d’abord à la personne concernée ou à la direction de l’école.",
+     "Sans réponse satisfaisante après 10 jours ouvrables, écrire au responsable du traitement des plaintes du centre."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Le réseau public",
+      "colonnes": [
+       "Organisme",
+       "Nombre",
+       "Qui dirige"
+      ],
+      "lignes": [
+       [
+        "Centres de services scolaires francophones",
+        "60",
+        "Un conseil d’administration de 15 personnes"
+       ],
+       [
+        "Commissions scolaires anglophones",
+        "9",
+        "Des commissaires élus tous les quatre ans"
+       ],
+       [
+        "Statut particulier : Littoral, crie et Kativik",
+        "3",
+        "Selon des règles à part"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Qui siège au conseil d’administration ?",
+      "sous": "Dans un centre francophone",
+      "colonnes": [
+       "Groupe",
+       "Sièges"
+      ],
+      "lignes": [
+       [
+        "Parents",
+        "5, soit un par district"
+       ],
+       [
+        "Personnel scolaire",
+        "5"
+       ],
+       [
+        "Communauté",
+        "5, choisis par les parents et le personnel du conseil"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une famille déménage en mars, mais l’enfant veut finir l’année dans la même école. Ses parents avertissent le centre de services scolaire du changement d’adresse. Ils demandent aussi si l’autobus passe encore.",
+    "confondre": [
+     [
+      "Centre de services scolaire et commission scolaire",
+      "Le rôle est semblable. La différence tient à la gestion : un conseil d’administration dans un cas, des commissaires élus dans l’autre."
+     ],
+     [
+      "Taxe scolaire et taxe municipale",
+      "La taxe scolaire finance l’entretien des écoles, leur gestion et une partie de la gestion du transport. La taxe municipale finance la ville."
+     ]
+    ],
+    "mots": [
+     [
+      "Taxe scolaire",
+      "Une taxe sur les propriétés, qui paie l’entretien et la gestion des écoles publiques."
+     ],
+     [
+      "Commission scolaire",
+      "L’organisme qui gère les écoles publiques d’un territoire, surtout dans le réseau anglophone."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "gouvernance-scolaire",
+    "css-administration",
+    "elections-scolaires",
+    "finances-scolaires",
+    "taxe-scolaire",
+    "transport-scolaire",
+    "ecole-publique",
+    "plainte-ecole",
+    "trouver-ecole"
+   ]
   },
   {
    "id": "protecteur-de-l-eleve",
@@ -1354,7 +1643,84 @@
    "ligne": 4,
    "x": 1130,
    "y": 870,
-   "cote": "b"
+   "cote": "b",
+   "motsCles": "ministre MEQ Éducation nationale Enseignement supérieur plainte diplôme relevé épreuves brevet enseignement en anglais maison",
+   "question": "Que décide le Ministère, et que décide l’école ?",
+   "definition": "Le Ministère fixe les règles communes : programmes, épreuves, diplômes et budgets. L’école et le centre de services scolaire s’occupent du quotidien.",
+   "points": [
+    "Son nom officiel est le ministère de l’Éducation nationale.",
+    "Les cégeps et les universités relèvent d’un autre ministère, celui de l’Enseignement supérieur.",
+    "Pour un problème avec une école, on commence par l’école, pas par le Ministère."
+   ],
+   "reperes": {
+    "preuves": "Le numéro de dossier donné avec l’accusé de réception, si on porte plainte par le formulaire.",
+    "delai": "Pour une plainte sur un service du Ministère, la réponse arrive en 20 jours ouvrables au plus.",
+    "contact": "Renseignements : 1 866 747-6626. Plaintes sur un service du Ministère : 1 866 643-4806, poste 6023.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Se demander qui a pris la décision : l’enseignant, l’école, le centre de services scolaire ou le Ministère.",
+     "Pour un service de l’école, suivre les trois étapes de la plainte, jusqu’au Protecteur national de l’élève.",
+     "Pour un service du Ministère, remplir son formulaire de plainte. Exemples : un relevé, une épreuve ministérielle, l’admissibilité à l’enseignement en anglais.",
+     "Si la réponse du Ministère ne convient pas, s’adresser au Protecteur du citoyen."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Qui décide quoi ?",
+      "colonnes": [
+       "Qui",
+       "Exemples de décisions"
+      ],
+      "lignes": [
+       [
+        "Le Ministère",
+        "Programmes, épreuves ministérielles, règles de financement, autorisations d’enseigner"
+       ],
+       [
+        "Le centre de services scolaire",
+        "École de bassin, transport, soutien aux écoles"
+       ],
+       [
+        "Le conseil d’établissement",
+        "Projet éducatif, frais demandés aux parents, règles de conduite"
+       ],
+       [
+        "La direction de l’école",
+        "Fonctionnement de tous les jours, choix des manuels proposés par les enseignants"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une mère conteste des frais de matériel et attend le relevé de son fils. Pour les frais, elle écrit à la direction de l’école. Pour le relevé, elle appelle le Ministère.",
+    "confondre": [
+     [
+      "Éducation nationale et Enseignement supérieur",
+      "Le premier ministère s’occupe de la maternelle à la fin du secondaire et de la formation professionnelle. Le second s’occupe du cégep et de l’université."
+     ],
+     [
+      "Protecteur national de l’élève et Protecteur du citoyen",
+      "Le premier traite les plaintes sur les services scolaires. Le second traite les plaintes sur un ministère."
+     ]
+    ],
+    "mots": [
+     [
+      "Autorisation d’enseigner",
+      "Le document du Ministère qui permet d’enseigner, comme le brevet."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "ministere-education",
+    "ministere-plainte",
+    "ministere-coordonnees",
+    "finances-scolaires",
+    "conseil-pouvoirs",
+    "systeme-scolaire",
+    "plainte-ecole"
+   ]
   },
   {
    "id": "financement-des-ecoles",
@@ -1507,7 +1873,8 @@
   ],
   [
    "ecole-publique-ou-privee",
-   "choisir-son-ecole"
+   "choisir-son-ecole",
+   "Au public, l’adresse donne une école de bassin. Au privé, on s’inscrit directement à l’école."
   ],
   [
    "decrochage",
@@ -1609,6 +1976,46 @@
    "formation-continue",
    "cegep",
    "Le cégep offre aux adultes des formations techniques courtes, les AEC."
+  ],
+  [
+   "ecole-publique-ou-privee",
+   "projets-particuliers",
+   "Sport, arts ou langues : l’école publique offre aussi des programmes particuliers."
+  ],
+  [
+   "choisir-son-ecole",
+   "centre-de-services-scolaire",
+   "C’est lui qui assigne l’école de bassin et qui reçoit les demandes hors bassin."
+  ],
+  [
+   "conseil-d-etablissement",
+   "centre-de-services-scolaire",
+   "Un parent élu au conseil peut représenter l’école au comité de parents du centre."
+  ],
+  [
+   "centre-de-services-scolaire",
+   "protecteur-de-l-eleve",
+   "Le centre répond à la deuxième étape d’une plainte. Le Protecteur est la troisième."
+  ],
+  [
+   "centre-de-services-scolaire",
+   "ministere-de-l-education",
+   "Le Ministère fixe les règles et le budget. Le centre les applique sur son territoire."
+  ],
+  [
+   "centre-de-services-scolaire",
+   "financement-des-ecoles",
+   "Ses revenus viennent surtout du gouvernement et de la taxe scolaire."
+  ],
+  [
+   "ministere-de-l-education",
+   "bulletin-et-examens",
+   "Le Ministère prépare les épreuves ministérielles."
+  ],
+  [
+   "ministere-de-l-education",
+   "diplome-d-etudes-secondaires",
+   "C’est le Ministère qui délivre les preuves d’études du secondaire."
   ]
  ]
 };

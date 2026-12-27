@@ -363,5 +363,13 @@
   "sources": [
    "agir-tot"
   ]
+ },
+ {
+  "de": "D:protecteur-du-citoyen",
+  "vers": "E:ministere-de-l-education",
+  "texte": "Si la réponse du ministère à une plainte ne convient pas, on peut s’adresser au Protecteur du citoyen.",
+  "sources": [
+   "ministere-plainte"
+  ]
  }
 ];
