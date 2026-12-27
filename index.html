@@ -17,14 +17,15 @@
     <span>La municipalité</span>
   </a>
   <nav class="onglets" id="onglets" aria-label="Les cartes"></nav>
-  <button type="button" class="bouton chercher" data-act="recherche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg>Rechercher</button>
+  <button type="button" class="bouton chercher" data-act="recherche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><span>Rechercher</span></button>
 </header>
 
 <main id="contenu" tabindex="-1">
   <section class="accueil" id="accueil">
-    <div class="intro"><h1 tabindex="-1">Choisissez un étage</h1><p>Chaque étage ouvre une carte. Chaque station explique un sujet, en mots simples.</p></div>
+    <div class="intro"><h1 tabindex="-1">Choisissez un étage</h1><p>Chaque étage est une carte. Chaque station répond à une question.</p></div>
     <div class="tour" id="tour"></div>
-    <p class="urgence">Urgence : <b>911</b>. Santé : <b>811</b>. Idées suicidaires : <b>1 866 APPELLE</b> (277-3553).<br>Information éducative, projet indépendant. <a href="#sources">Sources et limites</a></p>
+    <ul class="etages" id="etages"></ul>
+    <p class="urgence"><span>Urgence : <a href="tel:911">911</a></span> <span>Santé : <a href="tel:811">811</a></span> <span>Idées suicidaires : <a href="tel:18662773553">1 866 APPELLE</a> (277-3553)</span><br>Information éducative, projet indépendant. <a href="#sources">Sources et limites</a></p>
   </section>
 
   <div class="plan" id="plan" hidden>
@@ -69,8 +70,8 @@
 <script src="noyau/glossaire.js"></script>
 <script src="interface/commun.js"></script>
 <script src="carte/dessin.js"></script>
-<script src="carte/etages.js"></script>
 <script src="carte/champ.js"></script>
+<script src="carte/etages.js"></script>
 <script src="carte/carte.js"></script>
 <script src="interface/schemas.js"></script>
 <script src="interface/fiche.js"></script>

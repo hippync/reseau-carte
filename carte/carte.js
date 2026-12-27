@@ -2,7 +2,7 @@
 const Carte = (() => {
 const $ = id => document.getElementById(id), scene = $('scene'), svg = $('dessin'), etiq = $('etiquettes');
 const calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches, sur = { fond() {}, camera() {}, route() {} };
-let vue = {}, marges = { l: 0, r: 0, t: 0, b: 0 }, W = 0, H = 0, cam = null, ajuste = 1, libre = false, img = 0;
+let vue = {}, marges = { l: 0, r: 0, t: 0, b: 0 }, W = 0, H = 0, cam = null, ajuste = 1, libre = false, img = 0, vol = false;
 
 /* ---------- Caméra ---------- */
 function mesurer() { W = scene.clientWidth; H = scene.clientHeight; if (W) svg.setAttribute('viewBox', `0 0 ${W} ${H}`); return W > 0; }
@@ -12,12 +12,20 @@ function cible(large) {
   if (!large && !vue.sujet && s < .42) { const k = vue.route != null ? Math.max(s, .48) : .62, d = k > s ? Champ.debut(vue) : b; return { s: k, x: k > s ? c.x+138-k*d[0] : c.x+c.w/2-k*(d[0]+d[2])/2, y: c.y+c.h/2-k*(d[1]+d[3])/2 }; }
   return { s, x: c.x+c.w/2-s*(b[0]+b[2])/2, y: c.y+c.h/2-s*(b[1]+b[3])/2 };
 }
-function poser() { svg.querySelector('#monde')?.setAttribute('transform', `translate(${cam.x} ${cam.y}) scale(${cam.s})`); Champ.poser(etiq, cam, vue.champ); sur.camera(); }
+function poser() { if (vol) atterrir(); svg.querySelector('#monde')?.setAttribute('transform', `translate(${cam.x} ${cam.y}) scale(${cam.s})`); Champ.poser(etiq, cam, vue.champ); sur.camera(); }
 function viser(doux = true) {
   if (!vue.champ || !mesurer()) return; const v = cible(); ajuste = v.s; libre = false; cancelAnimationFrame(img);
   if (!cam || !doux || calme()) { cam = v; poser(); return; }
   const d = { ...cam }, t0 = performance.now(), pas = t => { const u = Math.min(1, Math.max(0, t-t0)/600), e = 1-(1-u)**3; for (const k of 'sxy') cam[k] = d[k]+(v[k]-d[k])*e; poser(); if (u < 1) img = requestAnimationFrame(pas); }; img = requestAnimationFrame(pas);
 }
+/* Le plancher de l'immeuble se redresse et devient la carte. m : sa position à l'écran au départ ; image : l'immeuble, qui s'efface. */
+function voler({ m, image, x: ix, y: iy, w, h }) {
+  const r = svg.getBoundingClientRect(); image.style.cssText = `left:${ix-r.left}px;top:${iy-r.top}px;width:${w}px;height:${h}px`; scene.prepend(image);
+  const a = [m.a, m.b, m.c, m.d, m.e-r.left, m.f-r.top], z = [cam.s, 0, 0, cam.s, cam.x, cam.y], g = svg.querySelector('#monde'), [x, y, x1, y1] = Champ.SOL, t0 = performance.now();
+  g.insertAdjacentHTML('afterbegin', `<rect class="sol vole" x="${x}" y="${y}" width="${x1-x}" height="${y1-y}"/>`); g.insertAdjacentHTML('beforeend', Champ.points(vue.champ)); vol = true; scene.classList.add('vol');
+  const pas = t => { const u = Math.min(1, Math.max(0, t-t0)/650), e = u < .5 ? 4*u**3 : 1-(2-2*u)**3/2; g.setAttribute('transform', `matrix(${a.map((n, i) => n+(z[i]-n)*e).join(' ')})`); if (u < 1) img = requestAnimationFrame(pas); else poser(); }; pas(t0);
+}
+function atterrir() { vol = false; scene.classList.remove('vol'); scene.querySelectorAll('.vole, .points, .fantome').forEach(e => e.remove()); }
 function zoomer(f, x = (marges.l+W-marges.r)/2, y = (marges.t+H-marges.b)/2) {
   if (!cam) return; cancelAnimationFrame(img);
   const s = Math.max(Math.min(ajuste, cible(true).s)*.75, Math.min(2.4, cam.s*f)), k = s/cam.s; cam = { s, x: x-(x-cam.x)*k, y: y-(y-cam.y)*k }; libre = true; contenir(); poser();
@@ -41,11 +49,11 @@ svg.addEventListener('pointerup', lever); svg.addEventListener('pointercancel', 
 svg.addEventListener('click', e => { if (bouge) { bouge = false; return; } const l = e.target.closest('[data-route]'); if (l) sur.route(vue.champ, +l.dataset.route); else sur.fond(); });
 scene.addEventListener('wheel', e => { if (e.target.closest('[data-hors-carte]')) return; e.preventDefault(); const r = scene.getBoundingClientRect(); zoomer(Math.exp(-Math.max(-60, Math.min(60, e.deltaY*(e.deltaMode ? 16 : 1)))*.0035), e.clientX-r.left, e.clientY-r.top); }, { passive: false });
 scene.addEventListener('scroll', () => scene.scrollTo(0, 0)); etiq.addEventListener('scroll', () => etiq.scrollTo(0, 0));
-new ResizeObserver(() => { if (!scene.clientWidth || !vue.champ) return; if (libre && cam) { mesurer(); contenir(); poser(); } else viser(false); }).observe(scene);
+new ResizeObserver(() => { if (!scene.clientWidth || !vue.champ || vol) return; if (libre && cam) { mesurer(); contenir(); poser(); } else viser(false); }).observe(scene);
 
 return {
   sur, zoomer: f => zoomer(f), recentrer: () => viser(), marger(m) { marges = m; }, get libre() { return libre; },
   /* v : { champ, route?, sujet? }. Changer de carte ne fait pas glisser la caméra d'une carte à l'autre. */
-  montrer(v) { if (v.champ !== vue.champ) cam = null; vue = v; svg.innerHTML = `<g id="monde">${Champ.dessiner(v)}</g>`; etiq.innerHTML = Champ.etiquettes(v); viser(); }
+  montrer(v, depart) { if (vol) atterrir(); if (depart || v.champ !== vue.champ) cam = null; vue = v; svg.innerHTML = `<g id="monde">${Champ.dessiner(v)}</g>`; etiq.innerHTML = Champ.etiquettes(v); viser(); if (depart && cam) voler(depart); }
 };
 })();

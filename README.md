@@ -6,13 +6,15 @@ Projet indépendant, sans lien avec le gouvernement du Québec. Information édu
 
 ## Trois gestes, pas plus
 
-1. **L'accueil** : cinq étages, un par carte. On touche un étage.
+1. **L'accueil** : un immeuble fermé, un étage par carte. Viser un étage l'ouvre : son plancher est la vraie carte, vue en biais. On entre, et le plancher se redresse pour devenir la carte.
 2. **La carte** : six lignes, une station par sujet. Un trait blanc bordé de noir est une correspondance : on change de ligne.
 3. **La fiche** : la réponse courte, puis « Tout lire » pour qui veut la suite.
 
 La recherche mène partout. Avant d'ajouter une page, un bouton ou un réglage, se demander s'il tient dans ces trois gestes.
 
 La version d'avant (ville dessinée, panneau des couches, régions, parcours, glossaire en page) est entière dans git, au commit `e599acd`.
+
+Sur l'accueil, les noms sont une liste ordinaire à côté du dessin, jamais posés dessus : rien ne peut se chevaucher.
 
 ## Où en sont les fiches
 
@@ -30,10 +32,10 @@ Un sujet sans fiche est en pointillé, « prévue ».
 
 | Fichier | Rôle |
 | --- | --- |
-| `donnees/` | Le contenu seulement. `couches.js` liste les cartes et le bâtiment de chaque étage. `portes.js` remplit « Où consulter ? ». |
+| `donnees/` | Le contenu seulement. `couches.js` liste les cartes, dans l'ordre des étages. `portes.js` remplit « Où consulter ? ». |
 | `noyau/registre.js` | Relie les sujets, les lignes et les correspondances. |
 | `noyau/glossaire.js` | Souligne et explique les mots difficiles dans les fiches. |
-| `carte/dessin.js`, `carte/etages.js` | Les bâtiments, puis la vue éclatée de l'accueil. |
+| `carte/dessin.js`, `carte/etages.js` | Les formes isométriques, puis l'immeuble de l'accueil. Les planchers viennent de `champ.js` : modifier une carte change son étage. |
 | `carte/champ.js`, `carte/carte.js` | Le dessin d'une carte et le placement des noms, puis la caméra. |
 | `interface/` | La fiche, les deux pages (`consulter`, `sources`), les schémas, la recherche. |
 | `app.js` | Adresses et gestes : `#finance`, `#finance-2` (une ligne), `#finance-liste`, `#f-budget` (un sujet). |

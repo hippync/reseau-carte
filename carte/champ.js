@@ -1,7 +1,7 @@
 /* Une carte (Finance, Santé…) : six lignes de couleur, une station par sujet, et les correspondances entre les lignes.
    Ne garde aucun état : carte.js lui demande un dessin, un cadre et des étiquettes. */
 const Champ = (() => {
-const { parCouche, N, ref } = Registre, MONDE = [-30, 10, 1660, 995], esc = t => UI.esc(t);
+const { parCouche, N, ref } = Registre, MONDE = [-30, 10, 1660, 995], SOL = [-60, -20, 1690, 1025], esc = t => UI.esc(t);
 /* Un tracé aux coudes arrondis. */
 function chemin(pts, r = 46) {
   let d = `M${pts[0]}`; for (let i = 1; i < pts.length-1; i++) { const c = pts[i], vers = q => { const l = Math.hypot(q[0]-c[0], q[1]-c[1]), k = Math.min(r, l/2)/l; return [c[0]+(q[0]-c[0])*k, c[1]+(q[1]-c[1])*k]; }; d += `L${vers(pts[i-1])}Q${c} ${vers(pts[i+1])}`; }
@@ -22,6 +22,8 @@ function dessiner(v) {
   const arcs = v.sujet ? N[v.sujet].avec.map(([k]) => `<path d="${arc(N[v.sujet], N[k])}" stroke="#2A1539" stroke-width="2" opacity=".28"/>`).join('') : '';
   return `<g fill="none" stroke-linecap="round" stroke-linejoin="round">${lignes}${correspondances}${arcs}</g>`;
 }
+/* Les stations sans leur nom : sur un plancher de l'immeuble, et pendant que ce plancher se redresse. */
+const points = c => `<g class="points" fill="#fff" stroke="#241330" stroke-width="5">${sujets(c).map(s => `<circle cx="${s.x}" cy="${s.y}" r="10"/>`).join('')}</g>`;
 function etiquettes(v) {
   const C = parCouche[v.champ], e = eclaires(v);
   return C.lignes.map((l, i) => `<a class="borne ${v.route != null && v.route !== i ? 'loin' : ''}" href="#${C.cle}-${i+1}" style="--r:${l.encre}" data-x="${l.borne[0]}" data-y="${l.borne[1]}" ${v.route === i ? 'aria-current="true"' : ''}><b>${i+1}</b><span>${esc(l.nom)}</span></a>${sujets(C.id).filter(s => s.ligne === i).map(s => `<a class="arret ${s.vide ? 'prevu' : ''} ${e && !e.has(s.k) ? 'loin' : ''}" href="#${ref(s.k)}" style="--r:${l.encre}" data-k="${s.k}" data-x="${s.x}" data-y="${s.y}" data-cote="${s.cote}" ${s.k === v.sujet ? 'aria-current="true"' : ''}><i></i><span>${esc(s.nom)}${s.vide ? '<span class="lecteur">, fiche prévue</span>' : ''}</span></a>`).join('')}`).join('');
@@ -66,5 +68,5 @@ function cadre(v) {
 }
 /* Au téléphone, ce qu'il faut voir d'abord : le début de la ligne. */
 const debut = v => boite(sujets(v.champ).filter(s => s.ligne === (v.route ?? 0)).map(s => s.k).slice(0, v.route == null ? 99 : 3), 0, 0);
-return { dessiner, etiquettes, poser, cadre, debut, MONDE };
+return { dessiner, etiquettes, poser, cadre, debut, points, MONDE, SOL };
 })();

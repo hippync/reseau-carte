@@ -7,7 +7,7 @@ R.gares.forEach((g, i) => { ok(g.de) && ok(g.vers) && g.de[0] !== g.vers[0] && g
 /* Une carte : six lignes complètes, chaque sujet sur sa ligne, des liens valides. */
 const surTrace = (s, t) => t.slice(1).some((q, i) => { const p = t[i], dx = q[0]-p[0], dy = q[1]-p[1], u = Math.max(0, Math.min(1, ((s.x-p[0])*dx+(s.y-p[1])*dy)/(dx*dx+dy*dy))); return Math.hypot(s.x-p[0]-u*dx, s.y-p[1]-u*dy) < 24; });
 for (const c of R.couches) {
-  const d = R[c.cle], par = Object.fromEntries(d.stations.map(s => [s.id, s])); c.lettre && c.couleur && c.sur && c.pale && c.plan && c.batiment || mal.push(`${c.cle} : identité incomplète`); d.lignes.length === 6 || mal.push(`${c.cle} : il faut six lignes`);
+  const d = R[c.cle], par = Object.fromEntries(d.stations.map(s => [s.id, s])); c.lettre && c.couleur && c.sur && c.pale || mal.push(`${c.cle} : identité incomplète`); d.lignes.length === 6 || mal.push(`${c.cle} : il faut six lignes`);
   d.lignes.forEach((l, i) => { l.nom && l.couleur && l.encre && l.borne?.length === 2 && l.trace?.length > 1 || mal.push(`${c.cle}, ligne ${i+1} incomplète`); });
   for (const s of d.stations) { d.lignes[s.ligne] && surTrace(s, d.lignes[s.ligne].trace) || mal.push(`${c.id}:${s.id} : hors de sa ligne`); if (s.definition && !(s.question && (s.origine || s.sources?.length) && (s.sources || []).every(k => typeof k === 'object' ? k.url : R.sources[k]))) mal.push(`${c.id}:${s.id} : question ou sources`); }
   for (const [a, b] of d.liens) par[a] && par[b] || mal.push(`${c.cle} : lien ${a}, ${b}`);

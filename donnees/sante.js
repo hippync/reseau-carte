@@ -127,16 +127,16 @@
      800
     ],
     [
-     1400,
+     1380,
      730
     ],
     [
-     1400,
+     1380,
      580
     ]
    ],
    "encre": "#6A3FB5",
-   "borne": [1400, 530],
+   "borne": [1380, 530],
    "question": "Comment accompagner une personne au-delà d’une consultation ?",
    "resume": "Certains besoins durent des mois ou des années. Cette ligne suit l’accompagnement : santé mentale, domicile, réadaptation, hébergement, soutien social et fin de vie."
   },
@@ -970,7 +970,7 @@
    "id": "services-sociaux",
    "nom": "Services sociaux",
    "ligne": 3,
-   "x": 1400,
+   "x": 1380,
    "y": 680,
    "cote": "d",
    "question": "Qui aide quand le problème n’est pas médical ?",
@@ -1008,7 +1008,7 @@
    "id": "palliatifs",
    "nom": "Soins palliatifs",
    "ligne": 3,
-   "x": 1400,
+   "x": 1380,
    "y": 580,
    "cote": "d",
    "question": "Que peut-on offrir quand on ne peut plus guérir ?",

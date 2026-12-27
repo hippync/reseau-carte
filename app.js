@@ -19,13 +19,15 @@ function marger() {
 }
 function aiguiller() {
   const { page, C, k, i, liste } = lireAdresse(), ecran = page ? 'page' : C ? 'plan' : 'accueil'; if (location.hash === '#contenu') return; if (Recherche.dialogue.open) Recherche.dialogue.close();
+  const depart = C && !premiere && !ECRANS.accueil.hidden ? Etages.depart(C.id) : null, retour = ecran === 'accueil' && !ECRANS.plan.hidden && carte;      /* passer de l'immeuble à la carte, et revenir */
   for (const [nom, e] of Object.entries(ECRANS)) e.hidden = nom !== ecran;
+  document.body.dataset.ecran = ecran; if (retour) Etages.revenir(carte.id);
   document.body.classList.toggle('fiche-ouverte', !!C && !!(k || i !== undefined || liste)); let titre = '', cible = $('accueil').querySelector('h1');
   if (page) { const [t, f] = Pages[page]; titre = t; ECRANS.page.innerHTML = `<div class="feuille">${f()}</div>`; ECRANS.page.scrollTop = 0; cible = ECRANS.page.querySelector('h1'); }
   if (C) {
     if (carte !== C) { carte = C; scene.className = 'scene '+C.id; const n = C.stations.filter(s => s.definition).length; $('tete').innerHTML = `<h1 tabindex="-1">${C.nom}</h1><p>Touchez une station pour lire sa fiche.${n < C.stations.length ? ' En pointillé : les fiches à venir.' : ''}</p><p class="cle"><svg viewBox="0 0 46 18" aria-hidden="true"><path d="M9 9H37" stroke="#2A1539" stroke-width="9"/><path d="M9 9H37" stroke="#fff" stroke-width="4"/><circle cx="9" cy="9" r="6.500"/><circle cx="37" cy="9" r="6.500"/></svg>Correspondance : on change de ligne</p>${C.id === 'S' ? '<a class="bouton" href="#consulter">Où consulter ?</a>' : ''}<a class="bouton" href="#${C.cle}-liste">Liste des sujets</a>`; }
     if (k) Fiche.sujet(k); else if (i !== undefined) Fiche.ligne(C, i); else if (liste) Fiche.tout(C); else Fiche.fermer();
-    titre = k ? N[k].nom : i !== undefined ? C.lignes[i].nom : 'Carte '+C.nom; cible = Fiche.titre() || $('tete').querySelector('h1'); marger(); Carte.montrer({ champ: C.id, sujet: k, route: i });
+    titre = k ? N[k].nom : i !== undefined ? C.lignes[i].nom : 'Carte '+C.nom; cible = Fiche.titre() || $('tete').querySelector('h1'); marger(); Carte.montrer({ champ: C.id, sujet: k, route: i }, depart);
   }
   const onglet = C ? '#'+C.cle : page ? '' : '#accueil'; for (const a of $('onglets').children) { if (a.hash === onglet) { a.setAttribute('aria-current', 'page'); $('onglets').scrollLeft = a.offsetLeft-60; } else a.removeAttribute('aria-current'); }
   document.title = titre ? `${titre} · La municipalité` : 'La municipalité'; if (!premiere) cible.focus({ preventScroll: true }); premiere = false;
@@ -48,5 +50,5 @@ addEventListener('keydown', e => {
 });
 Object.assign(Carte.sur, { route: (c, i) => aller(parCouche[c].cle+'-'+(i+1)), fond() { if (Fiche.ouverte) fermer(); }, camera() { $('recentrer').disabled = !Carte.libre; } });
 $('onglets').innerHTML = `<a href="#accueil">Accueil</a>${COUCHES.map(C => `<a class="${C.id}" href="#${C.cle}"><i></i>${C.nom}</a>`).join('')}`;
-Etages.peindre($('tour')); addEventListener('resize', () => { if (!ECRANS.plan.hidden) marger(); }); aiguiller(); addEventListener('hashchange', aiguiller);
+Etages.peindre($('tour'), $('etages')); addEventListener('resize', () => { if (!ECRANS.plan.hidden) marger(); }); aiguiller(); addEventListener('hashchange', aiguiller);
 })();
