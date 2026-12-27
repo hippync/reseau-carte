@@ -536,28 +536,416 @@
    "id": "vol-d-identite",
    "nom": "Vol d’identité",
    "ligne": 1,
-   "motsCles": "fraude arnaque renseignements personnels",
+   "motsCles": "fraude arnaque renseignements personnels NAS numéro d’assurance sociale Equifax TransUnion hameçonnage courriel texto carte de crédit gel alerte police",
    "x": 130,
    "y": 360,
-   "cote": "d"
+   "cote": "d",
+   "question": "On a utilisé mon identité : que faire en premier ?",
+   "definition": "Appeler sa banque, puis la police, puis les deux agences de crédit. Plus on agit vite, plus on limite les dégâts.",
+   "points": [
+    "Sûreté du Québec : 310-4141, ou la police de sa ville. Centre antifraude du Canada : 1 888 495-8501.",
+    "Agences de crédit. TransUnion, au Québec : 1 877 713-3393. Equifax : 1 866 779-6440.",
+    "Carte de crédit volée ou utilisée : dès qu’on avertit l’émetteur, on n’est plus responsable des nouveaux achats. Avant, on risque de payer 50 $ au maximum."
+   ],
+   "reperes": {
+    "preuves": "Les messages reçus, les relevés, le numéro du rapport de police et la liste des appels faits.",
+    "delai": "Agir dès qu’on s’en aperçoit.",
+    "contact": "Sa banque, la police et les deux agences de crédit.",
+    "cout": "L’alerte au dossier de crédit est gratuite. Pour le gel, des frais raisonnables sont possibles."
+   },
+   "complet": {
+    "etapes": [
+     "Appeler sa banque et l’émetteur de sa carte de crédit.",
+     "Changer les mots de passe des comptes touchés. Activer la double vérification.",
+     "Avertir la police. Noter le numéro du rapport et le nom de l’agent.",
+     "Appeler TransUnion et Equifax. Demander une alerte ou un gel, et une copie de son dossier.",
+     "Écrire aux entreprises où un compte a été ouvert en son nom. Leur demander de le fermer.",
+     "Surveiller ses relevés et son dossier de crédit dans les mois qui suivent."
+    ],
+    "schemas": [
+     {
+      "type": "colonnes",
+      "titre": "Alerte ou gel ?",
+      "colonnes": [
+       {
+        "titre": "L’alerte",
+        "lignes": [
+         [
+          "Son effet",
+          "Le prêteur doit vérifier que c’est bien vous"
+         ],
+         [
+          "Si vous voulez du crédit",
+          "Vous pouvez encore en demander"
+         ],
+         [
+          "Son prix",
+          "Gratuite"
+         ]
+        ]
+       },
+       {
+        "titre": "Le gel",
+        "lignes": [
+         [
+          "Son effet",
+          "Le dossier est bloqué pour un nouveau crédit ou un forfait de cellulaire"
+         ],
+         [
+          "Si vous voulez du crédit",
+          "Il faut d’abord enlever le gel"
+         ],
+         [
+          "Son prix",
+          "Des frais raisonnables sont possibles"
+         ]
+        ]
+       }
+      ],
+      "note": "Les deux restent en place jusqu’à ce qu’on demande de les enlever. Il faut appeler les deux agences."
+     },
+     {
+      "type": "tableau",
+      "titre": "Les signes à surveiller",
+      "colonnes": [
+       "Ce qu’on voit",
+       "Ce que cela peut vouloir dire"
+      ],
+      "lignes": [
+       [
+        "Une demande de crédit inconnue dans son dossier",
+        "Quelqu’un emprunte en votre nom"
+       ],
+       [
+        "Un avis d’impôt pour un revenu qu’on n’a pas gagné",
+        "Quelqu’un travaille avec votre numéro d’assurance sociale"
+       ],
+       [
+        "Une agence réclame une dette inconnue",
+        "Un compte a peut-être été ouvert en votre nom"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Léa reçoit un texto qui semble venir de sa banque. Elle clique et donne son mot de passe. Une heure plus tard, elle a un doute. Elle appelle sa banque au numéro écrit sur sa carte, puis change son mot de passe. Elle avertit la police. Elle demande une alerte à TransUnion et à Equifax. Trois jours plus tard, un prêteur l’appelle pour vérifier une demande de crédit. Ce n’est pas elle : la fraude est arrêtée.",
+    "confondre": [
+     [
+      "Fuite de données et vol d’identité",
+      "Après une fuite, des renseignements circulent. Il y a vol d’identité quand quelqu’un s’en sert. Dans les deux cas, on surveille son dossier."
+     ],
+     [
+      "Alerte et gel",
+      "L’alerte oblige à vérifier. Le gel empêche de consulter le dossier pour un nouveau crédit."
+     ],
+     [
+      "Surveiller son numéro et le changer",
+      "Changer de numéro d’assurance sociale n’est pas conseillé. Il faut prouver une fraude, et l’ancien numéro n’est pas effacé."
+     ]
+    ],
+    "mots": [
+     [
+      "Agence d’évaluation du crédit",
+      "Une entreprise qui garde l’historique de nos emprunts et de nos paiements. Il y en a deux : Equifax et TransUnion."
+     ],
+     [
+      "Gel de sécurité",
+      "Une mesure qui bloque l’accès au dossier de crédit pour un nouveau contrat."
+     ],
+     [
+      "Hameçonnage",
+      "Un faux message qui imite une banque ou un service pour obtenir vos renseignements."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "cyberattaque",
+    "nas-fraude",
+    "dossier-credit-erreurs",
+    "dossier-credit-droits",
+    "gel-securite",
+    "opc-carte-fraude"
+   ]
   },
   {
    "id": "dettes-et-recouvrement",
    "nom": "Dettes et recouvrement",
    "ligne": 1,
-   "motsCles": "agence huissier saisie faillite",
+   "motsCles": "agence huissier saisie faillite créancier appels harcèlement salaire dépôt volontaire proposition de consommateur ACEF budget",
    "x": 250,
    "y": 130,
-   "cote": "h"
+   "cote": "h",
+   "question": "On me réclame une dette : quels sont mes droits ?",
+   "definition": "Une agence de recouvrement peut réclamer une dette, mais elle doit suivre des règles. Avoir des dettes ne mène pas en prison. Et même en cas de saisie, la loi protège une partie du salaire et des biens.",
+   "points": [
+    "De l’aide gratuite existe : les associations de consommateurs et les ACEF aident à faire un budget et à régler ses dettes.",
+    "L’agence doit écrire avant de téléphoner. Elle peut appeler du lundi au samedi, de 8 à 20 heures, sauf les jours fériés.",
+    "Les menaces et le harcèlement sont interdits. L’agence ne peut pas non plus ajouter ses propres frais.",
+    "Si on reçoit un papier du tribunal ou d’un huissier, il ne faut pas l’ignorer."
+   ],
+   "reperes": {
+    "preuves": "L’avis de l’agence, les factures, les reçus, et la date de chaque appel.",
+    "delai": "15 jours pour s’opposer à une saisie. 3 ans pour poursuivre une agence qui ne respecte pas la loi.",
+    "contact": "Une ACEF pour le budget. L’Office de la protection du consommateur pour une plainte contre une agence.",
+    "cout": "La consultation budgétaire est gratuite."
+   },
+   "complet": {
+    "etapes": [
+     "Ne pas payer tout de suite. Vérifier que la dette est bien la sienne.",
+     "Vérifier que l’agence a un permis de l’Office.",
+     "Demander par écrit les détails de la dette. L’agence a 10 jours pour répondre.",
+     "Demander aussi les preuves, comme les factures. L’agence a 30 jours.",
+     "Si les appels dérangent, demander par écrit que tout se fasse par écrit. C’est valable 3 mois, et on peut recommencer.",
+     "Parler de son budget avec une ACEF avant de choisir une solution."
+    ],
+    "schemas": [
+     {
+      "type": "etapes",
+      "titre": "De la dette à la saisie",
+      "etapes": [
+       [
+        "La réclamation",
+        "Le créancier ou une agence demande l’argent."
+       ],
+       [
+        "Le tribunal",
+        "Le créancier peut demander un jugement qui oblige à payer."
+       ],
+       [
+        "L’avis de l’huissier",
+        "Si on ne paie toujours pas, un huissier remet un avis."
+       ],
+       [
+        "La saisie",
+        "Une partie du revenu ou certains biens peuvent être pris."
+       ]
+      ],
+      "note": "On peut demander de l’aide à chaque étape."
+     },
+     {
+      "type": "calcul",
+      "titre": "Quelle part de la paie peut être saisie ?",
+      "sous": "Exemple inventé : une personne seule, payée aux 2 semaines",
+      "lignes": [
+       [
+        "1 200,00 $",
+        "Salaire brut pour 2 semaines"
+       ],
+       [
+        "− 760,38 $",
+        "Part protégée, sans personne à charge"
+       ],
+       [
+        "439,62 $",
+        "Reste"
+       ],
+       [
+        "131,89 $",
+        "Part qui peut être saisie : 30 % du reste"
+       ]
+      ],
+      "note": "Montant protégé du 1er avril 2026 au 31 mars 2027. Il monte avec le nombre de personnes à charge. Les règles changent pour une pension alimentaire."
+     },
+     {
+      "type": "tableau",
+      "titre": "Trois façons de s’en sortir",
+      "colonnes": [
+       "La solution",
+       "En bref"
+      ],
+      "lignes": [
+       [
+        "Le dépôt volontaire",
+        "On verse régulièrement une partie de son revenu à la cour, qui paie les créanciers. Cela peut éviter la saisie."
+       ],
+       [
+        "La proposition de consommateur",
+        "Une solution à regarder avant la faillite. Le Bureau du surintendant des faillites peut l’expliquer."
+       ],
+       [
+        "La faillite",
+        "Le dernier recours. Elle efface la plupart des dettes, mais des biens peuvent être pris."
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une agence téléphone à Karim un dimanche pour une facture de 600 $. Il n’a jamais reçu de lettre. Il note la date et donne son adresse. Il demande par écrit les détails et la facture. Il découvre qu’il avait déjà payé 400 $. Il s’entend pour payer le reste. Il porte aussi plainte à l’Office pour l’appel du dimanche.",
+    "confondre": [
+     [
+      "Agence et huissier",
+      "L’agence demande un paiement. Elle ne peut pas saisir. L’huissier, lui, agit après une décision du tribunal."
+     ],
+     [
+      "Dette et prison",
+      "Un agent qui menace de faire arrêter quelqu’un pour une dette ne respecte pas la loi."
+     ],
+     [
+      "Ce qui est à moi et ce qu’on peut prendre",
+      "La nourriture, les vêtements nécessaires et les animaux de compagnie sont protégés. On peut aussi garder des meubles et des objets personnels, jusqu’à 7 000 $."
+     ]
+    ],
+    "mots": [
+     [
+      "Créancier",
+      "La personne ou l’entreprise à qui on doit de l’argent."
+     ],
+     [
+      "Huissier",
+      "La personne chargée de remettre des papiers du tribunal et de faire les saisies."
+     ],
+     [
+      "Saisie",
+      "Le fait de prendre une partie du revenu ou des biens d’une personne pour payer sa dette."
+     ],
+     [
+      "ACEF",
+      "Association coopérative d’économie familiale. Elle aide gratuitement pour le budget et les dettes."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "opc-recouvrement",
+    "opc-recouvrement-conseils",
+    "opc-recouvrement-harcelement",
+    "opc-recouvrement-recours",
+    "opc-consultation-budgetaire",
+    "saisie-procedure",
+    "saisie-protection",
+    "saisie-revenu",
+    "saisie-exemptions",
+    "saisie-opposition",
+    "depot-volontaire",
+    "faillite"
+   ]
   },
   {
    "id": "garanties",
    "nom": "Garanties",
    "ligne": 1,
-   "motsCles": "garantie légale prolongée appareil brisé commerçant",
+   "motsCles": "garantie légale prolongée supplémentaire appareil brisé commerçant fabricant réparation remboursement électroménager cellulaire laveuse auto occasion OPC",
    "x": 460,
    "y": 130,
-   "cote": "h"
+   "cote": "h",
+   "question": "Mon appareil est brisé : ai-je encore une garantie ?",
+   "definition": "Très souvent, oui. Au Québec, la loi donne des garanties gratuites sur ce qu’on achète d’un commerçant. Elles existent même si le commerçant dit le contraire.",
+   "points": [
+    "Un bien doit durer un temps raisonnable, selon son prix et l’usage qu’on en fait. C’est vrai aussi pour un bien d’occasion vendu par un commerçant.",
+    "Depuis le 5 octobre 2026, plusieurs appareils neufs ont en plus une garantie de réparation gratuite. Elle dure de 3 à 6 ans.",
+    "On choisit à qui s’adresser : le commerçant ou le fabricant. L’un ne peut pas nous obliger à aller voir l’autre."
+   ],
+   "reperes": {
+    "preuves": "La facture, et un document qui montre la date de livraison.",
+    "delai": "De 3 à 6 ans pour les appareils neufs visés. Pour annuler une garantie payante : 10 jours après l’achat.",
+    "contact": "Le commerçant ou le fabricant, puis l’Office de la protection du consommateur.",
+    "cout": "Les garanties prévues par la loi sont gratuites."
+   },
+   "complet": {
+    "etapes": [
+     "Retrouver la facture et la date de livraison.",
+     "Regarder dans le tableau si l’appareil est encore couvert.",
+     "Écrire au commerçant ou au fabricant. Expliquer le problème et demander une réparation gratuite.",
+     "S’il refuse, lui envoyer une mise en demeure et porter plainte à l’Office.",
+     "En dernier recours, aller aux petites créances."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "La réparation gratuite",
+      "colonnes": [
+       "L’appareil neuf",
+       "Durée après la livraison"
+      ],
+      "lignes": [
+       [
+        "Cuisinière, réfrigérateur, congélateur, climatiseur, thermopompe",
+        "6 ans"
+       ],
+       [
+        "Laveuse, sécheuse, lave-vaisselle",
+        "5 ans"
+       ],
+       [
+        "Téléviseur",
+        "4 ans"
+       ],
+       [
+        "Ordinateur, tablette, cellulaire, console de jeu",
+        "3 ans"
+       ]
+      ],
+      "note": "Pour un appareil acheté ou loué neuf chez un commerçant depuis le 5 octobre 2026."
+     },
+     {
+      "type": "colonnes",
+      "titre": "Ce qui est couvert, ou non",
+      "colonnes": [
+       {
+        "titre": "Couvert",
+        "lignes": [
+         [
+          "La réparation",
+          "Les pièces et le travail"
+         ],
+         [
+          "Le transport",
+          "Les frais raisonnables"
+         ]
+        ]
+       },
+       {
+        "titre": "Pas couvert",
+        "lignes": [
+         [
+          "Un mauvais usage",
+          "Par exemple, une cuve abîmée par des objets"
+         ],
+         [
+          "L’entretien normal",
+          "Par exemple, changer un filtre"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "exemple": "En novembre 2026, Nadia achète une laveuse neuve. Deux ans plus tard, la laveuse ne tourne plus. Le magasin lui dit : « Appelez le fabricant. » Nadia répond qu’elle a le choix et montre sa facture. La laveuse est couverte pendant 5 ans. Le magasin doit s’occuper de la réparation, sans frais.",
+    "confondre": [
+     [
+      "Garantie légale et garantie supplémentaire",
+      "La garantie légale est gratuite et automatique. La garantie supplémentaire est un achat, et on peut la refuser."
+     ],
+     [
+      "Bon fonctionnement et durée raisonnable",
+      "La première a une durée fixe et donne une réparation. La seconde n’a pas de durée fixe. Elle peut servir après, ou pour demander un remboursement."
+     ],
+     [
+      "Commerçant et particulier",
+      "Ces garanties visent les achats faits à un commerçant. Mais si on achète un appareil encore couvert à un particulier, la garantie suit l’appareil."
+     ]
+    ],
+    "mots": [
+     [
+      "Garantie de durée raisonnable",
+      "Une garantie gratuite : un bien doit servir normalement pendant un temps raisonnable."
+     ],
+     [
+      "Garantie de bon fonctionnement",
+      "Une garantie gratuite, d’une durée fixe, qui donne droit à une réparation."
+     ],
+     [
+      "Mise en demeure",
+      "Une lettre qui demande à quelqu’un de respecter ses obligations, avant d’aller devant un tribunal."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "opc-garanties",
+    "opc-bon-fonctionnement",
+    "opc-garantie-achat",
+    "opc-garantie-annulation"
+   ]
   },
   {
    "id": "vendeur-itinerant",
@@ -567,6 +955,9 @@
    "pourquoi": "C’est à votre porte que le vendeur se présente.",
    "question": "Puis-je annuler ce que j’ai signé à ma porte ?",
    "definition": "Oui, dans un certain délai. Un contrat conclu avec un vendeur itinérant peut être annulé sans frais ni explication, même si le bien ou le service a déjà été fourni.",
+   "x": 580,
+   "y": 385,
+   "cote": "g",
    "points": [
     "Solliciter les gens chez eux pour vendre une thermopompe, un climatiseur, de l’isolation ou de la décontamination est interdit.",
     "Après l’annulation, le commerçant doit rembourser dans les 15 jours.",
@@ -578,14 +969,104 @@
     "contact": "L’Office de la protection du consommateur.",
     "cout": "L’annulation est sans frais ni pénalité."
    },
+   "complet": {
+    "etapes": [
+     "Ne rien signer tout de suite. Demander le numéro de permis du vendeur et le vérifier auprès de l’Office.",
+     "Si on a signé, retrouver le contrat et la date où on l’a reçu.",
+     "Remplir le formulaire de résolution joint au contrat, ou écrire une lettre.",
+     "L’envoyer au commerçant dans le délai, de préférence par courrier recommandé.",
+     "Si on a reçu un bien, le garder en bon état et le remettre. Les frais de retour sont payés par le commerçant.",
+     "Si on a signé un crédit ou une garantie en même temps, envoyer une copie à cet autre commerçant."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Combien de temps pour annuler ?",
+      "colonnes": [
+       "La situation",
+       "Le délai"
+      ],
+      "lignes": [
+       [
+        "Un contrat normal",
+        "10 jours après avoir reçu son exemplaire signé"
+       ],
+       [
+        "Un contrat interdit, comme une thermopompe ou de l’isolation",
+        "1 an après la signature"
+       ],
+       [
+        "Le vendeur n’avait pas de permis",
+        "1 an après la signature"
+       ],
+       [
+        "Il manque des renseignements ou le formulaire de résolution",
+        "1 an après la signature"
+       ],
+       [
+        "Le bien ou le service n’est pas fourni dans les 30 jours suivant la date prévue",
+        "1 an après la signature"
+       ]
+      ]
+     },
+     {
+      "type": "etapes",
+      "titre": "Compter les 10 jours",
+      "etapes": [
+       [
+        "Mardi",
+        "Vous recevez votre exemplaire signé."
+       ],
+       [
+        "Mercredi",
+        "C’est le jour 1."
+       ],
+       [
+        "Vendredi de la semaine suivante",
+        "C’est le jour 10, le dernier jour pour annuler."
+       ]
+      ],
+      "note": "Si le dernier jour tombe la fin de semaine ou un jour férié, on a jusqu’au prochain jour de semaine non férié."
+     }
+    ],
+    "exemple": "Un vendeur sonne chez Robert et lui parle d’une subvention. Robert signe pour une thermopompe et un prêt. Trois mois plus tard, sa fille lit le contrat. Ce type de vente est interdit : Robert a donc un an pour annuler. Il envoie une lettre recommandée au commerçant, et une copie au prêteur. Le prêt est annulé aussi.",
+    "confondre": [
+     [
+      "Vendeur itinérant et commerçant qu’on a appelé",
+      "Si vous l’appelez vous-même pour un achat précis, les règles peuvent être différentes. S’il vous a contacté en premier, c’est un vendeur itinérant."
+     ],
+     [
+      "Permis et honnêteté",
+      "Le permis est obligatoire pour une vente de plus de 100 $. Mais il ne prouve pas que le vendeur est honnête."
+     ],
+     [
+      "Annuler et ne plus payer",
+      "Arrêter de payer n’annule pas le contrat. Il faut envoyer un avis écrit."
+     ]
+    ],
+    "mots": [
+     [
+      "Vendeur itinérant",
+      "Un commerçant qui vend ailleurs qu’à son magasin : à votre porte, dans la rue, dans un kiosque."
+     ],
+     [
+      "Résolution",
+      "L’annulation d’un contrat : chacun rend ce qu’il a reçu."
+     ],
+     [
+      "Courrier recommandé",
+      "Un envoi par la poste qui donne une preuve de livraison."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "opc-annulation",
-    "opc-itinerant"
-   ],
-   "verifie": "2026-12-26",
-   "x": 580,
-   "y": 385,
-   "cote": "g"
+    "opc-itinerant",
+    "opc-itinerant-conseils",
+    "opc-itinerant-interdits",
+    "opc-itinerant-delai"
+   ]
   },
   {
    "id": "residence-familiale",
@@ -1604,6 +2085,31 @@
    "harcelement-au-travail",
    "violences-campus",
    "Un étudiant en stage peut s’adresser à son établissement et à la CNESST."
+  ],
+  [
+   "garanties",
+   "petites-creances",
+   "Si le commerçant refuse d’appliquer la garantie, les petites créances peuvent trancher."
+  ],
+  [
+   "garanties",
+   "vendeur-itinerant",
+   "Une garantie vendue à votre porte avec le bien s’annule en même temps que lui."
+  ],
+  [
+   "dettes-et-recouvrement",
+   "repondre-a-un-avis",
+   "Un avis du tribunal ou de l’huissier demande une réponse rapide."
+  ],
+  [
+   "dettes-et-recouvrement",
+   "information-juridique",
+   "Un centre Info Justice peut expliquer gratuitement un papier du tribunal."
+  ],
+  [
+   "vol-d-identite",
+   "dettes-et-recouvrement",
+   "Si une agence réclame une dette qui n’est pas la vôtre, dites-le-lui dès le premier contact."
   ]
  ]
 };

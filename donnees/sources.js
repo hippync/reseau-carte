@@ -1936,5 +1936,155 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/education/accompagnement-etudiants/soutien-etablissements/stages-etudiants",
   "relue": true
+ },
+ "opc-garanties": {
+  "titre": "Les garanties au Québec",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/garanties",
+  "relue": true
+ },
+ "opc-bon-fonctionnement": {
+  "titre": "Garantie de bon fonctionnement",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/garantie-bon-fonctionnement",
+  "relue": true
+ },
+ "opc-garantie-achat": {
+  "titre": "Avant d’acheter une garantie supplémentaire",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/conseil-garantie",
+  "relue": true
+ },
+ "opc-garantie-annulation": {
+  "titre": "Annuler une garantie supplémentaire",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/supplementaire/annulation",
+  "relue": true
+ },
+ "opc-recouvrement": {
+  "titre": "Recouvrement : règles encadrant les communications",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/agence-recouvrement/communication",
+  "relue": true
+ },
+ "opc-recouvrement-conseils": {
+  "titre": "Si un agent de recouvrement communique avec vous",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/agence-recouvrement/conseils",
+  "relue": true
+ },
+ "opc-recouvrement-harcelement": {
+  "titre": "Recouvrement : mettre fin à du harcèlement",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/agence-recouvrement/harcelement",
+  "relue": true
+ },
+ "opc-recouvrement-recours": {
+  "titre": "Recours contre un agent de recouvrement",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/agence-recouvrement/recours",
+  "relue": true
+ },
+ "opc-consultation-budgetaire": {
+  "titre": "Services de consultation budgétaire",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/agence-recouvrement/consultation-budgetaire",
+  "relue": true
+ },
+ "saisie-procedure": {
+  "titre": "Types de saisie et procédure",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/saisies/types-saisie-procedure",
+  "relue": true
+ },
+ "saisie-protection": {
+  "titre": "Biens et revenus insaisissables",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/saisies/biens-revenus-insaisissables",
+  "relue": true
+ },
+ "saisie-revenu": {
+  "titre": "Saisie de votre revenu",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/saisies/saisie-mains-tierces/saisie-revenu",
+  "relue": true
+ },
+ "saisie-exemptions": {
+  "titre": "Tableau des exemptions pour la saisie du revenu",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/saisies/saisie-mains-tierces/tableau-exemptions",
+  "relue": true
+ },
+ "saisie-opposition": {
+  "titre": "S’opposer à une saisie",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/saisies/opposition",
+  "relue": true
+ },
+ "faillite": {
+  "titre": "Faillite",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/faillite",
+  "relue": true
+ },
+ "depot-volontaire": {
+  "titre": "Dépôt volontaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/depot-volontaire",
+  "relue": true
+ },
+ "cyberattaque": {
+  "titre": "Cyberattaque : étapes à suivre et ressources",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/securite-situations-urgence/cybersecurite/conseils-cybersecurite/quoi-faire-si-vous-etes-victime-dune-cyberattaque",
+  "relue": true
+ },
+ "nas-fraude": {
+  "titre": "Fraude et fuite de données : numéro d’assurance sociale",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/emploi-developpement-social/services/numero-assurance-sociale/fraude-fuite-donnees.html",
+  "relue": true
+ },
+ "dossier-credit-erreurs": {
+  "titre": "Vérifier s’il y a des erreurs ou une fraude au dossier de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dossier-pointage-credit/verifier-erreurs.html",
+  "relue": true
+ },
+ "dossier-credit-droits": {
+  "titre": "Le dossier de crédit",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-dossier-de-credit/",
+  "relue": true
+ },
+ "gel-securite": {
+  "titre": "Entrée en vigueur du gel de sécurité",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/entree-en-vigueur-du-gel-de-securite-le-gouvernement-agit-pour-aider-les-quebecois-a-proteger-leur-dossier-de-credit-45491",
+  "relue": true
+ },
+ "opc-carte-fraude": {
+  "titre": "Perte, vol ou fraude d’une carte de crédit",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/carte-marge-credit/perte-vol-fraude",
+  "relue": true
+ },
+ "opc-itinerant-conseils": {
+  "titre": "Avant d’acheter d’un vendeur itinérant",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/vente-itinerante/conseils",
+  "relue": true
+ },
+ "opc-itinerant-interdits": {
+  "titre": "Vente itinérante : contrats interdits",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/vente-itinerante/contrat-interdit",
+  "relue": true
+ },
+ "opc-itinerant-delai": {
+  "titre": "Vente itinérante : délai avant le service",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/vente-itinerante/delai-service",
+  "relue": true
  }
 };

@@ -395,5 +395,21 @@
   "sources": [
    "soins-inaptitude"
   ]
+ },
+ {
+  "de": "D:dettes-et-recouvrement",
+  "vers": "F:budget",
+  "texte": "Une ACEF aide gratuitement à refaire son budget quand les dettes s’accumulent.",
+  "sources": [
+   "opc-consultation-budgetaire"
+  ]
+ },
+ {
+  "de": "D:vol-d-identite",
+  "vers": "F:credit",
+  "texte": "Une alerte ou un gel protège le dossier de crédit après un vol d’identité.",
+  "sources": [
+   "dossier-credit-droits"
+  ]
  }
 ];
