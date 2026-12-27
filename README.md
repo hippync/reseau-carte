@@ -21,6 +21,7 @@ Sur l'accueil, les noms sont une liste ordinaire à côté du dessin, jamais pos
 - Chaque carte a une couleur, un nom et un pictogramme, les mêmes partout : façade, liste, menu.
 - « Affichage » : texte plus grand, contraste plus fort, sans animation. Le choix reste dans le navigateur.
 - « Écouter » lit la fiche et surligne le passage lu, avec la voix de l'appareil.
+- Le site reste clair même sur un appareil en mode sombre. Toute nouvelle fenêtre doit avoir sa couleur de fond.
 - Tout se fait au clavier : la carte suit la station choisie.
 
 ## Où en sont les fiches
