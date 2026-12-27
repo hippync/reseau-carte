@@ -1,76 +1,78 @@
+<div align="center">
+
 # La municipalité
 
-Cinq cartes éducatives sur la vie au Québec : Finance, Éducation, Santé, Logement, Droits. Aucune dépendance, aucun serveur : ouvrir `index.html`.
+**Comprendre la vie au Québec, une station à la fois.**
 
-Projet indépendant, sans lien avec le gouvernement du Québec. Information éducative seulement : ni diagnostic, ni conseil financier ou juridique.
+Cinq cartes, comme des plans de métro. Chaque station répond à une question, en mots simples.
 
-## Trois gestes, pas plus
+### [Ouvrir le site : hippync.github.io/reseau-carte](https://hippync.github.io/reseau-carte/)
 
-1. **L'accueil** : un immeuble fermé, un étage par carte. Viser un étage l'ouvre : son plancher est la vraie carte, vue en biais. On entre, et ce même plancher se redresse pour devenir la carte. Le bouton « Immeuble », ou dézoomer jusqu'au bout, fait le chemin inverse. D'une carte à l'autre, on prend l'ascenseur : vers le bas ou vers le haut, dans l'ordre des étages.
-2. **La carte** : six lignes, une station par sujet. Un trait blanc bordé de noir est une correspondance : on change de ligne.
-3. **La fiche** : la réponse courte, puis « Tout lire » pour qui veut la suite. Une station majeure montre des chapitres à la place : on ouvre celui dont on a besoin.
+<a href="https://hippync.github.io/reseau-carte/"><img src="docs/images/accueil.webp" width="860" alt="L’accueil du site : le mode d’emploi en trois étapes, les cinq thèmes et un immeuble de cinq étages."></a>
 
-La recherche mène partout. Avant d'ajouter une page, un bouton ou un réglage, se demander s'il tient dans ces trois gestes.
+</div>
 
-La version d'avant (ville dessinée, panneau des couches, régions, parcours, glossaire en page) est entière dans git, au commit `e599acd`.
+## Les cinq cartes
 
-Sur l'accueil, les noms sont une liste ordinaire à côté du dessin, jamais posés dessus : rien ne peut se chevaucher.
+| Carte | On y trouve | Sujets |
+| --- | --- | :-: |
+| <img src="docs/images/signe-finance.png" width="26" align="top" alt="">&nbsp;**[Finance](https://hippync.github.io/reseau-carte/#finance)** | Budget, crédit, impôts, placements, budget de l’État. | 37 |
+| <img src="docs/images/signe-education.png" width="26" align="top" alt="">&nbsp;**[Éducation](https://hippync.github.io/reseau-carte/#education)** | Garderie, école, études, soutien. | 36 |
+| <img src="docs/images/signe-sante.png" width="26" align="top" alt="">&nbsp;**[Santé](https://hippync.github.io/reseau-carte/#sante)** | Où consulter, hôpital, santé mentale, droits du patient. | 36 |
+| <img src="docs/images/signe-logement.png" width="26" align="top" alt="">&nbsp;**[Logement](https://hippync.github.io/reseau-carte/#logement)** | Louer, acheter, se défendre, trouver de l’aide. | 35 |
+| <img src="docs/images/signe-droits.png" width="26" align="top" alt="">&nbsp;**[Droits](https://hippync.github.io/reseau-carte/#droits)** | Travail, dettes, famille, respect, justice. | 26 |
+
+Les **170 sujets** sont écrits, et 138 montrent leurs sources, avec la date de vérification. Il reste à en ajouter à 32 sujets de Finance, surtout sur les marchés et les entreprises.
+
+## Comment ça marche
+
+1. **Choisissez un thème.** Finance, Éducation, Santé, Logement ou Droits. Chaque thème a sa carte.
+2. **Touchez un rond.** Chaque rond est un sujet. Les plus gros sont les plus importants.
+3. **Lisez la réponse.** La réponse courte est en haut. Le reste s’ouvre au besoin.
+
+On peut aussi chercher un mot, ou ouvrir la liste des sujets.
+
+<div align="center">
+<img src="docs/images/carte.webp" width="860" alt="La carte Éducation : six lignes de couleur. Cinq stations ont un plus gros point et un nom en gras.">
+</div>
+
+## Les 25 stations essentielles
+
+Cinq par carte. Elles ont un plus gros point et un nom en gras. Leur fiche est plus complète : quoi faire d’abord, les avantages, les pièges, des exemples chiffrés et où trouver de l’aide.
+
+| Carte | Stations |
+| --- | --- |
+| **Finance** | [Budget](https://hippync.github.io/reseau-carte/#f-budget) · [Crédit](https://hippync.github.io/reseau-carte/#f-credit) · [Impôts](https://hippync.github.io/reseau-carte/#f-impots) · [Épargne](https://hippync.github.io/reseau-carte/#f-epargne) · [Perte de revenu](https://hippync.github.io/reseau-carte/#f-perte-de-revenu) |
+| **Éducation** | [Trouver une place](https://hippync.github.io/reseau-carte/#e-trouver-une-place) · [Primaire](https://hippync.github.io/reseau-carte/#e-primaire) · [Soutien à l’élève](https://hippync.github.io/reseau-carte/#e-soutien-a-l-eleve) · [Intimidation](https://hippync.github.io/reseau-carte/#e-intimidation) · [Prêts et bourses](https://hippync.github.io/reseau-carte/#e-prets-et-bourses) |
+| **Santé** | [811](https://hippync.github.io/reseau-carte/#s-info-811) · [Urgence](https://hippync.github.io/reseau-carte/#s-urgence) · [Santé mentale](https://hippync.github.io/reseau-carte/#s-sante-mentale) · [Carte d’assurance maladie](https://hippync.github.io/reseau-carte/#s-carte-soleil) · [Pharmaciens](https://hippync.github.io/reseau-carte/#s-pharmaciens) |
+| **Logement** | [Chercher un logement](https://hippync.github.io/reseau-carte/#l-chercher-un-logement) · [Bail](https://hippync.github.io/reseau-carte/#l-bail) · [Hausse de loyer](https://hippync.github.io/reseau-carte/#l-hausse-de-loyer) · [Réparations](https://hippync.github.io/reseau-carte/#l-reparations) · [Tribunal du logement](https://hippync.github.io/reseau-carte/#l-tribunal-du-logement) |
+| **Droits** | [Victimes d’un crime](https://hippync.github.io/reseau-carte/#d-victimes-d-un-crime) · [Répondre à un avis](https://hippync.github.io/reseau-carte/#d-repondre-a-un-avis) · [Dettes](https://hippync.github.io/reseau-carte/#d-dettes-et-recouvrement) · [Salaire impayé](https://hippync.github.io/reseau-carte/#d-salaire-impaye) · [Information juridique](https://hippync.github.io/reseau-carte/#d-information-juridique) |
+
+<div align="center">
+<img src="docs/images/telephone.webp" width="760" alt="Sur téléphone : la carte Logement, la fiche Bail, puis un chapitre de la fiche Crédit.">
+</div>
 
 ## Pour tout le monde
 
-- Chaque carte a une couleur, un nom et un pictogramme, les mêmes partout : façade, liste, menu.
-- « Affichage » : texte plus grand, contraste plus fort, sans animation. Le choix reste dans le navigateur.
-- Le site reste clair même sur un appareil en mode sombre. Toute nouvelle fenêtre doit avoir sa couleur de fond.
-- Tout se fait au clavier : la carte suit la station choisie.
+- **Simple à lire** : phrases courtes, et les mots difficiles sont expliqués sur place.
+- **Réglable** : texte plus grand, contraste plus fort, sans animation.
+- **Accessible** : tout se fait aussi au clavier.
+- **Privé** : pas de compte, pas de publicité, pas de suivi. Vos réglages restent dans votre navigateur.
 
-## Le mouvement
+## À savoir
 
-Un mouvement dit d'où vient une chose ou ce qui vient de changer. Il n'est jamais un décor et ne fait jamais attendre.
+Ce projet est indépendant. Il n’a aucun lien avec le gouvernement du Québec. L’information est éducative : ce n’est ni un diagnostic, ni un conseil financier ou juridique. Les règles et les montants changent : vérifiez toujours à la source.
 
-- Une station touchée émet une onde, la carte glisse vers elle, la fiche arrive et repart par le même côté.
-- Une fenêtre sort du coin de son bouton. Une case se coche d'un trait.
-- Si l'appareil demande moins d'animations, tout déplacement devient un fondu. « Sans animation », dans « Affichage », retire aussi le fondu.
-- Pas de confettis, de secousses ni de reflets : on lit ici des sujets sérieux.
+**Danger immédiat : 911.** Info-Santé et Info-Social : 811. Idées suicidaires : 1 866 APPELLE (277-3553), jour et nuit.
 
-## Où en sont les fiches
+## Pour contribuer
 
-| Carte | Fiches écrites |
-| --- | --- |
-| Finance | 37 sur 37 |
-| Santé | 36 sur 36 |
-| Logement | 35 sur 35 |
-| Éducation | 36 sur 36 |
-| Droits | 26 sur 26 |
+Aucune installation : téléchargez le dépôt et ouvrez `index.html`. Pour vérifier le contenu, il faut Node :
 
-Un sujet sans fiche est en pointillé, « prévue ».
+```bash
+node outils/verifier.mjs
+```
 
-## Organisation
+Le [guide de contribution](docs/guide.md) explique comment écrire une fiche, placer une station et respecter les règles de contenu.
 
-| Fichier | Rôle |
-| --- | --- |
-| `donnees/` | Le contenu seulement. `couches.js` liste les cartes, dans l'ordre des étages. `portes.js` remplit « Où consulter ? ». |
-| `noyau/registre.js` | Relie les sujets, les lignes et les correspondances. |
-| `noyau/glossaire.js` | Souligne et explique les mots difficiles dans les fiches. |
-| `carte/dessin.js`, `carte/etages.js` | Les formes isométriques, puis l'immeuble de l'accueil. Les planchers viennent de `champ.js` : modifier une carte change son étage. |
-| `carte/champ.js`, `carte/carte.js` | Le dessin d'une carte et le placement des noms, puis la caméra. |
-| `interface/` | La fiche, les deux pages (`consulter`, `sources`), les schémas, la recherche, le confort de lecture. |
-| `app.js` | Adresses et gestes : `#finance`, `#finance-2` (une ligne), `#finance-liste`, `#f-budget` (un sujet). |
-| `finance/`, `sante/` | Redirections des anciennes adresses. |
-
-## Placer un sujet, relier deux lignes
-
-Dans `donnees/<carte>.js`, un sujet a sa ligne (`ligne`), sa position (`x`, `y`, dans un monde d'environ 1690 sur 985) et le côté préféré de son nom (`cote` : d, g, h, b…).
-
-Un lien s'écrit `[un, autre, raison]`. Avec un `1` à la fin, il devient une correspondance dessinée : `[un, autre, raison, 1]`. Elle relie deux lignes différentes, et chaque ligne en a au moins une. La raison s'affiche dans la fiche.
-
-Ensuite : `node outils/verifier.mjs`
-
-## Écrire « Tout lire »
-
-Dans la fiche, ajouter `complet` : `etapes`, `exemple` (inventé, et présenté comme tel), `confondre` et `mots` (paires titre, texte). Pour Finance et Santé, la suite est dans `donnees/fiches-finance.js` et `donnees/fiches-sante.js`. `interface/schemas.js` liste les sections et les schémas possibles.
-
-Une station majeure a `chapitres` et `mots`, dans `complet` ou, pour Finance et Santé, dans le fichier de fiches. Un chapitre a un `titre`, un `sous` (une courte phrase), puis, au besoin : `texte`, `avantages`, `faire`, `pieges`, `schemas` (dont un exemple chiffré), `paires` et `liens` (vers d'autres fiches). Avec `dabord: true`, les schémas et les paires passent avant les conseils. Le premier modèle est `credit`, dans `donnees/fiches-finance.js`. Sur la carte, une station qui a des chapitres reçoit d'elle-même un plus gros point et un nom en gras : il y en a cinq par carte.
-
-## Règles de contenu
-
-Un fait vient d'une page officielle, avec sa date de vérification. Un délai n'est écrit que si la page le donne. Un sujet non rédigé porte la mention « prévue ».
+Polices : [Overpass](polices/LICENCE-overpass.txt) et [Inter](polices/LICENCE.txt), sous licence SIL Open Font License 1.1.

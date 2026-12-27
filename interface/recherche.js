@@ -6,7 +6,7 @@ const simple = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').t
 const INDEX = [
   ...Object.values(N).map(s => ({ genre: 0, href: ref(s.k), pastille: code(s.k), titre: s.nom, sous: s.question || `Fiche prévue, ${parCouche[s.c].nom}`, vide: s.vide, t: simple(s.nom), m: simple(s.motsCles || ''), d: simple([s.question, s.definition, ...(s.points || []), ...Object.values(s.reperes || {}).filter(Boolean), ...(s.complet?.mots || []).map(m => m[0]), parCouche[s.c].lignes[s.ligne].nom, parCouche[s.c].nom].join(' ')) })),
   ...COUCHES.map(c => ({ genre: 1, href: c.cle, pastille: lettre(c.id), titre: 'Carte '+c.nom, sous: c.resume, t: simple(c.nom+' carte'), m: '', d: simple(c.resume) })),
-  ...COUCHES.flatMap(c => c.lignes.map((l, i) => ({ genre: 1, href: `${c.cle}-${i+1}`, pastille: pastille(c.id, i), titre: l.nom, sous: 'Ligne de la carte '+c.nom, t: simple(l.nom), m: '', d: simple(c.nom) }))),
+  ...COUCHES.flatMap(c => c.lignes.map((l, i) => ({ genre: 1, href: `${c.cle}-${i+1}`, pastille: pastille(c.id, i), titre: l.nom, sous: 'Plusieurs sujets, carte '+c.nom, t: simple(l.nom), m: '', d: simple(c.nom) }))),
   { genre: 1, href: 'consulter', pastille: lettre('S'), titre: 'Où consulter ?', sous: 'Les numéros d’urgence, puis six portes d’entrée pour se faire soigner.', t: 'ou consulter', m: 'urgence numeros 911 811 pharmacie clsc gap medecin', d: '' }];
 function chercher(q) {
   const mots = simple(q).split(/[^a-z0-9]+/).filter(m => m.length > 1 || /\d/.test(m)).map(m => m.length > 4 ? m.replace(/s$/, '') : m); if (!mots.length) return [];
@@ -15,7 +15,7 @@ function chercher(q) {
 const option = e => `<a role="option" aria-selected="false" href="#${e.href}">${e.pastille}<span><b>${esc(e.titre)}</b><span>${esc(e.sous)}</span></span></a>`; let rang = -1;
 function majRecherche() {
   const q = champ.value.trim(), r = chercher(q); let html;
-  if (!q) html = '<p class="groupe">Pour commencer</p>'+['f-budget', 's-info-811', 'l-bail', 'e-prets-et-bourses', 'd-vendeur-itinerant'].map(h => option(INDEX.find(e => e.href === h))).join('');
+  if (!q) html = '<p class="groupe">Pour commencer</p>'+['f-budget', 's-info-811', 'l-bail', 'e-prets-et-bourses', 'd-repondre-a-un-avis'].map(h => option(INDEX.find(e => e.href === h))).join('');
   else if (!r.length) html = `<p class="vide">Rien pour « ${esc(q)} ». Essayez un mot plus court, comme « loyer », « école » ou « impôt ».</p>`;
   else html = ['Sujets', 'Cartes et lignes'].map((nom, i) => [nom, r.filter(e => e.genre === i)]).filter(([, l]) => l.length).sort((a, b) => b[1][0].n-a[1][0].n).map(([nom, l]) => `<p class="groupe">${nom}</p>${l.map(option).join('')}`).join('');
   /* Une recherche liée à la détresse ou au danger affiche d'abord les numéros à composer. */
