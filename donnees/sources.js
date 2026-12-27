@@ -1672,5 +1672,209 @@
   "organisme": "Ministère des Affaires municipales et de l’Habitation",
   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/affaires-municipales/publications/amenagement_territoire/documentation/FIC_pourquoi_densifier.pdf",
   "relue": true
+ },
+ "testament": {
+  "titre": "Ce qu’est un testament",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/testament/a-propos",
+  "relue": true
+ },
+ "testament-formes": {
+  "titre": "Les formes de testament et leurs exigences",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/testament/formes-reconnues-testament/exigences",
+  "relue": true
+ },
+ "testament-notarie": {
+  "titre": "Testament notarié",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/testament/formes-reconnues-testament/testament-notarie",
+  "relue": true
+ },
+ "testament-temoins": {
+  "titre": "Testament devant témoins",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/testament/formes-reconnues-testament/testament-devant-temoins",
+  "relue": true
+ },
+ "testament-main": {
+  "titre": "Testament olographe",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/testament/formes-reconnues-testament/testament-olographe",
+  "relue": true
+ },
+ "testament-modifier": {
+  "titre": "Modifier un testament",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/testament/modification",
+  "relue": true
+ },
+ "succession-refuser": {
+  "titre": "Accepter ou refuser une succession",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/succession/a-faire/acceptation-refus-succession",
+  "relue": true
+ },
+ "succession-recherche": {
+  "titre": "Recherche de testament",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/succession/a-faire/recherche-testament",
+  "relue": true
+ },
+ "succession-liquidateur": {
+  "titre": "Désignation d’un liquidateur",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/succession/a-faire/liquidateur/designation",
+  "relue": true
+ },
+ "succession-etapes": {
+  "titre": "Régler une succession : étapes à suivre",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/succession/reglement-succession/etapes",
+  "relue": true
+ },
+ "succession-sans-testament": {
+  "titre": "Partage d’un héritage sans testament",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/succession/reglement-succession/deces-sans-testament/tableau-repartition",
+  "relue": true
+ },
+ "union-fait-deces": {
+  "titre": "Union de fait : protections au décès d’un conjoint",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/mariage-union/union-de-fait/protections/deces",
+  "relue": true
+ },
+ "mandat-protection": {
+  "titre": "À propos du mandat de protection",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/protection-legale/mandat-de-protection/a-propos-mandat-de-protection",
+  "relue": true
+ },
+ "mandat-faire": {
+  "titre": "Faire son mandat de protection",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/protection-legale/mandat-de-protection/faire-votre-mandat-de-protection",
+  "relue": true
+ },
+ "mandat-homologuer": {
+  "titre": "Faire homologuer un mandat de protection",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/protection-legale/mandat-de-protection/faire-homologuer-mandat-de-protection",
+  "relue": true
+ },
+ "mandat-mandataire": {
+  "titre": "Rôle et responsabilités d’un mandataire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/protection-legale/mandat-de-protection/role-responsabilites-mandataire",
+  "relue": true
+ },
+ "proche-inapte": {
+  "titre": "Solutions pour aider un proche selon sa situation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/inaptitude-perte-autonomie/accompagner-proteger-proche/solutions-aider-proche",
+  "relue": true
+ },
+ "procuration": {
+  "titre": "Contrat de procuration",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/procuration-protection-legale/procuration/contrat-procuration",
+  "relue": true
+ },
+ "soins-inaptitude": {
+  "titre": "Consentir à des soins en cas d’inaptitude",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/inaptitude-perte-autonomie/consentement-soins-inaptitude",
+  "relue": true
+ },
+ "separation-guide": {
+  "titre": "Quand un couple se sépare",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/quand-couple-separe",
+  "relue": true
+ },
+ "separation-garde": {
+  "titre": "Détermination de la garde d’enfants",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/enfants-responsabilite/determination-garde",
+  "relue": true
+ },
+ "separation-pension": {
+  "titre": "La pension alimentaire pour enfants",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/enfants-responsabilite/obligation-alimentaire/pension-alimentaire-pour-enfants",
+  "relue": true
+ },
+ "mediation-cout": {
+  "titre": "Durée et coût de la médiation familiale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/mediation-familiale/duree-cout",
+  "relue": true
+ },
+ "mediation-sans-enfant": {
+  "titre": "Médiation pour les couples sans enfant à charge",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/mediation-familiale/mediation-couples-sans-enfant-commun-charge",
+  "relue": true
+ },
+ "mediation-apres": {
+  "titre": "Après la médiation familiale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/mediation-familiale/apres",
+  "relue": true
+ },
+ "divorce": {
+  "titre": "À propos du divorce",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/couples-maries-union-civile/divorce/a-propos",
+  "relue": true
+ },
+ "separation-patrimoine": {
+  "titre": "Partage du patrimoine familial",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/couples-maries-union-civile/partage-patrimoine-familial",
+  "relue": true
+ },
+ "separation-pension-conjoint": {
+  "titre": "Pension alimentaire pour un ex-conjoint",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/couples-maries-union-civile/pension-alimentaire-ex-conjoint",
+  "relue": true
+ },
+ "separation-union-fait": {
+  "titre": "Séparation des couples en union de fait",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/couples-union-de-fait",
+  "relue": true
+ },
+ "separation-union-parentale": {
+  "titre": "Partage du patrimoine d’union parentale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/couples-union-parentale/partage-patrimoine-union-parentale",
+  "relue": true
+ },
+ "violence-conjugale-aide": {
+  "titre": "Aide aux victimes de violence conjugale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/violence-conjugale/aide-ressources",
+  "relue": true
+ },
+ "residence-protection": {
+  "titre": "Protection de la résidence familiale et ses effets",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/mariage-union/effets/protection-residence-familiale/a-propos",
+  "relue": true
+ },
+ "residence-portee": {
+  "titre": "Portée de la protection de la résidence familiale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/mariage-union/effets/protection-residence-familiale/portee",
+  "relue": true
+ },
+ "residence-union-fait": {
+  "titre": "Résidence familiale en union de fait",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/mariage-union/union-de-fait/protections/rupture/residence-familiale",
+  "relue": true
  }
 };

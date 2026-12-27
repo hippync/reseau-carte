@@ -288,57 +288,507 @@
    "id": "residence-familiale",
    "nom": "Résidence familiale",
    "ligne": 2,
-   "motsCles": "union parentale conjoint de fait séparation vendre maison couple",
+   "motsCles": "union parentale conjoint de fait mariage séparation vendre maison couple bail hypothèque registre foncier",
    "pourquoi": "La maison peut être à un seul nom et abriter toute une famille.",
    "question": "Mon conjoint peut-il vendre la maison sans moi ?",
-   "definition": "Pas en union parentale. Même si la maison lui appartient, un conjoint ne peut ni la vendre ni l’hypothéquer sans l’accord de l’autre.",
+   "definition": "Pas si nous sommes mariés, unis civilement ou en union parentale. Même si la maison est à son nom seulement, il lui faut mon accord écrit.",
+   "x": 300,
+   "y": 630,
+   "cote": "d",
    "points": [
+    "L’accord est nécessaire pour vendre ou louer la maison, et dans certains cas pour l’hypothéquer. Il l’est aussi pour sous-louer un logement loué ou mettre fin au bail.",
     "L’union parentale se forme automatiquement quand deux conjoints de fait, qui vivent ensemble et se présentent comme un couple, ont un enfant né après le 29 juin 2025.",
     "Si l’enfant est né avant, les conjoints peuvent y adhérer par acte notarié ou par contrat écrit devant deux témoins.",
-    "Sans union parentale, des conjoints de fait n’ont pas cette protection automatique."
+    "Les autres conjoints de fait n’ont pas cette protection."
    ],
    "reperes": {
-    "preuves": "L’acte de naissance de l’enfant, le bail ou l’acte de propriété.",
-    "delai": "La protection continue 120 jours après la séparation.",
+    "preuves": "L’acte de naissance de l’enfant ou l’acte de mariage, et le bail ou l’acte de propriété.",
+    "delai": "En union parentale, la protection continue 120 jours après la fin de la vie commune.",
     "contact": "Un notaire, un avocat ou un centre Info Justice.",
     "cout": null
    },
+   "complet": {
+    "etapes": [
+     "Vérifier sa situation : mariage, union civile, union parentale ou union de fait.",
+     "Si on est propriétaire, faire inscrire une déclaration de résidence familiale au Registre foncier. Un seul conjoint peut le faire.",
+     "Si on est locataire, aviser le propriétaire que le logement sert de résidence familiale.",
+     "Avant de signer un accord pour vendre ou hypothéquer, demander conseil.",
+     "Si l’autre a agi sans accord, voir vite un avocat. Selon le cas, on peut demander d’annuler la vente ou réclamer de l’argent."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Suis-je protégé ?",
+      "colonnes": [
+       "Le couple",
+       "Protection",
+       "Pendant combien de temps ?"
+      ],
+      "lignes": [
+       [
+        "Marié ou uni civilement",
+        "Oui",
+        "Pendant toute l’union"
+       ],
+       [
+        "En union parentale",
+        "Oui",
+        "Pendant l’union, puis 120 jours"
+       ],
+       [
+        "En union de fait",
+        "Non",
+        "On peut prévoir des règles dans un contrat de vie commune"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "L’autre a agi sans mon accord",
+      "colonnes": [
+       "Le logement",
+       "Ce qu’on peut demander"
+      ],
+      "lignes": [
+       [
+        "Maison ou immeuble de moins de 5 logements",
+        "D’annuler la vente, la location ou l’hypothèque"
+       ],
+       [
+        "Immeuble de 5 logements ou plus, avec déclaration inscrite",
+        "De rester comme locataire du nouveau propriétaire, si l’immeuble est vendu"
+       ],
+       [
+        "Logement loué",
+        "D’annuler la sous-location ou la fin du bail, si le propriétaire avait été avisé"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Inès et Paul ne sont pas mariés. Leur fille est née en mars 2026 : ils sont donc en union parentale. La maison est au nom de Paul. Ils se séparent le 1er septembre. En octobre, Paul veut vendre. Il doit encore obtenir l’accord écrit d’Inès, car les 120 jours ne sont pas passés.",
+    "confondre": [
+     [
+      "Protéger et posséder",
+      "La protection empêche de vendre sans accord. Elle ne rend pas l’autre conjoint propriétaire."
+     ],
+     [
+      "Union de fait et union parentale",
+      "Vivre ensemble longtemps ne suffit pas. L’union parentale demande un enfant commun et suit des règles précises."
+     ]
+    ],
+    "mots": [
+     [
+      "Union parentale",
+      "Un régime de protection pour des conjoints de fait qui ont un enfant ensemble."
+     ],
+     [
+      "Déclaration de résidence familiale",
+      "Une mention, au Registre foncier ou dans le bail, qui dit que la famille habite là."
+     ],
+     [
+      "Contrat de vie commune",
+      "Un contrat où des conjoints de fait prévoient leurs propres règles, par exemple en cas de rupture."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "union-parentale",
     "union-parentale-faq",
-    "residence-conjoints"
-   ],
-   "verifie": "2026-12-26",
-   "x": 300,
-   "y": 630,
-   "cote": "d"
+    "residence-conjoints",
+    "residence-protection",
+    "residence-portee",
+    "residence-union-fait"
+   ]
   },
   {
    "id": "testament-et-succession",
    "nom": "Testament et succession",
    "ligne": 2,
-   "motsCles": "héritage décès liquidateur notaire",
+   "motsCles": "héritage décès mort liquidateur notaire hériter dettes conjoint de fait volontés",
    "x": 560,
    "y": 860,
-   "cote": "h"
+   "cote": "h",
+   "question": "Qui hérite s’il n’y a pas de testament ?",
+   "definition": "Sans testament, c’est la loi qui décide. Elle partage les biens entre le conjoint reconnu par la loi et la famille. Un testament permet de choisir soi-même.",
+   "points": [
+    "Un conjoint de fait qui n’est pas en union parentale n’hérite de rien sans testament, même après 20 ans de vie commune.",
+    "On peut écrire son testament soi-même, le signer devant deux témoins ou le faire chez un notaire. Une vidéo ne compte pas.",
+    "Un héritier peut refuser une succession, par exemple s’il y a trop de dettes. S’il laisse passer le délai, il est considéré comme l’ayant acceptée."
+   ],
+   "reperes": {
+    "preuves": "L’acte de décès, le testament s’il y en a un et les deux certificats de recherche de testament.",
+    "delai": "6 mois après le décès pour refuser une succession. Ce délai peut être prolongé.",
+    "contact": "Un notaire, un avocat ou un centre Info Justice.",
+    "cout": "Écrire son testament soi-même est gratuit. Le faire vérifier après le décès est payant."
+   },
+   "complet": {
+    "etapes": [
+     "Obtenir une preuve officielle du décès.",
+     "Chercher le dernier testament. C’est obligatoire. La demande se fait en ligne ou par la poste, dans les registres des notaires et des avocats.",
+     "Faire vérifier le testament par un notaire ou par la Cour supérieure, sauf s’il est notarié.",
+     "Inscrire le liquidateur au registre public. Cela coûte 51 $ en ligne. Il dresse ensuite la liste des biens et des dettes.",
+     "Attendre cette liste avant d’accepter ou de refuser l’héritage.",
+     "Payer les dettes et les impôts. Attendre l’autorisation de Revenu Québec et de l’Agence du revenu du Canada, puis partager ce qui reste."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Trois façons de faire son testament",
+      "colonnes": [
+       "Le testament",
+       "Comment le faire",
+       "Après le décès"
+      ],
+      "lignes": [
+       [
+        "Chez le notaire",
+        "Le notaire l’écrit, le lit et garde l’original",
+        "Il s’applique tout de suite"
+       ],
+       [
+        "Devant deux témoins",
+        "À la main ou à l’ordinateur, signé devant deux adultes qui n’y gagnent rien",
+        "Il faut le faire vérifier"
+       ],
+       [
+        "À la main",
+        "Écrit et signé en entier de sa main, sans témoin",
+        "Il faut le faire vérifier"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Sans testament, qui reçoit quoi ?",
+      "sous": "Le conjoint, ici, est marié, uni civilement ou en union parentale.",
+      "colonnes": [
+       "La famille",
+       "Le conjoint",
+       "Les autres"
+      ],
+      "lignes": [
+       [
+        "Un conjoint et des enfants",
+        "Un tiers",
+        "Deux tiers aux enfants"
+       ],
+       [
+        "Un conjoint, pas d’enfant",
+        "Deux tiers",
+        "Un tiers aux parents. S’ils sont décédés, aux frères et sœurs"
+       ],
+       [
+        "Des enfants, pas de conjoint",
+        "Aucune part",
+        "Tout aux enfants"
+       ]
+      ],
+      "note": "Avant ce partage, le conjoint reçoit d’abord sa part des biens de la famille."
+     }
+    ],
+    "exemple": "Luc et Mona vivent ensemble depuis 20 ans, sans être mariés ni en union parentale. Ils possèdent une maison à deux. Luc meurt sans testament. Ses deux enfants héritent de tout, même de sa moitié de la maison. Mona garde sa moitié, mais elle possède maintenant la maison avec eux.",
+    "confondre": [
+     [
+      "Hériter et liquider",
+      "L’héritier reçoit des biens. Le liquidateur règle les affaires du défunt. La même personne peut faire les deux."
+     ],
+     [
+      "Aider et accepter",
+      "Utiliser un bien du défunt comme s’il était à soi peut compter comme une acceptation. Mieux vaut attendre d’avoir décidé."
+     ],
+     [
+      "Dettes et héritage",
+      "En général, un héritier ne paie pas plus que ce qu’il reçoit. Mais s’il renonce à l’inventaire, il peut devoir payer toutes les dettes."
+     ]
+    ],
+    "mots": [
+     [
+      "Succession",
+      "L’ensemble des biens et des dettes que laisse une personne décédée."
+     ],
+     [
+      "Liquidateur",
+      "La personne qui règle la succession : inventaire, dettes, impôts, partage."
+     ],
+     [
+      "Codicille",
+      "Un ajout ou un changement à un testament. Il suit les mêmes règles que lui."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "testament",
+    "testament-formes",
+    "testament-notarie",
+    "testament-temoins",
+    "testament-main",
+    "testament-modifier",
+    "succession-refuser",
+    "succession-recherche",
+    "succession-liquidateur",
+    "succession-etapes",
+    "succession-sans-testament",
+    "union-fait-deces"
+   ]
   },
   {
    "id": "mandat-de-protection",
    "nom": "Mandat de protection",
    "ligne": 2,
-   "motsCles": "inaptitude curateur public notaire",
+   "motsCles": "inaptitude inapte curateur public notaire tutelle procuration alzheimer avc mandataire proche",
    "x": 960,
    "y": 740,
-   "cote": "g"
+   "cote": "g",
+   "question": "Qui décidera pour moi si je ne peux plus ?",
+   "definition": "La personne que j’aurai choisie, si j’ai fait un mandat de protection. Ce document nomme quelqu’un de confiance pour prendre soin de moi et de mes biens si j’en deviens incapable.",
+   "points": [
+    "Une maladie ou un accident peut arriver à tout âge. Il faut faire son mandat pendant qu’on a toutes ses capacités.",
+    "Le mandat signé n’a aucun effet tout de suite. Il compte seulement quand le tribunal l’approuve.",
+    "Sans mandat, le tribunal peut ouvrir une tutelle. Les proches lui proposent alors une personne."
+   ],
+   "reperes": {
+    "preuves": "L’original du mandat, l’évaluation d’un médecin et celle d’un travailleur social.",
+    "delai": "L’approbation du tribunal peut prendre plusieurs mois.",
+    "contact": "Le Curateur public : 1 844 532-8728.",
+    "cout": "Le formulaire du Curateur public est gratuit. Un notaire, un avocat et la démarche au tribunal sont payants."
+   },
+   "complet": {
+    "etapes": [
+     "Choisir une personne adulte, fiable et d’accord. Prévoir aussi quelqu’un pour la remplacer.",
+     "Écrire ce qu’on veut : où vivre, quels soins, comment gérer l’argent.",
+     "Signer chez un notaire, ou devant deux témoins adultes qui n’ont aucun rôle dans le mandat.",
+     "Dire à ses proches que le mandat existe et où se trouve l’original.",
+     "Si la personne devient inapte, faire faire les deux évaluations : médicale et psychosociale.",
+     "Demander l’approbation du tribunal. Après le jugement, la personne choisie peut agir."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Quatre façons d’aider quelqu’un",
+      "colonnes": [
+       "L’outil",
+       "Pour qui ?",
+       "Ce que fait la personne de confiance"
+      ],
+      "lignes": [
+       [
+        "Procuration",
+        "Une personne qui a ses capacités",
+        "Elle agit à sa place pour ses biens : factures, banque, bail"
+       ],
+       [
+        "Mesure d’assistance",
+        "Une personne qui a une difficulté et veut de l’aide",
+        "Elle conseille et parle aux organismes, sans décider"
+       ],
+       [
+        "Mandat de protection",
+        "Une personne devenue inapte, qui avait tout prévu",
+        "Elle prend soin d’elle et de ses biens, selon le mandat"
+       ],
+       [
+        "Tutelle",
+        "Une personne inapte, sans mandat",
+        "Elle la représente, selon la décision du tribunal"
+       ]
+      ]
+     },
+     {
+      "type": "etapes",
+      "titre": "Quand le mandat commence-t-il à compter ?",
+      "etapes": [
+       [
+        "Il est signé",
+        "Il n’a encore aucun effet."
+       ],
+       [
+        "La personne devient inapte",
+        "Deux évaluations le confirment. Le mandat n’a toujours pas d’effet."
+       ],
+       [
+        "Le tribunal l’approuve",
+        "La personne choisie peut enfin agir, par exemple à la banque."
+       ]
+      ]
+     }
+    ],
+    "exemple": "À 62 ans, Rosa nomme sa nièce Léa dans un mandat signé devant deux amis. Dix ans plus tard, Rosa a la maladie d’Alzheimer et oublie ses factures. La banque refuse de parler à Léa. Léa obtient les deux évaluations et s’adresse au tribunal. Après le jugement, elle peut payer les factures de Rosa et organiser l’aide à la maison.",
+    "confondre": [
+     [
+      "Mandat et testament",
+      "Le mandat sert pendant la vie. Le testament sert après la mort."
+     ],
+     [
+      "Mandat et directives médicales",
+      "Les directives médicales anticipées disent d’avance ce qu’on veut pour certains soins. On peut avoir les deux documents."
+     ],
+     [
+      "Protéger et tout enlever",
+      "Même avec un mandat approuvé, la personne garde ses droits. On la consulte et on tient compte de ses préférences."
+     ]
+    ],
+    "mots": [
+     [
+      "Inapte",
+      "Qui n’a plus les capacités de prendre soin de soi ou de gérer ses biens. L’âge n’est pas une raison suffisante."
+     ],
+     [
+      "Mandataire",
+      "La personne choisie dans le mandat pour agir au nom d’une autre."
+     ],
+     [
+      "Homologuer",
+      "Faire approuver un document par le tribunal."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "mandat-protection",
+    "mandat-faire",
+    "mandat-homologuer",
+    "mandat-mandataire",
+    "proche-inapte",
+    "procuration",
+    "soins-inaptitude"
+   ]
   },
   {
    "id": "separation",
    "nom": "Séparation et garde",
    "ligne": 2,
-   "motsCles": "divorce garde enfants pension alimentaire médiation familiale",
+   "motsCles": "divorce rupture garde partagée enfants pension alimentaire médiation familiale médiateur conjoint de fait violence conjugale",
    "x": 960,
    "y": 575,
-   "cote": "g"
+   "cote": "g",
+   "question": "On se sépare : comment décider pour les enfants ?",
+   "definition": "Les parents peuvent s’entendre entre eux, avec l’aide d’un médiateur si besoin. S’ils n’y arrivent pas, un juge décide selon l’intérêt de l’enfant.",
+   "points": [
+    "En danger ? Appeler le 911. SOS violence conjugale répond jour et nuit, gratuitement : 1 800 363-9010.",
+    "Aucun modèle de garde n’est favorisé. Pour les grandes décisions, comme l’école ou la santé, les deux parents doivent se consulter.",
+    "Les deux parents paient pour les besoins de l’enfant, mariés ou non. La pension ne s’arrête pas toute seule à 18 ans.",
+    "Des heures de médiation sont gratuites pour tous les couples qui se séparent, avec ou sans enfant."
+   ],
+   "reperes": {
+    "preuves": "Les revenus des deux parents, la liste des biens et des dettes, les ententes écrites.",
+    "delai": "Divorce : un an de vie séparée, sauf en cas d’infidélité ou de cruauté.",
+    "contact": "Un médiateur familial accrédité ou un centre Info Justice.",
+    "cout": "Avec un enfant à charge : 2 heures et demie d’information et jusqu’à 5 heures de médiation gratuites. Sans enfant à charge : jusqu’à 3 heures."
+   },
+   "complet": {
+    "etapes": [
+     "S’il y a de la violence, penser d’abord à la sécurité. SOS violence conjugale peut aider à trouver une maison d’hébergement.",
+     "Parler des enfants : où ils vivent, l’école, les congés, les soins.",
+     "Demander un médiateur. Il est neutre et aide à trouver une entente.",
+     "Estimer la pension avec l’outil de calcul du gouvernement. Elle dépend des revenus, du nombre d’enfants et du temps de garde.",
+     "Partager les biens. Les règles changent selon qu’on est marié, en union parentale ou en union de fait.",
+     "Faire homologuer l’entente. Elle a alors la force d’un jugement, et Revenu Québec perçoit la pension. Pour divorcer, il faut toujours un jugement."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Les règles selon le couple",
+      "colonnes": [
+       "La question",
+       "Mariés",
+       "Union parentale",
+       "Union de fait"
+      ],
+      "lignes": [
+       [
+        "Que partage-t-on ?",
+        "Le patrimoine familial, puis le reste selon le contrat ou la loi",
+        "La valeur des résidences, des meubles et des véhicules de la famille",
+        "Rien d’automatique : chacun garde ses biens"
+       ],
+       [
+        "Une pension pour l’ex-conjoint ?",
+        "Possible",
+        "Pas prévue par la loi",
+        "Pas prévue par la loi"
+       ],
+       [
+        "Une pension pour les enfants ?",
+        "Oui",
+        "Oui",
+        "Oui"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Le nom de la garde selon le temps",
+      "colonnes": [
+       "La garde",
+       "La part du temps",
+       "En jours par année"
+      ],
+      "lignes": [
+       [
+        "Exclusive",
+        "Plus de 80 % chez un parent",
+        "Plus de 292 jours"
+       ],
+       [
+        "Exclusive, avec visites prolongées",
+        "De 20 à 40 % chez l’autre parent",
+        "De 73 à 146 jours"
+       ],
+       [
+        "Partagée",
+        "De 40 à 60 % chez chacun",
+        "De 146 à 219 jours"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Nadia et Karim ont deux enfants et ne sont pas mariés. Ils se séparent. Avec un médiateur, ils choisissent une semaine chez l’un, une semaine chez l’autre. Karim gagne plus, alors il verse une pension. La médiation dure quatre heures et ne leur coûte rien. Ils font homologuer leur entente.",
+    "confondre": [
+     [
+      "Se séparer et divorcer",
+      "Des gens mariés qui vivent chacun de leur côté restent mariés. Seul le divorce met fin au mariage."
+     ],
+     [
+      "Garde et autorité parentale",
+      "Le parent chez qui est l’enfant règle le quotidien. Les décisions importantes se prennent à deux."
+     ],
+     [
+      "Entente simple et entente homologuée",
+      "Une entente simple repose sur la bonne volonté. Revenu Québec ne perçoit pas la pension."
+     ]
+    ],
+    "mots": [
+     [
+      "Médiateur familial",
+      "Une personne neutre et accréditée qui aide un couple à s’entendre."
+     ],
+     [
+      "Patrimoine familial",
+      "Les biens de la famille dont la valeur se partage à la fin d’un mariage ou d’une union civile."
+     ],
+     [
+      "Pension alimentaire",
+      "L’argent versé pour les besoins d’un enfant ou, parfois, d’un ex-conjoint."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "violence-conjugale-aide",
+    "separation-guide",
+    "separation-garde",
+    "separation-pension",
+    "mediation-cout",
+    "mediation-sans-enfant",
+    "mediation-apres",
+    "divorce",
+    "separation-patrimoine",
+    "separation-pension-conjoint",
+    "separation-union-fait",
+    "separation-union-parentale"
+   ]
   },
   {
    "id": "discrimination",
@@ -806,6 +1256,31 @@
    "discrimination",
    "La Charte interdit aussi la discrimination au travail.",
    1
+  ],
+  [
+   "separation",
+   "residence-familiale",
+   "Après la fin d’une union parentale, la résidence familiale reste protégée pendant 120 jours."
+  ],
+  [
+   "separation",
+   "testament-et-succession",
+   "Après une séparation, il est prudent de relire son testament et de le changer au besoin."
+  ],
+  [
+   "testament-et-succession",
+   "mandat-de-protection",
+   "Le mandat sert pendant la vie, le testament après la mort. Un notaire peut préparer les deux."
+  ],
+  [
+   "testament-et-succession",
+   "residence-familiale",
+   "Un conjoint en union parentale peut hériter sans testament. Un autre conjoint de fait, non."
+  ],
+  [
+   "separation",
+   "information-juridique",
+   "Un centre Info Justice peut expliquer gratuitement les démarches de séparation."
   ]
  ]
 };

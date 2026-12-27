@@ -371,5 +371,29 @@
   "sources": [
    "ministere-plainte"
   ]
+ },
+ {
+  "de": "D:testament-et-succession",
+  "vers": "F:retraite",
+  "texte": "Le testament dit qui recevra l’épargne et les autres biens. Sans testament, c’est la loi qui décide.",
+  "sources": [
+   "testament"
+  ]
+ },
+ {
+  "de": "D:separation",
+  "vers": "L:bail",
+  "texte": "Un conjoint de fait qui n’a pas signé le bail peut rester s’il habite là depuis au moins 6 mois. Il doit aviser le propriétaire dans les 2 mois après le départ de l’autre.",
+  "sources": [
+   "residence-union-fait"
+  ]
+ },
+ {
+  "de": "D:mandat-de-protection",
+  "vers": "S:droits",
+  "texte": "Même avec un mandat de protection, une personne est présumée capable de décider de ses soins. Le professionnel le vérifie chaque fois.",
+  "sources": [
+   "soins-inaptitude"
+  ]
  }
 ];
