@@ -2374,5 +2374,149 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/emploi/informer-metier-profession/ordres-professionnels/porter-plainte-contre-membre-ordre/poursuites",
   "relue": true
+ },
+ "carte-fonctionnement": {
+  "titre": "Comment fonctionne une carte de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/cartes-credit/fonctionne-carte-credit.html",
+  "relue": true
+ },
+ "carte-choisir": {
+  "titre": "Choisir une carte de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/cartes-credit/choisir-carte-credit.html",
+  "relue": true
+ },
+ "carte-regler": {
+  "titre": "Régler sa carte de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/cartes-credit/regler-carte-credit.html",
+  "relue": true
+ },
+ "opc-carte-conseils": {
+  "titre": "Avant de demander une carte ou une marge de crédit",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/carte-marge-credit/conseils",
+  "relue": true
+ },
+ "opc-carte-paiement": {
+  "titre": "Cartes et marges de crédit : paiement",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/carte-marge-credit/paiement",
+  "relue": true
+ },
+ "opc-carte-frais": {
+  "titre": "Cartes et marges de crédit : frais et taux",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/carte-marge-credit/frais-taux-credit",
+  "relue": true
+ },
+ "opc-carte-releve": {
+  "titre": "Relevé mensuel d’une carte ou d’une marge",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/carte-marge-credit/etat-compte",
+  "relue": true
+ },
+ "opc-carte-modification": {
+  "titre": "Carte ou marge : modification du contrat",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/carte-marge-credit/demande/modification",
+  "relue": true
+ },
+ "opc-plan-financement": {
+  "titre": "Plan de financement",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/plan-financement",
+  "relue": true
+ },
+ "marge-credit": {
+  "titre": "Prêts et marges de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/prets/prets-marges-credit.html",
+  "relue": true
+ },
+ "pret-personnel": {
+  "titre": "Prêts personnels",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/prets/prets-personnels.html",
+  "relue": true
+ },
+ "pret-auto-risques": {
+  "titre": "Financer une auto : les risques",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/prets/financer-auto/risques.html",
+  "relue": true
+ },
+ "pret-salaire": {
+  "titre": "Prêts sur salaire",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/prets/prets-sur-salaire.html",
+  "relue": true
+ },
+ "opc-pret-conseils": {
+  "titre": "Avant d’emprunter",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/pret-argent/conseils",
+  "relue": true
+ },
+ "opc-pret-remboursement": {
+  "titre": "Remboursement du prêt",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/pret-argent/remboursement",
+  "relue": true
+ },
+ "opc-pret-annulation": {
+  "titre": "Modifier ou annuler un contrat de prêt d’argent",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/pret-argent/contrat/modifier-annuler-contrat",
+  "relue": true
+ },
+ "opc-pret-courtier": {
+  "titre": "Courtiers en crédit",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/pret-argent/autre-sujet/courtier-en-credit",
+  "relue": true
+ },
+ "opc-cout-eleve": {
+  "titre": "Avant de conclure un contrat de crédit à coût élevé",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/credit-cout-eleve/conseils",
+  "relue": true
+ },
+ "opc-reglement-dettes": {
+  "titre": "Avant de traiter avec un commerçant de règlement de dettes",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/reglement-dettes/conseils",
+  "relue": true
+ },
+ "cote-ameliorer": {
+  "titre": "Améliorer sa cote de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dossier-pointage-credit/ameliorer-cote-credit.html",
+  "relue": true
+ },
+ "dossier-commander": {
+  "titre": "Obtenir son dossier et sa cote de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dossier-pointage-credit/commander-dossier-credit.html",
+  "relue": true
+ },
+ "dossier-duree": {
+  "titre": "Renseignements au dossier de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dossier-pointage-credit/information-dossier-credit.html",
+  "relue": true
+ },
+ "dettes-rembourser": {
+  "titre": "Rembourser ses dettes",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dettes/rembourser-dettes.html",
+  "relue": true
+ },
+ "dettes-consolidation": {
+  "titre": "Consolidation de dettes",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dettes/consolidation-dettes.html",
+  "relue": true
  }
 };

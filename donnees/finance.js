@@ -220,8 +220,50 @@
    "cote": "g",
    "question": "Que coûte vraiment l’argent emprunté ?",
    "definition": "Utiliser aujourd’hui l’argent de demain, contre des intérêts.",
-   "motsCles": "Hypothèque, carte, marge, prêt étudiant, cote de crédit",
-   "origine": "Sources : ARC, Retraite Québec, CFFP (Université de Sherbrooke), EDSC. Exemples de calcul simplifiés. Décembre 2026."
+   "motsCles": "Hypothèque, carte de crédit, marge de crédit, prêt auto, prêt personnel, prêt sur salaire, prêt étudiant, cote de crédit, dossier de crédit, Equifax, TransUnion, intérêts, paiement minimum, avance d’argent, endettement",
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "points": [
+    "Le coût dépend de deux choses : le taux et la durée. Plus vous remboursez vite, moins vous payez.",
+    "Une carte : payez tout le relevé à temps, et les achats ne coûtent aucun intérêt.",
+    "Un prêt : avant de signer, regardez le total à rembourser, pas seulement le paiement par mois.",
+    "Un paiement va vous échapper ? Appelez le prêteur avant la date."
+   ],
+   "reperes": {
+    "preuves": "Le contrat, les relevés et les preuves de paiement.",
+    "delai": "Au moins 21 jours pour payer un relevé de carte sans intérêt. Une erreur sur le relevé : habituellement un mois pour écrire.",
+    "contact": "D’abord votre banque, votre caisse ou votre prêteur. Pour le budget et les dettes, une ACEF.",
+    "cout": "Aucun intérêt sur une carte payée au complet. Ailleurs, le taux, les frais et la durée font le prix."
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "carte-fonctionnement",
+    "carte-choisir",
+    "carte-regler",
+    "opc-carte-conseils",
+    "opc-carte-paiement",
+    "opc-carte-frais",
+    "opc-carte-releve",
+    "opc-carte-modification",
+    "opc-plan-financement",
+    "marge-credit",
+    "pret-personnel",
+    "pret-auto-risques",
+    "pret-salaire",
+    "opc-pret-conseils",
+    "opc-pret-remboursement",
+    "opc-pret-annulation",
+    "opc-pret-courtier",
+    "opc-cout-eleve",
+    "opc-reglement-dettes",
+    "cote-ameliorer",
+    "dossier-credit",
+    "dossier-commander",
+    "dossier-duree",
+    "dossier-credit-erreurs",
+    "dettes-rembourser",
+    "dettes-consolidation",
+    "opc-consultation-budgetaire"
+   ]
   },
   {
    "id": "protection",

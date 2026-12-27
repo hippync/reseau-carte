@@ -164,10 +164,530 @@
   }
  },
  "credit": {
+  "chapitres": [
+   {
+    "titre": "Carte de crédit",
+    "sous": "Pour payer, pas pour emprunter longtemps",
+    "texte": [
+     "C’est une limite d’argent prêtée d’avance. Vous l’utilisez pour acheter. Chaque mois, un relevé dit combien vous devez, et avant quelle date payer.",
+     "Bien utilisée, elle ne coûte aucun intérêt. Mal utilisée, c’est une des façons les plus chères d’emprunter."
+    ],
+    "avantages": [
+     "Aucun intérêt sur les achats si le relevé est payé au complet, à temps.",
+     "Au moins 21 jours pour payer, une fois le relevé envoyé.",
+     "Des paiements à temps améliorent votre cote de crédit.",
+     "Certaines cartes donnent des remises. Elles valent la peine seulement si elles dépassent les frais annuels."
+    ],
+    "faire": [
+     [
+      "Choisir selon votre habitude",
+      "Vous payez tout chaque mois ? Cherchez une carte sans frais annuels. Vous gardez souvent un solde ? Cherchez d’abord un taux réduit."
+     ],
+     [
+      "Fixer votre limite",
+      "Demandez un montant que vous pourriez rembourser en entier chaque mois. Au Québec, la limite ne peut pas monter sans une demande claire de votre part."
+     ],
+     [
+      "Payer tout le relevé",
+      "Notez la date d’échéance. S’il reste une partie du solde après cette date, des intérêts s’ajoutent."
+     ],
+     [
+      "Lire le relevé",
+      "Une erreur ? Écrivez à l’émetteur de la carte. Vous avez habituellement un mois."
+     ]
+    ],
+    "pieges": [
+     [
+      "Payer seulement le minimum",
+      "Au Québec, il est d’au moins 5 % du solde. Il évite le retard, mais la dette descend très lentement."
+     ],
+     [
+      "Retirer de l’argent avec la carte",
+      "C’est une avance d’argent. Les intérêts courent dès le premier jour, souvent à un taux plus élevé, et des frais peuvent s’ajouter."
+     ],
+     [
+      "Le petit taux de départ",
+      "Il est temporaire. Demandez quand il finit, et quel taux le remplace."
+     ],
+     [
+      "« Achetez maintenant, payez plus tard »",
+      "Si tout n’est pas payé à la fin de la période, des intérêts s’ajoutent, à un taux souvent élevé."
+     ],
+     [
+      "La carte de magasin",
+      "Son taux est généralement plus élevé que celui d’une banque. Les intérêts peuvent dépasser le rabais reçu à la caisse."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "barres",
+      "titre": "Un solde de 2 000 $ à 19 %",
+      "sous": "Les intérêts payés, selon votre façon de rembourser.",
+      "lignes": [
+       {
+        "nom": "Le minimum de 5 % : 7 ans et 5 mois",
+        "valeur": 858,
+        "affiche": "858 $"
+       },
+       {
+        "nom": "100 $ chaque mois : 2 ans et 1 mois",
+        "valeur": 424,
+        "affiche": "424 $"
+       },
+       {
+        "nom": "200 $ chaque mois : 11 mois",
+        "valeur": 195,
+        "affiche": "195 $"
+       }
+      ],
+      "note": "Calcul simplifié : aucun nouvel achat, et un minimum jamais sous 10 $. Au premier mois, le minimum est d’environ 100 $, puis il baisse. Continuer à payer 100 $ change tout."
+     }
+    ]
+   },
+   {
+    "titre": "Marge de crédit",
+    "sous": "Un emprunt souple, à surveiller",
+    "texte": [
+     "C’est une limite d’argent où vous puisez au besoin. Vous remboursez à votre rythme, avec un minimum chaque mois.",
+     "La différence avec la carte : il n’y a pas de période sans intérêt. Les intérêts courent dès le jour du retrait. En échange, le taux est habituellement plus bas."
+    ],
+    "avantages": [
+     "Un taux habituellement plus bas que celui d’une carte ou d’un prêt personnel.",
+     "Des intérêts seulement sur la somme utilisée, pas sur toute la limite.",
+     "Un remboursement possible en tout temps.",
+     "Pratique pour une dépense que vous rembourserez vite, ou pour remplacer un solde de carte plus cher."
+    ],
+    "faire": [
+     [
+      "Comparer",
+      "Le taux et les conditions changent d’un établissement à l’autre."
+     ],
+     [
+      "Poser trois questions",
+      "Le taux est-il variable ? Y a-t-il des frais ? Un bien, comme la maison, sert-il de garantie ?"
+     ],
+     [
+      "Choisir votre propre paiement",
+      "Payez les intérêts, plus une part de la dette, chaque mois."
+     ],
+     [
+      "Fixer une date de fin",
+      "Décidez avant de retirer l’argent quand la marge reviendra à zéro."
+     ]
+    ],
+    "pieges": [
+     [
+      "Payer seulement les intérêts",
+      "C’est souvent le minimum demandé. À ce rythme, la dette ne se rembourse jamais."
+     ],
+     [
+      "Le taux qui monte",
+      "Il est habituellement variable. Si le contrat le prévoit, il peut monter sans avis."
+     ],
+     [
+      "L’argent trop facile",
+      "La marge reste ouverte. On peut la remplir de nouveau sans y penser."
+     ],
+     [
+      "La maison en garantie",
+      "Le taux est souvent plus bas. Mais si vous ne payez plus, le prêteur peut saisir la maison."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "10 000 $ sur une marge",
+      "sous": "Les intérêts d’un mois, si le taux monte.",
+      "lignes": [
+       [
+        "58 $",
+        "À 7 %"
+       ],
+       [
+        "75 $",
+        "À 9 %"
+       ],
+       [
+        "10 000 $",
+        "La dette après un an, si vous payez seulement les intérêts"
+       ]
+      ],
+      "note": "Taux choisis pour l’exemple. Le vôtre est dans votre contrat."
+     }
+    ]
+   },
+   {
+    "titre": "Prêt",
+    "sous": "Une somme, des paiements égaux, une fin",
+    "texte": [
+     "Vous recevez une somme en une fois. Vous la remboursez par des paiements égaux, jusqu’à une date connue. Le prêt personnel et le prêt auto suivent ce principe."
+    ],
+    "avantages": [
+     "Vous connaissez le paiement et la date de fin dès le départ.",
+     "Le taux reste le même, sauf si le contrat dit qu’il est variable.",
+     "Au Québec, vous pouvez rembourser un prêt d’argent avant la fin, sans pénalité. Pour une hypothèque, les règles sont différentes."
+    ],
+    "faire": [
+     [
+      "Chercher « obligation totale »",
+      "Cette ligne du contrat dit tout ce que vous paierez : la somme empruntée et tous les frais."
+     ],
+     [
+      "Prendre la durée la plus courte possible",
+      "Le paiement est plus gros, mais le prêt coûte moins cher."
+     ],
+     [
+      "Vérifier le prêteur",
+      "Hors des banques et des caisses, il lui faut un permis. L’Office de la protection du consommateur a un outil pour le vérifier en ligne."
+     ],
+     [
+      "Changer d’avis à temps",
+      "Vous avez 2 jours pour annuler un prêt d’argent sans frais, et 10 jours pour un crédit à coût élevé. Il faut rendre la somme reçue."
+     ],
+     [
+      "Garder le choix de l’assurance",
+      "Le prêteur peut en exiger une. Vous n’êtes pas obligé de la prendre chez lui."
+     ]
+    ],
+    "pieges": [
+     [
+      "L’auto payée sur 7 ou 8 ans",
+      "Le paiement semble petit. Mais l’auto perd souvent sa valeur plus vite que la dette ne baisse. En cas de vente ou d’accident, vous pouvez devoir plus qu’elle ne vaut."
+     ],
+     [
+      "Le prêt rapide et très cher",
+      "Au Canada, la loi limite le taux à 35 % par an, tous frais compris. Un prêt légal peut donc quand même coûter très cher."
+     ],
+     [
+      "Le prêt sur salaire",
+      "C’est une petite somme à rendre à la prochaine paie. Dans plusieurs provinces, 300 $ pour 14 jours coûtent 42 $, soit environ 365 % par an. Le Québec ne fait pas partie de ces provinces : la limite de 35 % s’applique."
+     ],
+     [
+      "Le courtier qui se fait payer d’avance",
+      "Un courtier en crédit n’a pas le droit de vous demander de l’argent, sauf s’il est membre d’un ordre professionnel."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "barres",
+      "titre": "Une auto de 25 000 $ à 5 %",
+      "sous": "Les intérêts payés, selon la durée du prêt.",
+      "lignes": [
+       {
+        "nom": "3 ans, 749 $ par mois",
+        "valeur": 1974,
+        "affiche": "1 974 $"
+       },
+       {
+        "nom": "7 ans, 353 $ par mois",
+        "valeur": 4681,
+        "affiche": "4 681 $"
+       }
+      ],
+      "note": "Exemple de l’Agence de la consommation en matière financière du Canada. Paiements calculés pour cette fiche."
+     },
+     {
+      "type": "calcul",
+      "titre": "Une hypothèque de 400 000 $ sur 25 ans",
+      "sous": "Le paiement par mois, pour un seul point de plus.",
+      "lignes": [
+       [
+        "2 104 $",
+        "À 4 %"
+       ],
+       [
+        "2 326 $",
+        "À 5 %"
+       ],
+       [
+        "222 $",
+        "La différence, chaque mois"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Dossier et cote de crédit",
+    "sous": "Le bâtir, le vérifier, le réparer",
+    "texte": [
+     "Le dossier raconte comment vous remboursez. La cote le résume par une note, généralement de 300 à 900. Plus elle est haute, mieux c’est. Deux entreprises les tiennent : Equifax et TransUnion."
+    ],
+    "avantages": [
+     "Une bonne cote aide à obtenir un prêt, et souvent à un taux plus bas.",
+     "Consulter son propre dossier est gratuit en ligne.",
+     "Le consulter soi-même ne fait pas baisser la cote."
+    ],
+    "faire": [
+     [
+      "Bâtir",
+      "Faites de petits achats avec une carte, et payez-les à temps. Votre demande est refusée ? Une carte garantie par un dépôt peut servir à commencer."
+     ],
+     [
+      "Garder de la place",
+      "Utilisez moins de 30 % de votre limite, même si vous payez tout chaque mois."
+     ],
+     [
+      "Vérifier",
+      "Demandez votre dossier aux deux entreprises. Elles ne gardent pas toutes les informations aussi longtemps l’une que l’autre."
+     ],
+     [
+      "Corriger",
+      "Vous voyez une erreur ? Signalez-la à l’entreprise qui tient le dossier, avec vos preuves."
+     ],
+     [
+      "Réparer",
+      "Payez à temps : c’est ce qui compte le plus. Un retard peut rester au dossier jusqu’à 6 ans."
+     ]
+    ],
+    "pieges": [
+     [
+      "Trop de demandes rapprochées",
+      "Elles peuvent faire croire que vous avez un besoin urgent d’argent. Pour une auto ou une hypothèque, comparez les offres en moins de 2 semaines : elles comptent pour une seule demande."
+     ],
+     [
+      "Fermer sa plus vieille carte",
+      "Vous pouvez perdre une partie de votre historique. S’il n’y a pas de frais annuels, mieux vaut la garder."
+     ],
+     [
+      "Bloquer un paiement contesté",
+      "Vous contestez des frais ? Payez quand même au moins le minimum. Un paiement sauté nuit à la cote."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Une limite de 5 000 $",
+      "sous": "La part utilisée, vue par un prêteur.",
+      "lignes": [
+       [
+        "20 %",
+        "Solde de 1 000 $ : bien"
+       ],
+       [
+        "30 %",
+        "Solde de 1 500 $ : le seuil à ne pas dépasser"
+       ],
+       [
+        "90 %",
+        "Solde de 4 500 $ : vu comme risqué"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Je n’arrive plus à payer",
+    "sous": "Agir tôt laisse plus de choix",
+    "texte": [
+     "Appelez votre prêteur tôt, avant de manquer un paiement si vous le pouvez. Il peut parfois baisser le taux ou étaler la dette."
+    ],
+    "faire": [
+     [
+      "Faire la liste",
+      "Écrivez chaque dette : le montant, le paiement minimum et le taux. Cochez celles qui sont en retard."
+     ],
+     [
+      "Appeler chaque prêteur",
+      "Demandez un taux plus bas ou des paiements plus petits. Étaler la dette aide tout de suite, mais ajoute des intérêts."
+     ],
+     [
+      "Payer dans le bon ordre",
+      "Réglez d’abord les retards. Payez ensuite le minimum partout. Mettez le surplus sur la dette au taux le plus élevé."
+     ],
+     [
+      "Demander de l’aide gratuite",
+      "Une association de consommateurs, comme une ACEF, aide à faire un budget et à régler ses dettes."
+     ],
+     [
+      "Répondre à l’avis de 30 jours",
+      "Un « avis de déchéance du bénéfice du terme » veut dire que le prêteur va réclamer toute la dette. Vous avez 30 jours pour payer les retards, ou pour demander au tribunal de changer les paiements."
+     ]
+    ],
+    "pieges": [
+     [
+      "Emprunter pour payer un emprunt",
+      "Une avance d’argent sur la carte ajoute des intérêts dès le premier jour."
+     ],
+     [
+      "Regrouper ses dettes sans calculer",
+      "Un seul paiement, c’est plus simple. Mais si la durée s’allonge ou si le taux n’est pas plus bas, vous paierez plus au total."
+     ],
+     [
+      "« Nous réglons vos dettes »",
+      "Une entreprise qui négocie pour vous, ou qui garde votre argent pour payer vos dettes, a besoin d’un permis de l’Office. Vérifiez-le avant de signer."
+     ],
+     [
+      "Ne rien dire",
+      "Le compte peut aller à une agence de recouvrement, puis devant un tribunal."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Pourquoi viser le taux le plus élevé",
+      "sous": "Ce que coûte une dette de 1 000 $ pendant un an.",
+      "lignes": [
+       [
+        "190 $",
+        "Sur une carte à 19 %"
+       ],
+       [
+        "90 $",
+        "Sur une marge à 9 %"
+       ],
+       [
+        "100 $",
+        "Économie, si vous payez la carte d’abord"
+       ]
+      ],
+      "note": "Taux choisis pour l’exemple. Calcul simplifié."
+     }
+    ],
+    "liens": [
+     [
+      "D:dettes-et-recouvrement",
+      "Vos droits face à une agence, et ce qu’on peut saisir ou non."
+     ],
+     [
+      "F:budget",
+      "Voir ce qui entre, ce qui sort, et ce qui reste."
+     ]
+    ]
+   },
+   {
+    "titre": "Carte, marge ou prêt ?",
+    "sous": "Le tableau pour choisir",
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Selon votre besoin",
+      "colonnes": [
+       "Votre besoin",
+       "À regarder",
+       "Pourquoi"
+      ],
+      "lignes": [
+       [
+        "Un achat remboursé ce mois-ci",
+        "La carte",
+        "Aucun intérêt, si tout le relevé est payé."
+       ],
+       [
+        "Un imprévu, remboursé en quelques mois",
+        "La marge",
+        "Un taux habituellement plus bas que la carte."
+       ],
+       [
+        "Un gros achat, comme une auto",
+        "Le prêt",
+        "Un paiement et une date de fin connus."
+       ],
+       [
+        "De l’argent comptant",
+        "La marge, pas la carte",
+        "L’avance sur la carte coûte habituellement plus cher."
+       ],
+       [
+        "Arriver à la fin du mois",
+        "Aucun des trois",
+        "Le crédit cache le manque. Commencez par le budget, avec de l’aide."
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Les trois, côte à côte",
+      "colonnes": [
+       "À comparer",
+       "Carte",
+       "Marge",
+       "Prêt"
+      ],
+      "lignes": [
+       [
+        "Quand on paie des intérêts",
+        "Si le relevé n’est pas payé au complet",
+        "Dès le jour du retrait",
+        "Dès la date écrite au contrat"
+       ],
+       [
+        "Le taux",
+        "Souvent autour de 19 %",
+        "Habituellement plus bas, et variable",
+        "Fixe ou variable, 35 % au maximum"
+       ],
+       [
+        "Le paiement",
+        "Au moins 5 % du solde, au Québec",
+        "Souvent les intérêts du mois",
+        "Le même montant chaque fois"
+       ],
+       [
+        "La fin",
+        "Quand vous payez tout",
+        "Quand vous payez tout",
+        "À la date prévue, ou avant"
+       ],
+       [
+        "Le risque",
+        "Le solde qui traîne",
+        "La dette qui ne baisse pas",
+        "La durée trop longue"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Où trouver de l’aide",
+    "sous": "Qui appeler, et pourquoi",
+    "paires": [
+     [
+      "Votre banque, votre caisse ou votre prêteur",
+      "Pour changer un paiement, baisser une limite ou signaler une erreur sur un relevé."
+     ],
+     [
+      "Une association de consommateurs ou une ACEF",
+      "Pour le budget et les dettes. La consultation est gratuite dans certaines associations. Le site Tout bien calculé donne la liste par région."
+     ],
+     [
+      "Office de la protection du consommateur",
+      "Pour vérifier un permis ou porter plainte contre un commerçant de crédit."
+     ],
+     [
+      "Equifax et TransUnion",
+      "Pour votre dossier. Equifax : 1 800 465-7166. TransUnion : 1 800 663-9980."
+     ]
+    ],
+    "liens": [
+     [
+      "D:vol-d-identite",
+      "Quelqu’un emprunte à votre nom ? Quoi faire en premier."
+     ]
+    ]
+   }
+  ],
   "mots": [
    [
     "Taux d’intérêt",
     "Le prix annuel de l’argent emprunté."
+   ],
+   [
+    "Taux fixe ou variable",
+    "Le fixe est stable pour le terme. Le variable suit le taux préférentiel."
+   ],
+   [
+    "Paiement minimum",
+    "Le plus petit montant à payer ce mois-ci pour ne pas être en retard."
+   ],
+   [
+    "Avance d’argent",
+    "De l’argent comptant retiré avec une carte de crédit."
+   ],
+   [
+    "Obligation totale",
+    "Tout ce que vous rembourserez : la somme empruntée et les frais."
    ],
    [
     "Amortissement",
@@ -178,15 +698,10 @@
     "Une note de 300 à 900 qui résume votre historique de remboursement."
    ],
    [
-    "Taux fixe ou variable",
-    "Le fixe est stable pour le terme. Le variable suit le taux préférentiel."
+    "Garantie",
+    "Un bien que le prêteur peut saisir si vous ne payez plus."
    ]
-  ],
-  "cas": "Hypothèque de 400 000 $ sur 25 ans : environ 2 104 $ par mois à 4 %, et 2 326 $ à 5 %.",
-  "piege": {
-   "titre": "Payer le minimum sur la carte",
-   "texte": "À près de 20 % d’intérêt, la dette grossit plus vite que la plupart des placements."
-  }
+  ]
  },
  "protection": {
   "mots": [

@@ -8,7 +8,7 @@ Projet indépendant, sans lien avec le gouvernement du Québec. Information édu
 
 1. **L'accueil** : un immeuble fermé, un étage par carte. Viser un étage l'ouvre : son plancher est la vraie carte, vue en biais. On entre, et ce même plancher se redresse pour devenir la carte. Le bouton « Immeuble », ou dézoomer jusqu'au bout, fait le chemin inverse. D'une carte à l'autre, on prend l'ascenseur : vers le bas ou vers le haut, dans l'ordre des étages.
 2. **La carte** : six lignes, une station par sujet. Un trait blanc bordé de noir est une correspondance : on change de ligne.
-3. **La fiche** : la réponse courte, puis « Tout lire » pour qui veut la suite.
+3. **La fiche** : la réponse courte, puis « Tout lire » pour qui veut la suite. Une station majeure montre des chapitres à la place : on ouvre celui dont on a besoin.
 
 La recherche mène partout. Avant d'ajouter une page, un bouton ou un réglage, se demander s'il tient dans ces trois gestes.
 
@@ -69,6 +69,8 @@ Ensuite : `node outils/verifier.mjs`
 ## Écrire « Tout lire »
 
 Dans la fiche, ajouter `complet` : `etapes`, `exemple` (inventé, et présenté comme tel), `confondre` et `mots` (paires titre, texte). Pour Finance et Santé, la suite est dans `donnees/fiches-finance.js` et `donnees/fiches-sante.js`. `interface/schemas.js` liste les sections et les schémas possibles.
+
+Une station majeure a `chapitres` et `mots`. Un chapitre a un `titre`, un `sous` (une courte phrase), puis, au besoin : `texte`, `avantages`, `faire`, `pieges`, `schemas` (dont un exemple chiffré), `paires` et `liens` (vers d'autres fiches). Le premier modèle est `credit`, dans `donnees/fiches-finance.js`.
 
 ## Règles de contenu
 
