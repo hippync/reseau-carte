@@ -732,9 +732,103 @@
     "De 500 000 $ à 1,5 million : 5 % des premiers 500 000 $, puis 10 % du reste.",
     "À partir de 1,5 million : 20 %."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "La preuve que l’argent est disponible, pour la mise de fonds et pour les frais d’achat. Le prêteur la demande.",
+    "delai": null,
+    "contact": "Une banque, une caisse ou un courtier hypothécaire.",
+    "cout": "En plus de la mise de fonds, prévoir de 1,5 % à 4 % du prix pour les frais d’achat."
+   },
+   "complet": {
+    "etapes": [
+     "Fixer un prix à ne pas dépasser, puis calculer la mise de fonds minimale.",
+     "Ajouter les frais d’achat : inspection, notaire, ajustement des taxes, assurance titres.",
+     "Regarder d’où vient l’argent : épargne, CELIAPP, ou REER avec le Régime d’accession à la propriété.",
+     "Comparer deux scénarios : acheter maintenant avec moins de 20 %, ou attendre et éviter l’assurance prêt.",
+     "Garder une réserve. Une fois propriétaire, les réparations sont à sa charge."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Le minimum pour une maison de 600 000 $",
+      "lignes": [
+       [
+        "25 000 $",
+        "5 % des premiers 500 000 $"
+       ],
+       [
+        "10 000 $",
+        "10 % des 100 000 $ qui restent"
+       ],
+       [
+        "35 000 $",
+        "Mise de fonds minimale"
+       ]
+      ],
+      "note": "Un prêteur peut demander plus, par exemple à une personne qui travaille à son compte ou dont le dossier de crédit est mauvais."
+     },
+     {
+      "type": "colonnes",
+      "titre": "Deux façons d’utiliser son épargne",
+      "colonnes": [
+       {
+        "titre": "CELIAPP",
+        "lignes": [
+         [
+          "Combien",
+          "Jusqu’à 8 000 $ par an, 40 000 $ à vie."
+         ],
+         [
+          "Rembourser ?",
+          "Non."
+         ]
+        ]
+       },
+       {
+        "titre": "REER, avec le RAP",
+        "lignes": [
+         [
+          "Combien",
+          "Jusqu’à 60 000 $."
+         ],
+         [
+          "Rembourser ?",
+          "Oui, au cours des années suivantes."
+         ]
+        ]
+       }
+      ],
+      "note": "On peut combiner les deux pour la même maison, si on respecte les conditions de chacun."
+     }
+    ],
+    "exemple": "Nadia veut acheter un condo de 350 000 $. Le minimum est de 17 500 $. Ses frais d’achat pourraient aller de 5 250 $ à 14 000 $. Avec 20 000 $ d’épargne, le minimum est couvert, mais pas tous les frais. Nadia attend quelques mois de plus.",
+    "confondre": [
+     [
+      "Acompte",
+      "Une somme parfois versée avec la promesse d’achat. Elle fait partie du prix, mais ce n’est pas toute la mise de fonds."
+     ],
+     [
+      "Frais d’achat",
+      "Ils s’ajoutent au prix. Ils ne réduisent pas le prêt."
+     ]
+    ],
+    "mots": [
+     [
+      "Assurance prêt hypothécaire",
+      "Elle protège le prêteur si l’emprunteur ne paie plus. C’est l’emprunteur qui la paie."
+     ],
+     [
+      "RAP",
+      "Le Régime d’accession à la propriété. Il permet de sortir de l’argent de son REER pour une première maison."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "mise-de-fonds"
+    "mise-de-fonds",
+    "acheter-maison",
+    "rap",
+    "celiapp",
+    "credit-acces-propriete"
    ]
   },
   {
@@ -749,12 +843,141 @@
    "definition": "Le prêt qui finance l’achat d’une propriété.",
    "points": [
     "Un taux variable peut monter ou baisser pendant le terme. Un taux fixe reste le même.",
-    "Avec une mise de fonds de moins de 20 %, il faut en général payer une assurance prêt hypothécaire."
+    "Avec une mise de fonds de moins de 20 %, il faut en général payer une assurance prêt hypothécaire.",
+    "Les banques vérifient qu’on pourrait payer à un taux plus élevé que celui du contrat."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Une pièce d’identité, une preuve d’emploi, la preuve de la mise de fonds, et la liste de ses biens et de ses dettes.",
+    "delai": "Le prêteur sous réglementation fédérale envoie l’avis de renouvellement au moins 21 jours avant la fin du terme.",
+    "contact": "Une banque, une caisse ou un courtier hypothécaire. Comparer plusieurs offres.",
+    "cout": "Les intérêts, et une pénalité si on met fin au contrat avant la fin du terme. Elle peut atteindre des milliers de dollars."
+   },
+   "complet": {
+    "etapes": [
+     "Demander une préapprobation. Elle donne un montant maximal et peut garantir un taux de 60 à 130 jours, selon le prêteur. Le prêt n’est pas encore accordé.",
+     "Comparer le taux, le terme, les pénalités et le droit de rembourser plus vite.",
+     "Une fois la promesse d’achat acceptée, le prêteur étudie la propriété et le dossier, puis donne sa réponse.",
+     "Le notaire prépare l’acte d’hypothèque et le fait inscrire au Registre foncier.",
+     "Quelques mois avant la fin du terme, comparer de nouveau. Si on ne fait rien, le prêt peut se renouveler tout seul, sans que ce soit la meilleure offre."
+    ],
+    "schemas": [
+     {
+      "type": "colonnes",
+      "titre": "Fixe ou variable ?",
+      "colonnes": [
+       {
+        "titre": "Taux fixe",
+        "lignes": [
+         [
+          "Pendant le terme",
+          "Il ne change pas."
+         ],
+         [
+          "Avantage",
+          "On sait d’avance ce qu’on paie."
+         ],
+         [
+          "Limite",
+          "Il est en général plus élevé au départ."
+         ]
+        ]
+       },
+       {
+        "titre": "Taux variable",
+        "lignes": [
+         [
+          "Pendant le terme",
+          "Il peut monter ou baisser."
+         ],
+         [
+          "Avantage",
+          "On profite d’une baisse."
+         ],
+         [
+          "Limite",
+          "Si le taux monte et que le paiement reste le même, la dette peut cesser de diminuer."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Ce que le prêteur calcule",
+      "colonnes": [
+       "Mesure",
+       "Ce qu’on compte",
+       "Limite"
+      ],
+      "lignes": [
+       [
+        "Coût du logement",
+        "Hypothèque, impôt foncier, chauffage et moitié des frais de condo",
+        "39 % du revenu brut"
+       ],
+       [
+        "Toutes les dettes",
+        "Le coût du logement, plus les cartes, l’auto, les prêts étudiants et le reste",
+        "44 % du revenu brut"
+       ],
+       [
+        "Test de résistance",
+        "Le taux négocié plus 2 %, ou 5,25 % : le plus élevé des deux",
+        "Pouvoir payer à ce taux"
+       ]
+      ]
+     },
+     {
+      "type": "calcul",
+      "titre": "L’assurance prêt pour une maison de 400 000 $",
+      "sous": "Avec 5 % de mise de fonds",
+      "lignes": [
+       [
+        "380 000 $",
+        "Prêt après une mise de fonds de 20 000 $"
+       ],
+       [
+        "15 200 $",
+        "Prime d’assurance"
+       ],
+       [
+        "395 200 $",
+        "Dette, si la prime est ajoutée au prêt"
+       ]
+      ],
+      "note": "Au Québec, une taxe s’applique sur la prime. Elle ne peut pas être ajoutée au prêt : on la paie à part."
+     }
+    ],
+    "exemple": "Karim et Sofia gagnent ensemble 7 500 $ par mois avant impôt. Leur coût de logement ne devrait pas dépasser 2 925 $, soit 39 %. Avec toutes leurs dettes, la limite est de 3 300 $, soit 44 %. Leur banque offre 4,5 %, mais elle fait le calcul à 6,5 %.",
+    "confondre": [
+     [
+      "Terme",
+      "La durée du contrat avec le prêteur : de quelques mois à 5 ans ou plus."
+     ],
+     [
+      "Amortissement",
+      "Le temps prévu pour tout rembourser. Avec moins de 20 % de mise de fonds, c’est 25 ans au maximum, ou 30 ans pour un premier achat ou une construction neuve."
+     ]
+    ],
+    "mots": [
+     [
+      "Hypothèque fermée",
+      "Le taux est en général plus bas, mais les remboursements supplémentaires sont limités."
+     ],
+     [
+      "Hypothèque ouverte",
+      "Le taux est en général plus élevé, mais on peut rembourser plus librement."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "choisir-hypotheque",
-    "mise-de-fonds"
+    "mise-de-fonds",
+    "preparer-hypotheque",
+    "preapprobation",
+    "renouveler-hypotheque",
+    "interet-hypotheque"
    ]
   },
   {
@@ -770,19 +993,108 @@
    "points": [
     "Le certificat sera obligatoire à compter du 1er octobre 2027. D’ici là, tous les inspecteurs n’en ont pas : on peut vérifier dans le registre.",
     "Un inspecteur certifié doit suivre la norme québécoise BNQ 3009-500. Les acheteurs peuvent aussi la consulter pour comprendre ce qu’une inspection couvre, et ses limites.",
-    "Si le service reçu d’un inspecteur certifié ne convient pas, on peut porter plainte à la Régie."
+    "Si le service reçu d’un inspecteur certifié ne convient pas, on peut porter plainte à la Régie.",
+    "La loi n’oblige pas à prendre un inspecteur. Mais l’acheteur doit être prudent : le vendeur n’est en général pas responsable d’un défaut visible."
    ],
    "reperes": {
     "preuves": "Le rapport d’inspection. Il peut servir si un défaut apparaît après l’achat.",
-    "delai": null,
+    "delai": "Celui qui est écrit dans la promesse d’achat.",
     "contact": "La Régie du bâtiment du Québec.",
     "cout": null
    },
-   "verifie": "2026-12-26",
+   "complet": {
+    "etapes": [
+     "Prévoir une clause d’inspection dans la promesse d’achat.",
+     "Choisir un inspecteur et vérifier son certificat dans le registre de la Régie du bâtiment.",
+     "Lire le contrat avant de signer. Il doit être écrit et peut nommer des parties qui ne seront pas inspectées.",
+     "Être présent à la visite si possible. Poser des questions et prendre des notes.",
+     "Lire le rapport en entier. S’il recommande un examen plus poussé, le faire faire avant d’acheter.",
+     "Si le rapport révèle un problème sérieux, renégocier le prix ou retirer son offre, selon la clause."
+    ],
+    "schemas": [
+     {
+      "type": "colonnes",
+      "titre": "Ce que l’inspection donne",
+      "colonnes": [
+       {
+        "titre": "Elle permet",
+        "lignes": [
+         [
+          "De voir",
+          "L’inspecteur examine le bâtiment à l’œil."
+         ],
+         [
+          "D’être averti",
+          "Il signale ce qui pose problème ou mérite un examen plus poussé."
+         ],
+         [
+          "De garder une trace",
+          "Il écrit tout dans un rapport."
+         ]
+        ]
+       },
+       {
+        "titre": "Elle ne permet pas",
+        "lignes": [
+         [
+          "De voir dans les murs",
+          "L’inspecteur ne perce pas de trous pour chercher de la moisissure."
+         ],
+         [
+          "De tout garantir",
+          "Un défaut caché peut lui échapper."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Quel certificat pour quel bâtiment ?",
+      "colonnes": [
+       "Certificat",
+       "Ce qu’on peut inspecter"
+      ],
+      "lignes": [
+       [
+        "Catégorie 1",
+        "Une maison, un immeuble de six logements ou moins, ou l’intérieur d’un condo"
+       ],
+       [
+        "Catégorie 2",
+        "Tous les bâtiments d’habitation"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Le rapport signale une tache d’eau au sous-sol et conseille de faire vérifier le drain. Luc le fait examiner avant de passer chez le notaire. La réparation coûterait 12 000 $. Grâce à la clause d’inspection, Luc renégocie le prix avec le vendeur.",
+    "confondre": [
+     [
+      "Évaluation",
+      "L’évaluateur estime la valeur de la maison. L’inspecteur regarde son état."
+     ],
+     [
+      "Vice caché",
+      "Un défaut grave qu’un examen prudent ne pouvait pas révéler. L’inspection aide à voir le reste."
+     ]
+    ],
+    "mots": [
+     [
+      "Vice apparent",
+      "Un défaut qu’un acheteur prudent peut voir lors d’un examen simple."
+     ],
+     [
+      "Clause d’inspection",
+      "La phrase de la promesse d’achat qui permet de faire inspecter avant de s’engager pour de bon."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "rbq-inspection",
     "rbq-certificat",
-    "bnq-norme"
+    "bnq-norme",
+    "educaloi-inspection"
    ]
   },
   {
@@ -917,7 +1229,160 @@
    "x": 980,
    "y": 360,
    "cote": "g",
-   "motsCles": "impôt foncier"
+   "motsCles": "impôt foncier taxe de bienvenue droit de mutation taxe scolaire évaluation foncière compte de taxes rôle révision contester",
+   "question": "Comment mon compte de taxes est-il calculé ?",
+   "definition": "La ville multiplie la valeur de la propriété, inscrite au rôle d’évaluation, par son taux de taxe. Cet argent paie une grande partie des services municipaux.",
+   "points": [
+    "Le compte arrive avant le 1er mars. Le premier versement est dû dans les 30 jours après son envoi.",
+    "Le rôle d’évaluation sert pendant trois ans. On peut demander une révision de la valeur, mais pas parce que les taxes sont trop élevées.",
+    "À l’achat, il faut aussi payer une fois le droit de mutation, appelé « taxe de bienvenue ». Pour une première propriété, un crédit d’impôt peut en rembourser jusqu’à 5 875 $."
+   ],
+   "reperes": {
+    "preuves": "L’avis d’évaluation, le compte de taxes et la preuve d’envoi de la demande de révision.",
+    "delai": "Après un nouveau rôle, demander la révision avant le 1er mai, ou dans les 60 jours suivant l’envoi de l’avis. La date la plus tardive compte.",
+    "contact": "Sa municipalité. Pour la taxe scolaire, le centre de services scolaire.",
+    "cout": "Des frais peuvent s’appliquer à la demande de révision. La municipalité donne le montant."
+   },
+   "complet": {
+    "etapes": [
+     "Un évaluateur estime la valeur de chaque propriété selon les prix du marché 18 mois avant le début du nouveau rôle.",
+     "Le nouveau rôle entre en vigueur un 1er janvier. Le propriétaire reçoit un avis d’évaluation au plus tard le 1er mars.",
+     "La ville fixe ses taux, puis envoie le compte de taxes. Elle peut permettre plusieurs versements.",
+     "Si la valeur semble fausse, comparer avec des propriétés semblables. Le rôle est public.",
+     "Remplir le formulaire de révision, expliquer pourquoi la valeur est inexacte et joindre le paiement, s’il y en a un.",
+     "L’évaluateur répond par écrit. Sans entente, on a 60 jours après l’envoi de sa réponse pour aller au Tribunal administratif du Québec."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Un compte de taxes simple",
+      "sous": "Taux inventé : 0,90 $ par 100 $ de valeur",
+      "lignes": [
+       [
+        "300 000 $",
+        "Valeur au rôle"
+       ],
+       [
+        "3 000",
+        "Nombre de tranches de 100 $"
+       ],
+       [
+        "2 700 $",
+        "Taxe foncière pour l’année"
+       ]
+      ],
+      "note": "Le vrai compte peut aussi contenir des tarifs, par exemple pour l’eau ou les ordures."
+     },
+     {
+      "type": "tableau",
+      "titre": "Trois factures différentes",
+      "colonnes": [
+       "Facture",
+       "À qui ?",
+       "Quand ?"
+      ],
+      "lignes": [
+       [
+        "Taxes municipales",
+        "La municipalité",
+        "Chaque année"
+       ],
+       [
+        "Taxe scolaire",
+        "Le centre de services scolaire",
+        "Chaque année. À partir de 300 $, on peut payer en deux versements"
+       ],
+       [
+        "Taxe de bienvenue",
+        "La municipalité",
+        "Une fois, après l’achat"
+       ]
+      ]
+     },
+     {
+      "type": "barres",
+      "titre": "D’où vient l’argent des municipalités ?",
+      "sous": "Principales sources, Québec, 2024",
+      "lignes": [
+       {
+        "nom": "Taxes sur la valeur foncière",
+        "valeur": 47.8,
+        "affiche": "47,8 %"
+       },
+       {
+        "nom": "Argent des gouvernements",
+        "valeur": 23.5,
+        "affiche": "23,5 %"
+       },
+       {
+        "nom": "Vente de biens et services",
+        "valeur": 10.2,
+        "affiche": "10,2 %"
+       },
+       {
+        "nom": "Tarifs",
+        "valeur": 7,
+        "affiche": "7,0 %"
+       },
+       {
+        "nom": "Taxe de bienvenue",
+        "valeur": 4.3,
+        "affiche": "4,3 %"
+       }
+      ]
+     },
+     {
+      "type": "calcul",
+      "titre": "Le crédit pour la taxe de bienvenue",
+      "sous": "Première propriété achetée à partir du 1er janvier 2026",
+      "lignes": [
+       [
+        "5 000 $",
+        "Remboursement complet des premiers 5 000 $"
+       ],
+       [
+        "875 $",
+        "25 % des 3 500 $ suivants"
+       ],
+       [
+        "5 875 $",
+        "Maximum"
+       ]
+      ],
+      "note": "Le crédit diminue quand la valeur dépasse 750 000 $. Il tombe à zéro à 1 million."
+     }
+    ],
+    "exemple": "La valeur de la maison de Rosa passe de 250 000 $ à 400 000 $ au nouveau rôle. L’avis compte un garage qui n’existe plus. Rosa envoie le formulaire avant le 1er mai, avec des photos. L’évaluateur corrige la valeur. Dire seulement « mes taxes sont trop chères » n’aurait pas suffi.",
+    "confondre": [
+     [
+      "Valeur au rôle",
+      "Elle sert à calculer les taxes. Elle reflète le marché à une date passée."
+     ],
+     [
+      "Prix de vente",
+      "Ce qu’un acheteur paie aujourd’hui. Il peut être plus haut ou plus bas."
+     ]
+    ],
+    "mots": [
+     [
+      "Rôle d’évaluation",
+      "La liste publique des propriétés d’une municipalité, avec leur valeur."
+     ],
+     [
+      "Droit de mutation",
+      "La taxe payée à la municipalité par le nouveau propriétaire. Certains transferts entre parents en sont exemptés."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "financement-taxes",
+    "evaluation-propriete",
+    "revision-fonciere",
+    "fiscalite-municipale",
+    "credit-acces-propriete",
+    "credit-acces-explique"
+   ]
   },
   {
    "id": "tribunal-du-logement",
@@ -1945,7 +2410,8 @@
   ],
   [
    "inspection",
-   "construction"
+   "construction",
+   "L’inspecteur signale les défauts. Pour les réparer, on vérifie la licence de l’entrepreneur à la Régie du bâtiment."
   ],
   [
    "itinerance",
@@ -2008,6 +2474,16 @@
    "reprise-et-eviction",
    "demenager",
    "Quand une éviction est permise, le propriétaire paie des frais raisonnables de déménagement."
+  ],
+  [
+   "mise-de-fonds",
+   "taxes-municipales",
+   "La taxe de bienvenue ne fait pas partie de la mise de fonds. Il faut garder de l’argent pour la payer après l’achat."
+  ],
+  [
+   "hypotheque",
+   "taxes-municipales",
+   "Le prêteur compte l’impôt foncier dans le coût du logement avant de dire oui."
   ]
  ]
 };

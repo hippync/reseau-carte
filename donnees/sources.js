@@ -1324,5 +1324,71 @@
   "organisme": "Éducaloi",
   "url": "https://educaloi.qc.ca/wp-content/uploads/fiche-2-services_juridiques_gratuits_ou_faible_coutv3.pdf",
   "relue": true
+ },
+ "acheter-maison": {
+  "titre": "Acheter une maison",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/acheter-maison.html",
+  "relue": true
+ },
+ "preparer-hypotheque": {
+  "titre": "Se préparer à obtenir une hypothèque",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/preparer-hypotheque.html",
+  "relue": true
+ },
+ "preapprobation": {
+  "titre": "Préapprobation et admissibilité à une hypothèque",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/preautorisation-qualifier-hypotheque.html",
+  "relue": true
+ },
+ "renouveler-hypotheque": {
+  "titre": "Renouveler son hypothèque",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/renouveler-hypotheque.html",
+  "relue": true
+ },
+ "credit-acces-propriete": {
+  "titre": "Crédit d’impôt remboursable pour l’accès à la propriété (PDF)",
+  "organisme": "Ministère des Finances du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-2.pdf",
+  "relue": true
+ },
+ "credit-acces-explique": {
+  "titre": "Crédit pour l’accès à la propriété : document explicatif (PDF)",
+  "organisme": "Ministère des Finances du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BI_Explication_technique.pdf",
+  "relue": true
+ },
+ "educaloi-inspection": {
+  "titre": "L’inspection préachat",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/inspection-preachat/",
+  "relue": true
+ },
+ "financement-taxes": {
+  "titre": "Financement et taxes",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/achat-vente/financement-et-taxes",
+  "relue": true
+ },
+ "revision-fonciere": {
+  "titre": "Demander une révision de l’évaluation foncière",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/information-fonciere/evaluation-fonciere/demander-revision",
+  "relue": true
+ },
+ "evaluation-propriete": {
+  "titre": "L’évaluation foncière d’une propriété (PDF)",
+  "organisme": "Ministère des Affaires municipales et de l’Habitation",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/affaires-municipales/publications/evaluation_fonciere/documentation/evaluation_fonciere_propriete.pdf",
+  "relue": true
+ },
+ "fiscalite-municipale": {
+  "titre": "Le financement et la fiscalité des organismes municipaux (PDF)",
+  "organisme": "Ministère des Affaires municipales et de l’Habitation",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/affaires-municipales/publications/finances_indicateurs_fiscalite/fiscalite/fiscalite_organismes_municipaux.pdf",
+  "relue": true
  }
 };
