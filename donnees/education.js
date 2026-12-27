@@ -23,6 +23,11 @@
      560,
      460
     ]
+   ],
+   "encre": "#A61E4D",
+   "borne": [
+    120,
+    922
    ]
   },
   {
@@ -45,6 +50,11 @@
      720,
      330
     ]
+   ],
+   "encre": "#1864AB",
+   "borne": [
+    720,
+    268
    ]
   },
   {
@@ -67,6 +77,11 @@
      1500,
      240
     ]
+   ],
+   "encre": "#237032",
+   "borne": [
+    1562,
+    240
    ]
   },
   {
@@ -89,6 +104,11 @@
      1160,
      340
     ]
+   ],
+   "encre": "#5F3DC4",
+   "borne": [
+    338,
+    620
    ]
   },
   {
@@ -111,6 +131,11 @@
      1080,
      90
     ]
+   ],
+   "encre": "#B93A08",
+   "borne": [
+    250,
+    392
    ]
   },
   {
@@ -133,6 +158,11 @@
      860,
      870
     ]
+   ],
+   "encre": "#364A5E",
+   "borne": [
+    1530,
+    338
    ]
   }
  ],
@@ -639,8 +669,59 @@
  ],
  "liens": [
   [
+   "maternelle-4-ans",
    "maternelle-5-ans",
-   "primaire"
+   "Il faut 4 ans au 30 septembre pour l’une, 5 ans pour l’autre."
+  ],
+  [
+   "maternelle-5-ans",
+   "primaire",
+   "L’entrée à l’école se fait par la maternelle 5 ans. Le primaire suit."
+  ],
+  [
+   "trouver-une-place",
+   "contribution-parentale",
+   "Une place dans un service subventionné coûte un tarif unique par jour."
+  ],
+  [
+   "primaire",
+   "choisir-son-ecole",
+   "L’adresse détermine l’école de bassin. Une preuve de résidence sert donc à l’inscription."
+  ],
+  [
+   "primaire",
+   "soutien-a-l-eleve",
+   "Les services d’aide accompagnent l’élève tout au long de son parcours."
+  ],
+  [
+   "soutien-a-l-eleve",
+   "plan-d-intervention",
+   "Le plan écrit les moyens d’aide prévus pour l’élève."
+  ],
+  [
+   "soutien-a-l-eleve",
+   "psychologue-scolaire",
+   "La psychologie fait partie des services offerts à l’élève."
+  ],
+  [
+   "psychologue-scolaire",
+   "intimidation",
+   "Un élève qui vit de l’intimidation peut en parler à un professionnel de l’école."
+  ],
+  [
+   "intimidation",
+   "protecteur-de-l-eleve",
+   "Si le suivi de l’école ne convient pas, le Protecteur est la troisième étape."
+  ],
+  [
+   "formation-professionnelle",
+   "prets-et-bourses",
+   "À temps plein, la formation professionnelle peut donner droit à cette aide."
+  ],
+  [
+   "universite",
+   "prets-et-bourses",
+   "L’aide vise les études à temps plein. Au premier cycle, cela commence à 12 crédits par session."
   ],
   [
    "secondaire",
@@ -649,10 +730,6 @@
   [
    "diplome-d-etudes-secondaires",
    "cegep"
-  ],
-  [
-   "soutien-a-l-eleve",
-   "primaire"
   ],
   [
    "penurie-d-enseignants",
@@ -673,10 +750,6 @@
   [
    "francisation",
    "formation-continue"
-  ],
-  [
-   "protecteur-de-l-eleve",
-   "intimidation"
   ],
   [
    "inegalites-scolaires",

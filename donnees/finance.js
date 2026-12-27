@@ -23,7 +23,14 @@
      240,
      910
     ]
-   ]
+   ],
+   "encre": "#1A755B",
+   "borne": [
+    420,
+    172
+   ],
+   "question": "Comment gérer mon argent au quotidien et pour plus tard ?",
+   "resume": "Les finances personnelles couvrent toutes les décisions d’un ménage : gagner, dépenser, emprunter, se protéger, épargner et transmettre. Tout part de l’écart entre ce qui entre et ce qui sort chaque mois."
   },
   {
    "nom": "Système financier",
@@ -53,7 +60,14 @@
      1510,
      385
     ]
-   ]
+   ],
+   "encre": "#3469A8",
+   "borne": [
+    215,
+    674
+   ],
+   "question": "Qui fait circuler l’argent et qui surveille ?",
+   "resume": "Le système financier relie ceux qui ont de l’argent disponible à ceux qui en ont besoin. Il fixe aussi des prix, déplace les paiements et répartit les risques. Des règles existent parce que la confiance peut disparaître très vite."
   },
   {
    "nom": "Placements et trading",
@@ -75,7 +89,14 @@
      1135,
      220
     ]
-   ]
+   ],
+   "encre": "#7B57A9",
+   "borne": [
+    485,
+    276
+   ],
+   "question": "Comment faire fructifier un capital en maîtrisant le risque ?",
+   "resume": "Investir, c’est accepter une incertitude aujourd’hui en échange d’un rendement espéré demain. L’investisseur vise des années et la croissance de l’économie. Le trader vise des écarts de prix à court terme."
   },
   {
    "nom": "Finance d’entreprise",
@@ -97,7 +118,14 @@
      1135,
      90
     ]
-   ]
+   ],
+   "encre": "#895F29",
+   "borne": [
+    150,
+    840
+   ],
+   "question": "Comment une entreprise finance-t-elle ses projets et crée-t-elle de la valeur ?",
+   "resume": "La finance d’entreprise répond à trois questions : dans quoi investir, avec quel argent, et que faire des profits. Une entreprise crée de la valeur quand ses projets rapportent plus que le coût de l’argent utilisé."
   },
   {
    "nom": "Finances publiques",
@@ -119,7 +147,14 @@
      1340,
      590
     ]
-   ]
+   ],
+   "encre": "#A34E55",
+   "borne": [
+    485,
+    964
+   ],
+   "question": "D’où vient l’argent des gouvernements et où va-t-il ?",
+   "resume": "Les finances publiques décrivent comment l’État perçoit de l’argent, le dépense, le redistribue et emprunte. À Montréal, vous contribuez à trois paliers en même temps : fédéral, provincial et municipal."
   },
   {
    "nom": "Domaines spécialisés",
@@ -141,7 +176,14 @@
      980,
      760
     ]
-   ]
+   ],
+   "encre": "#247179",
+   "borne": [
+    1200,
+    32
+   ],
+   "question": "Quelles expertises repoussent les limites de la finance ?",
+   "resume": "Ces domaines approfondissent un angle précis : les pays, les mathématiques, la psychologie, la technologie, la durabilité ou la théorie. Ils expliquent souvent pourquoi les cinq premières lignes fonctionnent comme elles le font."
   }
  ],
  "stations": [
@@ -592,7 +634,8 @@
   [
    "credit",
    "institutions",
-   "Banques et coopératives accordent prêts, marges et hypothèques."
+   "Banques et coopératives accordent prêts, marges et hypothèques.",
+   1
   ],
   [
    "credit",
@@ -617,7 +660,8 @@
   [
    "epargne",
    "actifs",
-   "Au-delà de 10 ans, l’épargne peut devenir des actions ou des obligations."
+   "Au-delà de 10 ans, l’épargne peut devenir des actions ou des obligations.",
+   1
   ],
   [
    "epargne",
@@ -662,7 +706,8 @@
   [
    "impots",
    "revenus-publics",
-   "L’impôt des particuliers est la première source de revenus du Québec."
+   "L’impôt des particuliers est la première source de revenus du Québec.",
+   1
   ],
   [
    "impots",
@@ -757,7 +802,8 @@
   [
    "marches",
    "structure-capital",
-   "Actions ou obligations : l’entreprise choisit ce qu’elle émet sur le marché."
+   "Actions ou obligations : l’entreprise choisit ce qu’elle émet sur le marché.",
+   1
   ],
   [
    "institutions",
@@ -782,7 +828,8 @@
   [
    "politique-monetaire",
    "politique-budgetaire",
-   "Deux leviers sur l’économie : les taux d’un côté, les impôts et les dépenses de l’autre."
+   "Deux leviers sur l’économie : les taux d’un côté, les impôts et les dépenses de l’autre.",
+   1
   ],
   [
    "politique-monetaire",
@@ -802,7 +849,8 @@
   [
    "services",
    "fintech",
-   "Paiements, courtage, conformité : la fintech refait ces services."
+   "Paiements, courtage, conformité : la fintech refait ces services.",
+   1
   ],
   [
    "surveillance",
@@ -872,7 +920,8 @@
   [
    "risque",
    "finance-quantitative",
-   "La valeur à risque chiffre la perte possible d’un portefeuille."
+   "La valeur à risque chiffre la perte possible d’un portefeuille.",
+   1
   ],
   [
    "trading",
@@ -942,7 +991,8 @@
   [
    "tresorerie",
    "finance-internationale",
-   "Vendre en dollars américains oblige à gérer le taux de change."
+   "Vendre en dollars américains oblige à gérer le taux de change.",
+   1
   ],
   [
    "tresorerie",

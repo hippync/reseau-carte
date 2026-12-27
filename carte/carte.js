@@ -8,11 +8,11 @@ const R = .74, PLAN = 6.6, SEUIL = 1.75;                      /* taille d'un pla
 const HAUT = { campus: 3.5, immeuble: 3.6, residence: 2.2, ecole: 1.8, garderie: 1.8, pharmacie: 2.35, centre: 1.9, maison: 1.8, coop: 2 };
 const COTE = { coop: .6, centre: .25 };                          /* noms décalés vers la gauche, pour ne pas toucher leur voisin */
 const calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-const VIDE = { lieu: null, objet: null, chemin: null, force: null, quebec: false, region: null };
+const VIDE = { lieu: null, objet: null, chemin: null, force: null, quebec: false, region: null, champ: null, sujet: null, route: null, vie: null, pas: 0 };
 let vue = { ...VIDE }, marges = { l: 0, r: 0, t: 0, b: 0 }, W = 0, H = 0, cam = null, ajuste = 1, libre = false, lev = 1, img = 0, foyer = null;
 
 /* ---------- Ce que montrent les couches ---------- */
-const eclatee = () => Calques.etat.mode === 'eclate' && !vue.force;
+const eclatee = () => Calques.etat.mode === 'eclate' && !vue.force && !vue.champ;
 const presentes = l => vue.force && vue.lieu === l.id ? [vue.force] : Calques.presentes(l);
 const plans = l => [...presentes(l)].reverse();              /* de bas en haut */
 const etage = (l, i) => HAUT[l.id]+1+i*(HAUT[l.id]*R+.95);
@@ -45,19 +45,21 @@ function cadreVille() { const g = P(0, PROF)[0], d = P(LARG, 0)[0], n = eclatee(
 function cible(large) {
   etiq.classList.toggle('serre', etroit());
   const l = !large && vue.lieu && lieu(vue.lieu); let b;
-  if (vue.quebec) b = Quebec.cadre(large ? null : vue.region, eclatee()); else if (!l) b = cadreVille();
+  if (vue.champ) b = large ? Champ.MONDE : Champ.cadre(vue); else if (vue.quebec) b = Quebec.cadre(large ? null : vue.region, eclatee()); else if (!l) b = cadreVille();
   else {
     const [x, y] = origine(l.case), n = eclatee() ? plans(l).length : 0, z = n ? etage(l, n-1)+HAUT[l.id]*R : HAUT[l.id]+.4, m = etroit() ? 20 : n ? 150 : 190;
     b = [P(x, y+5)[0]-m, P(x+1.6, y+1.2, z)[1]-18, P(x+5, y)[0]+m, P(x+5, y+5)[1]+25];
     for (const [u, v] of trajet() || []) { b[0] = Math.min(b[0], u-30); b[2] = Math.max(b[2], u+30); b[3] = Math.max(b[3], v+30); }
   }
-  const c = { x: marges.l+14, y: marges.t+14, w: Math.max(120, W-marges.l-marges.r-28), h: Math.max(120, H-marges.t-marges.b-28) }, s = Math.min(c.w/(b[2]-b[0]), c.h/(b[3]-b[1]), vue.quebec ? 7 : 1.9);
+  const c = { x: marges.l+14, y: marges.t+14, w: Math.max(120, W-marges.l-marges.r-28), h: Math.max(120, H-marges.t-marges.b-28) }, s = Math.min(c.w/(b[2]-b[0]), c.h/(b[3]-b[1]), vue.champ ? 1.25 : vue.quebec ? 7 : 1.9);
+  /* Au téléphone, une carte de champ entière serait illisible : on arrive sur la première route, et on glisse. */
+  if (vue.champ && !large && !vue.sujet && s < .42) { const k = vue.vie ? .5 : vue.route != null ? Math.max(s, .48) : .62, d = k > s ? Champ.debut(vue) : b; return { s: k, x: c.x+c.w/2-k*(d[0]+d[2])/2-(k > s && !vue.vie ? c.w*.12 : 0), y: c.y+c.h/2-k*(d[1]+d[3])/2 }; }
   return { s, x: c.x+c.w/2-s*(b[0]+b[2])/2, y: c.y+c.h/2-s*(b[1]+b[3])/2 };
 }
 function mesurer() { W = scene.clientWidth; H = scene.clientHeight; if (W) svg.setAttribute('viewBox', `0 0 ${W} ${H}`); return W > 0; }
 /* Le lieu dont on montre les objets : celui qu'on a choisi ou, si l'on zoome assez, celui qui est au centre. */
 function auFoyer() {
-  if (vue.quebec) return null; if (vue.lieu) return eclatee() ? null : vue.lieu; if (eclatee() || cam.s < SEUIL) return null;
+  if (vue.quebec || vue.champ) return null; if (vue.lieu) return eclatee() ? null : vue.lieu; if (eclatee() || cam.s < SEUIL) return null;
   const cx = (marges.l+W-marges.r)/2, cy = (marges.t+H-marges.b)/2; let m = null, d0 = 360*cam.s;
   for (const l of LIEUX) { const [x, y] = origine(l.case), p = P(x+2.5, y+2.5), d = Math.hypot(cam.x+cam.s*p[0]-cx, (cam.y+cam.s*p[1]-cy)*1.7); if (d < d0) { d0 = d; m = l.id; } } return m;
 }
@@ -84,6 +86,7 @@ function poser() {
   svg.querySelectorAll('[data-plan]').forEach(g => { const c = g.dataset.plan; g.setAttribute('transform', `translate(0 ${lev*+g.dataset.dy})`); g.style.opacity = Math.min(1, lev*1.6)*Calques.etat.couches[c].opacite; });
   const f = auFoyer(); if (f !== foyer) { foyer = f; etiqueter(); }
   if (vue.quebec && !eclatee()) { Quebec.poser(etiq, cam, { g: marges.l, d: W-marges.r, h: marges.t, b: H-marges.b }); reperes.innerHTML = ''; sur.camera(); return; }
+  if (vue.champ) { Champ.poser(etiq, cam, vue.champ); reperes.innerHTML = ''; sur.camera(); return; }
   const cols = { g: [], d: [] };
   for (const e of etiq.children) {
     const x = cam.x+cam.s*+e.dataset.x, y = cam.y+cam.s*(+e.dataset.y+(e.dataset.dy ? lev*+e.dataset.dy : 0));
@@ -112,15 +115,17 @@ function viser(doux = true) {
 const mini = () => Math.min(ajuste, cible(true).s)*.75; let elan = 1;
 /* Reculer encore, une fois la ville au plus petit, fait passer à l'échelle du Québec. */
 function zoomer(f, x = (marges.l+W-marges.r)/2, y = (marges.t+H-marges.b)/2) {
-  if (!cam) return; const m = mini(); if (f < 1 && cam.s <= m*1.001) { elan *= f; if (elan < .72 && !vue.quebec) { elan = 1; sur.large(); } return; } elan = 1;
-  cancelAnimationFrame(img); lev = 1; const s = Math.max(m, Math.min(vue.quebec ? 12 : 4, cam.s*f)), k = s/cam.s; cam = { s, x: x-(x-cam.x)*k, y: y-(y-cam.y)*k }; libre = true; contenir(); poser();
+  if (!cam) return; const m = mini(); if (f < 1 && cam.s <= m*1.001) { elan *= f; if (elan < .72 && !vue.quebec && !vue.champ) { elan = 1; sur.large(); } return; } elan = 1;
+  cancelAnimationFrame(img); lev = 1; const s = Math.max(m, Math.min(vue.quebec ? 12 : vue.champ ? 2.4 : 4, cam.s*f)), k = s/cam.s; cam = { s, x: x-(x-cam.x)*k, y: y-(y-cam.y)*k }; libre = true; contenir(); poser();
 }
 function contenir() { /* on ne perd jamais la ville de vue */
-  const [gx, dx, hy, by] = vue.quebec ? (([a, b, c, d]) => [a, c, b, d])(Quebec.cadre(null, eclatee())) : [P(0, PROF)[0], P(LARG, 0)[0], P(0, 0)[1]-300, P(LARG, PROF)[1]], m = 120; cam.x = Math.min(W-marges.r-m-cam.s*gx, Math.max(marges.l+m-cam.s*dx, cam.x)); cam.y = Math.min(H-marges.b-m-cam.s*hy, Math.max(marges.t+m-cam.s*by, cam.y));
+  const [gx, dx, hy, by] = vue.champ ? [Champ.MONDE[0], Champ.MONDE[2], Champ.MONDE[1], Champ.MONDE[3]] : vue.quebec ? (([a, b, c, d]) => [a, c, b, d])(Quebec.cadre(null, eclatee())) : [P(0, PROF)[0], P(LARG, 0)[0], P(0, 0)[1]-300, P(LARG, PROF)[1]], m = 120; cam.x = Math.min(W-marges.r-m-cam.s*gx, Math.max(marges.l+m-cam.s*dx, cam.x)); cam.y = Math.min(H-marges.b-m-cam.s*hy, Math.max(marges.t+m-cam.s*by, cam.y));
 }
 
 /* ---------- Dessin et étiquettes ---------- */
 function dessiner() {
+  scene.classList.toggle('champ', !!vue.champ); for (const c of Registre.ids) scene.classList.toggle(c, vue.champ === c);
+  if (vue.champ) { svg.innerHTML = `<g id="monde">${Champ.dessiner(vue)}</g>`; return; }
   if (vue.quebec) { svg.innerHTML = `<g id="monde">${Quebec.dessiner(eclatee(), vue.region)}</g>`; return; }
   const l = vue.lieu && lieu(vue.lieu), ecl = eclatee(), on = Calques.allumees(), zone = !l && !ecl && on.length === 1 ? on[0] : null, op = zone ? Calques.etat.couches[zone].opacite : 1;
   const cases = [...LIEUX, { id: 'parc', case: [1, 1] }, ...RESEAU.terrains.map(c => ({ id: 'libre', case: c }))].sort((a, b) => a.case[0]+a.case[1]-b.case[0]-b.case[1]);
@@ -137,7 +142,7 @@ const puces = cs => `<span class="puces" aria-hidden="true">${cs.map(c => `<i cl
 function etiqueter() {
   const l = vue.lieu && lieu(vue.lieu), pos = (p, x = '') => `data-x="${p[0].toFixed(1)}" data-y="${p[1].toFixed(1)}" ${x}`; let h = '';
   const plan = (c, p, dy, a) => `<button type="button" class="nom plan ${c}" data-couche="${c}" ${pos(p, `data-dy="${dy}" data-a="${a}"`)}>${parCouche[c].nom}</button>`;
-  if (vue.quebec) h = eclatee() ? Quebec.plans().map(p => plan(p.c, [p.x, p.y], p.dy, '-50%')).reverse().join('') : Quebec.etiquettes(vue.region);
+  if (vue.champ) h = Champ.etiquettes(vue); else if (vue.quebec) h = eclatee() ? Quebec.plans().map(p => plan(p.c, [p.x, p.y], p.dy, '-50%')).reverse().join('') : Quebec.etiquettes(vue.region);
   else if (eclatee()) {
     if (l) { const [x, y] = origine(l.case), a = 5*(1-R)/2; h = plans(l).map((c, i) => plan(c, P(x+a+.4, y+5-a-.2, -.55), -etage(l, i)*U*.84, '-70%')).reverse().join(''); }
     else h = [...Calques.allumees()].reverse().map((c, i) => plan(c, P(3.4, PROF, 0), -(i+1)*PLAN*U*.84, '-50%')).reverse().join('');
@@ -166,17 +171,17 @@ svg.addEventListener('pointermove', e => {
 const lever = e => { doigts.delete(e.pointerId); if (!doigts.size) scene.classList.remove('glisse'); };
 svg.addEventListener('pointerup', lever); svg.addEventListener('pointercancel', lever);
 svg.addEventListener('click', e => {
-  if (bouge) { bouge = false; return; } const p = e.target.closest('[data-plan]'), g = e.target.closest('[data-lieu]'), r = e.target.closest('[data-region]');
-  if (p && vue.lieu) sur.couche(p.dataset.plan); else if (r && !p) sur.region(r.dataset.region); else if (g) sur.lieu(g.dataset.lieu); else if (p) sur.couche(p.dataset.plan); else sur.fond();
+  if (bouge) { bouge = false; return; } const p = e.target.closest('[data-plan]'), g = e.target.closest('[data-lieu]'), r = e.target.closest('[data-region]'), t = e.target.closest('[data-route]');
+  if (t) sur.route(vue.champ, +t.dataset.route); else if (p && vue.lieu) sur.couche(p.dataset.plan); else if (r && !p) sur.region(r.dataset.region); else if (g) sur.lieu(g.dataset.lieu); else if (p) sur.couche(p.dataset.plan); else sur.fond();
 });
 scene.addEventListener('wheel', e => { if (e.target.closest('[data-hors-carte]')) return; e.preventDefault(); const r = scene.getBoundingClientRect(); zoomer(Math.exp(-Math.max(-60, Math.min(60, e.deltaY*(e.deltaMode ? 16 : 1)))*.0035), e.clientX-r.left, e.clientY-r.top); }, { passive: false });
 scene.addEventListener('scroll', () => scene.scrollTo(0, 0)); etiq.addEventListener('scroll', () => etiq.scrollTo(0, 0));
 new ResizeObserver(() => { if (!scene.clientWidth) return; if (libre && cam) { mesurer(); contenir(); poser(); } else viser(false); }).observe(scene);
 
-const sur = { lieu() {}, couche() {}, fond() {}, camera() {}, region() {}, large() {} };
+const sur = { lieu() {}, couche() {}, fond() {}, camera() {}, region() {}, large() {}, route() {} };
 return {
   sur, rafraichir,
-  montrer(v) { const n = { ...VIDE, ...v }, echelle = n.quebec !== vue.quebec, autre = echelle || n.lieu !== vue.lieu || !!n.force !== !!vue.force; vue = n; if (autre) lev = 0;
+  montrer(v) { const n = { ...VIDE, ...v }, echelle = n.quebec !== vue.quebec || n.champ !== vue.champ, autre = echelle || n.lieu !== vue.lieu || !!n.force !== !!vue.force; vue = n; if (autre) lev = 0;
     if (mesurer() && echelle && cam) { const c = cible(), f = n.quebec ? 1.5 : .6, x = (marges.l+W-marges.r)/2, y = (marges.t+H-marges.b)/2; cam = { s: c.s*f, x: x-(x-c.x)*f, y: y-(y-c.y)*f }; }   /* on arrive en reculant, ou en s'approchant */
     dessiner(); foyer = cam ? auFoyer() : null; etiqueter(); if (mesurer()) viser(); },
   marger(m) { marges = m; }, recentrer: () => viser(), zoomer: f => zoomer(f), mode() { lev = 0; rafraichir(); viser(); },

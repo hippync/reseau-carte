@@ -19,8 +19,8 @@ RESEAU.horizon = { nom: 'À l’horizon', phrase: 'Budgets, ministères et march
    un lieu qui n'existe pas encore (clinique, caisse). */
 RESEAU.trajets = {
  etudes: ['campus', 'campus', 'immeuble', 'immeuble', 'immeuble'],
- maison: ['immeuble', 'maison', 'maison', 'maison', 'maison', 'maison'],
+ maison: ['immeuble', 'maison', 'maison', 'maison', 'maison', 'maison', 'immeuble'],
  ecole: ['ecole', 'ecole', 'ecole', 'ecole', 'ecole'],
- parent: ['maison', 'maison', 'residence', 'residence', 'residence'],
+ parent: ['maison', 'centre', 'maison', 'residence', 'residence', 'residence'],
  logement: ['immeuble', 'immeuble', 'immeuble', 'immeuble', 'immeuble']
 };

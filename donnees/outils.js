@@ -1,5 +1,5 @@
-/* Où consulter, qui fait quoi, public ou privé. Après le signe =, tout est du JSON valide. */
-(window.CARTE ??= {}).outils = {
+/* Les outils de référence : où consulter, qui fait quoi, public ou privé. Une station s'écrit « couche:sujet ». */
+(window.RESEAU ??= {}).outils = {
  "portes": [
   {
    "nom": "Pharmacie",
@@ -7,7 +7,7 @@
    "corps": "Infection urinaire, allergie, renouvellement, vaccin",
    "esprit": "Effets d’un antidépresseur, sommeil, trouble anxieux déjà diagnostiqué",
    "comment": "Se présenter ou appeler",
-   "station": "pharmaciens"
+   "station": "S:pharmaciens"
   },
   {
    "nom": "CLSC",
@@ -15,7 +15,7 @@
    "corps": "Pansement, prélèvement, soutien à domicile",
    "esprit": "Accueil psychosocial sans rendez-vous ni référence",
    "comment": "Appeler le CLSC de son territoire",
-   "station": "clsc"
+   "station": "S:clsc"
   },
   {
    "nom": "GAP",
@@ -23,7 +23,7 @@
    "corps": "Une douleur ou une infection qui dure",
    "esprit": "Un besoin psychosocial pour vous ou un proche",
    "comment": "En ligne, ou au 811, option 3",
-   "station": "gap"
+   "station": "S:gap"
   },
   {
    "nom": "Médecin de famille, IPS ou GMF",
@@ -31,7 +31,7 @@
    "corps": "Suivi, symptômes nouveaux, renouvellement",
    "esprit": "Déprime, anxiété, épuisement",
    "comment": "Appeler votre clinique ou utiliser Rendez-vous santé Québec",
-   "station": "medecin"
+   "station": "S:medecin"
   },
   {
    "nom": "Aire ouverte",
@@ -39,7 +39,7 @@
    "corps": "Sexualité, contraception, dépistage",
    "esprit": "Stress, idées noires, consommation, famille",
    "comment": "Trouver le point de service de sa région",
-   "station": "clsc"
+   "station": "S:clsc"
   },
   {
    "nom": "Urgence de l’hôpital",
@@ -47,7 +47,7 @@
    "corps": "Blessure sérieuse, douleur intense et soudaine",
    "esprit": "Crise avec danger pour soi ou pour les autres",
    "comment": "S’y rendre, ou composer le 911 si la vie est en danger",
-   "station": "urgence"
+   "station": "S:urgence"
   }
  ],
  "quiFaitQuoi": {
@@ -56,70 +56,70 @@
     "id": "ottawa",
     "nom": "Gouvernement fédéral",
     "role": "Verse des transferts, fixe de grands principes et autorise les médicaments (Santé Canada).",
-    "station": "financement",
+    "station": "S:financement",
     "rang": "cote"
    },
    {
     "id": "ministere",
     "nom": "Ministère",
     "role": "Décide des orientations, des lois et du budget.",
-    "station": "ministere",
+    "station": "S:ministere",
     "rang": "axe"
    },
    {
     "id": "sante-quebec",
     "nom": "Santé Québec",
     "role": "Coordonne le réseau et emploie son personnel. Structure en transition.",
-    "station": "sante-quebec",
+    "station": "S:sante-quebec",
     "rang": "axe"
    },
    {
     "id": "etablissements",
     "nom": "Établissements",
     "role": "Offrent les services sur un territoire : hôpital, CLSC, CHSLD, réadaptation, protection de la jeunesse.",
-    "station": "clsc",
+    "station": "S:clsc",
     "rang": "axe"
    },
    {
     "id": "professionnels",
     "nom": "Professionnels",
     "role": "Évaluent, soignent, accompagnent. Une partie travaille hors des établissements, en GMF ou en pharmacie.",
-    "station": "gmf",
+    "station": "S:gmf",
     "rang": "axe"
    },
    {
     "id": "vous",
     "nom": "Vous",
     "role": "Décidez de vos soins, avec l’information utile.",
-    "station": "droits",
+    "station": "S:droits",
     "rang": "axe"
    },
    {
     "id": "ramq",
     "nom": "RAMQ",
     "role": "Assure les personnes, paie les médecins et rembourse les médicaments couverts.",
-    "station": "ramq",
+    "station": "S:ramq",
     "rang": "cote"
    },
    {
     "id": "inesss",
     "nom": "INESSS",
     "role": "Évalue les médicaments et les pratiques, puis fait des recommandations.",
-    "station": "medicaments",
+    "station": "S:medicaments",
     "rang": "cote"
    },
    {
     "id": "sante-publique",
     "nom": "Santé publique",
     "role": "Surveille et protège la santé de toute la population.",
-    "station": "prevention",
+    "station": "S:prevention",
     "rang": "cote"
    },
    {
     "id": "commissaire",
     "nom": "Commissaire et Protecteur du citoyen",
     "role": "Examinent les plaintes, en premier puis en deuxième recours.",
-    "station": "droits",
+    "station": "S:droits",
     "rang": "cote"
    }
   ],
@@ -203,7 +203,7 @@
    "paie": "RAMQ, si le médecin participe",
    "verifier": "Rien à payer avec une carte valide.",
    "domaine": "corps",
-   "station": "public-prive"
+   "station": "S:public-prive"
   },
   {
    "service": "Voir un médecin non participant",
@@ -211,7 +211,7 @@
    "paie": "Vous",
    "verifier": "La RAMQ ne rembourse pas. Demandez le prix par écrit.",
    "domaine": "corps",
-   "station": "public-prive"
+   "station": "S:public-prive"
   },
   {
    "service": "Rencontrer une intervenante au CLSC",
@@ -219,7 +219,7 @@
    "paie": "L’État",
    "verifier": "Aucune référence nécessaire.",
    "domaine": "esprit",
-   "station": "clsc"
+   "station": "S:clsc"
   },
   {
    "service": "Psychothérapie au CLSC ou en GMF",
@@ -227,7 +227,7 @@
    "paie": "L’État",
    "verifier": "Une attente est possible, selon la région.",
    "domaine": "esprit",
-   "station": "sante-mentale"
+   "station": "S:sante-mentale"
   },
   {
    "service": "Psychothérapie en cabinet",
@@ -235,7 +235,7 @@
    "paie": "Vous ou votre assurance",
    "verifier": "Vérifiez le permis de psychothérapeute et le plafond de votre assurance.",
    "domaine": "esprit",
-   "station": "sante-mentale"
+   "station": "S:sante-mentale"
   },
   {
    "service": "Consulter un psychiatre",
@@ -243,7 +243,7 @@
    "paie": "RAMQ, si le médecin participe",
    "verifier": "Une demande de consultation est habituellement nécessaire.",
    "domaine": "esprit",
-   "station": "specialistes"
+   "station": "S:specialistes"
   },
   {
    "service": "Appeler le 811 ou 1 866 APPELLE",
@@ -251,7 +251,7 @@
    "paie": "L’État",
    "verifier": "Gratuit et confidentiel.",
    "domaine": "esprit",
-   "station": "info-811"
+   "station": "S:info-811"
   },
   {
    "service": "Se faire opérer à l’hôpital",
@@ -259,7 +259,7 @@
    "paie": "Régime public",
    "verifier": "Certains extras, comme une chambre privée, peuvent être facturés.",
    "domaine": "corps",
-   "station": "chirurgie"
+   "station": "S:chirurgie"
   },
   {
    "service": "Se faire opérer en clinique privée",
@@ -267,7 +267,7 @@
    "paie": "L’État, si l’hôpital vous y envoie. Sinon, vous",
    "verifier": "Demandez qui paie avant d’accepter.",
    "domaine": "corps",
-   "station": "chirurgie"
+   "station": "S:chirurgie"
   },
   {
    "service": "Résonance magnétique",
@@ -275,7 +275,7 @@
    "paie": "Régime public à l’hôpital",
    "verifier": "En clinique, elle est en général à vos frais ou à ceux de votre assurance.",
    "domaine": "corps",
-   "station": "imagerie"
+   "station": "S:imagerie"
   },
   {
    "service": "Physiothérapie",
@@ -283,7 +283,7 @@
    "paie": "L’État dans le réseau public. Vous ou votre assurance en clinique",
    "verifier": "La CNESST ou la SAAQ peuvent payer après un accident.",
    "domaine": "corps",
-   "station": "readaptation"
+   "station": "S:readaptation"
   },
   {
    "service": "Médicament sur ordonnance",
@@ -291,7 +291,7 @@
    "paie": "Votre régime public ou privé, et vous",
    "verifier": "Une franchise et une coassurance s’appliquent souvent.",
    "domaine": "les deux",
-   "station": "ramq"
+   "station": "S:ramq"
   },
   {
    "service": "Transport en ambulance",
@@ -299,7 +299,7 @@
    "paie": "En partie vous",
    "verifier": "Des exceptions existent, notamment à 65 ans et plus sous conditions.",
    "domaine": "les deux",
-   "station": "urgence"
+   "station": "S:urgence"
   },
   {
    "service": "Dentiste",
@@ -307,7 +307,7 @@
    "paie": "Vous, votre assurance ou un programme public",
    "verifier": "Moins de 10 ans et certaines situations : RAMQ. Un programme fédéral existe aussi.",
    "domaine": "corps",
-   "station": "ramq"
+   "station": "S:ramq"
   },
   {
    "service": "Vivre en CHSLD public",
@@ -315,7 +315,7 @@
    "paie": "L’État et le résident",
    "verifier": "La contribution dépend de la capacité de payer.",
    "domaine": "les deux",
-   "station": "hebergement"
+   "station": "S:hebergement"
   }
  ]
 };

@@ -1,0 +1,26 @@
+/* Le glossaire commun : un mot est écrit une seule fois, dans sa fiche. Les mots en plus viennent de donnees/glossaire.js. */
+const Glossaire = (() => {
+const { N, COUCHES } = Registre, nu = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/œ/g, 'oe'), cleMot = t => nu(t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), par = new Map();
+const ajouter = (mot, def, k, exemple) => { const id = cleMot(mot); if (!par.has(id)) par.set(id, { id, mot, sens: [] }); const m = par.get(id); if (!m.sens.some(s => s.def === def)) m.sens.push({ def, k, exemple }); };
+for (const s of Object.values(N)) for (const [m, d] of s.complet?.mots || []) ajouter(m, d, s.k);
+for (const m of RESEAU.motsEnPlus) ajouter(m.terme, m.definition, m.station, m.exemple);
+const MOTS = [...par.values()].sort((a, b) => a.mot.localeCompare(b.mot, 'fr')), champs = m => [...new Set(m.sens.map(s => s.k[0]))];
+/* Le bon sens d'un mot selon la couche où on le lit. */
+const sens = (m, c) => m.sens.find(s => s.k[0] === c) || m.sens[0];
+/* Les tournures à souligner. Finance et Santé ont leur liste ; ailleurs, le mot lui-même suffit. */
+const TOURNURES = RESEAU.tournures.map(([c, motif, mot]) => ({ c, motif, m: par.get(cleMot(mot)) })), REGLES = Object.fromEntries(COUCHES.map(C => {
+  const l = [...TOURNURES.filter(t => t.c === C.id), ...(['F', 'S'].includes(C.id) ? [] : MOTS.filter(m => champs(m).includes(C.id)).map(m => ({ motif: m.mot.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')+'s?', m })))].filter(t => t.m).sort((a, b) => b.motif.length-a.motif.length);
+  return [C.id, l.length ? { l: l.map(t => ({ re: new RegExp(`^(?:${t.motif})$`, 'iu'), m: t.m })), re: new RegExp(`(?<![\\p{L}\\p{N}-])(?:${l.map(t => t.motif).join('|')})(?![\\p{L}\\p{N}-])`, 'giu') } : null];
+}));
+/* Souligne la première apparition de chaque mot dans une fiche déjà affichée. */
+function souligner(racine, c) {
+  const R = REGLES[c]; if (!R) return; const vus = new Set(), textes = [], w = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT, { acceptNode: t => t.parentElement.closest('a, button, summary, h2, h3, h4, dt, svg, figure, .alerte, .sources, .ariane, .fil, .question, .mots, .lecteur') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  while (w.nextNode()) textes.push(w.currentNode);
+  for (const t of textes) {
+    const s = t.data; let fin = 0; const morceaux = [];
+    for (const x of s.matchAll(R.re)) { const m = R.l.find(q => q.re.test(x[0]))?.m; if (!m || vus.has(m.id)) continue; vus.add(m.id); const b = Object.assign(document.createElement('button'), { type: 'button', className: 'mot', textContent: x[0] }); b.dataset.mot = m.id; b.setAttribute('aria-expanded', 'false'); morceaux.push(s.slice(fin, x.index), b); fin = x.index+x[0].length; }
+    if (morceaux.length) t.replaceWith(...morceaux, s.slice(fin));
+  }
+}
+return { MOTS, trouver: id => par.get(id), sens, champs, souligner, nu, orphelines: TOURNURES.filter(t => !t.m).length };
+})();

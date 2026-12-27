@@ -23,6 +23,11 @@
      430,
      720
     ]
+   ],
+   "encre": "#0B7285",
+   "borne": [
+    140,
+    68
    ]
   },
   {
@@ -45,6 +50,11 @@
      1000,
      390
     ]
+   ],
+   "encre": "#C92A2A",
+   "borne": [
+    268,
+    110
    ]
   },
   {
@@ -67,6 +77,11 @@
      860,
      290
     ]
+   ],
+   "encre": "#1864AB",
+   "borne": [
+    330,
+    652
    ]
   },
   {
@@ -89,6 +104,11 @@
      1190,
      500
     ]
+   ],
+   "encre": "#5F3DC4",
+   "borne": [
+    580,
+    942
    ]
   },
   {
@@ -111,6 +131,11 @@
      1560,
      680
     ]
+   ],
+   "encre": "#2F7A33",
+   "borne": [
+    1108,
+    110
    ]
   },
   {
@@ -133,6 +158,11 @@
      1370,
      290
     ]
+   ],
+   "encre": "#364A5E",
+   "borne": [
+    1370,
+    228
    ]
   }
  ],
@@ -1099,12 +1129,94 @@
  ],
  "liens": [
   [
-   "hausse-de-loyer",
-   "tribunal-du-logement"
+   "chercher-un-logement",
+   "bail",
+   "Avant l’entrée, le propriétaire ne peut exiger que le premier loyer, sans dépôt de garantie."
   ],
   [
    "bail",
-   "tribunal-du-logement"
+   "colocation",
+   "Avec un même bail à plusieurs, on répond en principe de sa seule part."
+  ],
+  [
+   "bail",
+   "tribunal-du-logement",
+   "Le formulaire de bail du Tribunal est obligatoire."
+  ],
+  [
+   "hausse-de-loyer",
+   "tribunal-du-logement",
+   "Sans entente sur la hausse, le propriétaire peut demander au Tribunal de fixer le loyer."
+  ],
+  [
+   "salubrite",
+   "reparations",
+   "Le logement doit être livré en bon état, puis entretenu par des réparations."
+  ],
+  [
+   "reparations",
+   "tribunal-du-logement",
+   "Un risque pour la santé ou la sécurité rend la demande au Tribunal urgente."
+  ],
+  [
+   "reprise-et-eviction",
+   "tribunal-du-logement",
+   "Si le locataire refuse une reprise, c’est au propriétaire de s’adresser au Tribunal."
+  ],
+  [
+   "comites-logement",
+   "tribunal-du-logement",
+   "Le comité informe et défend les locataires. Le Tribunal tranche."
+  ],
+  [
+   "demenager",
+   "assurance-habitation",
+   "On prévient son assureur quand on change d’adresse."
+  ],
+  [
+   "hlm",
+   "supplement-au-loyer",
+   "Dans les deux cas, le loyer correspond à 25 % du revenu du ménage."
+  ],
+  [
+   "cooperatives",
+   "supplement-au-loyer",
+   "Le supplément au loyer peut servir dans une coopérative."
+  ],
+  [
+   "cooperatives",
+   "bail",
+   "La coopérative et le membre sont liés par un bail, comme tout locataire."
+  ],
+  [
+   "itinerance",
+   "supplement-au-loyer",
+   "Un volet du programme vise les personnes qui se retrouvent sans logement."
+  ],
+  [
+   "habitation-des-aines",
+   "renover-et-adapter",
+   "Adapter son domicile, ou choisir un immeuble avec des services : deux façons de vieillir."
+  ],
+  [
+   "mise-de-fonds",
+   "hypotheque",
+   "Avec moins de 20 % de mise de fonds, il faut en général une assurance prêt hypothécaire."
+  ],
+  [
+   "inspection",
+   "notaire",
+   "L’inspection se fait avant de passer chez le notaire."
+  ],
+  [
+   "hypotheque",
+   "notaire",
+   "L’hypothèque doit être faite par un notaire."
+  ],
+  [
+   "notaire",
+   "copropriete",
+   "L’acompte d’un condo neuf peut être gardé dans le compte en fidéicommis d’un notaire."
   ],
   [
    "abordabilite",
@@ -1117,10 +1229,6 @@
   [
    "hlm",
    "demenager"
-  ],
-  [
-   "habitation-des-aines",
-   "renover-et-adapter"
   ],
   [
    "urbanisme-et-zonage",

@@ -3,11 +3,16 @@ const Proprietes = (() => {
 const { COUCHES, REGIONS, parCouche, N, GARES, LIEUX, HORIZON, SOURCES, TRAJETS, VIES, VERIFIE, ref, lieu, objetDe } = Registre, { esc, nb, NET, jour, ICONES, puces, lettre, code, cles, sources, croises, stations } = UI;
 const $ = id => document.getElementById(id), boite = $('proprietes'), corps = $('corps-proprietes');
 const REPERES = [['preuves', 'À garder'], ['delai', 'Délai'], ['contact', 'À qui parler'], ['cout', 'Coût']], ALERTE = '<p class="avis petit">Information générale, pas un avis juridique ni médical. Urgence : 911. Santé : 811.</p>';
+const CONSULTER = '<a class="bouton" href="#consulter">Où consulter ?</a>';
 function peindre(html) { corps.innerHTML = html; boite.hidden = false; corps.scrollTop = 0; }
 /* Le fil d'Ariane : de l'échelle la plus large à l'élément choisi. */
 const fil = (...pas) => `<nav class="ariane" aria-label="Où je suis"><ol><li><a href="#accueil">Ville</a></li>${pas.filter(Boolean).map(([h, t], i, l) => `<li>${i === l.length-1 ? `<span aria-current="page">${esc(t)}</span>` : `<a href="#${h}">${esc(t)}</a>`}</li>`).join('')}</ol></nav>`;
 const filQc = (...pas) => fil(...pas).replace('<a href="#accueil">Ville</a>', pas[0] ? '<a href="#quebec">Québec</a>' : '<span aria-current="page">Québec</span>');
 const pasLieu = l => [l === HORIZON ? 'horizon' : 'lieu-'+l.id, l.court || l.nom], masques = ks => { const n = ks.filter(k => !Calques.visible(k)).length; return n ? `<p class="prevue petit">${n > 1 ? `${n} sujets sont masqués` : '1 sujet est masqué'} par vos réglages de couches. <button type="button" class="texte" data-act="defaut">Tout rétablir</button></p>` : ''; };
+/* Le fil d'Ariane d'une carte de champ : la carte, la route, le sujet. */
+const filChamp = (C, ...pas) => `<nav class="ariane" aria-label="Où je suis"><ol><li>${pas.length ? `<a href="#${C.cle}">Carte ${C.nom}</a>` : `<span aria-current="page">Carte ${C.nom}</span>`}</li>${pas.map(([h, t], i) => `<li>${i === pas.length-1 ? `<span aria-current="page">${esc(t)}</span>` : `<a href="#${h}">${esc(t)}</a>`}</li>`).join('')}</ol></nav>`;
+/* Les endroits de la ville où un sujet se passe, au plus précis. */
+const dansLaVille = (k, ls) => `<ul class="liste">${ls.map(l => { const o = l !== HORIZON && objetDe(l, k); return `<li><a href="#${pasLieu(l)[0]}${o ? '--'+o.id : ''}"><span><b>${esc(l.nom)}</b><span class="second">${esc(o ? o.nom : l.phrase)}</span></span>${puces(Calques.presentes(l))}</a></li>`; }).join('')}</ul>`;
 const listeLieux = ls => `<ul class="liste">${ls.map(l => `<li><a href="#${pasLieu(l)[0]}"><span><b>${esc(l.nom)}</b><span class="second">${esc(l.phrase)}</span></span>${puces(Calques.presentes(l))}</a></li>`).join('')}</ul>`;
 
 /* ---------- Échelle du Québec ---------- */
@@ -37,6 +42,7 @@ function unLieu(l) {
     ${masques(l.st)}
     ${gares.length ? `<details class="plus" ${l === HORIZON ? 'open' : ''}><summary>${l === HORIZON ? 'L’effet ici' : 'Ce qui se croise ici'} (${gares.length})</summary>${croises(gares)}</details>` : ''}
     ${l === HORIZON ? '' : `<details class="plus"><summary>Les sujets par couche (${vus.length})</summary><div class="pile">${Calques.presentes(l).map(c => `<section class="couche ${c}"><h4>${lettre(c)}<span>${parCouche[c].nom}</span></h4><ul class="liste">${vus.filter(k => k[0] === c).map(k => `<li><a href="#${ref(k)}"><span><b>${esc(N[k].nom)}${N[k].vide ? ' <small>prévue</small>' : ''}</b></span></a></li>`).join('')}</ul></section>`).join('')}</div></details>`}
+    ${['pharmacie', 'ecole'].includes(l.id) ? CONSULTER : ''}
     ${sources(l.gares.flatMap(i => cles(GARES[i].sources)), VERIFIE)}`);
 }
 function unObjet(l, o) {
@@ -46,38 +52,36 @@ function unObjet(l, o) {
 }
 function uneCouche(C) {
   const c = C.id, ls = LIEUX.filter(l => l.st.some(k => k[0] === c && Calques.passe(k))), pretes = C.stations.filter(s => s.definition).length, seule = Calques.etat.isole === c;
-  peindre(`${fil(['', 'Couche '+C.nom])}<h2 tabindex="-1" class="avec-lettre">${lettre(c)}<span>${C.nom}</span></h2><p>${esc(C.resume)}</p>
+  peindre(`${filChamp(C, ['', 'Liste des sujets'])}<h2 tabindex="-1" class="avec-lettre">${lettre(c)}<span>${C.nom}</span></h2><p>${esc(C.resume)}</p>
     <dl class="fiche"><div><dt>Sujets</dt><dd>${C.stations.length}</dd></div><div><dt>Fiches rédigées</dt><dd>${pretes}</dd></div><div><dt>Lieux touchés</dt><dd>${ls.length} sur ${LIEUX.length}</dd></div></dl>
-    <div class="rang souple"><button type="button" class="bouton ${seule ? '' : 'plein'}" data-isoler="${c}">${seule ? 'Rétablir les autres' : 'Isoler la couche'}</button></div>
+    <div class="rang souple"><button type="button" class="bouton" data-ville="${c}">${seule ? 'Voir la ville' : 'Voir cette couche dans la ville'}</button></div>
     ${C.indicateur ? `<h3>Au Québec</h3><ul class="liste"><li><a href="#quebec" data-indicateur="${c}"><span><b>${esc(C.indicateur.nom)}</b><span class="second">Les 17 régions, avec les vrais chiffres.</span></span></a></li></ul>` : ''}
-    <h3>Sous-catégories</h3><ul class="liste">${C.lignes.map((l, i) => `<li><a href="#${C.cle}-${i+1}"><span><b>${esc(l.nom)}</b><span class="second">${esc(C.stations.filter(s => s.ligne === i).map(s => s.nom).join(', '))}</span></span></a></li>`).join('')}</ul>
+    <h3>Les routes de la carte</h3><ul class="liste">${C.lignes.map((l, i) => `<li><a href="#${C.cle}-${i+1}"><span><b>${esc(l.nom)}</b><span class="second">${esc(C.stations.filter(s => s.ligne === i).map(s => s.nom).join(', '))}</span></span></a></li>`).join('')}</ul>
     <h3>Dans la ville</h3><div class="pile">${ls.map(l => `<section class="couche ${c}"><h4><a href="#lieu-${l.id}">${esc(l.nom)}</a></h4><ul class="liste">${l.st.filter(k => k[0] === c && Calques.passe(k)).map(k => `<li><a href="#${ref(k)}"><span><b>${esc(N[k].nom)}</b>${N[k].question ? `<span class="second">${esc(N[k].question)}</span>` : ''}</span></a></li>`).join('')}</ul></section>`).join('')}</div>`);
 }
 function uneLigne(C, i) {
-  const ks = C.stations.filter(s => s.ligne === i).map(s => C.id+':'+s.id), ici = ks.filter(k => N[k].lieux.length), non = ks.filter(k => !N[k].lieux.length);
-  peindre(`${fil([C.cle, 'Couche '+C.nom], ['', C.lignes[i].nom])}<h2 tabindex="-1">${esc(C.lignes[i].nom)}</h2><p class="second">${nb(ks.length, 'sujet')} dans cette sous-catégorie.</p>
-    ${ici.length ? `<h3>Sur la carte</h3>${stations(ici)}` : ''}${non.length ? `<h3>Pas encore d’adresse</h3>${stations(non)}` : ''}`);
+  const ks = C.stations.filter(s => s.ligne === i).map(s => C.id+':'+s.id), l = C.lignes[i], suite = (i+1)%C.lignes.length;
+  peindre(`${filChamp(C, ['', l.nom])}<h2 tabindex="-1">${esc(l.nom)}</h2>${l.question ? `<p class="question">${esc(l.question)}</p>` : ''}${l.resume ? `<p>${esc(l.resume)}</p>` : ''}
+    <h3>${nb(ks.length, 'sujet')} sur cette route</h3>${stations(ks)}<a class="bouton" href="#${C.cle}-${suite+1}">Route suivante : ${esc(C.lignes[suite].nom)}</a>`);
 }
-function uneStation(k, l, venu, pref) {
+function uneStation(k, l, venu, pref, champ) {
   const s = N[k], C = parCouche[s.c], o = l && l !== HORIZON && objetDe(l, k, pref), dit = Registre.raison(o, k), autres = s.lieux.filter(q => q !== l);
   const texte = s.vide ? '<p class="prevue"><b>Fiche prévue.</b> Elle n’est pas encore écrite. Elle le sera quand son contenu aura été vérifié.</p>' : `<p class="question">${esc(s.question)}</p>${s.orientation ? '<p class="alerte"><b>Danger immédiat ? Composez le 911.</b> Idées suicidaires : 1 866 APPELLE (277-3553), jour et nuit.</p>' : ''}<p>${esc(s.definition)}</p>${s.alerte ? `<p class="prevue">${esc(s.alerte)}</p>` : ''}${s.points?.length ? `<ul class="points">${s.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}${s.reperes ? `<dl class="reperes">${REPERES.map(([r, n]) => `<div><dt>${n}</dt><dd ${s.reperes[r] ? '' : 'class="second"'}>${esc(s.reperes[r] || 'Non précisé dans les pages lues.')}</dd></div>`).join('')}</dl>` : ''}${Schemas.toutLire(s)}`;
-  peindre(`${venu ? `<a class="retour ${s.c}" href="#vie-${venu.vie.id}">${ICONES.retour}Revenir au parcours</a>` : fil(l && pasLieu(l), o && [`lieu-${l.id}--${o.id}`, o.nom], ['', s.nom])}
-    <div class="fil">${code(k)}<a href="#${C.cle}">${C.nom}</a><a href="#${C.cle}-${s.ligne+1}">${esc(C.lignes[s.ligne].nom)}</a></div><h2 tabindex="-1">${esc(s.nom)}</h2>
+  peindre(`${venu ? `<a class="retour ${s.c}" href="#vie-${venu.vie.id}">${ICONES.retour}Revenir au parcours</a>` : champ ? filChamp(C, [`${C.cle}-${s.ligne+1}`, C.lignes[s.ligne].nom], ['', s.nom]) : fil(l && pasLieu(l), o && [`lieu-${l.id}--${o.id}`, o.nom], ['', s.nom])}
+    ${champ && !venu ? '' : `<div class="fil">${code(k)}<a href="#${C.cle}">${C.nom}</a><a href="#${C.cle}-${s.ligne+1}">${esc(C.lignes[s.ligne].nom)}</a></div>`}<h2 tabindex="-1" data-sujet="${s.c}">${esc(s.nom)}</h2>
     ${l && !Calques.visible(k) && !venu ? `<p class="prevue petit">Ce sujet est masqué sur la carte. <button type="button" class="texte" data-montrer="${k}">L’afficher</button></p>` : ''}
     ${o || dit ? `<p class="pourquoi ${s.c}"><b>${o ? esc(o.nom)+'.' : 'Pourquoi ici ?'}</b> ${esc(dit || o.phrase)}</p>` : ''}${texte}
-    ${l ? '' : '<p class="second">Ce sujet n’a pas encore d’adresse dans la ville.</p>'}
-    <div class="rang souple"><button type="button" class="bouton favori" data-favori="${k}" aria-pressed="${Calques.estFavori(k)}">${ICONES.favori}<span>${Calques.estFavori(k) ? 'Dans les favoris' : 'Garder'}</span></button></div>
+    <div class="rang souple">${champ ? '' : `<a class="bouton" href="#carte-${ref(k)}">Carte ${C.nom}</a>`}<button type="button" class="bouton favori" data-favori="${k}" aria-pressed="${Calques.estFavori(k)}">${ICONES.favori}<span>${Calques.estFavori(k) ? 'Dans les favoris' : 'Garder'}</span></button></div>
     ${s.g.length ? `<h3>Ce que ça touche</h3><div class="pile">${s.g.map(g => { const q = GARES[g].de === k ? GARES[g].vers : GARES[g].de; return `<a class="lien ${q[0]}" href="#${ref(q)}">${code(q)}<b>${esc(N[q].nom)}</b><span>${esc(GARES[g].texte)}</span></a>`; }).join('')}</div>` : ''}
-    ${autres.length ? `<h3>Aussi à cette adresse</h3>${listeLieux(autres)}` : ''}
-    ${sources([...cles(s.sources), ...s.g.flatMap(g => cles(GARES[g].sources))], s.verifie || VERIFIE, s.origine || '')}${ALERTE}`);
+    ${autres.length ? `<h3>${champ ? 'Dans la ville' : 'Aussi à cette adresse'}</h3>${dansLaVille(k, autres)}` : ''}${s.c === 'S' ? CONSULTER : ''}${champ && !s.lieux.length ? '<p class="second">Ce sujet n’a pas encore d’endroit dans la ville.</p>' : ''}
+    ${sources([...cles(s.sources), ...s.g.flatMap(g => cles(GARES[g].sources))], s.verifie || VERIFIE, s.origine || '')}${ALERTE}`); Glossaire.souligner(corps, s.c);
 }
 function lesParcours() {
-  peindre(`${fil(['', 'Parcours'])}<h2 tabindex="-1">Parcours de vie</h2><p class="second">On passe d’un lieu à l’autre, et d’une couche à l’autre.</p><ul class="liste">${VIES.map(v => `<li><a href="#vie-${v.id}"><span><b>${esc(v.titre)}</b><span class="second">${esc(v.resume)}</span></span>${puces([...new Set(v.etapes.map(e => e.station[0]))])}</a></li>`).join('')}</ul>
-    <p class="prevue"><b>Trois autres parcours attendent un lieu.</b> Attendre un enfant, arriver au Québec et aider un enfant qui va mal à l’école passent par une clinique ou une caisse, qui ne sont pas encore dessinées.</p>`);
+  peindre(`${fil(['', 'Parcours'])}<h2 tabindex="-1">Parcours de vie</h2><p class="second">Des situations racontées pas à pas. Personne ne passe forcément par toutes les étapes.</p>${[['Dans la ville', v => TRAJETS[v.id]], ['D’une carte à l’autre', v => !TRAJETS[v.id] && !v.champ], ...COUCHES.map(C => [`Sur la carte ${C.nom}`, v => v.champ === C.id])].map(([nom, f]) => [nom, VIES.filter(f)]).filter(q => q[1].length).map(([nom, l]) => `<h3>${nom}</h3><ul class="liste">${l.map(v => `<li><a href="#vie-${v.id}"><span><b>${esc(v.titre)}</b><span class="second">${esc(v.resume)}</span></span>${puces([...new Set(v.etapes.map(e => e.station[0]))])}</a></li>`).join('')}</ul>`).join('')}`);
 }
 function uneEtape(vie, pas) {
   const T = TRAJETS[vie.id], e = vie.etapes;
-  peindre(`${fil(['parcours', 'Parcours'], ['', vie.titre])}<h2 tabindex="-1">${esc(vie.titre)}</h2><ol class="etapes">${e.map((q, j) => `<li class="${j <= pas ? 'fait' : ''} ${j === pas ? 'ici' : ''}">${code(q.station)}<div><button type="button" data-etape="${j}" ${j === pas ? 'aria-current="step"' : ''}>${esc(N[q.station].nom)}</button>${j === 0 || T[j] !== T[j-1] ? `<p><b>${esc(lieu(T[j]).nom)}</b></p>` : ''}${j === pas ? `<p>${esc(q.texte)}</p><a href="#${ref(q.station)}">Voir la fiche</a>` : ''}</div></li>`).join('')}</ol>
+  peindre(`${fil(['parcours', 'Parcours'], ['', vie.titre])}<h2 tabindex="-1">${esc(vie.titre)}</h2><p class="second">${esc(vie.resume)}</p><ol class="etapes">${e.map((q, j) => `<li class="${j <= pas ? 'fait' : ''} ${j === pas ? 'ici' : ''}">${code(q.station)}<div><button type="button" data-etape="${j}" ${j === pas ? 'aria-current="step"' : ''}>${esc(N[q.station].nom)}</button>${T && (j === 0 || T[j] !== T[j-1]) ? `<p><b>${esc(lieu(T[j]).nom)}</b></p>` : ''}${j === pas ? `<p>${esc(q.texte)}</p><a href="#${ref(q.station)}">Voir la fiche</a>` : ''}</div></li>`).join('')}</ol>
     ${sources(e.flatMap(q => cles(q.sources)), VERIFIE)}<div class="rang colle"><button type="button" class="bouton plein" data-etape="${pas < e.length-1 ? pas+1 : 0}" data-suite>${pas < e.length-1 ? 'Étape suivante' : 'Recommencer'}</button><a class="bouton" href="#parcours">Fermer</a></div>`);
   const li = corps.querySelector('.ici'); corps.scrollTop = Math.max(0, li.offsetTop+li.offsetHeight-corps.clientHeight+110);
 }
@@ -91,7 +95,7 @@ function pageSources() {
   <section><h2>Une ville inventée</h2><p>Cette ville n’existe pas. Elle est de taille moyenne pour ressembler un peu à beaucoup d’endroits. Une version village et une version Nord demanderaient l’avis de gens qui y vivent.</p></section>
   <section><h2>Des faits vérifiés</h2><p>Les faits viennent de pages officielles, lues le ${jour(VERIFIE)}, sauf ${l.filter(s => !s.relue).length} dont le site refuse notre outil de lecture (${[...new Set(l.filter(s => !s.relue).map(s => s.organisme))].join(', ')}). Elles sont signalées dans les fiches.</p></section>
   <section><h2>De vraies régions</h2><p>À l’échelle du Québec, les 17 régions et leurs chiffres sont réels. Les fichiers viennent de Données Québec (licence CC-BY 4.0) ; les parts et les taux sont nos calculs. Le contour est simplifié, et le littoral vient de Natural Earth.</p></section>
-  <section><h2>Des lieux qui manquent</h2><p>${LIEUX.length} lieux sont dessinés. La clinique, l’hôpital, la caisse et l’hôtel de ville n’y sont pas encore. ${places} sujets sur ${Object.keys(N).length} ont une adresse ; les autres se trouvent par la recherche ou par les sous-catégories.</p></section>
+  <section><h2>Des lieux qui manquent</h2><p>${LIEUX.length} lieux sont dessinés. La clinique, l’hôpital, la caisse et l’hôtel de ville n’y sont pas encore. ${places} sujets sur ${Object.keys(N).length} ont une adresse ; tous se trouvent sur la carte de leur champ.</p></section>
   <section><h2>Des fiches à écrire</h2><p>Finance et Santé ont toutes leurs fiches. ${p('E')} sujets d’Éducation, ${p('L')} de Logement et ${p('D')} de Droits sont écrits. Les autres portent la mention « prévue ». Les tarifs changent souvent en janvier et en juillet : avant une décision, ouvrez la page officielle.</p></section>
   <section><h2>Des droits, pas des conseils</h2><p>Un délai n’est écrit que si une page officielle le donne. La rubrique « À garder » est une suggestion générale de notre part, pas une liste officielle. Le site de la CNESST refuse notre outil de lecture : les fiches sur le salaire et le harcèlement au travail restent donc prévues.</p></section>
   <section><h2>Un projet indépendant</h2><p>Sans lien avec le gouvernement du Québec.</p></section></div>

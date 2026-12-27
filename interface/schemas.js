@@ -27,7 +27,7 @@ const SECTIONS = {
   piege: p => encadre('Le piège fréquent', `<b>${esc(p.titre)}.</b> ${esc(p.texte)}`),
   quebec: t => encadre('Au Québec', esc(t)),
   confondre: l => `<h3>À ne pas confondre</h3>${paires(l)}`,
-  mots: l => `<h3>Mots à connaître</h3>${paires(l)}`
+  mots: l => `<div class="mots"><h3>Mots à connaître</h3>${paires(l)}</div>`
 };
 /* Les liens expliqués, à l'intérieur d'une même couche. */
 const voisins = s => s.avec.length ? `<details class="plus voisins"><summary>À lire aussi (${s.avec.length})</summary><ul class="liste avec-code">${s.avec.map(([q, t]) => `<li><a href="#${ref(q)}">${code(q)}<span><b>${esc(N[q].nom)}</b><span class="second">${esc(t)}</span></span></a></li>`).join('')}</ul></details>` : '';

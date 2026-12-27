@@ -5,15 +5,35 @@
   "resume": "De la grossesse à la maternelle.",
   "etapes": [
    {
-    "station": "S:medecin",
-    "texte": "Un médecin peut suivre la grossesse. Une sage-femme aussi, si la personne est en bonne santé et la grossesse, normale.",
+    "station": "S:ips",
+    "texte": "Un suivi de grossesse peut se faire avec un médecin, une IPS ou une sage-femme. La sage-femme, si la personne est en bonne santé et la grossesse, normale.",
     "sources": [
      "sage-femme"
     ]
    },
    {
+    "station": "S:imagerie",
+    "texte": "L’échographie fait partie des examens proposés.",
+    "sources": []
+   },
+   {
+    "station": "S:droits",
+    "texte": "Vous pouvez discuter de vos préférences et poser vos conditions.",
+    "sources": []
+   },
+   {
+    "station": "S:hospitalisation",
+    "texte": "La naissance peut avoir lieu à l’hôpital, en maison de naissance ou à domicile.",
+    "sources": []
+   },
+   {
     "station": "S:depistage",
     "texte": "Des tests sont offerts à la naissance, comme le dépistage sanguin et celui de la surdité.",
+    "sources": []
+   },
+   {
+    "station": "S:sante-mentale",
+    "texte": "La dépression après une naissance est fréquente et se soigne. Parlez-en tôt.",
     "sources": []
    },
    {
@@ -127,6 +147,11 @@
     "sources": [
      "interet-hypotheque"
     ]
+   },
+   {
+    "station": "L:assurance-habitation",
+    "texte": "On déménage. On assure l’habitation, et le revenu qui la paie. La municipalité enverra aussi un compte de taxe foncière.",
+    "sources": []
    }
   ]
  },
@@ -141,6 +166,11 @@
     "sources": [
      "domicile"
     ]
+   },
+   {
+    "station": "S:services-sociaux",
+    "texte": "La personne qui aide a aussi besoin d’aide : on peut demander du répit et du soutien.",
+    "sources": []
    },
    {
     "station": "L:renover-et-adapter",
@@ -158,7 +188,7 @@
    },
    {
     "station": "S:hebergement",
-    "texte": "Le CHSLD offre des soins et de la surveillance quand les besoins augmentent.",
+    "texte": "Le CHSLD offre des soins et de la surveillance quand les besoins augmentent. Dans un milieu public, une contribution est à payer.",
     "sources": [
      "missions"
     ]
@@ -173,7 +203,7 @@
  {
   "id": "arrivee",
   "titre": "J’arrive au Québec",
-  "resume": "Se soigner, se loger, apprendre la langue.",
+  "resume": "Se soigner, se loger, apprendre la langue. Le système ne fonctionne sans doute pas comme dans votre pays d’origine.",
   "etapes": [
    {
     "station": "S:carte-soleil",
@@ -181,6 +211,21 @@
     "sources": [
      "admissibilite"
     ]
+   },
+   {
+    "station": "S:public-prive",
+    "texte": "Avant de consulter, demander si le médecin participe au régime public.",
+    "sources": []
+   },
+   {
+    "station": "S:info-811",
+    "texte": "Appeler pour un conseil gratuit, même sans médecin.",
+    "sources": []
+   },
+   {
+    "station": "S:gap",
+    "texte": "Trouver un rendez-vous quand on n’a pas de médecin.",
+    "sources": []
    },
    {
     "station": "F:institutions",
@@ -210,6 +255,16 @@
     "sources": [
      "ecole-publique"
     ]
+   },
+   {
+    "station": "S:services-sociaux",
+    "texte": "L’exil et l’isolement pèsent. Du soutien existe, pour vous et votre famille.",
+    "sources": []
+   },
+   {
+    "station": "S:droits",
+    "texte": "Vous pouvez poser des questions, refuser un soin et porter plainte.",
+    "sources": []
    }
   ]
  },
@@ -290,6 +345,404 @@
    {
     "station": "S:inegalites",
     "texte": "Tout le monde ne court pas le même risque : le logement fait partie des conditions qui jouent sur la santé.",
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "premiere-paie",
+  "champ": "F",
+  "titre": "Comprendre sa première paie",
+  "resume": "Du montant brut au compte de banque, puis au reste de la vie.",
+  "etapes": [
+   {
+    "station": "F:impots",
+    "texte": "Ce qui est retenu, et à quel taux.",
+    "sources": []
+   },
+   {
+    "station": "F:retraite",
+    "texte": "Une cotisation au RRQ aujourd’hui, une rente plus tard.",
+    "sources": []
+   },
+   {
+    "station": "F:revenus-publics",
+    "texte": "Où arrivent vos retenues.",
+    "sources": []
+   },
+   {
+    "station": "F:budget",
+    "texte": "Répartir ce qui reste.",
+    "sources": []
+   },
+   {
+    "station": "F:epargne",
+    "texte": "En garder une part pour vous.",
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "banque",
+  "champ": "F",
+  "titre": "Comment fonctionne une banque ?",
+  "resume": "Elle reçoit, elle prête, et quelqu’un la surveille.",
+  "etapes": [
+   {
+    "station": "F:epargne",
+    "texte": "Vous déposez de l’argent.",
+    "sources": []
+   },
+   {
+    "station": "F:institutions",
+    "texte": "La banque en prête une grande partie.",
+    "sources": []
+   },
+   {
+    "station": "F:credit",
+    "texte": "Quelqu’un d’autre emprunte, avec intérêts.",
+    "sources": []
+   },
+   {
+    "station": "F:politique-monetaire",
+    "texte": "La Banque du Canada influence le taux.",
+    "sources": []
+   },
+   {
+    "station": "F:surveillance",
+    "texte": "Des organismes protègent les dépôts.",
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "croissance",
+  "champ": "F",
+  "titre": "Comment une entreprise finance sa croissance ?",
+  "resume": "De l’idée de projet jusqu’à l’entrée en Bourse.",
+  "etapes": [
+   {
+    "station": "F:choix-investissement",
+    "texte": "Vérifier que le projet crée de la valeur.",
+    "sources": []
+   },
+   {
+    "station": "F:partage-profits",
+    "texte": "Réinvestir d’abord ses propres profits.",
+    "sources": []
+   },
+   {
+    "station": "F:structure-capital",
+    "texte": "Doser la dette et les nouveaux actionnaires.",
+    "sources": []
+   },
+   {
+    "station": "F:evaluation",
+    "texte": "Estimer ce que vaut l’entreprise.",
+    "sources": []
+   },
+   {
+    "station": "F:marches",
+    "texte": "Vendre des titres au public.",
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "taux",
+  "champ": "F",
+  "titre": "Pourquoi les taux d’intérêt influencent-ils l’économie ?",
+  "resume": "Un seul chiffre, et tout le réseau bouge.",
+  "etapes": [
+   {
+    "station": "F:politique-monetaire",
+    "texte": "La banque centrale change le taux directeur.",
+    "sources": []
+   },
+   {
+    "station": "F:credit",
+    "texte": "Les prêts coûtent plus ou moins cher.",
+    "sources": []
+   },
+   {
+    "station": "F:choix-investissement",
+    "texte": "Des projets deviennent rentables, ou cessent de l’être.",
+    "sources": []
+   },
+   {
+    "station": "F:actifs",
+    "texte": "Le prix des obligations s’ajuste.",
+    "sources": []
+   },
+   {
+    "station": "F:depenses-publiques",
+    "texte": "Le service de la dette de l’État suit.",
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "paie",
+  "champ": "F",
+  "titre": "Le trajet de votre paie",
+  "resume": "Un même dollar traverse les six routes, dans l’ordre.",
+  "etapes": [
+   {
+    "station": "F:budget",
+    "texte": "Votre paie arrive. Vous payez le loyer et gardez une part.",
+    "sources": []
+   },
+   {
+    "station": "F:institutions",
+    "texte": "Votre institution garde ce dépôt et le prête à d’autres.",
+    "sources": []
+   },
+   {
+    "station": "F:actifs",
+    "texte": "Dans votre CELI, vous achetez un fonds d’actions.",
+    "sources": []
+   },
+   {
+    "station": "F:choix-investissement",
+    "texte": "Ce fonds détient des entreprises, qui investissent et embauchent.",
+    "sources": []
+   },
+   {
+    "station": "F:revenus-publics",
+    "texte": "Salaires et profits sont imposés, ce qui finance les services publics.",
+    "sources": []
+   },
+   {
+    "station": "F:finance-comportementale",
+    "texte": "Taux de change, modèles et biais humains influencent le résultat.",
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "genou",
+  "champ": "S",
+  "titre": "Une douleur au genou qui ne passe pas",
+  "resume": "Du premier contact au rétablissement. Après une marche en montagne, le genou de Samuel enfle et la douleur dure depuis trois semaines.",
+  "etapes": [
+   {
+    "station": "S:info-811",
+    "texte": "Au 811, option 1, une infirmière écarte l’urgence et conseille une consultation.",
+    "sources": []
+   },
+   {
+    "station": "S:medecin",
+    "texte": "L’examen du genou oriente le diagnostic. Une ordonnance d’imagerie est remise.",
+    "sources": []
+   },
+   {
+    "station": "S:imagerie",
+    "texte": "L’image confirme une lésion au ménisque, sans besoin d’opérer tout de suite.",
+    "sources": []
+   },
+   {
+    "station": "S:readaptation",
+    "texte": "Des exercices guidés redonnent force et stabilité.",
+    "sources": []
+   },
+   {
+    "station": "S:ramq",
+    "texte": "La visite médicale et l’examen à l’hôpital sont couverts. La physiothérapie au privé ne l’est pas.",
+    "sources": []
+   },
+   {
+    "station": "S:acces",
+    "texte": "L’attente a compté à chaque étape : rendez-vous, examen, physiothérapie.",
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "anxiete",
+  "champ": "S",
+  "titre": "Une anxiété qui s’installe",
+  "resume": "De la première écoute au mieux-être. Depuis deux mois, Mélanie dort mal, évite ses amis et manque des journées de travail.",
+  "etapes": [
+   {
+    "station": "S:info-811",
+    "texte": "Au 811, option 2, une personne l’écoute et lui propose des ressources près de chez elle.",
+    "sources": []
+   },
+   {
+    "station": "S:clsc",
+    "texte": "À l’accueil psychosocial, on évalue la situation. Aucune référence n’est exigée.",
+    "sources": []
+   },
+   {
+    "station": "S:sante-mentale",
+    "texte": "Un groupe sur l’anxiété commence, avec des outils à utiliser à la maison.",
+    "sources": []
+   },
+   {
+    "station": "S:specialistes",
+    "texte": "Une psychiatre donne son avis, seulement si les premiers soins ne suffisent pas.",
+    "sources": []
+   },
+   {
+    "station": "S:public-prive",
+    "texte": "Mélanie compare : thérapie gratuite avec attente, ou au privé avec son assurance.",
+    "sources": []
+   },
+   {
+    "station": "S:prevention",
+    "texte": "Sommeil, activité et entourage aident à prévenir une rechute.",
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "sans-medecin",
+  "champ": "S",
+  "titre": "Je n’ai pas de médecin de famille",
+  "resume": "Quatre portes ouvertes en attendant. Être sur une liste d’attente ne veut pas dire rester sans soins.",
+  "etapes": [
+   {
+    "station": "S:carte-soleil",
+    "texte": "Une carte valide est nécessaire pour s’inscrire.",
+    "sources": []
+   },
+   {
+    "station": "S:medecin",
+    "texte": "S’inscrire au GAMF pour un suivi à long terme.",
+    "sources": []
+   },
+   {
+    "station": "S:gap",
+    "texte": "Utiliser le GAP pour un besoin ponctuel.",
+    "sources": []
+   },
+   {
+    "station": "S:pharmaciens",
+    "texte": "Demander d’abord au pharmacien pour plusieurs problèmes courants.",
+    "sources": []
+   },
+   {
+    "station": "S:ips",
+    "texte": "Une IPS peut devenir la personne qui vous suit.",
+    "sources": []
+   },
+   {
+    "station": "S:clsc",
+    "texte": "Pour une difficulté psychologique ou sociale, aller à l’accueil du CLSC.",
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "911",
+  "champ": "S",
+  "titre": "Après un appel au 911",
+  "resume": "Ce qui se passe quand tout va vite. Le conjoint d’Ana s’effondre à la maison. Elle compose le 911.",
+  "etapes": [
+   {
+    "station": "S:urgence",
+    "texte": "L’équipe de répartition guide Ana, puis l’ambulance arrive. À l’hôpital, il passe en priorité.",
+    "sources": []
+   },
+   {
+    "station": "S:imagerie",
+    "texte": "Un scanner est fait sans attendre.",
+    "sources": []
+   },
+   {
+    "station": "S:hospitalisation",
+    "texte": "Il reste sous surveillance, et l’équipe prépare déjà la suite.",
+    "sources": []
+   },
+   {
+    "station": "S:readaptation",
+    "texte": "Il réapprend certains gestes.",
+    "sources": []
+   },
+   {
+    "station": "S:services-sociaux",
+    "texte": "Ana est ébranlée. Une travailleuse sociale l’aide à son tour.",
+    "sources": []
+   },
+   {
+    "station": "S:public-prive",
+    "texte": "Le séjour est couvert. L’ambulance peut être facturée.",
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "ado",
+  "champ": "S",
+  "titre": "J’ai 15 ans et ça ne va pas",
+  "resume": "Des portes faites pour les jeunes. Il y a plusieurs façons de parler à quelqu’un, sans attendre et sans frais.",
+  "etapes": [
+   {
+    "station": "S:info-811",
+    "texte": "Appeler le 811, option 2, à toute heure.",
+    "sources": []
+   },
+   {
+    "station": "S:droits",
+    "texte": "À partir de 14 ans, on peut en général consentir seul à ses soins.",
+    "sources": []
+   },
+   {
+    "station": "S:clsc",
+    "texte": "Aire ouverte accueille les 12 à 25 ans, sans rendez-vous dans plusieurs points de service.",
+    "sources": []
+   },
+   {
+    "station": "S:sante-mentale",
+    "texte": "Un intervenant propose un soutien adapté.",
+    "sources": []
+   },
+   {
+    "station": "S:services-sociaux",
+    "texte": "Si la maison n’est pas un lieu sûr, la DPJ protège, jour et nuit.",
+    "sources": []
+   },
+   {
+    "station": "S:urgence",
+    "texte": "En danger maintenant : 911, ou 1 866 APPELLE.",
+    "sources": []
+   }
+  ]
+ },
+ {
+  "id": "medicament",
+  "champ": "S",
+  "titre": "La vie d’un médicament",
+  "resume": "Du laboratoire à votre table de chevet. Entre une découverte et une ordonnance, plusieurs organismes disent oui ou non.",
+  "etapes": [
+   {
+    "station": "S:recherche",
+    "texte": "Des essais auprès de volontaires mesurent les effets.",
+    "sources": []
+   },
+   {
+    "station": "S:medicaments",
+    "texte": "Santé Canada autorise, puis l’INESSS évalue la valeur du traitement.",
+    "sources": []
+   },
+   {
+    "station": "S:ministere",
+    "texte": "Le ministre décide de l’inscrire ou non sur la liste.",
+    "sources": []
+   },
+   {
+    "station": "S:ramq",
+    "texte": "Le régime public rembourse selon les règles.",
+    "sources": []
+   },
+   {
+    "station": "S:medecin",
+    "texte": "Une personne autorisée le prescrit si c’est le bon choix pour vous.",
+    "sources": []
+   },
+   {
+    "station": "S:pharmaciens",
+    "texte": "La pharmacie vérifie les interactions et vous conseille.",
     "sources": []
    }
   ]

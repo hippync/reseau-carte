@@ -23,7 +23,14 @@
      600,
      90
     ]
-   ]
+   ],
+   "encre": "#00736C",
+   "borne": [
+    250,
+    966
+   ],
+   "question": "Comment prendre soin de soi et connaître ses droits ?",
+   "resume": "Tout ce qui se passe avant une consultation : prévenir, dépister, demander conseil, prouver son identité, consulter son dossier et faire respecter ses droits."
   },
   {
    "nom": "Première ligne",
@@ -61,7 +68,14 @@
      720,
      920
     ]
-   ]
+   ],
+   "encre": "#1D5BB0",
+   "borne": [
+    800,
+    920
+   ],
+   "question": "Qui consulter en premier et comment y avoir accès ?",
+   "resume": "La première ligne est la porte d’entrée du réseau, pour le corps comme pour l’esprit. Elle règle la plupart des besoins courants et dirige vers des services spécialisés quand il le faut."
   },
   {
    "nom": "Hôpital et spécialités",
@@ -91,7 +105,14 @@
      1230,
      680
     ]
-   ]
+   ],
+   "encre": "#B3265A",
+   "borne": [
+    1312,
+    680
+   ],
+   "question": "Comment fonctionne la prise en charge spécialisée ?",
+   "resume": "Quand la première ligne ne suffit pas, l’hôpital et les spécialistes prennent le relais : urgence, psychiatrie, examens, opérations, séjours et formation de la relève."
   },
   {
    "nom": "Soins dans la durée",
@@ -113,7 +134,14 @@
      1400,
      580
     ]
-   ]
+   ],
+   "encre": "#6A3FB5",
+   "borne": [
+    1400,
+    518
+   ],
+   "question": "Comment accompagner une personne au-delà d’une consultation ?",
+   "resume": "Certains besoins durent des mois ou des années. Cette ligne suit l’accompagnement : santé mentale, domicile, réadaptation, hébergement, soutien social et fin de vie."
   },
   {
    "nom": "Organisation et argent",
@@ -143,7 +171,14 @@
      860,
      370
     ]
-   ]
+   ],
+   "encre": "#855B00",
+   "borne": [
+    1092,
+    180
+   ],
+   "question": "Qui organise, finance et administre le système ?",
+   "resume": "Derrière chaque rendez-vous, il y a des décideurs, des gestionnaires, un assureur public et des impôts. Cette ligne montre qui décide, qui gère et qui paie."
   },
   {
    "nom": "Grands enjeux",
@@ -173,7 +208,14 @@
      1240,
      230
     ]
-   ]
+   ],
+   "encre": "#B0410F",
+   "borne": [
+    1120,
+    920
+   ],
+   "question": "Qu’est-ce qui transforme le système de santé ?",
+   "resume": "Vieillissement, personnel, attente, données, médicaments, inégalités : six forces qui touchent toutes les autres lignes et expliquent une bonne partie des débats actuels."
   }
  ],
  "stations": [
@@ -1406,37 +1448,44 @@
   [
    "carte-soleil",
    "ramq",
-   "La carte est la preuve. La RAMQ est l’assureur qui la délivre et paie les services couverts."
+   "La carte est la preuve. La RAMQ est l’assureur qui la délivre et paie les services couverts.",
+   1
   ],
   [
    "info-811",
    "gap",
-   "L’option 3 du 811 mène au GAP, pour les personnes sans médecin de famille ni IPS."
+   "L’option 3 du 811 mène au GAP, pour les personnes sans médecin de famille ni IPS.",
+   1
   ],
   [
    "medecin",
    "remuneration",
-   "La façon de payer un médecin influence le nombre de visites, leur durée et le suivi."
+   "La façon de payer un médecin influence le nombre de visites, leur durée et le suivi.",
+   1
   ],
   [
    "clsc",
    "domicile",
-   "Le CLSC évalue les besoins et organise le soutien à la maison."
+   "Le CLSC évalue les besoins et organise le soutien à la maison.",
+   1
   ],
   [
    "hospitalisation",
    "readaptation",
-   "La réadaptation commence souvent pendant le séjour et se poursuit après le congé."
+   "La réadaptation commence souvent pendant le séjour et se poursuit après le congé.",
+   1
   ],
   [
    "hebergement",
    "vieillissement",
-   "Plus la population vieillit, plus la demande de milieux de vie avec soins augmente."
+   "Plus la population vieillit, plus la demande de milieux de vie avec soins augmente.",
+   1
   ],
   [
    "acces",
    "urgence",
-   "Quand les autres portes sont fermées, l’urgence déborde."
+   "Quand les autres portes sont fermées, l’urgence déborde.",
+   1
   ],
   [
    "prevention",
