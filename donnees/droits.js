@@ -3,7 +3,7 @@
 (window.RESEAU ??= {}).droits = {
  "nom": "Droits",
  "statut": "en-preparation",
- "resume": "Travail, achats, famille, égalité, justice, État.",
+ "resume": "Travail, dettes, famille, justice.",
  "lignes": [
   {
    "nom": "Travail",

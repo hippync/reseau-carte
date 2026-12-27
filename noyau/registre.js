@@ -1,6 +1,6 @@
 /* Le registre : relie cartes, sujets et correspondances. Aucune interface, aucun état. */
 const Registre = (() => {
-const COUCHES = RESEAU.couches.map(c => ({ ...RESEAU[c.cle], ...c })), parCouche = Object.fromEntries(COUCHES.map(c => [c.id, c])), GARES = RESEAU.gares, SOURCES = RESEAU.sources;
+const COUCHES = RESEAU.couches.map(c => ({ ...RESEAU[c.cle], ...c, plus: RESEAU.plusLoin[c.id] })), parCouche = Object.fromEntries(COUCHES.map(c => [c.id, c])), GARES = RESEAU.gares, SOURCES = RESEAU.sources;
 /* N : tous les sujets. avec : les liens expliqués dans la même carte ; change : ceux qui sont dessinés, les correspondances ; g : les liens vers une autre carte. */
 const N = {}; for (const c of COUCHES) for (const s of c.stations) N[c.id+':'+s.id] = { ...s, k: c.id+':'+s.id, c: c.id, vide: !s.definition, complet: s.complet || RESEAU.fiches[c.cle]?.[s.id], majeure: !!(s.complet || RESEAU.fiches[c.cle]?.[s.id])?.chapitres, avec: [], change: [], g: [] };
 for (const c of COUCHES) for (const [a, b, t, dessine] of c.liens) if (t) { const x = c.id+':'+a, y = c.id+':'+b, ou = dessine ? 'change' : 'avec'; N[x][ou].push([y, t]); N[y][ou].push([x, t]); }

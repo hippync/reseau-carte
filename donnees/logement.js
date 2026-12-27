@@ -1,7 +1,7 @@
 (window.RESEAU ??= {}).logement = {
  "nom": "Logement",
  "statut": "en-preparation",
- "resume": "Louer, acheter, droits, aide.",
+ "resume": "Louer, acheter, se défendre.",
  "lignes": [
   {
    "nom": "Louer",

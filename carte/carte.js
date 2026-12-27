@@ -12,7 +12,7 @@ function cible(large) {
   if (!large && !vue.sujet && s < (document.documentElement.classList.contains('grand') ? .56 : .48)) { const k = vue.route != null ? Math.max(s, .48) : .62, d = k > s ? Champ.debut(vue) : b; return { s: k, x: k > s ? c.x+138-k*d[0] : c.x+c.w/2-k*(d[0]+d[2])/2, y: c.y+Math.max(20, c.h/2-k*(d[3]-d[1])/2)-k*d[1] }; }
   return { s, x: c.x+c.w/2-s*(b[0]+b[2])/2, y: c.y+c.h/2-s*(b[1]+b[3])/2 };
 }
-function poser(s) { svg.querySelector('#monde')?.setAttribute('transform', `translate(${cam.x} ${cam.y}) scale(${cam.s})`); Champ.poser(etiq, cam, vue.champ, s); sur.camera(); }
+function poser(s) { svg.querySelector('#monde')?.setAttribute('transform', `translate(${cam.x} ${cam.y}) scale(${cam.s})`); Champ.poser(etiq, cam, vue, s, (s ?? cam.s) > ajuste*1.2, W-marges.l-marges.r); sur.camera(); }
 function viser(doux = true) {
   if (!vue.champ || !mesurer()) return; const v = cible(), y = scene.getBoundingClientRect().top; if (cam) cam.y += haut-y; haut = y;      /* si l'en-tête change de hauteur, la carte ne saute pas */
   ajuste = v.s; libre = false; cancelAnimationFrame(img);

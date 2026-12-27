@@ -17,10 +17,14 @@ const TYPES = {
 };
 const figure = f => `<figure><figcaption><h3>${esc(f.titre)}</h3>${f.sous ? `<p class="second">${esc(f.sous)}</p>` : ''}</figcaption>${TYPES[f.type](f)}${f.note ? `<p class="second petit">${esc(f.note)}</p>` : ''}</figure>`;
 const encadre = (titre, t) => `<div class="exemple"><h3>${titre}</h3><p>${t}</p></div>`;
+const pas = l => `<ol>${l.map(e => `<li>${esc(e)}</li>`).join('')}</ol>`;
+/* Des étapes qui commencent par un verbe (« Lire l’avis ») disent quoi faire : elles sortent de « Tout lire ». Les autres expliquent un mécanisme. */
+const agir = s => { const e = s.complet?.etapes; return !!e && e.filter(t => /(^|[,:] )(?:En |Se |S’|Ne (?:rien|pas) )?[\p{L}]+(?:er|ir|re)(?![\p{L}])/u.test(t.split('.')[0])).length > e.length/2; };
+const quoiFaire = s => agir(s) ? `<div class="complet agir"><h3>Quoi faire</h3>${pas(s.complet.etapes)}</div>` : '';
 const SECTIONS = {
   role: t => `<h3>Son rôle</h3><p>${esc(t)}</p>`,
   corps: l => paires(l),
-  etapes: l => `<h3>Comment ça marche</h3><ol>${l.map(e => `<li>${esc(e)}</li>`).join('')}</ol>`,
+  etapes: l => `<h3>Comment ça marche</h3>${pas(l)}`,
   schemas: l => l.map(figure).join(''),
   intervenants: l => `<h3>Qui intervient</h3>${paires(l)}`,
   exemple: t => encadre('Un exemple inventé', esc(t)),
@@ -43,8 +47,6 @@ const PARTIES = {
 };
 const DABORD = [...new Set(['texte', 'schemas', 'paires', ...Object.keys(PARTIES)])];
 const chapitre = c => `<details class="chapitre"><summary><h3>${esc(c.titre)}</h3><span>${esc(c.sous)}</span></summary><div>${(c.dabord ? DABORD : Object.keys(PARTIES)).map(k => c[k] ? PARTIES[k](c[k]) : '').join('')}</div></details>`;
-/* Les autres liens expliqués, à l'intérieur d'une même carte. */
-const voisins = s => s.avec.length ? `<details class="voisins"><summary>À lire aussi (${s.avec.length})</summary>${liste(s.avec)}</details>` : '';
-const toutLire = s => s.complet?.chapitres ? `<div class="complet ${s.c}">${[...s.complet.chapitres, { titre: 'Mots à connaître', sous: 'Les mots importants, en clair', paires: s.complet.mots }].map(chapitre).join('')}${voisins(s)}</div>` : s.complet ? `<details class="complet ${s.c}"><summary><span class="ferme">Tout lire</span><span class="ouvert">Réduire</span></summary><div>${Object.entries(s.complet).map(([k, v]) => SECTIONS[k](v)).join('')}${voisins(s)}</div></details>` : '';
-return { toutLire };
+const toutLire = s => s.complet?.chapitres ? `<div class="complet ${s.c}">${[...s.complet.chapitres, { titre: 'Mots à connaître', sous: 'Les mots importants, en clair', paires: s.complet.mots }].map(chapitre).join('')}</div>` : s.complet ? `<details class="complet ${s.c}"><summary><span class="ferme">Tout lire</span><span class="ouvert">Réduire</span></summary><div>${Object.entries(s.complet).filter(([k]) => k !== 'etapes' || !agir(s)).map(([k, v]) => SECTIONS[k](v)).join('')}</div></details>` : '';
+return { toutLire, quoiFaire };
 })();

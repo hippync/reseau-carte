@@ -1,7 +1,7 @@
 (window.RESEAU ??= {}).sante = {
  "nom": "Santé",
  "statut": "en-ligne",
- "resume": "Soins, santé mentale, droits, accès.",
+ "resume": "Où consulter, santé mentale.",
  "lignes": [
   {
    "nom": "Ma santé",
