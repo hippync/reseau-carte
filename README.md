@@ -69,7 +69,7 @@ Ensuite : `node outils/verifier.mjs`
 
 Dans la fiche, ajouter `complet` : `etapes`, `exemple` (inventé, et présenté comme tel), `confondre` et `mots` (paires titre, texte). Pour Finance et Santé, la suite est dans `donnees/fiches-finance.js` et `donnees/fiches-sante.js`. `interface/schemas.js` liste les sections et les schémas possibles.
 
-Une station majeure a `chapitres` et `mots`, dans `complet` ou, pour Finance et Santé, dans le fichier de fiches. Un chapitre a un `titre`, un `sous` (une courte phrase), puis, au besoin : `texte`, `avantages`, `faire`, `pieges`, `schemas` (dont un exemple chiffré), `paires` et `liens` (vers d'autres fiches). Avec `dabord: true`, les schémas et les paires passent avant les conseils. Le premier modèle est `credit`, dans `donnees/fiches-finance.js`.
+Une station majeure a `chapitres` et `mots`, dans `complet` ou, pour Finance et Santé, dans le fichier de fiches. Un chapitre a un `titre`, un `sous` (une courte phrase), puis, au besoin : `texte`, `avantages`, `faire`, `pieges`, `schemas` (dont un exemple chiffré), `paires` et `liens` (vers d'autres fiches). Avec `dabord: true`, les schémas et les paires passent avant les conseils. Le premier modèle est `credit`, dans `donnees/fiches-finance.js`. Sur la carte, une station qui a des chapitres reçoit d'elle-même un plus gros point et un nom en gras : il y en a cinq par carte.
 
 ## Règles de contenu
 

@@ -138,7 +138,7 @@
      480
     ],
     [
-     1145,
+     1040,
      480
     ]
    ],
@@ -5356,7 +5356,7 @@
    "nom": "Victimes d’un crime",
    "ligne": 4,
    "motsCles": "IVAC, indemnisation, police, agression, CAVAC, violence conjugale, violence sexuelle, viol, témoin, témoigner, plainte, porter plainte, menace, voie de fait, SOS, 810, interdiction de contact, procureur, trousse",
-   "x": 1145,
+   "x": 1040,
    "y": 480,
    "cote": "h",
    "pourquoi": "L’aide existe même si on ne va pas à la police.",
