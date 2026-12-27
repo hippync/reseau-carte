@@ -8,7 +8,7 @@ Cinq cartes, comme des plans de métro. Chaque station répond à une question, 
 
 ### [Ouvrir le site : hippync.github.io/reseau-carte](https://hippync.github.io/reseau-carte/)
 
-<a href="https://hippync.github.io/reseau-carte/"><img src="docs/images/accueil.webp" width="860" alt="L’accueil du site : un immeuble de cinq étages, un étage par carte."></a>
+<a href="https://hippync.github.io/reseau-carte/"><img src="docs/images/accueil.webp" width="860" alt="L’accueil du site : le mode d’emploi en trois étapes, les cinq thèmes et un immeuble de cinq étages."></a>
 
 </div>
 
@@ -26,11 +26,11 @@ Les **170 sujets** sont écrits, et 138 montrent leurs sources, avec la date de 
 
 ## Comment ça marche
 
-1. **Choisir un étage.** L’accueil est un immeuble. Chaque étage est une carte.
-2. **Toucher une station.** Chaque couleur est une ligne, chaque point est un sujet. Un trait blanc bordé de noir veut dire qu’on peut changer de ligne.
-3. **Lire la fiche.** La réponse courte est en haut. Le reste s’ouvre au besoin.
+1. **Choisissez un thème.** Finance, Éducation, Santé, Logement ou Droits. Chaque thème a sa carte.
+2. **Touchez un rond.** Chaque rond est un sujet. Les plus gros sont les plus importants.
+3. **Lisez la réponse.** La réponse courte est en haut. Le reste s’ouvre au besoin.
 
-La recherche mène partout.
+On peut aussi chercher un mot, ou ouvrir la liste des sujets.
 
 <div align="center">
 <img src="docs/images/carte.webp" width="860" alt="La carte Éducation : six lignes de couleur. Cinq stations ont un plus gros point et un nom en gras.">

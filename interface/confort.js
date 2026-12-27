@@ -1,6 +1,6 @@
 /* Lire à sa façon : texte plus grand, contraste, sans animation. Les choix restent dans le navigateur. */
 const Confort = (() => {
-const REGLAGES = [['grand', 'Texte plus grand', 'Les fiches, les listes et les noms des stations.'], ['contraste', 'Contraste plus fort', 'Des textes et des contours plus foncés.'], ['calme', 'Sans animation', 'On passe d’un écran à l’autre d’un coup.']];
+const REGLAGES = [['grand', 'Texte plus grand', 'Les fiches, les listes et les noms sur la carte.'], ['contraste', 'Contraste plus fort', 'Des textes et des contours plus foncés.'], ['calme', 'Sans animation', 'On passe d’un écran à l’autre d’un coup.']];
 const racine = document.documentElement, boite = document.getElementById('confort'), CLE = 'municipalite-confort';
 let choix = {}; try { choix = JSON.parse(localStorage.getItem(CLE)) || {}; } catch { /* mémoire indisponible : on fait sans */ }
 const appliquer = () => { for (const [c] of REGLAGES) racine.classList.toggle(c, !!choix[c]); };

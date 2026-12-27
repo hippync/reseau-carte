@@ -19,6 +19,8 @@ Le site est fait de fichiers simples : aucune dépendance, aucun serveur, aucune
 2. **La carte** : six lignes, une station par sujet. Un trait blanc bordé de noir est une correspondance : on change de ligne.
 3. **La fiche** : la réponse courte, puis « Tout lire ». Une station essentielle montre des chapitres à la place.
 
+L’accueil explique ces trois gestes avec trois dessins : choisissez un thème, touchez un rond, lisez la réponse.
+
 Avant d’ajouter une page, un bouton ou un réglage, se demander s’il tient dans ces trois gestes.
 
 ## Règles de contenu
@@ -93,6 +95,17 @@ La commande dit si tout est cohérent. Regarder ensuite la page sur ordinateur e
 Les adresses : `#finance` (une carte), `#finance-2` (une ligne), `#finance-liste` (la liste), `#f-budget` (un sujet).
 
 ## Règles de design
+
+**Simple pour tous, dès 16 ans.** On doit pouvoir se servir du site en lisant très peu. Un bouton important a un mot, pas seulement un dessin. Une chose a un seul nom à l’écran, dans des mots courants :
+
+| À l’écran | Dans le code et ce guide |
+| --- | --- |
+| thème, carte | couche, étage |
+| rond, sujet | station |
+| sujets liés | correspondance |
+| Accueil | immeuble |
+
+**Pas d’appel par erreur.** Un numéro de téléphone s’écrit en texte. Il n’est jamais un lien : une touche de trop pourrait appeler le 911.
 
 **Lisible.** Chaque carte a une couleur, un nom et un pictogramme, les mêmes partout. Sur l’accueil, les noms sont une liste à côté du dessin, jamais posés dessus. Le site reste clair même sur un appareil en mode sombre : toute nouvelle fenêtre doit avoir sa couleur de fond.
 
