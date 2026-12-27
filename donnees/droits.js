@@ -3139,13 +3139,13 @@
    "motsCles": "document public demande ministère ville municipalité CAI dossier personnel rectification refus caviardé contrat",
    "pourquoi": "Ce qui se décide au loin laisse des documents, et on peut les demander.",
    "question": "Puis-je voir un document du gouvernement ?",
-   "definition": "Oui, en général. Toute personne peut demander un document à un organisme public. Elle peut aussi demander les renseignements que l’organisme détient sur elle, et les faire corriger.",
+   "definition": "Oui, en général. Un organisme public doit montrer ses documents aux personnes qui le demandent. On peut aussi demander les renseignements qu’il détient sur soi, et les faire corriger.",
    "x": 1330,
    "y": 300,
    "cote": "d",
    "points": [
     "Mieux vaut écrire. Après une demande faite à l’oral, on ne peut pas contester un refus.",
-    "Les ministères, les villes, les écoles et les hôpitaux sont visés. Il y a près de 3 000 organismes.",
+    "Les ministères, les villes, les écoles et les hôpitaux sont visés. Certains documents peuvent être refusés, par exemple pour la sécurité publique.",
     "En cas de refus ou de silence, on peut demander une révision à la Commission d’accès à l’information."
    ],
    "reperes": {
