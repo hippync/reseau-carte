@@ -2274,7 +2274,7 @@
     "Notarié, olographe ou devant témoins. Sans lui, la loi décide du partage."
    ]
   ],
-  "cas": "Une rente RRQ de 1 000 $ par mois à 65 ans devient 640 $ à 60 ans, ou 1 588 $ à 72 ans."
+  "cas": "Une rente RRQ de 1 000 $ par mois à 65 ans tombe entre 640 $ et 700 $ si on la demande à 60 ans. Elle monte à 1 588 $ si on attend 72 ans."
  },
  "marches": {
   "mots": [
@@ -2288,7 +2288,7 @@
    ],
    [
     "Marché monétaire",
-    "Prêts de moins d’un an entre grands acteurs."
+    "Des prêts à court terme, comme les bons du Trésor."
    ],
    [
     "Marché des changes",
@@ -2546,7 +2546,7 @@
     "Immobilier, matières premières, capital privé, cryptoactifs."
    ]
   ],
-  "cas": "Un seul FNB d’actions mondiales peut contenir des milliers d’entreprises.",
+  "cas": "Un FNB qui suit un indice boursier regroupe les actions de cet indice, parfois des centaines.",
   "schemas": [
    {
     "type": "barres",
@@ -2921,7 +2921,7 @@
       "Entreprise mature, prête à publier ses résultats"
      ]
     ],
-    "note": "Au Québec, le taux général d’impôt combiné des sociétés est de 26,5 % en 2026. Les PME admissibles paient moins."
+    "note": "Au Québec, le taux général d’impôt des sociétés est de 26,5 % en 2026 : 15 % au fédéral et 11,5 % au Québec. Les PME admissibles paient moins."
    }
   ],
   "piege": {
@@ -2980,7 +2980,7 @@
    ],
    [
     "Multiples",
-    "Comparer avec des entreprises semblables, par exemple 6 fois le BAIIA."
+    "Comparer avec des entreprises semblables. Pour une PME, c’est souvent de 3 à 6 fois le BAIIA."
    ],
    [
     "PAPE",
@@ -3041,13 +3041,13 @@
   "schemas": [
    {
     "type": "barres",
-    "titre": "D’où vient l’argent du Québec : 168,4 G$",
-    "sous": "Budget 2026-2027, prévisions en milliards de dollars.",
+    "titre": "D’où vient l’argent du Québec : 168,3 G$",
+    "sous": "Prévisions pour 2026-2027, en milliards de dollars (décembre 2026).",
     "lignes": [
      {
       "nom": "Impôt des particuliers",
-      "valeur": 50.9,
-      "affiche": "50,9 G$"
+      "valeur": 51.3,
+      "affiche": "51,3 G$"
      },
      {
       "nom": "Transferts fédéraux",
@@ -3056,23 +3056,23 @@
      },
      {
       "nom": "Taxes à la consommation",
-      "valeur": 30.7,
-      "affiche": "30,7 G$"
+      "valeur": 31,
+      "affiche": "31,0 G$"
      },
      {
       "nom": "Impôts des sociétés",
-      "valeur": 14.7,
-      "affiche": "14,7 G$"
+      "valeur": 14.5,
+      "affiche": "14,5 G$"
      },
      {
       "nom": "Cotisations santé",
-      "valeur": 9.5,
-      "affiche": "9,5 G$"
+      "valeur": 9.6,
+      "affiche": "9,6 G$"
      },
      {
       "nom": "Sociétés d’État",
-      "valeur": 5.9,
-      "affiche": "5,9 G$"
+      "valeur": 5.3,
+      "affiche": "5,3 G$"
      },
      {
       "nom": "Autres revenus",
@@ -3107,47 +3107,47 @@
     "L’enveloppe confiée à un ministère."
    ]
   ],
-  "cas": "La santé et les services sociaux représentent environ 41 % des dépenses du Québec en 2026-2027.",
+  "cas": "La santé représente environ 40 % des dépenses du Québec en 2026-2027.",
   "schemas": [
    {
     "type": "barres",
     "titre": "Où va l’argent du Québec : 171,6 G$",
-    "sous": "Budget 2026-2027, prévisions en milliards de dollars.",
+    "sous": "Prévisions pour 2026-2027, en milliards de dollars (décembre 2026).",
     "lignes": [
      {
-      "nom": "Santé et services sociaux",
-      "valeur": 70,
-      "affiche": "70,0 G$"
+      "nom": "Santé",
+      "valeur": 69.4,
+      "affiche": "69,4 G$"
      },
      {
       "nom": "Éducation",
-      "valeur": 24.4,
-      "affiche": "24,4 G$"
+      "valeur": 23.6,
+      "affiche": "23,6 G$"
      },
      {
       "nom": "Enseignement supérieur",
-      "valeur": 11.8,
-      "affiche": "11,8 G$"
+      "valeur": 14.6,
+      "affiche": "14,6 G$"
      },
      {
       "nom": "Service de la dette",
-      "valeur": 10.5,
-      "affiche": "10,5 G$"
+      "valeur": 10.7,
+      "affiche": "10,7 G$"
      },
      {
       "nom": "Famille",
-      "valeur": 10.1,
-      "affiche": "10,1 G$"
+      "valeur": 10.7,
+      "affiche": "10,7 G$"
      },
      {
       "nom": "Transports",
-      "valeur": 7.9,
-      "affiche": "7,9 G$"
+      "valeur": 8,
+      "affiche": "8,0 G$"
      },
      {
       "nom": "Autres dépenses",
-      "valeur": 36.9,
-      "affiche": "36,9 G$"
+      "valeur": 34.6,
+      "affiche": "34,6 G$"
      }
     ]
    }
@@ -3202,10 +3202,10 @@
    {
     "type": "calcul",
     "titre": "Comment naît un déficit",
-    "sous": "Le même budget du Québec, en milliards de dollars.",
+    "sous": "Le même budget du Québec, en milliards de dollars (prévisions de décembre 2026).",
     "lignes": [
      [
-      "168,4",
+      "168,3",
       "Revenus"
      ],
      [
@@ -3217,11 +3217,11 @@
       "Provision pour imprévus"
      ],
      [
-      "= −5,2",
+      "= −5,3",
       "Déficit comptable"
      ]
     ],
-    "note": "Le gouvernement emprunte pour combler ce manque, et l’emprunt s’ajoute à la dette. Une loi exige aussi des versements au Fonds des générations, qui sert à réduire la dette. En les comptant (2,5 G$), le solde passe à −7,7 G$."
+    "note": "Le gouvernement emprunte pour combler ce manque, et l’emprunt s’ajoute à la dette. Une loi exige aussi des versements au Fonds des générations, qui sert à réduire la dette. En les comptant (2,6 G$), le manque atteint 8,0 G$, une fois les montants arrondis."
    },
    {
     "type": "tableau",
@@ -3252,7 +3252,7 @@
       "Non, au budget de fonctionnement"
      ]
     ],
-    "note": "À Montréal, les taxes représentent environ les deux tiers des revenus de la Ville."
+    "note": "À Montréal, les dépenses courantes sont payées surtout par les taxes."
    }
   ]
  },
@@ -3264,7 +3264,7 @@
    ],
    [
     "Bon du Trésor",
-    "Un emprunt de moins d’un an."
+    "Un emprunt à court terme. On l’achète moins cher que la somme remboursée à la fin."
    ],
    [
     "Dette sur PIB",
@@ -3275,7 +3275,7 @@
     "L’avis d’agences sur la capacité de rembourser."
    ]
   ],
-  "cas": "La dette nette du Québec est prévue à 37,9 % du PIB au 31 mars 2027.",
+  "cas": "La dette du Québec est prévue à 37,8 % du PIB au 31 mars 2027. Depuis avril 2026, le gouvernement parle de « passif financier net » plutôt que de « dette nette ».",
   "piege": {
    "titre": "Confondre déficit et dette",
    "texte": "Le déficit est le manque d’une année. La dette est le total accumulé."
@@ -3377,7 +3377,7 @@
     "type": "courbe",
     "titre": "Pourquoi perdre fait si mal",
     "sous": "L’aversion aux pertes, en une courbe illustrative.",
-    "note": "La douleur descend plus bas que la joie ne monte. Selon la théorie des perspectives de Kahneman et Tversky, une perte pèse environ deux fois plus qu’un gain égal. Résultat : on vend trop tôt ses gagnants et on garde trop longtemps ses perdants. Quelle spécialité répond à quelle question ?DomaineQuestion centraleOutilsMétiersInternationaleQue vaut cet argent ailleurs ?Taux de change, couvertureCambiste, trésorierQuantitativeQuelle est la probabilité ?Python, statistiques, simulationAnalyste quantitatifComportementalePourquoi agit-on ainsi ?Expériences, donnéesChercheur, conseillerFintechPeut-on faire plus simple ?API, IA, infonuagiqueDéveloppeur, chef de produitDurableQuel est l’impact réel ?Normes ISSB, données ESGAnalyste ESGThéorieQuel est le juste prix ?MEDAF, actualisationChercheur, évaluateurCes domaines se combinent : un robot-conseiller utilise la théorie, le calcul et la technologie."
+    "note": "La douleur descend plus bas que la joie ne monte. Selon la théorie des perspectives de Kahneman et Tversky, une perte pèse environ deux fois plus qu’un gain égal. Résultat : on vend trop tôt ses gagnants et on garde trop longtemps ses perdants."
    }
   ],
   "piege": {
@@ -3389,7 +3389,7 @@
   "mots": [
    [
     "Robot-conseiller",
-    "Un portefeuille géré par des règles automatisées, à frais réduits."
+    "Un portefeuille géré en ligne, surtout par des règles automatiques."
    ],
    [
     "Chaîne de blocs",
@@ -3397,14 +3397,14 @@
    ],
    [
     "Système bancaire ouvert",
-    "Partager ses données financières de façon sécurisée avec d’autres services."
+    "Partager ses données financières avec d’autres services, sans donner son mot de passe."
    ],
    [
     "Regtech",
     "Automatiser la conformité et la détection de fraude."
    ]
   ],
-  "cas": "Montréal compte des acteurs connus du commerce et des paiements, dont Lightspeed et Nuvei."
+  "cas": "Au Canada, le système bancaire ouvert arrive par étapes. En décembre 2026, les règles finales n’étaient pas encore publiées."
  },
  "finance-durable": {
   "mots": [

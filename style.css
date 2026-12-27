@@ -3,7 +3,7 @@
 @font-face { font-family: Overpass; src: url(polices/overpass-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: Inter; src: url(polices/inter-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
 :root {
-  --bleu: #2468D8; color-scheme: light !important;      /* le site est clair, même si l'appareil est en mode sombre */
+  --bleu: #2468D8; color-scheme: only light !important;      /* le site est clair, même si l’appareil est en mode sombre ; « only » empêche le navigateur de l’assombrir de force */
   --surface: #FFFFFF; --texte: #241330; --second: #5F5069; --filet: #E4DCE9; --bord: #A797B2; --lien: #1A54B5; --rouge: #B3151F;
   --titre: Overpass, Inter, system-ui, sans-serif; --corps: Inter, system-ui, sans-serif;
   --marge: max(5vw, 16px); --entete: 60px; --vert: #EDE6F1; --ombre: 0 1px 2px #24133014, 0 8px 28px #2413301f;

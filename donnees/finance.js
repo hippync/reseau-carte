@@ -382,7 +382,14 @@
    "question": "Pourquoi payer pour un malheur qui n’arrivera peut-être pas ?",
    "definition": "Payer une petite somme connue pour éviter une grosse perte imprévue.",
    "motsCles": "Assurance vie, invalidité, habitation, auto",
-   "origine": "Sources : ARC, Retraite Québec, CFFP (Université de Sherbrooke), EDSC. Exemples de calcul simplifiés. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "assurance-fonctionnement",
+    "assurance-invalidite",
+    "assurance-vie",
+    "saaq-police"
+   ]
   },
   {
    "id": "impots",
@@ -434,7 +441,15 @@
    "question": "Qu’est-ce qui remplace le salaire quand il s’arrête ?",
    "definition": "Remplacer le salaire, puis transmettre ce qui reste.",
    "motsCles": "RRQ, PSV, régime d’employeur, testament",
-   "origine": "Sources : ARC, Retraite Québec, CFFP (Université de Sherbrooke), EDSC. Exemples de calcul simplifiés. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "rrq-calcul",
+    "rrq-age",
+    "sv-quand",
+    "testament-formes",
+    "succession-sans-testament"
+   ]
   },
   {
    "id": "marches",
@@ -446,7 +461,11 @@
    "question": "À qui va l’argent quand vous achetez une action ?",
    "definition": "Les lieux, surtout électroniques, où les prix se forment.",
    "motsCles": "Monétaire, actions, obligations, devises, dérivés",
-   "origine": "Sources : Banque du Canada, AMF, BSIF, SADC. Taux en vigueur en décembre 2026. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "placement-glossaire"
+   ]
   },
   {
    "id": "institutions",
@@ -458,7 +477,12 @@
    "question": "Que fait la banque avec votre dépôt ?",
    "definition": "Les organisations qui collectent, prêtent, assurent et investissent.",
    "motsCles": "Banques, coopératives, assureurs, caisses de retraite",
-   "origine": "Sources : Banque du Canada, AMF, BSIF, SADC. Taux en vigueur en décembre 2026. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "placement-glossaire",
+    "rrq-rendement"
+   ]
   },
   {
    "id": "instruments",
@@ -470,7 +494,12 @@
    "question": "Sous quelles formes l’argent et le risque voyagent-ils ?",
    "definition": "Les contrats qui transportent l’argent et le risque.",
    "motsCles": "Dépôts, prêts, titres, options, contrats à terme",
-   "origine": "Sources : Banque du Canada, AMF, BSIF, SADC. Taux en vigueur en décembre 2026. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "mx-glossaire",
+    "placement-glossaire"
+   ]
   },
   {
    "id": "services",
@@ -482,7 +511,12 @@
    "question": "Que se passe-t-il entre l’achat d’un titre et sa livraison ?",
    "definition": "La tuyauterie qui fait fonctionner le reste.",
    "motsCles": "Paiements, courtage, garde de titres, compensation",
-   "origine": "Sources : Banque du Canada, AMF, BSIF, SADC. Taux en vigueur en décembre 2026. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "reglement-t1",
+    "placement-glossaire"
+   ]
   },
   {
    "id": "politique-monetaire",
@@ -494,7 +528,17 @@
    "question": "Comment une seule décision change-t-elle le prix de tous les prêts ?",
    "definition": "L’action de la banque centrale sur le coût de l’argent.",
    "motsCles": "Banque du Canada : taux directeur, inflation",
-   "origine": "Sources : Banque du Canada, AMF, BSIF, SADC. Taux en vigueur en décembre 2026. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "bc-taux-explique",
+    "bc-decision-dec-2026",
+    "bc-cadre",
+    "bc-assouplissement",
+    "bc-politiques",
+    "bdc-preferentiel",
+    "placement-prix-obligations"
+   ]
   },
   {
    "id": "surveillance",
@@ -506,7 +550,15 @@
    "question": "Qui empêche une faillite de se propager ?",
    "definition": "Prévenir les faillites, les abus et la panique.",
    "motsCles": "AMF (secteur financier québécois), BSIF (banques), OCRI (courtiers)",
-   "origine": "Sources : Banque du Canada, AMF, BSIF, SADC. Taux en vigueur en décembre 2026. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "sadc-protege",
+    "assurance-depots",
+    "amf-depots",
+    "bsif-propos",
+    "ocri-propos"
+   ]
   },
   {
    "id": "actifs",
@@ -518,7 +570,14 @@
    "question": "Que peut-on acheter avec son épargne ?",
    "definition": "Les grandes familles de placements, avec des risques différents.",
    "motsCles": "Actions, obligations, FNB, immobilier, matières premières, cryptoactifs",
-   "origine": "Exemples fictifs à but éducatif. Les rendements passés ne garantissent pas les rendements futurs. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "placement-glossaire",
+    "placement-fnb",
+    "placement-obligations",
+    "placement-crypto"
+   ]
   },
   {
    "id": "analyse",
@@ -530,7 +589,12 @@
    "question": "Comment savoir si une action est chère ?",
    "definition": "Trois façons d’évaluer un titre avant d’acheter.",
    "motsCles": "Fondamentale, technique, quantitative",
-   "origine": "Exemples fictifs à but éducatif. Les rendements passés ne garantissent pas les rendements futurs. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "placement-evaluer",
+    "placement-glossaire"
+   ]
   },
   {
    "id": "portefeuille",
@@ -542,7 +606,13 @@
    "question": "Pourquoi ne pas tout miser sur le meilleur titre ?",
    "definition": "L’ensemble compte plus que chaque titre pris seul.",
    "motsCles": "Répartition, diversification, rééquilibrage",
-   "origine": "Exemples fictifs à but éducatif. Les rendements passés ne garantissent pas les rendements futurs. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "placement-diversification",
+    "placement-reequilibrage",
+    "placement-glossaire"
+   ]
   },
   {
    "id": "strategies",
@@ -554,7 +624,12 @@
    "question": "Suivre le marché, ou tenter de le battre ?",
    "definition": "La logique qui guide le choix des titres.",
    "motsCles": "Indicielle, valeur, croissance, revenu",
-   "origine": "Exemples fictifs à but éducatif. Les rendements passés ne garantissent pas les rendements futurs. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "placement-glossaire",
+    "placement-frais"
+   ]
   },
   {
    "id": "trading",
@@ -566,7 +641,13 @@
    "question": "Que se passe-t-il quand vous passez un ordre ?",
    "definition": "Même marché, mais des horizons très différents.",
    "motsCles": "Intrajournalier, swing, position, algorithmique",
-   "origine": "Exemples fictifs à but éducatif. Les rendements passés ne garantissent pas les rendements futurs. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "placement-actions",
+    "bdc-decouvert",
+    "ocri-ordres"
+   ]
   },
   {
    "id": "risque",
@@ -578,7 +659,13 @@
    "question": "Combien êtes-vous prêt à perdre ?",
    "definition": "Décider combien vous pouvez perdre avant de penser au gain.",
    "motsCles": "Volatilité, perte maximale, taille de position",
-   "origine": "Exemples fictifs à but éducatif. Les rendements passés ne garantissent pas les rendements futurs. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "placement-volatilite",
+    "placement-risque",
+    "amf-fraude"
+   ]
   },
   {
    "id": "choix-investissement",
@@ -590,7 +677,12 @@
    "question": "Comment savoir si un projet vaut sa mise ?",
    "definition": "Décider quels projets méritent l’argent de l’entreprise.",
    "motsCles": "VAN, TRI, délai de récupération",
-   "origine": "Source du taux d’impôt : KPMG, budget du Québec 2026. Les autres chiffres sont des exemples fictifs. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "bdc-van",
+    "bdc-tri"
+   ]
   },
   {
    "id": "structure-capital",
@@ -602,7 +694,15 @@
    "question": "Emprunter ou partager la propriété ?",
    "definition": "Doser l’argent prêté et l’argent des propriétaires.",
    "motsCles": "Actions, dette, capital de risque, coût du capital",
-   "origine": "Source du taux d’impôt : KPMG, budget du Québec 2026. Les autres chiffres sont des exemples fictifs. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "bdc-cmpc",
+    "bdc-levier",
+    "bdc-capital-risque",
+    "impot-societes",
+    "impot-societes-quebec"
+   ]
   },
   {
    "id": "fonds-roulement",
@@ -614,7 +714,13 @@
    "question": "Pourquoi une entreprise rentable peut-elle manquer d’argent ?",
    "definition": "L’argent qui fait tourner les activités au jour le jour.",
    "motsCles": "Encaisse, stocks, comptes clients et fournisseurs",
-   "origine": "Source du taux d’impôt : KPMG, budget du Québec 2026. Les autres chiffres sont des exemples fictifs. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "bdc-roulement",
+    "bdc-stocks",
+    "bdc-fournisseurs"
+   ]
   },
   {
    "id": "partage-profits",
@@ -626,7 +732,12 @@
    "question": "Garder les profits ou les verser aux actionnaires ?",
    "definition": "Garder l’argent dans l’entreprise ou le remettre aux actionnaires.",
    "motsCles": "Dividendes, rachat d’actions, réinvestissement",
-   "origine": "Source du taux d’impôt : KPMG, budget du Québec 2026. Les autres chiffres sont des exemples fictifs. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "bdc-dividendes",
+    "bdc-distribution"
+   ]
   },
   {
    "id": "evaluation",
@@ -638,7 +749,14 @@
    "question": "Combien vaut une entreprise ?",
    "definition": "Estimer combien vaut une entreprise, puis l’acheter, la vendre ou la fusionner.",
    "motsCles": "Flux actualisés, multiples, fusions, acquisitions",
-   "origine": "Source du taux d’impôt : KPMG, budget du Québec 2026. Les autres chiffres sont des exemples fictifs. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "bdc-acheter",
+    "bdc-valeur",
+    "bdc-pape",
+    "bdc-emprunt"
+   ]
   },
   {
    "id": "tresorerie",
@@ -650,7 +768,13 @@
    "question": "L’argent sera-t-il là au bon moment ?",
    "definition": "S’assurer que l’argent est là au bon moment, et que les chiffres sont fiables.",
    "motsCles": "Prévisions, liquidité, couverture de change",
-   "origine": "Source du taux d’impôt : KPMG, budget du Québec 2026. Les autres chiffres sont des exemples fictifs. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "bdc-flux",
+    "bdc-change",
+    "bdc-gouvernance"
+   ]
   },
   {
    "id": "revenus-publics",
@@ -662,7 +786,14 @@
    "question": "D’où vient l’argent des gouvernements ?",
    "definition": "Tout ce que les gouvernements perçoivent.",
    "motsCles": "Impôts, TPS, TVQ, taxes foncières, tarifs",
-   "origine": "Sources : ministère des Finances du Québec, rapport du 1er trimestre 2026-2027 (prévisions non auditées) ; Ville de Montréal ; La Presse et Le Devoir pour la part des taxes, novembre 2026. Décembre 2026."
+   "origine": "Prévisions du gouvernement, mise à jour de décembre 2026. Montants arrondis.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "quebec-point-2026",
+    "fiscalite-municipale",
+    "taxes-calcul",
+    "impots-tranches"
+   ]
   },
   {
    "id": "depenses-publiques",
@@ -674,7 +805,11 @@
    "question": "Que paie-t-on avec nos impôts ?",
    "definition": "Ce que les gouvernements paient, année après année.",
    "motsCles": "Santé, éducation, transport, infrastructures",
-   "origine": "Sources : ministère des Finances du Québec, rapport du 1er trimestre 2026-2027 (prévisions non auditées) ; Ville de Montréal ; La Presse et Le Devoir pour la part des taxes, novembre 2026. Décembre 2026."
+   "origine": "Prévisions du gouvernement, mise à jour de décembre 2026. Montants arrondis.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "quebec-point-2026"
+   ]
   },
   {
    "id": "transferts",
@@ -686,7 +821,12 @@
    "question": "Pourquoi un gouvernement en paie-t-il un autre ?",
    "definition": "L’argent qui passe d’un gouvernement à l’autre, ou de l’État aux ménages.",
    "motsCles": "Péréquation, allocations familiales, subventions",
-   "origine": "Sources : ministère des Finances du Québec, rapport du 1er trimestre 2026-2027 (prévisions non auditées) ; Ville de Montréal ; La Presse et Le Devoir pour la part des taxes, novembre 2026. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "perequation",
+    "transferts-federaux"
+   ]
   },
   {
    "id": "budget-public",
@@ -698,7 +838,13 @@
    "question": "Que se passe-t-il quand l’État dépense plus qu’il ne reçoit ?",
    "definition": "Le plan annuel de revenus et de dépenses, débattu puis voté.",
    "motsCles": "Surplus, équilibre, déficit, vérification",
-   "origine": "Sources : ministère des Finances du Québec, rapport du 1er trimestre 2026-2027 (prévisions non auditées) ; Ville de Montréal ; La Presse et Le Devoir pour la part des taxes, novembre 2026. Décembre 2026."
+   "origine": "Prévisions du gouvernement, mise à jour de décembre 2026. Montants arrondis.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "quebec-point-2026",
+    "montreal-budget-2027",
+    "montreal-budget-comprendre"
+   ]
   },
   {
    "id": "dette-publique",
@@ -710,7 +856,12 @@
    "question": "À qui l’État emprunte-t-il ?",
    "definition": "L’accumulation des emprunts passés.",
    "motsCles": "Obligations, bons du Trésor, cote de crédit",
-   "origine": "Sources : ministère des Finances du Québec, rapport du 1er trimestre 2026-2027 (prévisions non auditées) ; Ville de Montréal ; La Presse et Le Devoir pour la part des taxes, novembre 2026. Décembre 2026."
+   "origine": "Prévisions du gouvernement, mise à jour de décembre 2026. Montants arrondis.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "quebec-point-2026",
+    "placement-glossaire"
+   ]
   },
   {
    "id": "politique-budgetaire",
@@ -722,7 +873,11 @@
    "question": "Dépenser plus peut-il relancer l’économie ?",
    "definition": "Se servir des dépenses et des impôts pour influencer l’économie.",
    "motsCles": "Relance ou restriction selon l’économie",
-   "origine": "Sources : ministère des Finances du Québec, rapport du 1er trimestre 2026-2027 (prévisions non auditées) ; Ville de Montréal ; La Presse et Le Devoir pour la part des taxes, novembre 2026. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "bc-politiques"
+   ]
   },
   {
    "id": "finance-internationale",
@@ -734,7 +889,13 @@
    "question": "Que devient un gain quand il traverse une frontière ?",
    "definition": "Ce qui change quand l’argent traverse une frontière.",
    "motsCles": "Taux de change, commerce, risque pays",
-   "origine": "Exemples de calcul fictifs. Source ISSB : IFRS Foundation et ministère des Finances du Canada. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "balance-paiements",
+    "parite-achat",
+    "placement-glossaire"
+   ]
   },
   {
    "id": "finance-quantitative",
@@ -746,7 +907,12 @@
    "question": "Peut-on mettre l’incertitude en équation ?",
    "definition": "Transformer l’incertitude en modèles et en calculs.",
    "motsCles": "Black-Scholes, Monte-Carlo, apprentissage automatique",
-   "origine": "Exemples de calcul fictifs. Source ISSB : IFRS Foundation et ministère des Finances du Canada. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "mx-glossaire",
+    "bsif-var"
+   ]
   },
   {
    "id": "finance-comportementale",
@@ -758,7 +924,12 @@
    "question": "Pourquoi des gens intelligents prennent-ils de mauvaises décisions d’argent ?",
    "definition": "Pourquoi des gens intelligents prennent de mauvaises décisions d’argent.",
    "motsCles": "Biais, aversion aux pertes, effet de troupeau",
-   "origine": "Exemples de calcul fictifs. Source ISSB : IFRS Foundation et ministère des Finances du Canada. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "placement-pertes",
+    "placement-ancrage"
+   ]
   },
   {
    "id": "fintech",
@@ -770,7 +941,13 @@
    "question": "Qu’est-ce que la technologie change aux services financiers ?",
    "definition": "La technologie qui refait les services financiers.",
    "motsCles": "Paiements numériques, robots-conseillers, chaîne de blocs",
-   "origine": "Exemples de calcul fictifs. Source ISSB : IFRS Foundation et ministère des Finances du Canada. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "placement-robots",
+    "placement-crypto",
+    "bancaire-ouvert"
+   ]
   },
   {
    "id": "finance-durable",
@@ -782,7 +959,14 @@
    "question": "Peut-on mesurer l’impact d’un placement ?",
    "definition": "Intégrer l’environnement et la société aux décisions financières.",
    "motsCles": "ESG, obligations vertes, microfinance",
-   "origine": "Exemples de calcul fictifs. Source ISSB : IFRS Foundation et ministère des Finances du Canada. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "placement-esg",
+    "placement-ecoblanchiment",
+    "obligations-vertes",
+    "issb-montreal"
+   ]
   },
   {
    "id": "theorie-financiere",
@@ -794,7 +978,13 @@
    "question": "Pourquoi un dollar aujourd’hui vaut-il plus qu’un dollar demain ?",
    "definition": "Les idées de base derrière tous les calculs.",
    "motsCles": "Valeur temporelle, risque et rendement, MEDAF",
-   "origine": "Exemples de calcul fictifs. Source ISSB : IFRS Foundation et ministère des Finances du Canada. Décembre 2026."
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "verifie": "2026-12-27",
+   "sources": [
+    "placement-glossaire",
+    "placement-risque",
+    "bdc-van"
+   ]
   }
  ],
  "liens": [
