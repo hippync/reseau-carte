@@ -45,7 +45,7 @@ document.addEventListener('click', e => {
   if ('saut' in d) { e.preventDefault(); $('contenu').focus(); }
   else if (b.closest('#resultats') && b.getAttribute('href') === location.hash) Recherche.dialogue.close();
   else if (d.mot) Glossaire.definir(b);
-  else if (d.act === 'recherche') Recherche.ouvrir(); else if (d.act === 'confort') Confort.ouvrir(); else if (d.act === 'ecouter') Confort.lire(b, Fiche.corps); else if (d.act === 'fermer') fermer(); else if (d.act === 'recentrer') Carte.recentrer(); else if (d.zoom) Carte.zoomer(+d.zoom);
+  else if (d.act === 'recherche') Recherche.ouvrir(); else if (d.act === 'confort') Confort.ouvrir(); else if (d.act === 'fermer') fermer(); else if (d.act === 'recentrer') Carte.recentrer(); else if (d.zoom) Carte.zoomer(+d.zoom);
   else if (d.act === 'agrandir') b.setAttribute('aria-expanded', fiche.classList.toggle('grand'));
 });
 addEventListener('keydown', e => {
