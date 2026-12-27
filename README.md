@@ -9,18 +9,17 @@ Projet indépendant, sans lien avec le gouvernement du Québec. Information édu
 | Carte | État |
 | --- | --- |
 | Municipalité | Ici, à la racine. Neuf lieux et deux terrains libres. Lieux révisés : immeuble, maison, pharmacie, école, coopérative et HLM. À réviser : campus, garderie, résidence, centre communautaire. |
-| Finance | Ici, dans `finance/`. |
-| Santé | Ici, dans `sante/`. |
+| Finance, Santé | Dans la municipalité même : les 72 fiches, avec « Tout lire » (textes, schémas, tableaux, sources). |
 | Logement | Dans la municipalité même. Une fiche peut avoir une suite, « Tout lire », ouverte dans le même panneau : HLM, coopératives, allocation-logement, Tribunal, déménager, assurance, copropriété, notaire. À faire : hôtel de ville, maison de rang, grands enjeux. |
 | Éducation, Droits | Fiches courtes dans `donnees/`. |
 
-Tout se trouve dans ce dépôt : aucune carte ne renvoie vers un autre site du projet.
+Tout se lit dans la municipalité : aucun bouton n'ouvre une autre carte. Seules les sources officielles sont des liens externes.
 
 ## Organisation
 
 | Dossier | Rôle |
 | --- | --- |
-| `finance/`, `sante/` | Les cartes complètes, autonomes. Le bouton « Fiche complète » y mène. |
+| `finance/`, `sante/` | Anciennes cartes autonomes, sans lien depuis la municipalité. Gardées le temps de reprendre leurs outils (glossaire, parcours, quiz, « Où consulter »). Ne plus y corriger de contenu : la version à jour est dans `donnees/`. |
 | `donnees/` | Le contenu seulement. `couches.js` est le registre des couches, `objets.js` dit où chaque sujet se passe dans chaque lieu. |
 | `noyau/registre.js` | Relie couches, sujets, lieux, objets et gares. |
 | `noyau/calques.js` | L'état des couches (visibilité, opacité, sous-catégories, filtre, isolement, favoris). Mémorisé dans le navigateur. Seul endroit qui le modifie. |
@@ -45,7 +44,7 @@ Les données ne connaissent pas l'interface, la carte ne connaît pas les pannea
 
 ## Écrire « Tout lire »
 
-Dans la fiche, ajouter `complet` : `etapes`, `exemple` (inventé, et présenté comme tel), `confondre` et `mots` (paires titre, texte).
+Dans la fiche, ajouter `complet` : `etapes`, `exemple` (inventé, et présenté comme tel), `confondre` et `mots` (paires titre, texte). Pour Finance et Santé, la suite est dans `donnees/fiches-finance.js` et `donnees/fiches-sante.js`. Les sections s'affichent dans l'ordre des clés ; `interface/schemas.js` liste les sections et les types de schémas possibles.
 
 ## Ajouter une couche
 

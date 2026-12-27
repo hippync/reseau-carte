@@ -1,13 +1,16 @@
 /* node outils/verifier.mjs : contrôle que les lieux, les gares, les parcours et les sources se répondent. */
 import { readFileSync } from 'node:fs';
 globalThis.window = {}; const lire = f => readFileSync(new URL(`../donnees/${f}.js`, import.meta.url), 'utf8');
-for (const f of ['finance', 'sante', 'education', 'logement', 'droits', 'gares', 'vies', 'sources']) (0, eval)(lire(f)); globalThis.RESEAU = window.RESEAU; for (const f of ['lieux', 'couches', 'objets', 'quebec', 'indicateurs']) (0, eval)(lire(f));
+for (const f of ['finance', 'sante', 'fiches-finance', 'fiches-sante', 'education', 'logement', 'droits', 'gares', 'vies', 'sources']) (0, eval)(lire(f)); globalThis.RESEAU = window.RESEAU; for (const f of ['lieux', 'couches', 'objets', 'quebec', 'indicateurs']) (0, eval)(lire(f));
 const R = RESEAU, C = Object.fromEntries(R.couches.map(c => [c.id, R[c.cle]])), mal = [], ok = k => C[k[0]]?.stations.some(s => s.id === k.slice(2));
 const vues = R.gares.map(() => 0); for (const l of [...R.lieux, R.horizon]) { l.gares.forEach(i => vues[i]++); l.plus.forEach(k => ok(k) || mal.push(`${l.nom} : ${k} inconnue`)); }
 vues.forEach((n, i) => n === 1 || mal.push(`gare ${i} placée ${n} fois`)); R.gares.forEach((g, i) => { for (const k of [g.de, g.vers]) ok(k) || mal.push(`gare ${i} : ${k}`); g.sources.length && g.sources.every(s => R.sources[s]) || mal.push(`gare ${i} : sources`); });
 for (const s of C.D.stations) { if (!s.definition) continue; s.pourquoi && s.question && s.reperes?.contact && 'delai' in s.reperes || mal.push(`droits, ${s.id} : fiche incomplète`); s.sources?.length && s.sources.every(k => R.sources[k]?.relue) || mal.push(`droits, ${s.id} : sources`); if (![...R.lieux, R.horizon].some(l => l.plus.includes('D:'+s.id) || l.gares.some(i => [R.gares[i].de, R.gares[i].vers].includes('D:'+s.id)))) mal.push(`droits, ${s.id} : sans adresse`); }
 /* « Tout lire » : complet s'il existe, et toujours sourcé. */
 for (const c of R.couches) for (const s of R[c.cle].stations) if (s.complet) { const f = s.complet, paires = l => l?.length && l.every(p => p.length === 2 && p[0] && p[1]); f.etapes?.length > 1 && f.exemple && paires(f.confondre) && paires(f.mots) && s.verifie && s.sources?.length || mal.push(`${c.id}:${s.id} : « Tout lire » incomplet`); }
+/* Finance et Santé : les 72 suites de fiches, et les liens expliqués. */
+const CLES = ['role', 'corps', 'schemas', 'intervenants', 'cas', 'piege', 'quebec', 'confondre', 'mots'], TYPES = ['etapes', 'barres', 'calcul', 'colonnes', 'chemins', 'tableau', 'courbe'];
+for (const [c, f] of Object.entries(R.fiches)) { const ids = R[c].stations.map(s => s.id); for (const id of ids) { const s = f[id]; s?.mots?.length && s.cas && Object.keys(s).every(k => CLES.includes(k)) && (s.schemas || []).every(q => q.titre && TYPES.includes(q.type)) || mal.push(`${c}, ${id} : suite incomplète`); } Object.keys(f).forEach(id => ids.includes(id) || mal.push(`${c}, ${id} : suite sans fiche`)); R[c].liens.every(l => ids.includes(l[0]) && ids.includes(l[1]) && l[2]) || mal.push(`${c} : lien sans raison`); }
 for (const s of R.logement.stations) if (s.definition && !(s.sources?.length && s.sources.every(k => R.sources[k]))) mal.push(`logement, ${s.id} : sources`);
 for (const c of R.terrains) if (R.lieux.some(l => l.case+'' === c+'')) mal.push(`terrain ${c} déjà occupé`);
 /* Registre des couches : données présentes, couleurs complètes, sous-catégories valides. */

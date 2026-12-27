@@ -1,7 +1,6 @@
 (window.RESEAU ??= {}).sante = {
  "nom": "Santé",
  "statut": "en-ligne",
- "adresse": "sante/",
  "resume": "Soins, santé mentale, droits, accès.",
  "lignes": [
   {
@@ -290,7 +289,8 @@
      "url": "https://www.quebec.ca/sante/sante-mentale/trouver-aide-et-soutien-en-sante-mentale/trouver-ressource-aide-et-soutien-en-sante-mentale/ressources-aide-et-soutien-sante-mentale-par-besoin",
      "relue": true
     }
-   ]
+   ],
+   "orientation": true
   },
   {
    "id": "carte-soleil",
@@ -404,7 +404,8 @@
      "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/droits-recours-et-plaintes/services-population-expression-anglaise",
      "relue": true
     }
-   ]
+   ],
+   "orientation": true
   },
   {
    "id": "medecin",
@@ -494,7 +495,8 @@
      "url": "https://www.quebec.ca/sante/sante-mentale/trouver-aide-et-soutien-en-sante-mentale",
      "relue": true
     }
-   ]
+   ],
+   "orientation": true
   },
   {
    "id": "ips",
@@ -627,7 +629,8 @@
      "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/services-prehospitaliers-urgence/priorite-appels-services-ambulanciers",
      "relue": true
     }
-   ]
+   ],
+   "orientation": true
   },
   {
    "id": "specialistes",
@@ -825,7 +828,8 @@
      "url": "https://www.quebec.ca/sante/sante-mentale/trouver-aide-et-soutien-en-sante-mentale",
      "relue": true
     }
-   ]
+   ],
+   "orientation": true
   },
   {
    "id": "domicile",
@@ -1061,7 +1065,8 @@
      "url": "https://ici.radio-canada.ca/article/info/2300984/sante-quebec-gouvernement-abolition-haute-direction",
      "relue": false
     }
-   ]
+   ],
+   "alerte": "En transition. En novembre 2026, le gouvernement a annoncé vouloir abolir la haute direction de Santé Québec, mettre fin à son statut de société d’État et décentraliser le réseau. Au 25 décembre 2026, nous n’avons trouvé ni loi adoptée ni calendrier officiel. La structure décrite ici est encore en place."
   },
   {
    "id": "ramq",
@@ -1163,7 +1168,8 @@
      "url": "https://sante.quebec/a-propos/notre-role/",
      "relue": true
     }
-   ]
+   ],
+   "alerte": "En évolution. Une entente conclue en décembre 2025 prévoit un nouveau mode pour les médecins de famille : 50 % selon les patients suivis, 30 % à l’acte et 20 % à l’heure. Prévue pour juin 2026, son application n’était pas confirmée dans les sources consultées."
   },
   {
    "id": "public-prive",
@@ -1399,319 +1405,398 @@
  "liens": [
   [
    "carte-soleil",
-   "ramq"
+   "ramq",
+   "La carte est la preuve. La RAMQ est l’assureur qui la délivre et paie les services couverts."
   ],
   [
    "info-811",
-   "gap"
+   "gap",
+   "L’option 3 du 811 mène au GAP, pour les personnes sans médecin de famille ni IPS."
   ],
   [
    "medecin",
-   "remuneration"
+   "remuneration",
+   "La façon de payer un médecin influence le nombre de visites, leur durée et le suivi."
   ],
   [
    "clsc",
-   "domicile"
+   "domicile",
+   "Le CLSC évalue les besoins et organise le soutien à la maison."
   ],
   [
    "hospitalisation",
-   "readaptation"
+   "readaptation",
+   "La réadaptation commence souvent pendant le séjour et se poursuit après le congé."
   ],
   [
    "hebergement",
-   "vieillissement"
+   "vieillissement",
+   "Plus la population vieillit, plus la demande de milieux de vie avec soins augmente."
   ],
   [
    "acces",
-   "urgence"
+   "urgence",
+   "Quand les autres portes sont fermées, l’urgence déborde."
   ],
   [
    "prevention",
-   "inegalites"
+   "inegalites",
+   "Le revenu, le logement et l’éducation pèsent autant que les gestes individuels."
   ],
   [
    "prevention",
-   "sante-mentale"
+   "sante-mentale",
+   "Le sommeil, le mouvement et les liens protègent aussi le moral."
   ],
   [
    "prevention",
-   "clsc"
+   "clsc",
+   "Vaccins, conseils et groupes de soutien se donnent souvent au CLSC."
   ],
   [
    "depistage",
-   "medecin"
+   "medecin",
+   "Un médecin ou une IPS aide à décider si un test vous est utile."
   ],
   [
    "depistage",
-   "pharmaciens"
+   "pharmaciens",
+   "Beaucoup de vaccins se donnent à la pharmacie."
   ],
   [
    "depistage",
-   "imagerie"
+   "imagerie",
+   "Un résultat anormal mène à d’autres examens pour vérifier."
   ],
   [
    "info-811",
-   "sante-mentale"
+   "sante-mentale",
+   "L’option 2, Info-Social, écoute et dirige, jour et nuit."
   ],
   [
    "info-811",
-   "urgence"
+   "urgence",
+   "Le 811 aide à savoir si l’urgence est nécessaire. En danger immédiat, c’est le 911."
   ],
   [
    "info-811",
-   "services-sociaux"
+   "services-sociaux",
+   "Info-Social dirige aussi vers l’aide familiale, le répit ou l’hébergement d’urgence."
   ],
   [
    "carte-soleil",
-   "public-prive"
+   "public-prive",
+   "La carte soleil sert dans une clinique privée si le médecin participe au régime."
   ],
   [
    "carte-soleil",
-   "urgence"
+   "urgence",
+   "L’hôpital la demande à l’arrivée. Sans elle, des frais peuvent s’appliquer."
   ],
   [
    "dossier",
-   "ia"
+   "ia",
+   "Des données bien protégées sont la matière première des outils numériques."
   ],
   [
    "dossier",
-   "imagerie"
+   "imagerie",
+   "Vos résultats d’analyses et d’imagerie arrivent dans le Carnet santé Québec."
   ],
   [
    "dossier",
-   "gmf"
+   "gmf",
+   "Les collègues du même groupe ont accès au dossier, ce qui assure la continuité."
   ],
   [
    "dossier",
-   "sante-quebec"
+   "sante-quebec",
+   "Santé Québec déploie le dossier santé numérique dans le réseau."
   ],
   [
    "droits",
-   "sante-quebec"
+   "sante-quebec",
+   "Chaque établissement a un commissaire indépendant qui reçoit les plaintes."
   ],
   [
    "droits",
-   "chirurgie"
+   "chirurgie",
+   "Aucune opération sans un consentement libre et éclairé, sauf urgence."
   ],
   [
    "droits",
-   "hospitalisation"
+   "hospitalisation",
+   "Garder quelqu’un contre son gré est une exception encadrée par la loi."
   ],
   [
    "droits",
-   "palliatifs"
+   "palliatifs",
+   "Les directives anticipées permettent de dire d’avance ce que l’on accepte ou refuse."
   ],
   [
    "medecin",
-   "specialistes"
+   "specialistes",
+   "Le médecin de famille fait la demande, puis reprend le suivi."
   ],
   [
    "medecin",
-   "sante-mentale"
+   "sante-mentale",
+   "Beaucoup de dépressions et de troubles anxieux sont suivis en première ligne."
   ],
   [
    "medecin",
-   "acces"
+   "acces",
+   "La liste d’attente pour un suivi est l’un des grands indicateurs du réseau."
   ],
   [
    "gmf",
-   "public-prive"
+   "public-prive",
+   "Le local est souvent privé, la visite est payée par la RAMQ."
   ],
   [
    "gmf",
-   "services-sociaux"
+   "services-sociaux",
+   "Plusieurs GMF comptent une travailleuse sociale ou un travailleur social."
   ],
   [
    "gmf",
-   "recherche"
+   "recherche",
+   "Dans un GMF universitaire, des résidents apprennent sous supervision."
   ],
   [
    "gap",
-   "acces"
+   "acces",
+   "Le GAP sert à éviter que des besoins courants aboutissent à l’urgence."
   ],
   [
    "gap",
-   "sante-mentale"
+   "sante-mentale",
+   "Le GAP dirige aussi les besoins psychosociaux vers le bon service."
   ],
   [
    "ips",
-   "main-doeuvre"
+   "main-doeuvre",
+   "Élargir le rôle des IPS permet de mieux partager le travail."
   ],
   [
    "ips",
-   "sante-mentale"
+   "sante-mentale",
+   "Certaines IPS sont spécialisées en santé mentale."
   ],
   [
    "ips",
-   "depistage"
+   "depistage",
+   "Une IPS peut prescrire et interpréter des tests de dépistage."
   ],
   [
    "pharmaciens",
-   "medicaments"
+   "medicaments",
+   "Le pharmacien est la dernière vérification avant que le traitement vous soit remis."
   ],
   [
    "pharmaciens",
-   "ramq"
+   "ramq",
+   "La part à payer au comptoir dépend de votre régime d’assurance médicaments."
   ],
   [
    "pharmaciens",
-   "hebergement"
+   "hebergement",
+   "Des pharmaciens révisent les traitements des personnes hébergées."
   ],
   [
    "clsc",
-   "services-sociaux"
+   "services-sociaux",
+   "L’accueil psychosocial du CLSC est ouvert sans référence."
   ],
   [
    "clsc",
-   "sante-mentale"
+   "sante-mentale",
+   "Le CLSC offre du soutien et de la thérapie, sans frais."
   ],
   [
    "clsc",
-   "sante-quebec"
+   "sante-quebec",
+   "Les CLSC relèvent des établissements territoriaux de Santé Québec."
   ],
   [
    "urgence",
-   "sante-mentale"
+   "sante-mentale",
+   "Une crise suicidaire ou une psychose est une urgence, comme un infarctus."
   ],
   [
    "urgence",
-   "hebergement"
+   "hebergement",
+   "Quand les places manquent en hébergement, des lits d’hôpital restent occupés."
   ],
   [
    "specialistes",
-   "sante-mentale"
+   "sante-mentale",
+   "La psychiatrie est une spécialité médicale à part entière."
   ],
   [
    "specialistes",
-   "remuneration"
+   "remuneration",
+   "La plupart des spécialistes sont payés à l’acte par la RAMQ."
   ],
   [
    "specialistes",
-   "acces"
+   "acces",
+   "Le temps d’attente dépend de la priorité et de la spécialité."
   ],
   [
    "imagerie",
-   "public-prive"
+   "public-prive",
+   "Le même examen peut être couvert à l’hôpital et facturé en clinique."
   ],
   [
    "imagerie",
-   "ia"
+   "ia",
+   "L’aide à la lecture d’images est un usage très étudié de l’IA."
   ],
   [
    "chirurgie",
-   "acces"
+   "acces",
+   "La liste d’attente en chirurgie est suivie publiquement."
   ],
   [
    "chirurgie",
-   "readaptation"
+   "readaptation",
+   "Une opération réussie se termine en réadaptation."
   ],
   [
    "chirurgie",
-   "main-doeuvre"
+   "main-doeuvre",
+   "Sans personnel au bloc, une salle d’opération reste fermée."
   ],
   [
    "hospitalisation",
-   "domicile"
+   "domicile",
+   "Un bon congé prévoit les services à la maison."
   ],
   [
    "hospitalisation",
-   "sante-mentale"
+   "sante-mentale",
+   "Les unités de psychiatrie accueillent les crises qui demandent une présence constante."
   ],
   [
    "hospitalisation",
-   "financement"
+   "financement",
+   "L’hôpital est l’un des plus grands postes de dépenses."
   ],
   [
    "recherche",
-   "medicaments"
+   "medicaments",
+   "Un nouveau médicament passe par des essais avant d’être autorisé."
   ],
   [
    "recherche",
-   "ia"
+   "ia",
+   "Les données de santé servent à la recherche, sous des règles strictes."
   ],
   [
    "recherche",
-   "main-doeuvre"
+   "main-doeuvre",
+   "La relève se forme dans les hôpitaux et les cliniques universitaires."
   ],
   [
    "sante-mentale",
-   "public-prive"
+   "public-prive",
+   "Une thérapie est gratuite dans le réseau public et payante au privé."
   ],
   [
    "sante-mentale",
-   "inegalites"
+   "inegalites",
+   "La précarité et l’isolement augmentent la détresse."
   ],
   [
    "domicile",
-   "vieillissement"
+   "vieillissement",
+   "Vieillir chez soi est le souhait de la plupart des gens."
   ],
   [
    "domicile",
-   "main-doeuvre"
+   "main-doeuvre",
+   "Le nombre d’heures offertes dépend du personnel disponible."
   ],
   [
    "readaptation",
-   "public-prive"
+   "public-prive",
+   "Couverte dans le réseau public, elle est facturée en clinique privée."
   ],
   [
    "hebergement",
-   "ramq"
+   "ramq",
+   "La RAMQ calcule la contribution selon la capacité de payer."
   ],
   [
    "services-sociaux",
-   "inegalites"
+   "inegalites",
+   "Agir sur le logement et le revenu améliore aussi la santé."
   ],
   [
    "services-sociaux",
-   "vieillissement"
+   "vieillissement",
+   "Les proches aidants portent une grande partie de l’aide aux aînés."
   ],
   [
    "palliatifs",
-   "hospitalisation"
+   "hospitalisation",
+   "Des soins palliatifs sont offerts à l’hôpital comme à la maison."
   ],
   [
    "palliatifs",
-   "vieillissement"
+   "vieillissement",
+   "Prévoir la fin de vie fait partie des conversations utiles en vieillissant."
   ],
   [
    "ministere",
-   "acces"
+   "acces",
+   "Le ministère fixe les cibles et publie les tableaux de bord."
   ],
   [
    "ministere",
-   "medicaments"
+   "medicaments",
+   "Le ministre décide quels médicaments entrent sur la liste publique."
   ],
   [
    "ministere",
-   "prevention"
+   "prevention",
+   "La santé publique nationale relève du ministère."
   ],
   [
    "sante-quebec",
-   "main-doeuvre"
+   "main-doeuvre",
+   "Santé Québec est l’employeur unique du réseau public."
   ],
   [
    "sante-quebec",
-   "ia"
+   "ia",
+   "Son bureau de certification examine des outils technologiques."
   ],
   [
    "financement",
-   "vieillissement"
+   "vieillissement",
+   "Une population plus âgée fait augmenter les besoins et les coûts."
   ],
   [
    "financement",
-   "medicaments"
+   "medicaments",
+   "Les nouveaux traitements pèsent de plus en plus dans le budget."
   ],
   [
    "ramq",
-   "medicaments"
+   "medicaments",
+   "Un médicament doit être sur la liste pour être remboursé par le régime public."
   ],
   [
    "remuneration",
-   "main-doeuvre"
+   "main-doeuvre",
+   "Les conditions de travail influencent qui reste dans le réseau."
   ],
   [
    "inegalites",
-   "carte-soleil"
+   "carte-soleil",
+   "Certaines personnes vivent au Québec sans couverture et retardent leurs soins."
   ]
  ]
 };

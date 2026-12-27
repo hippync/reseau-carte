@@ -1,7 +1,6 @@
 (window.RESEAU ??= {}).finance = {
  "nom": "Finance",
  "statut": "en-ligne",
- "adresse": "finance/",
  "resume": "Budget, crédit, impôts, budget de l’État.",
  "lignes": [
   {
@@ -582,307 +581,383 @@
  "liens": [
   [
    "epargne",
-   "institutions"
+   "institutions",
+   "Votre épargne déposée à la banque devient un prêt pour quelqu’un d’autre."
   ],
   [
    "epargne",
-   "surveillance"
+   "surveillance",
+   "L’assurance-dépôts protège l’épargne admissible jusqu’à 100 000 $ par catégorie."
   ],
   [
    "credit",
-   "institutions"
+   "institutions",
+   "Banques et coopératives accordent prêts, marges et hypothèques."
   ],
   [
    "credit",
-   "politique-monetaire"
+   "politique-monetaire",
+   "Quand le taux directeur bouge, les taux variables suivent."
   ],
   [
    "protection",
-   "institutions"
+   "institutions",
+   "Les assureurs regroupent les primes de tous pour payer les sinistres de quelques-uns."
   ],
   [
    "budget",
-   "services"
+   "services",
+   "Paie, loyer, épicerie : chaque paiement passe d’une institution à l’autre."
   ],
   [
    "retraite",
-   "institutions"
+   "institutions",
+   "Les caisses de retraite investissent pour payer les rentes futures."
   ],
   [
    "epargne",
-   "actifs"
+   "actifs",
+   "Au-delà de 10 ans, l’épargne peut devenir des actions ou des obligations."
   ],
   [
    "epargne",
-   "portefeuille"
+   "portefeuille",
+   "L’horizon de votre épargne guide le partage entre actions et obligations."
   ],
   [
    "epargne",
-   "strategies"
+   "strategies",
+   "Investir une petite somme chaque mois : l’épargne devient une stratégie."
   ],
   [
    "retraite",
-   "portefeuille"
+   "portefeuille",
+   "Plus la retraite approche, moins le portefeuille a le temps d’absorber une baisse."
   ],
   [
    "impots",
-   "actifs"
+   "actifs",
+   "Hors CELI et REER, vendre un placement avec profit crée un gain en capital à déclarer."
   ],
   [
    "protection",
-   "risque"
+   "risque",
+   "S’assurer ou limiter une position : dans les deux cas, on borne la perte possible."
   ],
   [
    "credit",
-   "structure-capital"
+   "structure-capital",
+   "Ménage ou entreprise, même question : combien emprunter sans se fragiliser ?"
   ],
   [
    "budget",
-   "tresorerie"
+   "tresorerie",
+   "Prévoir les entrées et les sorties : le budget d’un ménage, la trésorerie d’une entreprise."
   ],
   [
    "epargne",
-   "fonds-roulement"
+   "fonds-roulement",
+   "Le fonds d’urgence est au ménage ce que l’encaisse est à l’entreprise."
   ],
   [
    "impots",
-   "revenus-publics"
+   "revenus-publics",
+   "L’impôt des particuliers est la première source de revenus du Québec."
   ],
   [
    "impots",
-   "depenses-publiques"
+   "depenses-publiques",
+   "Santé, éducation, transports : voilà où vont vos impôts."
   ],
   [
    "impots",
-   "politique-budgetaire"
+   "politique-budgetaire",
+   "Baisser ou hausser les impôts est un outil de relance ou de restriction."
   ],
   [
    "retraite",
-   "transferts"
+   "transferts",
+   "La PSV est une pension versée par le gouvernement fédéral."
   ],
   [
    "budget",
-   "revenus-publics"
+   "revenus-publics",
+   "La TPS et la TVQ s’ajoutent à la plupart de vos achats."
   ],
   [
    "budget",
-   "transferts"
+   "transferts",
+   "L’Allocation famille et le crédit pour la solidarité s’ajoutent au revenu du ménage."
   ],
   [
    "epargne",
-   "transferts"
+   "transferts",
+   "Ottawa et Québec ajoutent des subventions à l’argent versé dans un REEE."
   ],
   [
    "budget",
-   "budget-public"
+   "budget-public",
+   "Même logique de revenus et de dépenses, à une tout autre échelle."
   ],
   [
    "credit",
-   "dette-publique"
+   "dette-publique",
+   "Les gouvernements aussi ont une cote de crédit, qui influence leurs taux."
   ],
   [
    "protection",
-   "politique-budgetaire"
+   "politique-budgetaire",
+   "L’assurance-emploi protège le ménage et stabilise l’économie."
   ],
   [
    "epargne",
-   "theorie-financiere"
+   "theorie-financiere",
+   "L’intérêt composé, c’est la valeur temporelle de l’argent vue de votre compte."
   ],
   [
    "protection",
-   "finance-quantitative"
+   "finance-quantitative",
+   "Une prime se calcule à partir de la probabilité d’un sinistre."
   ],
   [
    "marches",
-   "actifs"
+   "actifs",
+   "Actions, obligations et FNB changent de mains sur les marchés."
   ],
   [
    "marches",
-   "analyse"
+   "analyse",
+   "Les prix et les volumes du marché nourrissent l’analyse technique."
   ],
   [
    "instruments",
-   "trading"
+   "trading",
+   "Options et contrats à terme permettent de miser sur un prix sans détenir l’actif."
   ],
   [
    "services",
-   "trading"
+   "trading",
+   "Votre ordre passe par un courtier, puis par la compensation."
   ],
   [
    "politique-monetaire",
-   "actifs"
+   "actifs",
+   "Quand les taux montent, le prix des obligations baisse."
   ],
   [
    "surveillance",
-   "risque"
+   "risque",
+   "Les banques gardent un coussin de capital ; l’investisseur limite la taille de ses positions."
   ],
   [
    "marches",
-   "evaluation"
+   "evaluation",
+   "Avec un PAPE, l’entreprise vend ses actions au public pour la première fois."
   ],
   [
    "marches",
-   "structure-capital"
+   "structure-capital",
+   "Actions ou obligations : l’entreprise choisit ce qu’elle émet sur le marché."
   ],
   [
    "institutions",
-   "fonds-roulement"
+   "fonds-roulement",
+   "Une marge de crédit bancaire couvre l’attente entre les dépenses et les encaissements."
   ],
   [
    "services",
-   "fonds-roulement"
+   "fonds-roulement",
+   "Plus un paiement arrive vite, plus le cycle de conversion raccourcit."
   ],
   [
    "instruments",
-   "tresorerie"
+   "tresorerie",
+   "Un contrat à terme fixe d’avance un taux de change ou un prix."
   ],
   [
    "politique-monetaire",
-   "choix-investissement"
+   "choix-investissement",
+   "Un taux plus haut augmente le rendement exigé, et des projets cessent d’être rentables."
   ],
   [
    "politique-monetaire",
-   "politique-budgetaire"
+   "politique-budgetaire",
+   "Deux leviers sur l’économie : les taux d’un côté, les impôts et les dépenses de l’autre."
   ],
   [
    "politique-monetaire",
-   "depenses-publiques"
+   "depenses-publiques",
+   "Des taux plus élevés alourdissent peu à peu le service de la dette."
   ],
   [
    "marches",
-   "dette-publique"
+   "dette-publique",
+   "L’État emprunte en vendant des obligations et des bons du Trésor."
   ],
   [
    "surveillance",
-   "budget-public"
+   "budget-public",
+   "Le vérificateur général surveille l’État ; l’AMF et le BSIF surveillent la finance."
   ],
   [
    "services",
-   "fintech"
+   "fintech",
+   "Paiements, courtage, conformité : la fintech refait ces services."
   ],
   [
    "surveillance",
-   "fintech"
+   "fintech",
+   "La regtech automatise la conformité et la détection de fraude."
   ],
   [
    "instruments",
-   "finance-quantitative"
+   "finance-quantitative",
+   "Black-Scholes sert à estimer le prix d’une option."
   ],
   [
    "marches",
-   "finance-internationale"
+   "finance-internationale",
+   "Le marché des changes fixe le prix des devises."
   ],
   [
    "politique-monetaire",
-   "finance-internationale"
+   "finance-internationale",
+   "Un écart de taux entre deux pays influence la valeur de leurs devises."
   ],
   [
    "surveillance",
-   "finance-comportementale"
+   "finance-comportementale",
+   "Une ruée bancaire est un effet de troupeau."
   ],
   [
    "actifs",
-   "partage-profits"
+   "partage-profits",
+   "Les dividendes que reçoit l’investisseur sont des profits distribués par l’entreprise."
   ],
   [
    "actifs",
-   "structure-capital"
+   "structure-capital",
+   "L’obligation que vous détenez est la dette d’une entreprise."
   ],
   [
    "analyse",
-   "evaluation"
+   "evaluation",
+   "Investisseur ou acheteur : tous deux estiment ce que vaut l’entreprise."
   ],
   [
    "strategies",
-   "partage-profits"
+   "partage-profits",
+   "La stratégie de revenu cherche des entreprises qui versent des dividendes réguliers."
   ],
   [
    "actifs",
-   "dette-publique"
+   "dette-publique",
+   "Une obligation d’État est un prêt que vous faites au gouvernement."
   ],
   [
    "portefeuille",
-   "theorie-financiere"
+   "theorie-financiere",
+   "Diversifier, c’est chercher moins de risque pour un même rendement espéré."
   ],
   [
    "analyse",
-   "theorie-financiere"
+   "theorie-financiere",
+   "Si les prix reflètent déjà l’information connue, battre le marché devient difficile."
   ],
   [
    "analyse",
-   "finance-quantitative"
+   "finance-quantitative",
+   "L’analyse quantitative teste ses règles sur des données."
   ],
   [
    "risque",
-   "finance-quantitative"
+   "finance-quantitative",
+   "La valeur à risque chiffre la perte possible d’un portefeuille."
   ],
   [
    "trading",
-   "finance-comportementale"
+   "finance-comportementale",
+   "Fixer un ordre stop d’avance aide à ne pas s’accrocher à un titre perdant."
   ],
   [
    "strategies",
-   "finance-comportementale"
+   "finance-comportementale",
+   "Investir à intervalles fixes aide à mettre les émotions de côté."
   ],
   [
    "portefeuille",
-   "fintech"
+   "fintech",
+   "Un robot-conseiller répartit et rééquilibre le portefeuille automatiquement."
   ],
   [
    "portefeuille",
-   "finance-internationale"
+   "finance-internationale",
+   "Un placement à l’étranger dépend aussi du taux de change."
   ],
   [
    "strategies",
-   "finance-durable"
+   "finance-durable",
+   "Les critères ESG peuvent guider le choix des titres."
   ],
   [
    "partage-profits",
-   "revenus-publics"
+   "revenus-publics",
+   "Avant d’être partagés, les profits sont imposés."
   ],
   [
    "choix-investissement",
-   "depenses-publiques"
+   "depenses-publiques",
+   "Une usine ou un hôpital : on paie aujourd’hui pour des décennies d’usage."
   ],
   [
    "transferts",
-   "choix-investissement"
+   "choix-investissement",
+   "Une subvention peut rendre un projet rentable."
   ],
   [
    "tresorerie",
-   "budget-public"
+   "budget-public",
+   "Audit d’un côté, vérificateur général de l’autre : l’argent privé et l’argent public sont contrôlés."
   ],
   [
    "choix-investissement",
-   "theorie-financiere"
+   "theorie-financiere",
+   "La VAN ramène chaque dollar futur à sa valeur d’aujourd’hui."
   ],
   [
    "choix-investissement",
-   "finance-quantitative"
+   "finance-quantitative",
+   "Monte-Carlo pousse plus loin l’analyse de sensibilité."
   ],
   [
    "evaluation",
-   "theorie-financiere"
+   "theorie-financiere",
+   "Actualiser des flux, c’est appliquer la valeur temporelle de l’argent."
   ],
   [
    "structure-capital",
-   "theorie-financiere"
+   "theorie-financiere",
+   "Le MEDAF sert à estimer le rendement exigé par les actionnaires."
   ],
   [
    "tresorerie",
-   "finance-internationale"
+   "finance-internationale",
+   "Vendre en dollars américains oblige à gérer le taux de change."
   ],
   [
    "tresorerie",
-   "finance-durable"
+   "finance-durable",
+   "Gouvernance : le G d’ESG se joue au conseil d’administration."
   ],
   [
    "dette-publique",
-   "finance-internationale"
+   "finance-internationale",
+   "Le risque pays inclut le défaut d’un gouvernement."
   ],
   [
    "dette-publique",
-   "finance-durable"
+   "finance-durable",
+   "Les gouvernements émettent aussi des obligations vertes."
   ]
  ]
 };

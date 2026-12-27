@@ -2,7 +2,9 @@
 const Registre = (() => {
 const COUCHES = RESEAU.couches.map(c => ({ ...RESEAU[c.cle], ...c })), parCouche = Object.fromEntries(COUCHES.map(c => [c.id, c]));
 const GARES = RESEAU.gares, LIEUX = RESEAU.lieux, HORIZON = { ...RESEAU.horizon, id: 'horizon' }, SOURCES = RESEAU.sources, TRAJETS = RESEAU.trajets, VIES = RESEAU.vies.filter(v => TRAJETS[v.id]);
-const N = {}; for (const c of COUCHES) for (const s of c.stations) N[c.id+':'+s.id] = { ...s, k: c.id+':'+s.id, c: c.id, vide: !s.definition, lieux: [], g: [] };
+const N = {}; for (const c of COUCHES) for (const s of c.stations) N[c.id+':'+s.id] = { ...s, k: c.id+':'+s.id, c: c.id, vide: !s.definition, complet: s.complet || RESEAU.fiches[c.cle]?.[s.id], avec: [], lieux: [], g: [] };
+/* Les liens expliqués entre deux sujets d'une même couche : [un, autre, raison]. Sans raison, rien ne s'affiche. */
+for (const c of COUCHES) for (const [a, b, t] of c.liens || []) if (t) { const x = c.id+':'+a, y = c.id+':'+b; N[x].avec.push([y, t]); N[y].avec.push([x, t]); }
 GARES.forEach((g, i) => { N[g.de].g.push(i); N[g.vers].g.push(i); });
 for (const l of [...LIEUX, HORIZON]) { l.st = [...new Set([...l.gares.flatMap(i => [GARES[i].de, GARES[i].vers]), ...l.plus])]; l.objets = RESEAU.objets[l.id] || []; l.st.forEach(k => N[k].lieux.push(l)); }
 /* Les couleurs viennent du registre : une classe par couche, --c (aplat), --p (fond pâle), --t (texte sur l'aplat). */
