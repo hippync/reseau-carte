@@ -1264,5 +1264,65 @@
   "organisme": "Tribunal administratif du logement",
   "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/bail-et-protection-des-renseignements-personnels",
   "relue": true
+ },
+ "tal-mise-en-demeure": {
+  "titre": "Mise en demeure",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/le-logement/mise-en-demeure",
+  "relue": true
+ },
+ "tal-chauffage": {
+  "titre": "Problèmes de chauffage",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/le-logement/problemes-de-chauffage",
+  "relue": true
+ },
+ "tal-travaux": {
+  "titre": "Travaux majeurs",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/le-logement/travaux-majeurs",
+  "relue": true
+ },
+ "tal-acces": {
+  "titre": "Accès au logement et visite",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/le-logement/acces-au-logement-et-visite",
+  "relue": true
+ },
+ "tal-insalubrite": {
+  "titre": "Insalubrité",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/le-logement/insalubrite",
+  "relue": true
+ },
+ "moisissures-maison": {
+  "titre": "Reconnaître et éliminer les moisissures dans la maison",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/reconnaitre-et-eliminer-les-moisissures-chez-soi",
+  "relue": true
+ },
+ "moratoire-evictions": {
+  "titre": "Prolongation du moratoire sur les évictions (PDF)",
+  "organisme": "Société d’habitation du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/org/shq/Documents/SHQ/feuillet-moratoire-eviction-2026.pdf",
+  "relue": true
+ },
+ "loi-evictions": {
+  "titre": "Loi limitant le droit d’éviction des locateurs (PDF)",
+  "organisme": "Éditeur officiel du Québec",
+  "url": "https://www.tal.gouv.qc.ca/sites/default/files/projet_loi_65.pdf",
+  "relue": true
+ },
+ "educaloi-locataires": {
+  "titre": "Droits des locataires : mini-guide (PDF)",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/wp-content/uploads/mini-guide_droits-des-locataires_fr_web-2.pdf",
+  "relue": true
+ },
+ "educaloi-services": {
+  "titre": "Services juridiques gratuits ou à faible coût (PDF)",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/wp-content/uploads/fiche-2-services_juridiques_gratuits_ou_faible_coutv3.pdf",
+  "relue": true
  }
 };

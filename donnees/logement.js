@@ -19,7 +19,10 @@
      240,
      680
     ],
-    [460, 680]
+    [
+     460,
+     680
+    ]
    ],
    "encre": "#0B7285",
    "borne": [
@@ -991,12 +994,130 @@
    "question": "Qui doit réparer ?",
    "definition": "Le propriétaire fait toutes les réparations nécessaires, sauf celles qui reviennent au locataire.",
    "points": [
-    "S’il néglige une réparation urgente et nécessaire, comme une fuite grave, le locataire peut la faire faire à certaines conditions."
+    "S’il néglige une réparation urgente et nécessaire, comme une fuite grave, le locataire peut la faire faire à certaines conditions.",
+    "Le locataire prévient le propriétaire dès qu’il voit un bris important, urgent ou non. Il fait les petites réparations, comme changer une ampoule.",
+    "En hiver, on reconnaît en général qu’il doit faire au moins 21 °C environ dans un logement."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Les dates et les heures des appels, les messages, les photos et toutes les factures.",
+    "delai": "Prévenir le plus vite possible. Dans une mise en demeure, 10 jours pour régler le problème est considéré comme raisonnable.",
+    "contact": "Le propriétaire d’abord. Sans résultat, le Tribunal administratif du logement : 1 800 683-2245.",
+    "cout": "Pour une réparation urgente, le propriétaire rembourse les dépenses raisonnables."
+   },
+   "complet": {
+    "etapes": [
+     "Prévenir le propriétaire tout de suite. Noter la date et l’heure, et prendre des photos.",
+     "Si rien ne bouge, écrire. Dire le problème, depuis quand il dure, ce qu’on demande et pour quand.",
+     "Envoyer ensuite une mise en demeure, avec une preuve de réception. Souvent, elle suffit à faire réagir.",
+     "Si c’est urgent et que le propriétaire ne fait rien ou ne répond pas, appeler une personne qualifiée. On s’en tient à l’essentiel, au coût le plus bas possible.",
+     "Remettre les factures au propriétaire. S’il refuse de rembourser, on peut retenir ce montant sur le loyer à venir.",
+     "Si ce n’est pas urgent, demander au Tribunal d’ordonner les travaux ou de baisser le loyer."
+    ],
+    "schemas": [
+     {
+      "type": "colonnes",
+      "titre": "Jusqu’où aller soi-même ?",
+      "sous": "Seulement si le propriétaire ne fait rien ou reste introuvable",
+      "colonnes": [
+       {
+        "titre": "Urgent et nécessaire",
+        "lignes": [
+         [
+          "Une fuite grave",
+          "Du toit ou de la tuyauterie."
+         ],
+         [
+          "Une panne de chauffage",
+          "En hiver."
+         ],
+         [
+          "Un égout bloqué",
+          "Ou un défaut électrique."
+         ],
+         [
+          "Une serrure brisée",
+          "Sur une porte d’accès au logement."
+         ]
+        ]
+       },
+       {
+        "titre": "Trop loin",
+        "lignes": [
+         [
+          "Refaire tout le toit",
+          "On répare seulement là où l’eau entre."
+         ],
+         [
+          "Changer toute la tuyauterie",
+          "On arrête la fuite."
+         ],
+         [
+          "Remplacer le chauffage central",
+          "On le remet en marche."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Quand le propriétaire veut entrer",
+      "colonnes": [
+       "La raison",
+       "Avis au locataire"
+      ],
+      "lignes": [
+       [
+        "Une fuite importante ou un autre danger",
+        "Aucun"
+       ],
+       [
+        "Une vérification ou des travaux simples",
+        "24 heures"
+       ],
+       [
+        "De gros travaux, sans départ ou avec un départ d’une semaine au plus",
+        "10 jours"
+       ],
+       [
+        "De gros travaux, avec un départ de plus d’une semaine",
+        "3 mois"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Un samedi de février, le chauffage de Léa tombe en panne. Léa appelle trois fois le propriétaire et note les heures. Sans réponse, elle fait venir un technicien, qui remet le chauffage en marche pour 240 $. Le propriétaire refuse de rembourser. Léa retient 240 $ sur le loyer suivant et garde la facture.",
+    "confondre": [
+     [
+      "Retenir une dépense et cesser de payer",
+      "On peut retenir le montant d’une réparation urgente déjà payée. Mais ne plus payer son loyer pour protester peut mener à la fin du bail."
+     ],
+     [
+      "Réparation urgente et travaux majeurs",
+      "La première règle un problème. Les seconds améliorent le logement, comme refaire la cuisine. Ils ne permettent pas d’augmenter le loyer avant la fin du bail."
+     ]
+    ],
+    "mots": [
+     [
+      "Mise en demeure",
+      "Une lettre officielle qui demande de régler un problème dans un délai précis. Elle ne force pas à aller au Tribunal."
+     ],
+     [
+      "Travaux majeurs",
+      "Des réparations ou des améliorations importantes, qui donnent plus de valeur au logement."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "obligations-locateur",
-    "reparations"
+    "reparations",
+    "tal-mise-en-demeure",
+    "tal-chauffage",
+    "tal-travaux",
+    "tal-acces",
+    "loyer",
+    "educaloi-locataires"
    ]
   },
   {
@@ -1012,7 +1133,7 @@
    "points": [
     "Pour un bail de plus de 6 mois, l’avis est donné au moins 6 mois avant la fin du bail.",
     "Si le locataire refuse ou ne répond pas, le propriétaire doit s’adresser au Tribunal et prouver que son projet est réel.",
-    "Les évictions pour subdiviser, agrandir ou changer l’usage d’un logement sont interdites jusqu’au 6 juin 2029, sauf exceptions prévues par la loi.",
+    "Les évictions pour subdiviser, agrandir ou changer l’usage d’un logement sont interdites jusqu’au 6 juin 2029, sauf exceptions prévues par la loi. L’interdiction pourrait finir plus tôt si 3 % des logements à louer sont libres au Québec.",
     "Quand une éviction est permise, la loi prévoit des frais raisonnables de déménagement et un mois de loyer par année de location, avec un minimum de 3 mois et un maximum de 24.",
     "Certains locataires de 65 ans ou plus ont une protection supplémentaire."
    ],
@@ -1022,10 +1143,103 @@
     "contact": "Le Tribunal administratif du logement : 1 800 683-2245.",
     "cout": null
    },
-   "verifie": "2026-12-26",
+   "complet": {
+    "etapes": [
+     "Lire l’avis. Pour une reprise, il donne la date, le nom de la personne qui va habiter là et son lien avec le propriétaire.",
+     "Vérifier la raison et la date où l’avis est arrivé. Un avis en retard ou incomplet peut être invalide.",
+     "Répondre par écrit dans le mois : accepter ou refuser. Garder une copie.",
+     "Après un refus ou un silence, le propriétaire a un mois pour s’adresser au Tribunal. S’il ne le fait pas, on reste.",
+     "À l’audience, le propriétaire prouve que son projet est réel. Le locataire peut demander une date plus tardive et ses frais de déménagement."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Reprise ou éviction ?",
+      "colonnes": [
+       "La question",
+       "Reprise",
+       "Éviction"
+      ],
+      "lignes": [
+       [
+        "Pour quoi faire ?",
+        "Se loger, ou loger un parent, un enfant ou un proche à sa charge",
+        "Subdiviser, agrandir ou changer l’usage du logement"
+       ],
+       [
+        "Est-ce permis en ce moment ?",
+        "Oui, à certaines conditions",
+        "Non, sauf exceptions"
+       ],
+       [
+        "Et si le locataire ne répond pas ?",
+        "C’est un refus",
+        "C’est un refus"
+       ],
+       [
+        "Quelle compensation ?",
+        "Le Tribunal peut accorder les frais de déménagement",
+        "Les frais de déménagement, et de 3 à 24 mois de loyer"
+       ]
+      ]
+     },
+     {
+      "type": "etapes",
+      "titre": "Qui est protégé à partir de 65 ans ?",
+      "sous": "Il faut remplir les trois conditions",
+      "etapes": [
+       [
+        "Avoir 65 ans ou plus",
+        "Soi-même, ou la personne avec qui on forme un couple."
+       ],
+       [
+        "Habiter là depuis au moins 10 ans",
+        "Dans ce même logement."
+       ],
+       [
+        "Avoir un revenu modeste",
+        "Au maximum 125 % du revenu qui donne droit à un HLM."
+       ]
+      ],
+      "note": "La reprise reste possible dans certains cas, par exemple si la personne qui emménage a elle aussi 65 ans ou plus."
+     }
+    ],
+    "exemple": "Au début de décembre, Ana reçoit un avis de reprise pour la fin de son bail, le 30 juin. Le fils du propriétaire veut habiter là. Ana a des doutes et refuse par écrit. Le propriétaire s’adresse au Tribunal, et son fils vient témoigner. Le Tribunal accepte la reprise, mais accorde à Ana ses frais de déménagement.",
+    "confondre": [
+     [
+      "Vente de l’immeuble et départ",
+      "Une promesse d’achat ne suffit pas. Seul le nouveau propriétaire, une fois la vente conclue, peut demander une reprise."
+     ],
+     [
+      "Entente et obligation",
+      "Un propriétaire peut proposer une entente pour mettre fin au bail. Elle est volontaire : on peut dire non."
+     ],
+     [
+      "Reprendre et relouer",
+      "Après une reprise, il faut l’autorisation du Tribunal pour relouer le logement. C’est le Tribunal qui fixe alors le loyer."
+     ]
+    ],
+    "mots": [
+     [
+      "Maintien dans les lieux",
+      "Le droit de rester dans son logement aussi longtemps qu’on respecte son bail."
+     ],
+     [
+      "Mauvaise foi",
+      "Donner une fausse raison, par exemple pour relouer plus cher. Le locataire peut réclamer de l’argent, même s’il avait accepté de partir."
+     ],
+     [
+      "Moratoire",
+      "Une interdiction temporaire. Ici, celle de certaines évictions."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "tal-reprise",
-    "tal-eviction"
+    "tal-eviction",
+    "moratoire-evictions",
+    "loi-evictions"
    ]
   },
   {
@@ -1040,12 +1254,91 @@
    "definition": "Le propriétaire doit livrer un logement en bon état, habitable et propre, puis le maintenir habitable.",
    "points": [
     "Les moisissures naissent d’un excès d’eau ou d’humidité.",
-    "Réparer et assécher en 24 à 48 heures aide à les éviter."
+    "Réparer et assécher en 24 à 48 heures aide à les éviter.",
+    "Des coquerelles, des punaises, des souris ou un air vicié peuvent aussi rendre un logement insalubre."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Des photos, un rapport d’inspection et une copie de l’avis envoyé au propriétaire.",
+    "delai": "Si on doit quitter un logement dangereux : aviser le propriétaire avant de partir, ou dans les 10 jours après.",
+    "contact": "Le propriétaire d’abord, puis le service d’inspection de votre municipalité. Pour des symptômes : Info-Santé, 811.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Repérer les signes : taches vertes ou noires, odeur de moisi, cernes au plafond, insectes ou souris. Prendre des photos.",
+     "Prévenir le propriétaire par écrit, sans attendre.",
+     "Nettoyer une petite tache avec un chiffon et un nettoyant tout usage. Porter des gants, un masque et des lunettes.",
+     "Pour plus de 1 m², ou si la tache revient, il faut une entreprise spécialisée. La cause doit être trouvée et réparée.",
+     "Si le propriétaire ne fait rien, appeler le service d’inspection de sa municipalité.",
+     "Au besoin, demander au Tribunal des travaux, une baisse de loyer ou la fin du bail. Si des documents montrent clairement le danger, l’audience a lieu dans les 10 jours ouvrables."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "En mauvais état ou dangereux ?",
+      "colonnes": [
+       "La question",
+       "Mauvais état",
+       "Impropre à l’habitation"
+      ],
+      "lignes": [
+       [
+        "Qu’est-ce que ça veut dire ?",
+        "Il y a des problèmes, mais on peut y vivre",
+        "La santé ou la sécurité est menacée sérieusement"
+       ],
+       [
+        "Un exemple",
+        "Des coquerelles",
+        "Une infiltration d’eau importante"
+       ],
+       [
+        "Peut-on partir tout de suite ?",
+        "Non",
+        "Oui, en avisant le propriétaire"
+       ],
+       [
+        "Et le loyer ?",
+        "On le paie. Le Tribunal peut le baisser",
+        "On ne le paie pas tant que le logement reste ainsi, si on n’a pas causé le problème"
+       ]
+      ],
+      "note": "Le propriétaire peut contester un départ. Avant de quitter, on prend des photos et on demande conseil."
+     }
+    ],
+    "exemple": "Une tache noire revient sur le mur de la chambre de Sam, malgré deux nettoyages. Sam envoie des photos au propriétaire et n’a pas de réponse. L’inspection de la ville trouve une fuite. Avec le rapport, Sam demande au Tribunal d’ordonner les travaux et de baisser le loyer.",
+    "confondre": [
+     [
+      "Nettoyer et régler le problème",
+      "Si l’eau entre encore, la moisissure revient. On corrige d’abord la cause."
+     ],
+     [
+      "Nettoyant et eau de Javel",
+      "L’eau de Javel n’est pas nécessaire sur un mur ou une fenêtre. Un nettoyant tout usage suffit."
+     ],
+     [
+      "Partir et partir sans avis",
+      "Sans avis au propriétaire, on doit continuer de payer le loyer."
+     ]
+    ],
+    "mots": [
+     [
+      "Impropre à l’habitation",
+      "Se dit d’un logement qui menace sérieusement la santé ou la sécurité."
+     ],
+     [
+      "Insalubre",
+      "Se dit d’un logement en mauvais état, à cause de moisissures, d’humidité ou de vermine."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "obligations-locateur",
-    "moisissures"
+    "moisissures",
+    "moisissures-maison",
+    "tal-insalubrite",
+    "educaloi-locataires"
    ]
   },
   {
@@ -1059,20 +1352,88 @@
    "question": "Qui défend les locataires près de chez moi ?",
    "definition": "Des organismes communautaires qui défendent les droits des locataires. Selon l’endroit, on dit « comité logement » ou « association de locataires ».",
    "points": [
+    "Il y en a une cinquantaine au Québec. Ils peuvent aider gratuitement.",
     "Certains couvrent un quartier, d’autres une région, comme l’Association des locataires de l’Abitibi-Témiscamingue.",
     "Un comité ne tranche pas un litige : c’est le rôle du Tribunal administratif du logement."
    ],
    "reperes": {
     "preuves": "Le bail, les avis reçus, les photos et les messages.",
     "delai": null,
-    "contact": "Le 211, qui peut donner une liste d’organismes de sa région.",
-    "cout": null
+    "contact": "Le Regroupement des comités logement, au 1 866 521-7114, pour trouver celui de sa région. Ou le 211.",
+    "cout": "Leur aide peut être gratuite."
    },
-   "verifie": "2026-12-26",
+   "complet": {
+    "etapes": [
+     "Trouver le comité de son quartier ou de sa région, avec le Regroupement ou le 211.",
+     "Rassembler son bail, les avis reçus, les photos et les messages.",
+     "Expliquer le problème, depuis quand il dure et ce qu’on voudrait.",
+     "Demander de l’aide pour comprendre une clause du bail ou pour préparer une demande au Tribunal.",
+     "Surveiller le calendrier. Pour une hausse de loyer ou une reprise, on a un mois pour répondre."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "À qui s’adresser ?",
+      "colonnes": [
+       "Le besoin",
+       "Où aller"
+      ],
+      "lignes": [
+       [
+        "Connaître ses droits de locataire",
+        "Un comité logement"
+       ],
+       [
+        "Faire trancher un conflit",
+        "Le Tribunal administratif du logement, 1 800 683-2245"
+       ],
+       [
+        "Trouver un logement",
+        "Le service d’aide à la recherche de logement"
+       ],
+       [
+        "Un refus à cause de ce qu’on est",
+        "La Commission des droits de la personne, 1 800 361-6477"
+       ],
+       [
+        "Une question de droit, en personne",
+        "Un centre de justice de proximité"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Le bail de Nadia demande un dépôt pour les clés. Nadia apporte le document au comité logement de son quartier. On lui explique que le propriétaire ne peut pas exiger ce dépôt. Nadia lui écrit pour ravoir son argent.",
+    "confondre": [
+     [
+      "Comité logement et avocat",
+      "Le comité informe et accompagne. Pour un conseil juridique sur son cas, on consulte un avocat."
+     ],
+     [
+      "Comité logement et aide à la recherche",
+      "Le comité défend des droits. Le service d’un office d’habitation aide à trouver un logement."
+     ]
+    ],
+    "mots": [
+     [
+      "RCLALQ",
+      "Le regroupement des comités logement et des associations de locataires du Québec."
+     ],
+     [
+      "Centre de justice de proximité",
+      "Un endroit qui donne de l’information juridique gratuite, en personne, dans plusieurs régions."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "comites-abitibi",
     "comites-montreal",
-    "recherche-logement"
+    "recherche-logement",
+    "educaloi-locataires",
+    "educaloi-services",
+    "tal-avis",
+    "tal-reprise",
+    "cdpdj-logement"
    ]
   },
   {
@@ -1622,6 +1983,31 @@
    "chercher-un-logement",
    "hlm",
    "Le service d’aide à la recherche explique aussi comment demander un logement subventionné."
+  ],
+  [
+   "comites-logement",
+   "bail",
+   "Un comité logement peut aider à savoir si une clause du bail est permise."
+  ],
+  [
+   "salubrite",
+   "tribunal-du-logement",
+   "Le Tribunal peut ordonner des travaux, baisser le loyer ou mettre fin au bail."
+  ],
+  [
+   "reparations",
+   "hausse-de-loyer",
+   "De gros travaux peuvent faire monter le loyer, mais seulement au renouvellement du bail."
+  ],
+  [
+   "reprise-et-eviction",
+   "habitation-des-aines",
+   "Certains locataires de 65 ans ou plus sont protégés contre la reprise et l’éviction."
+  ],
+  [
+   "reprise-et-eviction",
+   "demenager",
+   "Quand une éviction est permise, le propriétaire paie des frais raisonnables de déménagement."
   ]
  ]
 };
