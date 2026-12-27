@@ -69,7 +69,7 @@ Ensuite : `node outils/verifier.mjs`
 
 Dans la fiche, ajouter `complet` : `etapes`, `exemple` (inventé, et présenté comme tel), `confondre` et `mots` (paires titre, texte). Pour Finance et Santé, la suite est dans `donnees/fiches-finance.js` et `donnees/fiches-sante.js`. `interface/schemas.js` liste les sections et les schémas possibles.
 
-Une station majeure a `chapitres` et `mots`. Un chapitre a un `titre`, un `sous` (une courte phrase), puis, au besoin : `texte`, `avantages`, `faire`, `pieges`, `schemas` (dont un exemple chiffré), `paires` et `liens` (vers d'autres fiches). Le premier modèle est `credit`, dans `donnees/fiches-finance.js`.
+Une station majeure a `chapitres` et `mots`. Un chapitre a un `titre`, un `sous` (une courte phrase), puis, au besoin : `texte`, `avantages`, `faire`, `pieges`, `schemas` (dont un exemple chiffré), `paires` et `liens` (vers d'autres fiches). Avec `dabord: true`, le schéma passe avant les conseils. Le premier modèle est `credit`, dans `donnees/fiches-finance.js`.
 
 ## Règles de contenu
 

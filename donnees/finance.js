@@ -216,6 +216,7 @@
     "budget-frais-modiques",
     "budget-dettes",
     "opc-consultation-budgetaire",
+    "numeros-211-811-911",
     "aide-alimentaire"
    ],
    "verifie": "2026-12-27"
@@ -366,6 +367,7 @@
     "aide-sociale-revision",
     "aide-emploi-services",
     "aide-emploi-demande",
+    "numeros-211-811-911",
     "aide-alimentaire",
     "opc-consultation-budgetaire"
    ]

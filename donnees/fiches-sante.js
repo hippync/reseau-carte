@@ -164,144 +164,741 @@
   ]
  },
  "info-811": {
-  "role": "Le 811 évalue le besoin, donne des conseils et dirige vers la bonne ressource. Il ne remplace pas le 911 : en cas de danger immédiat, on compose le 911.",
-  "corps": [
-   [
-    "Le corps",
-    "Option 1 : une fièvre qui dure, une piqûre qui enfle, un doute sur l’urgence. On peut aussi préparer son appel en ligne au 811.sante.quebec."
-   ],
-   [
-    "L’esprit",
-    "Option 2 : anxiété, deuil, conflit familial, inquiétude pour un proche. Il n’est pas nécessaire d’être en crise pour appeler."
-   ]
-  ],
-  "schemas": [
+  "chapitres": [
    {
-    "type": "etapes",
-    "titre": "Un numéro, trois portes",
-    "sous": "Les options 1 et 2 sont ouvertes jour et nuit, toute l’année.",
-    "etapes": [
+    "titre": "Choisir la bonne option",
+    "sous": "Un numéro, trois portes",
+    "texte": [
+     "Le 811 écoute, conseille et dirige vers la bonne porte. Vous pouvez appeler pour vous ou pour un proche."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Quelle option ?",
+      "colonnes": [
+       "Votre situation",
+       "Option"
+      ],
+      "lignes": [
+       [
+        "Mon enfant fait de la fièvre",
+        "1"
+       ],
+       [
+        "J’hésite à aller à l’urgence",
+        "1"
+       ],
+       [
+        "Je n’arrive plus à gérer mon stress",
+        "2"
+       ],
+       [
+        "Je m’inquiète pour un proche",
+        "2"
+       ],
+       [
+        "J’ai besoin d’un rendez-vous et je n’ai pas de médecin de famille",
+        "3"
+       ]
+      ]
+     }
+    ],
+    "avantages": [
+     "C’est gratuit et confidentiel.",
+     "On vous répond aussi en anglais.",
+     "Un service de relais aide les personnes malentendantes."
+    ],
+    "pieges": [
      [
-      "Option 1 : Info-Santé",
-      "Une infirmière ou un infirmier répond à une question de santé non urgente"
-     ],
-     [
-      "Option 2 : Info-Social",
-      "Une personne spécialisée en intervention psychosociale écoute et conseille"
-     ],
-     [
-      "Option 3 : GAP",
-      "Réservée aux personnes sans médecin de famille ni IPS de première ligne"
+      "Appeler le 811 pour un danger immédiat",
+      "Douleur à la poitrine, difficulté à respirer, menace : composez le 911."
      ]
     ],
-    "note": "Téléphone du GAP : de 8 h à 20 h en semaine, de 8 h à 16 h la fin de semaine et les jours fériés."
-   }
-  ],
-  "intervenants": [
-   [
-    "Personnel infirmier",
-    "Répond à l’option 1"
-   ],
-   [
-    "Intervenants psychosociaux",
-    "Répondent à l’option 2"
-   ],
-   [
-    "Équipe du GAP",
-    "Prend la demande à l’option 3, puis rappelle"
-   ]
-  ],
-  "cas": "À 2 h du matin, la fièvre de votre enfant monte. Au 811, option 1, une infirmière pose des questions, vous dit quoi surveiller et vous indique si une consultation s’impose.",
-  "confondre": [
-   [
-    "811",
-    "Conseils et orientation, sans danger immédiat."
-   ],
-   [
-    "911",
-    "Danger immédiat pour la vie ou la sécurité."
-   ],
-   [
-    "1 866 APPELLE (277-3553)",
-    "Prévention du suicide, jour et nuit, partout au Québec."
-   ]
-  ],
-  "mots": [
-   [
-    "Info-Santé",
-    "811, option 1 : conseils d’une infirmière ou d’un infirmier, 24 heures sur 24."
-   ],
-   [
-    "Info-Social",
-    "811, option 2 : conseils psychosociaux et en santé mentale, 24 heures sur 24."
-   ],
-   [
-    "Ligne de prévention du suicide",
-    "1 866 APPELLE (277-3553), texto au 535353 ou clavardage à suicide.ca, en tout temps."
-   ]
-  ]
- },
- "carte-soleil": {
-  "role": "La présenter permet de recevoir les services couverts sans sortir son portefeuille. Sans carte valide, il faut parfois payer, puis demander un remboursement.",
-  "corps": [
-   [
-    "Le corps",
-    "Elle ouvre l’accès aux médecins participants, à l’hôpital et à plusieurs examens, sans frais."
-   ],
-   [
-    "L’esprit",
-    "Elle couvre aussi la consultation d’un médecin ou d’un psychiatre participant. Les séances chez un psychologue au privé n’en font pas partie."
-   ]
-  ],
-  "schemas": [
+    "dabord": true
+   },
    {
-    "type": "etapes",
-    "titre": "De l’arrivée à la première consultation",
-    "sous": "Pour une personne qui s’installe au Québec depuis un autre pays.",
-    "etapes": [
+    "titre": "Option 1 : Info-Santé",
+    "sous": "Parler à une infirmière ou à un infirmier",
+    "texte": [
+     "Le personnel infirmier pose des questions, évalue l’urgence et dit quoi faire à la maison. Il peut aussi vous indiquer où consulter."
+    ],
+    "faire": [
      [
-      "S’inscrire",
-      "Faire sa demande à la RAMQ, avec preuve d’identité et de statut"
+      "Préparer son appel",
+      "Notez les symptômes, depuis quand, la température et les médicaments pris."
      ],
      [
-      "Attendre, dans certains cas",
-      "Un délai de carence pouvant aller jusqu’à trois mois. Il ne vise pas les enfants de moins de 18 ans"
+      "Gagner du temps en ligne",
+      "Au 811.sante.quebec, décrivez la situation. On vous rappelle dès que possible."
      ],
      [
-      "Recevoir sa carte",
-      "La garder valide et signaler tout changement d’adresse"
+      "Rester près de la personne malade",
+      "On pourrait vous demander de vérifier quelque chose."
      ],
      [
-      "La renouveler",
-      "Un avis arrive environ trois mois avant l’expiration"
+      "Noter les consignes",
+      "Écrivez surtout les signes qui obligent à consulter."
+     ]
+    ],
+    "avantages": [
+     "L’appel dure en moyenne de 12 à 16 minutes.",
+     "Il évite souvent un déplacement inutile."
+    ],
+    "pieges": [
+     [
+      "Oublier de rappeler",
+      "Si l’état change, rappelez ou allez à l’urgence."
+     ],
+     [
+      "Cacher une information",
+      "L’alcool, une drogue ou un oubli de médicament peuvent tout changer. L’appel est confidentiel."
+     ]
+    ],
+    "liens": [
+     [
+      "S:urgence",
+      "Les signes qui demandent l’urgence."
+     ]
+    ]
+   },
+   {
+    "titre": "Option 2 : Info-Social",
+    "sous": "Quand c’est le moral, la famille ou la vie qui va mal",
+    "texte": [
+     "Une personne formée en intervention psychosociale vous écoute. Il n’est pas nécessaire d’être en crise pour appeler."
+    ],
+    "faire": [
+     [
+      "Dire simplement ce qui se passe",
+      "« Je ne vais pas bien » suffit pour commencer."
+     ],
+     [
+      "Demander de l’aide pour un proche",
+      "Vous pouvez appeler même si la personne refuse."
+     ],
+     [
+      "Demander une ressource près de chez soi",
+      "Un organisme, un CLSC ou un hébergement de crise."
+     ]
+    ],
+    "avantages": [
+     "En situation de crise, une personne peut parfois se déplacer jusqu’à vous.",
+     "Vous n’êtes pas obligé de donner votre nom."
+    ],
+    "pieges": [
+     [
+      "Attendre d’être à bout",
+      "Appelez dès que ça pèse. C’est plus facile d’agir tôt."
+     ],
+     [
+      "Appeler de l’extérieur du Québec",
+      "Le service ne fonctionne pas hors du Québec. Il n’est pas offert non plus au Nunavik et dans les Terres-Cries-de-la-Baie-James."
+     ]
+    ],
+    "liens": [
+     [
+      "S:sante-mentale",
+      "Tous les chemins pour trouver de l’aide."
+     ]
+    ]
+   },
+   {
+    "titre": "Option 3 : pas de médecin de famille",
+    "sous": "Le Guichet d’accès à la première ligne (GAP)",
+    "texte": [
+     "Cette option est pour les personnes sans médecin de famille ni infirmière praticienne spécialisée (IPS)."
+    ],
+    "schemas": [
+     {
+      "type": "etapes",
+      "titre": "Ce qui se passe",
+      "etapes": [
+       [
+        "Faire la demande",
+        "En ligne, ou au 811, option 3"
+       ],
+       [
+        "Attendre le rappel",
+        "Une personne du GAP vous appelle, selon l’horaire de votre région"
+       ],
+       [
+        "Expliquer son besoin",
+        "La personne du GAP évalue la situation"
+       ],
+       [
+        "Être dirigé",
+        "Pharmacie, soins à la maison, ou rendez-vous si c’est nécessaire"
+       ]
+      ]
+     }
+    ],
+    "pieges": [
+     [
+      "Manquer l’appel",
+      "Le GAP essaie jusqu’à trois fois. Gardez votre téléphone près de vous."
+     ],
+     [
+      "Garder un rendez-vous inutile",
+      "Annulez-le sur Rendez-vous santé Québec. Il servira à quelqu’un d’autre."
+     ],
+     [
+      "Utiliser le GAP pour une urgence",
+      "Allez à l’urgence ou composez le 911."
+     ]
+    ],
+    "liens": [
+     [
+      "S:gap",
+      "Tout sur le GAP."
+     ],
+     [
+      "S:medecin",
+      "S’inscrire pour avoir un médecin de famille."
+     ]
+    ],
+    "dabord": true
+   },
+   {
+    "titre": "Un exemple d’appel",
+    "sous": "Il est 2 h du matin",
+    "texte": [
+     "Votre fille de 4 ans se réveille avec de la fièvre. Vous composez le 811, option 1."
+    ],
+    "schemas": [
+     {
+      "type": "etapes",
+      "titre": "L’appel, étape par étape",
+      "sous": "Exemple inventé.",
+      "etapes": [
+       [
+        "L’infirmière demande",
+        "L’âge, la température, les autres signes, si elle boit"
+       ],
+       [
+        "Vous répondez",
+        "38,8 °C, elle boit un peu, elle répond bien"
+       ],
+       [
+        "L’infirmière conseille",
+        "La faire boire, la surveiller, quel médicament est possible"
+       ],
+       [
+        "Elle vous dit quand agir",
+        "Les signes qui demandent d’aller à l’urgence"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Quel numéro composer ?",
+    "sous": "911, 811, 211, 311 et 511",
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Cinq numéros courts",
+      "colonnes": [
+       "Numéro",
+       "Pour quoi",
+       "Exemple"
+      ],
+      "lignes": [
+       [
+        "911",
+        "Un danger immédiat",
+        "Accident grave, personne inconsciente, incendie"
+       ],
+       [
+        "811",
+        "La santé et le soutien social",
+        "Fièvre, stress, doute"
+       ],
+       [
+        "211",
+        "Un organisme près de chez soi",
+        "Aide alimentaire, hébergement temporaire"
+       ],
+       [
+        "311",
+        "Un service de la ville",
+        "Nid-de-poule, bris d’aqueduc"
+       ],
+       [
+        "511",
+        "L’état des routes",
+        "Fermeture, animal près de la route"
+       ]
+      ],
+      "note": "Le 211 est offert dans certaines régions seulement."
+     }
+    ],
+    "liens": [
+     [
+      "F:perte-de-revenu",
+      "Trouver de l’aide pour manger ou payer l’essentiel."
+     ]
+    ]
+   },
+   {
+    "titre": "Si ça ne fonctionne pas",
+    "sous": "Pas de réponse, pas de solution",
+    "faire": [
+     [
+      "Vérifier le téléphone",
+      "Le 811 demande une ligne fixe du Québec ou un cellulaire avec un numéro du Québec."
+     ],
+     [
+      "Appeler son fournisseur",
+      "Si composer le 811 ne donne rien."
+     ],
+     [
+      "Demander au pharmacien",
+      "Il peut répondre à plusieurs questions de santé."
+     ],
+     [
+      "Aller au CLSC",
+      "L’accueil psychosocial aide sans référence."
+     ]
+    ]
+   },
+   {
+    "titre": "Où trouver de l’aide",
+    "sous": "Les numéros à garder",
+    "paires": [
+     [
+      "811",
+      "Santé, soutien social, ou accès à un rendez-vous."
+     ],
+     [
+      "911",
+      "Danger immédiat."
+     ],
+     [
+      "1 866 APPELLE (277‑3553)",
+      "Prévention du suicide, jour et nuit. Texto : 535353."
+     ],
+     [
+      "811.sante.quebec",
+      "Pour préparer son appel à l’option 1 en ligne."
      ]
     ]
    }
   ],
-  "intervenants": [
+  "mots": [
    [
-    "RAMQ",
-    "Inscrit les personnes, émet et renouvelle les cartes"
+    "Info-Santé",
+    "811, option 1 : conseils d’une infirmière ou d’un infirmier, 24 heures sur 24."
    ],
    [
-    "Vous",
-    "Présentez la carte et la gardez à jour"
+    "Info-Social",
+    "811, option 2 : conseils psychosociaux et en santé mentale, 24 heures sur 24."
    ],
    [
-    "Cliniques et hôpitaux",
-    "Vérifient la carte à l’accueil"
+    "GAP",
+    "Guichet d’accès à la première ligne : le service pour les personnes sans médecin de famille ni IPS."
+   ],
+   [
+    "IPS",
+    "Infirmière praticienne spécialisée : elle peut évaluer, prescrire et suivre des patients."
+   ],
+   [
+    "Psychosocial",
+    "Ce qui touche les émotions, les relations et les conditions de vie."
+   ],
+   [
+    "Ligne de prévention du suicide",
+    "1 866 APPELLE (277‑3553), texto au 535353 ou clavardage à suicide.ca, en tout temps."
    ]
-  ],
-  "cas": "Vous arrivez de l’étranger en mars et devez attendre avant d’être couvert. Une assurance privée temporaire évite de payer seul une visite médicale imprévue.",
-  "confondre": [
-   [
-    "Assurance maladie",
-    "Médecins et hôpital. Elle vient avec la carte soleil."
-   ],
-   [
-    "Assurance médicaments",
-    "Un autre régime, public ou privé, avec ses propres règles et ses propres coûts."
-   ]
+  ]
+ },
+ "carte-soleil": {
+  "chapitres": [
+   {
+    "titre": "À quoi elle sert",
+    "sous": "Se faire soigner sans payer",
+    "texte": [
+     "La carte prouve que vous êtes couvert par l’assurance maladie du Québec. C’est la Régie de l’assurance maladie du Québec (RAMQ) qui la donne."
+    ],
+    "avantages": [
+     "Voir un médecin ou un psychiatre qui participe au régime, sans payer.",
+     "Être soigné à l’hôpital, sans payer les soins couverts.",
+     "Prendre rendez-vous en ligne avec Rendez-vous santé Québec."
+    ],
+    "faire": [
+     [
+      "L’avoir sur soi",
+      "Une urgence ne prévient pas."
+     ],
+     [
+      "La montrer à l’accueil",
+      "À chaque visite, même si on vous connaît déjà."
+     ],
+     [
+      "Vérifier la date de fin",
+      "Mettez un rappel quelques mois avant."
+     ]
+    ],
+    "pieges": [
+     [
+      "La prêter",
+      "Elle est personnelle. Votre dossier pourrait contenir les soins d’une autre personne."
+     ],
+     [
+      "Croire que tout est couvert",
+      "Le dentiste, les lunettes et le psychologue au privé ont leurs propres règles."
+     ]
+    ]
+   },
+   {
+    "titre": "J’arrive au Québec",
+    "sous": "S’inscrire et tenir pendant l’attente",
+    "texte": [
+     "Chaque membre de la famille doit s’inscrire et recevoir sa carte. En général, les soins ne sont pas couverts pendant les trois premiers mois."
+    ],
+    "faire": [
+     [
+      "S’inscrire dès l’arrivée",
+      "Préparez les preuves d’identité, de statut et d’adresse."
+     ],
+     [
+      "Prendre une assurance privée",
+      "Elle paie les soins imprévus pendant l’attente."
+     ],
+     [
+      "Vérifier son pays d’origine",
+      "Avec certains pays, une entente permet d’être couvert dès l’arrivée. Il faut une preuve d’assurance de ce pays."
+     ],
+     [
+      "Demander pour les enfants",
+      "L’attente ne vise pas les moins de 18 ans."
+     ]
+    ],
+    "pieges": [
+     [
+      "Attendre d’être malade pour s’inscrire",
+      "L’attente commence seulement avec l’inscription."
+     ],
+     [
+      "Se priver de soins urgents",
+      "En cas de danger, allez à l’urgence. Une facture peut suivre, d’où l’assurance privée."
+     ],
+     [
+      "Oublier les situations protégées",
+      "Certains soins, par exemple liés à une grossesse ou à une violence, peuvent être couverts pendant l’attente. Demandez à la RAMQ."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "etapes",
+      "titre": "De l’arrivée à la première visite",
+      "etapes": [
+       [
+        "S’inscrire",
+        "Faire sa demande à la RAMQ"
+       ],
+       [
+        "Attendre, dans certains cas",
+        "Jusqu’à trois mois, avec une assurance privée"
+       ],
+       [
+        "Recevoir sa carte",
+        "Une par personne"
+       ],
+       [
+        "Chercher un médecin",
+        "S’inscrire au guichet d’accès"
+       ]
+      ]
+     }
+    ],
+    "liens": [
+     [
+      "S:medecin",
+      "Trouver un médecin de famille."
+     ],
+     [
+      "E:francisation",
+      "Apprendre le français gratuitement."
+     ]
+    ]
+   },
+   {
+    "titre": "Renouveler sa carte",
+    "sous": "Avant la date de fin",
+    "faire": [
+     [
+      "Surveiller le courrier",
+      "L’avis arrive environ trois mois avant la fin."
+     ],
+     [
+      "Répondre tout de suite",
+      "Suivez les consignes de l’avis, en ligne ou sur papier."
+     ],
+     [
+      "Appeler si rien n’arrive",
+      "La RAMQ peut vous dire quoi faire."
+     ],
+     [
+      "Donner sa nouvelle adresse",
+      "Sinon, l’avis part au mauvais endroit."
+     ]
+    ],
+    "pieges": [
+     [
+      "Laisser passer la date",
+      "Une carte expirée depuis plus de six mois peut demander plus de démarches et des frais."
+     ],
+     [
+      "Croire qu’on ne peut plus prendre rendez-vous",
+      "Rendez-vous santé Québec accepte une carte expirée. Il faut la renouveler avant la visite."
+     ]
+    ],
+    "liens": [
+     [
+      "L:demenager",
+      "Changer son adresse partout, en une fois."
+     ]
+    ]
+   },
+   {
+    "titre": "Carte perdue, volée ou abîmée",
+    "sous": "La remplacer vite",
+    "faire": [
+     [
+      "Demander une nouvelle carte",
+      "En ligne ou par la poste, auprès de la RAMQ."
+     ],
+     [
+      "Demander les frais",
+      "Des frais peuvent s’appliquer, avec des exceptions, par exemple à 65 ans et plus."
+     ],
+     [
+      "Prévenir son prochain rendez-vous",
+      "Demandez à la clinique comment faire sans la carte."
+     ],
+     [
+      "Surveiller son dossier",
+      "Si elle a été volée, regardez s’il y a des soins que vous n’avez pas reçus."
+     ]
+    ],
+    "pieges": [
+     [
+      "La remplacer sans signaler le vol",
+      "Votre identité peut servir à quelqu’un d’autre."
+     ]
+    ],
+    "liens": [
+     [
+      "D:vol-d-identite",
+      "Quelqu’un utilise mes papiers."
+     ],
+     [
+      "S:dossier",
+      "Voir son dossier en ligne."
+     ]
+    ]
+   },
+   {
+    "titre": "Je n’ai pas ma carte aujourd’hui",
+    "sous": "Se faire soigner quand même",
+    "texte": [
+     "Sans carte valide, on peut vous demander de payer. Si vous êtes couvert, vous pouvez ensuite demander un remboursement."
+    ],
+    "faire": [
+     [
+      "Le dire à l’accueil",
+      "Demandez les choix possibles avant la visite."
+     ],
+     [
+      "Garder tous les reçus",
+      "Il faut le détail des soins et la preuve de paiement."
+     ],
+     [
+      "Envoyer la demande à la RAMQ",
+      "Utilisez son formulaire de remboursement."
+     ]
+    ],
+    "pieges": [
+     [
+      "Ne pas aller à l’urgence",
+      "En cas de danger, allez-y. La carte vient après."
+     ],
+     [
+      "Ne pas être couvert du tout",
+      "Une personne non assurée peut payer beaucoup plus : une surcharge de 200 % s’ajoute, sauf exception."
+     ]
+    ]
+   },
+   {
+    "titre": "Couvert ou non ?",
+    "sous": "Les grandes lignes",
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Ce que le régime public paie",
+      "colonnes": [
+       "Service",
+       "Couverture publique"
+      ],
+      "lignes": [
+       [
+        "Médecin et psychiatre participants",
+        "Oui"
+       ],
+       [
+        "Hôpital, chirurgie nécessaire",
+        "Oui"
+       ],
+       [
+        "Psychologue",
+        "Oui dans le réseau public, non au privé"
+       ],
+       [
+        "Physiothérapie",
+        "Oui dans le réseau public, non au privé"
+       ],
+       [
+        "Dentiste",
+        "Surtout les moins de 10 ans et certains prestataires d’aide financière"
+       ],
+       [
+        "Examen de la vue",
+        "Surtout les moins de 18 ans et les 65 ans et plus"
+       ],
+       [
+        "Ambulance",
+        "Non, une facture arrive, avec des exceptions"
+       ]
+      ],
+      "note": "Des conditions s’appliquent. Vérifiez auprès de la RAMQ avant d’engager une dépense. Un régime fédéral de soins dentaires existe aussi, selon le revenu."
+     }
+    ],
+    "faire": [
+     [
+      "Demander « Est-ce couvert ? »",
+      "Posez la question avant le soin, pas après."
+     ],
+     [
+      "Demander si le professionnel participe au régime",
+      "Sinon, la RAMQ ne rembourse pas."
+     ]
+    ],
+    "pieges": [
+     [
+      "Payer sans comprendre",
+      "Demandez une facture détaillée et à quoi sert chaque montant."
+     ]
+    ],
+    "liens": [
+     [
+      "S:public-prive",
+      "Public ou privé : qui paie quoi."
+     ]
+    ],
+    "dabord": true
+   },
+   {
+    "titre": "Les médicaments, c’est une autre assurance",
+    "sous": "La carte ne suffit pas",
+    "texte": [
+     "Au Québec, tout le monde doit avoir une assurance médicaments. Elle vient de l’employeur ou d’un ordre professionnel. Si vous n’y avez pas accès, c’est le régime public."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Une ordonnance de 100 $ au régime public",
+      "sous": "Pour le mois, de juillet 2026 à juin 2027.",
+      "lignes": [
+       [
+        "21,25 $",
+        "La franchise, payée en premier"
+       ],
+       [
+        "23,63 $",
+        "30 % des 78,75 $ qui restent"
+       ],
+       [
+        "44,88 $",
+        "Votre part"
+       ]
+      ],
+      "note": "Le maximum est de 105,25 $ par mois. Une prime, jusqu’à 789 $ par année, se paie avec les impôts. Certaines personnes ne paient pas."
+     }
+    ],
+    "pieges": [
+     [
+      "Refuser l’assurance de son employeur",
+      "Si vous y avez accès, vous devez en général la prendre."
+     ],
+     [
+      "Oublier de prévenir la RAMQ",
+      "Un nouvel emploi ou une perte d’emploi peut changer votre régime."
+     ]
+    ],
+    "liens": [
+     [
+      "S:medicaments",
+      "Comment un médicament est remboursé."
+     ],
+     [
+      "F:protection",
+      "Comprendre ses assurances."
+     ]
+    ]
+   },
+   {
+    "titre": "Voyager ou quitter le Québec",
+    "sous": "Ne pas perdre sa couverture",
+    "texte": [
+     "Pour rester couvert, il faut en général être au Québec 183 jours ou plus dans l’année."
+    ],
+    "faire": [
+     [
+      "Appeler la RAMQ avant un long séjour",
+      "Demandez si votre couverture sera maintenue pendant l’absence."
+     ],
+     [
+      "Prendre une assurance voyage",
+      "Hors du Québec, la RAMQ rembourse souvent une partie seulement."
+     ],
+     [
+      "Emporter ses médicaments",
+      "Ceux achetés hors du Québec ne sont en général pas couverts."
+     ]
+    ],
+    "pieges": [
+     [
+      "Penser que le Canada, c’est pareil",
+      "Même dans une autre province, la RAMQ peut rembourser une partie seulement."
+     ],
+     [
+      "Partir avec une carte presque expirée",
+      "Renouvelez-la avant le départ."
+     ]
+    ]
+   },
+   {
+    "titre": "Où trouver de l’aide",
+    "sous": "Selon la question",
+    "paires": [
+     [
+      "La RAMQ",
+      "1 800 561‑9749, pour la carte, l’inscription et les remboursements."
+     ],
+     [
+      "Services Québec",
+      "Pour changer son adresse et trouver le bon service."
+     ],
+     [
+      "Le 811",
+      "Pour une question de santé, pas pour la carte."
+     ],
+     [
+      "Le commissaire aux plaintes",
+      "Si un établissement ne respecte pas vos droits."
+     ]
+    ]
+   }
   ],
   "mots": [
    [
@@ -315,6 +912,22 @@
    [
     "Carte soleil",
     "Le surnom de la carte d’assurance maladie."
+   ],
+   [
+    "RAMQ",
+    "Régie de l’assurance maladie du Québec."
+   ],
+   [
+    "Professionnel participant",
+    "Un professionnel payé par la RAMQ pour les services couverts."
+   ],
+   [
+    "Franchise",
+    "Le premier montant à payer chaque mois pour ses médicaments."
+   ],
+   [
+    "Prime",
+    "Le montant payé chaque année pour être assuré."
    ]
   ]
  },
@@ -847,67 +1460,392 @@
   ]
  },
  "pharmaciens": {
-  "role": "Ils préparent et surveillent vos traitements, ajustent des doses, prolongent des ordonnances et prescrivent dans les cas prévus par la loi.",
-  "corps": [
-   [
-    "Le corps",
-    "Hypertension, diabète, cholestérol, hypothyroïdie : le pharmacien peut ajuster le traitement."
-   ],
-   [
-    "L’esprit",
-    "Le trouble de l’anxiété généralisée figure parmi les exemples de maladies suivies. Parlez-lui avant d’arrêter un antidépresseur."
-   ]
-  ],
-  "schemas": [
+  "chapitres": [
    {
-    "type": "etapes",
-    "titre": "Ce qui a changé le 9 décembre 2026",
-    "sous": "Ces services s’installent peu à peu. Appelez votre pharmacie avant de vous déplacer.",
-    "etapes": [
+    "titre": "Ce qu’il peut faire pour vous",
+    "sous": "Plus de services depuis le 9 décembre 2026",
+    "texte": [
+     "Le pharmacien est le spécialiste des médicaments. Il peut aussi évaluer certains problèmes et prescrire un traitement. Ces services arrivent peu à peu, et pas partout en même temps."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Les services possibles",
+      "colonnes": [
+       "Besoin",
+       "Ce qu’il peut faire"
+      ],
+      "lignes": [
+       [
+        "Un problème courant",
+        "Évaluer et prescrire au besoin"
+       ],
+       [
+        "Une ordonnance finie",
+        "La prolonger, s’il le juge bon"
+       ],
+       [
+        "Une maladie déjà connue",
+        "Ajuster, ajouter ou cesser un médicament"
+       ],
+       [
+        "Un vaccin",
+        "Vacciner, sans limite d’âge"
+       ],
+       [
+        "Un médicament qui convient mal",
+        "Le remplacer, dans certains cas"
+       ],
+       [
+        "Un suivi",
+        "Prescrire une prise de sang"
+       ]
+      ]
+     }
+    ],
+    "avantages": [
+     "Vous évitez parfois un rendez-vous médical.",
+     "La plupart des services sont gratuits."
+    ],
+    "faire": [
      [
-      "Problèmes courants",
-      "Évaluer et prescrire au besoin : infection urinaire, conjonctivite, herpès labial…"
-     ],
-     [
-      "Maladies chroniques",
-      "Ajouter ou ajuster un médicament pour une maladie déjà diagnostiquée"
-     ],
-     [
-      "Prévention",
-      "Prescrire, par exemple, pour cesser de fumer ou pour la contraception"
-     ],
-     [
-      "Vaccins",
-      "Vacciner sans limite d’âge"
+      "Regarder le site de la pharmacie, ou appeler",
+      "Demandez si le service est offert et s’il faut un rendez-vous."
      ]
     ],
-    "note": "La plupart de ces services sont gratuits. Le médicament prescrit reste à payer selon votre régime d’assurance."
+    "pieges": [
+     [
+      "Croire qu’il est obligé de prescrire",
+      "Il décide selon votre état. Il peut vous diriger ailleurs."
+     ]
+    ],
+    "dabord": true
+   },
+   {
+    "titre": "J’ai un problème courant",
+    "sous": "Sans voir un médecin d’abord",
+    "paires": [
+     [
+      "Exemples possibles",
+      "Infection urinaire simple, conjonctivite, feu sauvage, dermatite, constipation, infection à champignons, brûlures d’estomac."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "etapes",
+      "titre": "Un samedi matin à la pharmacie",
+      "sous": "Exemple inventé : une infection urinaire simple.",
+      "etapes": [
+       [
+        "Appeler",
+        "La pharmacienne confirme qu’elle offre le service"
+       ],
+       [
+        "Répondre aux questions",
+        "Symptômes, maladies, allergies, grossesse possible"
+       ],
+       [
+        "Recevoir un conseil",
+        "Un médicament, un autre soin, ou un médecin si le cas est plus complexe"
+       ],
+       [
+        "Surveiller",
+        "Elle vous dit quand rappeler ou consulter"
+       ]
+      ]
+     }
+    ],
+    "faire": [
+     [
+      "Dire tous ses symptômes",
+      "Même ceux qui gênent. Demandez à parler dans un endroit discret."
+     ],
+     [
+      "Nommer ses maladies et une grossesse possible",
+      "Cela peut changer le traitement."
+     ]
+    ],
+    "pieges": [
+     [
+      "Attendre avec une forte fièvre ou une grande douleur",
+      "Appelez le 811, option 1, ou allez à l’urgence."
+     ],
+     [
+      "Prendre un vieux reste d’antibiotique",
+      "Il peut être inutile, ou dangereux pour vous."
+     ]
+    ],
+    "liens": [
+     [
+      "S:urgence",
+      "Les signes qui demandent l’urgence."
+     ]
+    ]
+   },
+   {
+    "titre": "Je n’ai plus de renouvellements",
+    "sous": "Éviter l’arrêt du traitement",
+    "texte": [
+     "Le pharmacien peut prolonger une ordonnance terminée. La loi ne fixe plus de durée : il décide selon votre état."
+    ],
+    "faire": [
+     [
+      "Appeler quelques jours avant la fin",
+      "Il aura le temps de vérifier votre dossier."
+     ],
+     [
+      "Dire comment vous allez",
+      "Effets, oublis, nouveaux symptômes."
+     ],
+     [
+      "Prévoir un rendez-vous médical",
+      "S’il juge que vous devez être revu."
+     ]
+    ],
+    "pieges": [
+     [
+      "Couper les doses pour étirer",
+      "Demandez de l’aide avant de manquer de pilules."
+     ],
+     [
+      "Compter sur lui pour tous les médicaments",
+      "Certains produits contrôlés, comme des opioïdes, ont des règles plus strictes."
+     ]
+    ]
+   },
+   {
+    "titre": "Je vis avec une maladie connue",
+    "sous": "Diabète, tension, cholestérol, anxiété",
+    "texte": [
+     "Si la maladie a déjà été diagnostiquée, le pharmacien peut ajuster le traitement ou ajouter un médicament. Il peut aussi faire un suivi."
+    ],
+    "faire": [
+     [
+      "Demander un suivi",
+      "Fixez ensemble un but, par exemple une tension plus basse."
+     ],
+     [
+      "Noter ses mesures",
+      "Tension, sucre, humeur ou douleur."
+     ],
+     [
+      "Dire si le médicament dérange",
+      "Une autre dose ou un autre produit est parfois possible."
+     ]
+    ],
+    "avantages": [
+     "Des ajustements sans toujours attendre le médecin.",
+     "Un suivi près de chez soi."
+    ],
+    "pieges": [
+     [
+      "Arrêter parce que ça va mieux",
+      "C’est souvent le médicament qui aide. Parlez-lui avant d’arrêter, surtout un antidépresseur."
+     ]
+    ],
+    "liens": [
+     [
+      "S:sante-mentale",
+      "Anxiété, dépression : les autres aides."
+     ]
+    ]
+   },
+   {
+    "titre": "Prévenir",
+    "sous": "Vaccins, contraception, tabac",
+    "paires": [
+     [
+      "Vaccins",
+      "Grippe, COVID-19, pneumocoque et d’autres. Certains peuvent coûter quelque chose."
+     ],
+     [
+      "Contraception",
+      "Il peut la prescrire, y compris la contraception d’urgence. Allez-y le plus tôt possible."
+     ],
+     [
+      "Cesser de fumer",
+      "Il peut prescrire un traitement et vous encourager."
+     ],
+     [
+      "Voyage",
+      "Il peut prévenir certaines maladies et vérifier vos médicaments."
+     ],
+     [
+      "Morsure de tique",
+      "Il peut évaluer si un traitement préventif contre la maladie de Lyme convient."
+     ]
+    ],
+    "pieges": [
+     [
+      "Attendre pour la contraception d’urgence",
+      "Plus on agit tôt, mieux c’est. Si la pharmacie est fermée, appelez le 811."
+     ]
+    ]
+   },
+   {
+    "titre": "Bien prendre ses médicaments",
+    "sous": "Les questions à poser",
+    "faire": [
+     [
+      "À quoi sert-il ?",
+      "Et quand vais-je sentir une différence ?"
+     ],
+     [
+      "Quand et comment le prendre ?",
+      "Avec de la nourriture, le matin, le soir ?"
+     ],
+     [
+      "Que faire si j’oublie une dose ?",
+      "Ne doublez pas sans demander."
+     ],
+     [
+      "Avec quoi ne pas le mélanger ?",
+      "Alcool, produits naturels, autres médicaments."
+     ]
+    ],
+    "pieges": [
+     [
+      "Aller dans plusieurs pharmacies",
+      "Un seul endroit voit mieux les mélanges dangereux."
+     ],
+     [
+      "Prendre le médicament d’un autre",
+      "La dose et les risques ne sont pas les vôtres."
+     ],
+     [
+      "Garder de vieux médicaments",
+      "Demandez à la pharmacie comment vous en défaire."
+     ]
+    ]
+   },
+   {
+    "titre": "Combien ça coûte",
+    "sous": "Le service, puis le médicament",
+    "texte": [
+     "Le conseil est souvent gratuit. Le médicament, lui, se paie selon votre assurance. Les prélèvements et les tests rapides sont à vos frais."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Une ordonnance de 60 $ au régime public",
+      "sous": "Pour le mois, de juillet 2026 à juin 2027.",
+      "lignes": [
+       [
+        "21,25 $",
+        "La franchise, payée en premier"
+       ],
+       [
+        "11,63 $",
+        "30 % des 38,75 $ qui restent"
+       ],
+       [
+        "32,88 $",
+        "Votre part"
+       ]
+      ]
+     }
+    ],
+    "faire": [
+     [
+      "Demander le prix avant",
+      "Pour le service et pour le médicament."
+     ],
+     [
+      "Demander un générique",
+      "Le même ingrédient actif, en général pour moins cher."
+     ],
+     [
+      "Demander ce qui est couvert",
+      "Il peut parfois proposer un produit que votre assurance paie."
+     ]
+    ],
+    "pieges": [
+     [
+      "Ne pas prendre son médicament à cause du prix",
+      "Dites-le. Il y a parfois une autre solution."
+     ]
+    ],
+    "liens": [
+     [
+      "S:carte-soleil",
+      "L’assurance médicaments, avec un calcul."
+     ],
+     [
+      "S:medicaments",
+      "Générique, exception, remboursement."
+     ]
+    ]
+   },
+   {
+    "titre": "Pharmacien, 811 ou médecin ?",
+    "sous": "Choisir la bonne porte",
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Selon la situation",
+      "colonnes": [
+       "Situation",
+       "Qui voir"
+      ],
+      "lignes": [
+       [
+        "Question sur un médicament",
+        "Le pharmacien"
+       ],
+       [
+        "Problème courant et connu",
+        "Le pharmacien"
+       ],
+       [
+        "Doute, la nuit ou le jour",
+        "Le 811, option 1"
+       ],
+       [
+        "Symptôme nouveau qui dure",
+        "Le médecin ou le GAP"
+       ],
+       [
+        "Danger, douleur intense",
+        "L’urgence ou le 911"
+       ]
+      ]
+     }
+    ],
+    "liens": [
+     [
+      "S:info-811",
+      "Le 811 et ses trois options."
+     ],
+     [
+      "S:medecin",
+      "Trouver un médecin de famille."
+     ]
+    ]
+   },
+   {
+    "titre": "Où trouver de l’aide",
+    "sous": "Et si ça se passe mal",
+    "paires": [
+     [
+      "Votre pharmacie",
+      "Demandez à parler au pharmacien, pas seulement au comptoir."
+     ],
+     [
+      "811, option 1",
+      "Quand la pharmacie est fermée."
+     ],
+     [
+      "L’Ordre des pharmaciens du Québec",
+      "1 800 363‑0324. Il protège le public."
+     ]
+    ],
+    "liens": [
+     [
+      "D:plainte-pharmacien",
+      "Porter plainte contre un pharmacien."
+     ]
+    ]
    }
-  ],
-  "intervenants": [
-   [
-    "Pharmacien communautaire",
-    "À la pharmacie du quartier"
-   ],
-   [
-    "Pharmacien d’établissement",
-    "À l’hôpital ou en CHSLD"
-   ],
-   [
-    "Pharmacien de GMF",
-    "Avec l’équipe de la clinique"
-   ]
-  ],
-  "cas": "Samedi matin, vous avez les symptômes d’une infection urinaire. Votre pharmacienne vous pose des questions, puis prescrit un traitement ou vous dirige ailleurs si le cas est plus complexe.",
-  "confondre": [
-   [
-    "Service du pharmacien",
-    "Souvent gratuit : évaluation, conseil, prescription."
-   ],
-   [
-    "Médicament",
-    "Payé par votre régime public ou privé, avec souvent une part à votre charge."
-   ]
   ],
   "mots": [
    [
@@ -917,6 +1855,22 @@
    [
     "Pharmacien propriétaire",
     "Au Québec, seul un pharmacien peut posséder une pharmacie."
+   ],
+   [
+    "Effet indésirable",
+    "Une réaction non voulue à un médicament."
+   ],
+   [
+    "Interaction",
+    "Quand deux produits pris ensemble changent leur effet ou deviennent dangereux."
+   ],
+   [
+    "Générique",
+    "Le même ingrédient actif que la marque d’origine, souvent moins cher."
+   ],
+   [
+    "Maladie chronique",
+    "Une maladie qui dure longtemps, comme le diabète ou l’hypertension."
    ]
   ]
  },
@@ -1020,70 +1974,434 @@
   ]
  },
  "urgence": {
-  "role": "L’urgence traite d’abord les personnes les plus en danger. C’est la gravité, et non l’heure d’arrivée, qui décide de l’ordre.",
-  "corps": [
-   [
-    "Le corps",
-    "Douleur à la poitrine, difficulté à respirer, visage affaissé ou faiblesse soudaine d’un bras : composez le 911."
-   ],
-   [
-    "L’esprit",
-    "Une crise où la personne est en danger ou met quelqu’un en danger est une urgence au même titre qu’une blessure grave. Composez le 911."
-   ]
-  ],
-  "schemas": [
+  "chapitres": [
    {
-    "type": "etapes",
-    "titre": "Comment se passe une visite",
-    "sous": "Le triage suit l’Échelle canadienne de triage et de gravité, en cinq niveaux.",
-    "etapes": [
+    "titre": "Quand appeler le 911",
+    "sous": "Les signes qui ne peuvent pas attendre",
+    "texte": [
+     "Le corps et l’esprit comptent autant l’un que l’autre. Une crise qui met quelqu’un en danger est une vraie urgence."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Les signes de danger",
+      "colonnes": [
+       "Ce que vous voyez",
+       "Ce que ça peut être"
+      ],
+      "lignes": [
+       [
+        "Serrement ou douleur à la poitrine, sueurs froides, essoufflement",
+        "Un problème au cœur"
+       ],
+       [
+        "Visage affaissé, bras faible, difficulté à parler",
+        "Un AVC"
+       ],
+       [
+        "Sensation d’étouffer, lèvres ou langue bleutées",
+        "Un problème pour respirer"
+       ],
+       [
+        "Personne inconsciente",
+        "Une urgence, quelle que soit la cause"
+       ],
+       [
+        "Hallucinations ou grande agitation, avec un danger",
+        "Une crise de santé mentale ou une surdose"
+       ]
+      ]
+     }
+    ],
+    "faire": [
      [
-      "Arriver",
-      "Par ses propres moyens ou en ambulance, après un appel au 911"
+      "Composer le 911",
+      "Prenez un cellulaire ou un téléphone fixe. Un appel par Internet peut causer des retards."
      ],
      [
-      "Être trié",
-      "Une infirmière ou un infirmier évalue la gravité, de 1 (réanimation) à 5 (non urgent)"
+      "Dire où vous êtes",
+      "L’adresse d’abord, puis ce qui se passe."
      ],
      [
-      "Attendre",
-      "La priorité peut changer si votre état change : signalez-le"
+      "Répondre calmement aux questions",
+      "Elles servent à envoyer la bonne aide."
      ],
      [
-      "Être vu",
-      "Examen, traitement, puis retour à la maison, hospitalisation ou redirection"
+      "Rendre l’adresse visible",
+      "Allumez dehors ou envoyez quelqu’un à la porte."
+     ]
+    ],
+    "pieges": [
+     [
+      "Conduire soi-même avec un malaise",
+      "Appelez plutôt le 911."
+     ],
+     [
+      "Raccrocher après un appel par erreur",
+      "Restez en ligne et expliquez. Sinon, on pourrait envoyer des policiers."
+     ]
+    ],
+    "dabord": true
+   },
+   {
+    "titre": "Comment se passe la visite",
+    "sous": "De l’arrivée au départ",
+    "schemas": [
+     {
+      "type": "etapes",
+      "titre": "Les étapes",
+      "sous": "Le triage suit l’Échelle canadienne de triage et de gravité, en cinq niveaux.",
+      "etapes": [
+       [
+        "Arriver",
+        "Par ses propres moyens ou en ambulance"
+       ],
+       [
+        "Être trié",
+        "Une infirmière ou un infirmier évalue la gravité, de 1 (réanimation) à 5 (non urgent)"
+       ],
+       [
+        "Attendre",
+        "L’ordre peut changer à tout moment"
+       ],
+       [
+        "Être vu",
+        "Examen et traitement"
+       ],
+       [
+        "Repartir",
+        "Retour à la maison, hospitalisation, ou autre service"
+       ]
+      ]
+     }
+    ],
+    "faire": [
+     [
+      "Présenter sa carte d’assurance maladie",
+      "Elle évite d’avoir à payer sur place."
+     ],
+     [
+      "Dire ses médicaments et ses allergies",
+      "Une liste ou une photo des boîtes suffit."
+     ],
+     [
+      "Signaler tout changement",
+      "Plus mal, plus de fièvre, plus de difficulté à respirer : dites-le tout de suite au personnel."
+     ],
+     [
+      "Accepter une autre porte",
+      "On peut vous diriger vers un service mieux adapté."
+     ]
+    ],
+    "pieges": [
+     [
+      "Croire que l’ambulance fait passer en premier",
+      "C’est la gravité qui décide, pas la façon d’arriver."
+     ],
+     [
+      "Partir sans prévenir",
+      "Parlez d’abord au personnel du triage. Il peut vous dire quoi surveiller."
+     ]
+    ],
+    "dabord": true
+   },
+   {
+    "titre": "Mon enfant fait de la fièvre",
+    "sous": "Quand appeler, quand partir",
+    "texte": [
+     "La fièvre est une défense du corps. Elle n’oblige pas toujours à consulter. On parle de fièvre à partir de 38,5 °C dans les fesses, ou de 38 °C dans la bouche."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Selon la situation",
+      "sous": "En cas de doute, appelez le 811, option 1.",
+      "colonnes": [
+       "Situation",
+       "Où aller"
+      ],
+      "lignes": [
+       [
+        "Respire mal, très pâle, ne réagit presque pas",
+        "Le 911 ou l’urgence, tout de suite"
+       ],
+       [
+        "Moins de 3 mois, 38 °C ou plus dans les fesses",
+        "L’urgence, tout de suite"
+       ],
+       [
+        "Première convulsion avec de la fièvre",
+        "L’urgence, dans les 4 heures"
+       ],
+       [
+        "38,5 °C ou plus depuis plus de 48 heures, malgré les médicaments",
+        "L’urgence"
+       ],
+       [
+        "Maladie chronique ou défenses affaiblies, plus de 38,5 °C",
+        "L’urgence"
+       ],
+       [
+        "Boit et urine moins que d’habitude",
+        "Le 811, option 1"
+       ],
+       [
+        "Pas de mieux après 48 heures (moins de 2 ans) ou 72 heures (plus de 2 ans)",
+        "Un médecin"
+       ]
+      ],
+      "note": "Un bébé de moins de 3 mois a reçu un vaccin dans les 48 dernières heures ? Appelez d’abord le 811, option 1."
+     }
+    ],
+    "faire": [
+     [
+      "Le faire boire souvent",
+      "Eau, lait, jus ou bouillon, en petites quantités."
+     ],
+     [
+      "L’habiller légèrement",
+      "Gardez la pièce autour de 20 °C."
+     ],
+     [
+      "Demander avant de donner un médicament",
+      "L’acétaminophène convient en général après 3 mois. Suivez l’étiquette ou demandez au pharmacien."
+     ]
+    ],
+    "pieges": [
+     [
+      "Donner de l’aspirine",
+      "Jamais avant 18 ans."
+     ],
+     [
+      "Lui donner un bain pour faire baisser la fièvre",
+      "Il peut causer des frissons et faire monter la température."
+     ]
+    ],
+    "dabord": true
+   },
+   {
+    "titre": "Une crise de santé mentale",
+    "sous": "Pour soi ou pour un proche",
+    "texte": [
+     "Allez à l’urgence ou appelez le 911 si une personne risque de se blesser ou de blesser quelqu’un."
+    ],
+    "faire": [
+     [
+      "Rester avec la personne",
+      "Parlez doucement, sans faire la morale."
+     ],
+     [
+      "Appeler le 911 si le danger est immédiat",
+      "Dites clairement qu’il s’agit d’une crise de santé mentale."
+     ],
+     [
+      "Appeler la ligne de prévention du suicide",
+      "1 866 APPELLE (277‑3553), ou un texto au 535353, jour et nuit."
+     ],
+     [
+      "Appeler le 811, option 2",
+      "S’il n’y a pas de danger immédiat. Dans certains cas, une personne peut se déplacer."
+     ]
+    ],
+    "pieges": [
+     [
+      "Garder le secret",
+      "Une promesse de silence ne protège pas. Allez chercher de l’aide."
+     ]
+    ],
+    "liens": [
+     [
+      "S:sante-mentale",
+      "Trouver de l’aide avant la crise, ou après."
+     ]
+    ]
+   },
+   {
+    "titre": "Quand ce n’est pas l’urgence",
+    "sous": "Souvent plus rapide ailleurs",
+    "texte": [
+     "Environ la moitié des gens qui vont à l’urgence n’ont pas un problème urgent. Une autre porte peut répondre plus vite."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Où aller ?",
+      "colonnes": [
+       "Le problème",
+       "Une bonne porte"
+      ],
+      "lignes": [
+       [
+        "Infection urinaire simple, conjonctivite, feu sauvage",
+        "La pharmacie"
+       ],
+       [
+        "Gastro sans signe grave, douleur légère à l’oreille",
+        "Le 811, option 1"
+       ],
+       [
+        "Coupure mineure, vaccin, prélèvement",
+        "Le CLSC"
+       ],
+       [
+        "Douleur stable qui dure",
+        "Votre clinique, ou le GAP si vous n’avez pas de médecin"
+       ],
+       [
+        "Anxiété, conflit, deuil",
+        "Le 811, option 2"
+       ]
+      ]
+     }
+    ],
+    "pieges": [
+     [
+      "Attendre trop longtemps par gêne",
+      "Une maladie ou un médicament peut rendre un petit problème plus grave pour vous. Le 811 aide à décider."
+     ]
+    ],
+    "liens": [
+     [
+      "S:pharmaciens",
+      "Ce que la pharmacie peut régler."
+     ],
+     [
+      "S:info-811",
+      "Parler à quelqu’un maintenant."
+     ],
+     [
+      "S:gap",
+      "Je n’ai pas de médecin de famille."
+     ]
+    ],
+    "dabord": true
+   },
+   {
+    "titre": "Combien coûte l’ambulance",
+    "sous": "Et qui n’a pas à payer",
+    "texte": [
+     "Le gouvernement paie la plus grande partie. La personne transportée reçoit une facture pour le reste, même si quelqu’un d’autre a appelé."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Un trajet de 20 kilomètres",
+      "sous": "Pour une personne qui réside au Canada.",
+      "lignes": [
+       [
+        "125 $",
+        "Prise en charge"
+       ],
+       [
+        "35 $",
+        "20 kilomètres à 1,75 $"
+       ],
+       [
+        "160 $",
+        "La facture"
+       ]
+      ],
+      "note": "Pour une personne qui ne réside pas au Canada, la prise en charge est de 400 $. Les tarifs peuvent être indexés."
+     }
+    ],
+    "paires": [
+     [
+      "Accident de la route",
+      "La SAAQ paie."
+     ],
+     [
+      "Accident de travail",
+      "L’employeur paie."
+     ],
+     [
+      "65 ans et plus",
+      "L’hôpital paie, si le médecin approuve."
+     ],
+     [
+      "Aide sociale ou solidarité sociale",
+      "Le ministère paie, si le médecin approuve."
+     ],
+     [
+      "Assurance privée",
+      "Elle rembourse souvent une partie ou la totalité."
+     ]
+    ],
+    "pieges": [
+     [
+      "Ne pas appeler à cause du prix",
+      "Si une vie est en danger, appelez. La facture se règle après."
+     ],
+     [
+      "Payer sans vérifier",
+      "Regardez d’abord si une exception ou votre assurance s’applique."
+     ]
+    ],
+    "dabord": true
+   },
+   {
+    "titre": "Avant de repartir",
+    "sous": "Les questions à poser",
+    "faire": [
+     [
+      "Qu’est-ce que j’ai ?",
+      "Demandez des mots simples. Faites répéter au besoin."
+     ],
+     [
+      "Qu’est-ce que je dois surveiller ?",
+      "Demandez quels signes obligent à revenir."
+     ],
+     [
+      "Quels médicaments, et combien de temps ?",
+      "Dites ce que vous prenez déjà."
+     ],
+     [
+      "Qui fait le suivi ?",
+      "Demandez si vous devez appeler, ou si on vous appellera."
+     ]
+    ],
+    "pieges": [
+     [
+      "Repartir sans papier",
+      "Demandez les consignes par écrit, ou notez-les sur place."
+     ]
+    ],
+    "liens": [
+     [
+      "S:dossier",
+      "Retrouver ses résultats en ligne."
+     ],
+     [
+      "S:droits",
+      "Si vos droits n’ont pas été respectés."
+     ]
+    ]
+   },
+   {
+    "titre": "Où trouver de l’aide",
+    "sous": "Les numéros à garder",
+    "paires": [
+     [
+      "911",
+      "Danger immédiat."
+     ],
+     [
+      "811, option 1",
+      "Une question de santé, jour et nuit."
+     ],
+     [
+      "811, option 2",
+      "Une détresse ou une situation difficile, jour et nuit."
+     ],
+     [
+      "1 866 APPELLE (277‑3553)",
+      "Prévention du suicide, jour et nuit."
+     ],
+     [
+      "La situation dans les urgences",
+      "Le site du gouvernement montre l’attente dans chaque hôpital. Vérifiez aussi l’horaire : certaines urgences ferment la nuit."
      ]
     ]
    }
-  ],
-  "intervenants": [
-   [
-    "Répartition 911",
-    "Évalue l’appel et envoie l’ambulance selon la priorité"
-   ],
-   [
-    "Paramédics",
-    "Donnent les premiers soins et assurent le transport"
-   ],
-   [
-    "Personnel infirmier du triage",
-    "Fixe la priorité"
-   ],
-   [
-    "Médecins d’urgence et psychiatrie",
-    "Évaluent et traitent"
-   ]
-  ],
-  "cas": "Vous attendez avec une entorse. Une personne arrive en ambulance avec des signes d’AVC et passe tout de suite : chaque minute compte pour elle.",
-  "confondre": [
-   [
-    "Urgent",
-    "La vie, un organe ou la sécurité est en jeu."
-   ],
-   [
-    "Inconfortable",
-    "Pénible mais stable. Le 811, la pharmacie ou une clinique sont souvent plus rapides."
-   ]
   ],
   "mots": [
    [
@@ -1092,11 +2410,23 @@
    ],
    [
     "Ambulance",
-    "Non gratuite : 125 $ plus 1,75 $ par kilomètre pour une personne résidant au Canada, avec des exceptions, notamment à 65 ans et plus sous conditions."
+    "Non gratuite : 125 $ plus 1,75 $ par kilomètre pour une personne résidant au Canada, avec des exceptions."
    ],
    [
     "Salle d’attente et civière",
     "Deux parcours distincts à l’urgence : les délais publiés les mesurent séparément."
+   ],
+   [
+    "Paramédic",
+    "La personne qui donne les premiers soins et assure le transport en ambulance."
+   ],
+   [
+    "Convulsion",
+    "Des mouvements du corps qu’on ne contrôle pas, parfois avec une perte de conscience."
+   ],
+   [
+    "Hospitalisation",
+    "Le séjour à l’hôpital, quand il faut rester pour être soigné."
    ]
   ]
  },
@@ -1503,78 +2833,476 @@
   ]
  },
  "sante-mentale": {
-  "role": "L’aide est graduée : on commence par ce qui suffit, puis on intensifie si nécessaire. Les établissements publics offrent ces services gratuitement.",
-  "corps": [
-   [
-    "Le corps",
-    "Un problème de santé mentale peut se manifester par le corps : fatigue, douleurs, palpitations, perte d’appétit."
-   ],
-   [
-    "L’esprit",
-    "Anxiété, dépression, dépendance, psychose : ce sont des problèmes de santé, pas des faiblesses. Des traitements efficaces existent."
-   ]
-  ],
-  "schemas": [
+  "chapitres": [
    {
-    "type": "etapes",
-    "titre": "Des soins par paliers",
-    "sous": "Le Programme québécois pour les troubles mentaux va des autosoins à la psychothérapie. On peut entrer au palier qui convient.",
-    "etapes": [
+    "titre": "Je pense au suicide",
+    "sous": "De l’aide maintenant, jour et nuit",
+    "texte": [
+     "Votre souffrance est réelle, et vous n’avez pas à la porter sans aide. Des personnes formées répondent en tout temps. C’est gratuit et confidentiel."
+    ],
+    "faire": [
      [
-      "S’outiller",
-      "Autosoins, information, groupes d’entraide"
+      "Appeler",
+      "1 866 APPELLE (277‑3553)."
      ],
      [
-      "Être soutenu",
-      "Rencontres d’accompagnement ou de groupe, en CLSC ou en GMF"
+      "Écrire",
+      "Envoyez un texto au 535353, ou clavardez sur suicide.ca."
      ],
      [
-      "Suivre une thérapie",
-      "Psychothérapie, médicaments ou les deux"
+      "Ne pas rester seul",
+      "Appelez une personne de confiance, ou allez vers quelqu’un."
      ],
      [
-      "Recevoir des soins spécialisés",
-      "Psychiatrie et équipes spécialisées, si les besoins sont plus grands"
+      "Composer le 911",
+      "Si le danger est immédiat."
+     ]
+    ],
+    "pieges": [
+     [
+      "Attendre que ça passe",
+      "Il n’est jamais trop tôt pour appeler."
+     ],
+     [
+      "Penser déranger",
+      "Ces lignes existent pour vous, à toute heure."
+     ]
+    ]
+   },
+   {
+    "titre": "Quand demander de l’aide",
+    "sous": "Reconnaître les signes",
+    "texte": [
+     "Tout le monde a de mauvaises journées. Consultez quand ça dure, quand ça revient, ou quand votre vie de tous les jours en souffre."
+    ],
+    "schemas": [
+     {
+      "type": "colonnes",
+      "titre": "Des signes à surveiller",
+      "sous": "Ils ne disent pas tout. Seul un professionnel peut poser un diagnostic.",
+      "colonnes": [
+       {
+        "titre": "Dans le corps",
+        "lignes": [
+         [
+          "Sommeil",
+          "Trop, ou pas assez"
+         ],
+         [
+          "Appétit",
+          "Il baisse"
+         ],
+         [
+          "Énergie",
+          "Grande fatigue, nausées, étourdissements"
+         ]
+        ]
+       },
+       {
+        "titre": "Dans la vie",
+        "lignes": [
+         [
+          "Isolement",
+          "Éviter les amis et la famille"
+         ],
+         [
+          "Consommation",
+          "Plus d’alcool ou de drogue"
+         ],
+         [
+          "Quotidien",
+          "Du mal à se concentrer ou à faire ses tâches"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "faire": [
+     [
+      "Noter ce qui change",
+      "Depuis quand, et à quel point."
+     ],
+     [
+      "Écouter ses proches",
+      "S’ils s’inquiètent, prenez-le au sérieux."
+     ],
+     [
+      "En parler, même sans être sûr",
+      "Vous n’avez pas besoin d’un diagnostic pour consulter."
+     ]
+    ],
+    "pieges": [
+     [
+      "Attendre l’urgence",
+      "Plus on consulte tôt, meilleures sont les chances d’aller mieux."
+     ],
+     [
+      "Croire que c’est une faiblesse",
+      "Environ une personne sur cinq vivra un trouble mental."
+     ]
+    ],
+    "dabord": true
+   },
+   {
+    "titre": "Par où commencer",
+    "sous": "Cinq portes, une seule suffit",
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Choisir sa porte",
+      "colonnes": [
+       "Porte",
+       "Bon choix si…"
+      ],
+      "lignes": [
+       [
+        "811, option 2",
+        "Vous voulez parler à quelqu’un maintenant"
+       ],
+       [
+        "Le CLSC",
+        "Vous voulez une aide gratuite près de chez vous"
+       ],
+       [
+        "Votre médecin ou votre clinique",
+        "Vous avez déjà un suivi, ou des symptômes physiques"
+       ],
+       [
+        "L’école, le cégep ou l’université",
+        "Vous êtes aux études"
+       ],
+       [
+        "Un centre de crise",
+        "Vous traversez une crise et avez besoin d’aide vite"
+       ]
+      ]
+     }
+    ],
+    "faire": [
+     [
+      "Dire l’essentiel",
+      "Ce que vous vivez, depuis quand, ce qui vous inquiète le plus."
+     ],
+     [
+      "Demander le délai",
+      "Et quoi faire en attendant."
+     ],
+     [
+      "Rappeler si ça empire",
+      "Dites-le clairement : votre situation peut devenir plus urgente."
+     ]
+    ],
+    "pieges": [
+     [
+      "Abandonner après un premier essai",
+      "Si une porte ne convient pas, essayez-en une autre."
+     ]
+    ],
+    "liens": [
+     [
+      "S:clsc",
+      "Trouver de l’aide au CLSC."
+     ],
+     [
+      "E:psychologue-scolaire",
+      "De l’aide à l’école."
+     ]
+    ],
+    "dabord": true
+   },
+   {
+    "titre": "La première rencontre",
+    "sous": "À quoi s’attendre",
+    "texte": [
+     "La personne vous pose des questions sur votre situation, votre santé, votre famille, votre travail et vos habitudes. Elle propose ensuite des solutions."
+    ],
+    "faire": [
+     [
+      "Poser ses questions",
+      "Quelles aides existent ? Combien de temps ? Est-ce confidentiel ?"
+     ],
+     [
+      "Demander les avantages et les risques",
+      "Pour chaque traitement proposé."
+     ],
+     [
+      "Dire ce qui compte pour vous",
+      "Vos choix sont importants et doivent être appuyés quand c’est possible."
+     ],
+     [
+      "Demander la suite",
+      "Qui vous rappelle, et quand ?"
+     ]
+    ],
+    "pieges": [
+     [
+      "Cacher une partie de l’histoire",
+      "On ne vous juge pas. L’aide sera mieux choisie."
+     ],
+     [
+      "Penser qu’il faut tout accepter",
+      "Vous pouvez demander du temps pour réfléchir."
+     ]
+    ],
+    "liens": [
+     [
+      "S:droits",
+      "Accepter ou refuser un soin."
+     ]
+    ]
+   },
+   {
+    "titre": "Les traitements",
+    "sous": "Du plus léger au plus intensif",
+    "texte": [
+     "On commence par ce qui suffit, puis on ajoute au besoin. On peut entrer au niveau qui convient."
+    ],
+    "schemas": [
+     {
+      "type": "etapes",
+      "titre": "Des soins par paliers",
+      "sous": "Le Programme québécois pour les troubles mentaux va des autosoins à la psychothérapie.",
+      "etapes": [
+       [
+        "S’outiller",
+        "Autosoins, information, groupes d’entraide"
+       ],
+       [
+        "Être soutenu",
+        "Rencontres d’accompagnement ou de groupe, en CLSC ou en GMF"
+       ],
+       [
+        "Suivre une thérapie",
+        "Psychothérapie, médicaments ou les deux"
+       ],
+       [
+        "Recevoir des soins spécialisés",
+        "Psychiatrie et équipes spécialisées, si les besoins sont plus grands"
+       ]
+      ]
+     }
+    ],
+    "pieges": [
+     [
+      "Arrêter un médicament d’un coup",
+      "C’est risqué, même si vous allez mieux. Parlez-en au médecin ou au pharmacien."
+     ],
+     [
+      "Se décourager vite",
+      "Trouver le bon traitement demande parfois quelques essais."
+     ]
+    ],
+    "liens": [
+     [
+      "S:pharmaciens",
+      "Parler d’un effet indésirable."
+     ]
+    ],
+    "dabord": true
+   },
+   {
+    "titre": "Au public ou au privé ?",
+    "sous": "Le prix et le choix",
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Comparer",
+      "colonnes": [
+       "",
+       "Réseau public",
+       "Au privé"
+      ],
+      "lignes": [
+       [
+        "Prix",
+        "Gratuit",
+        "La personne paie, parfois avec l’aide d’une assurance"
+       ],
+       [
+        "Pour commencer",
+        "811, CLSC, médecin",
+        "Appeler directement un professionnel"
+       ],
+       [
+        "Choix du professionnel",
+        "Limité",
+        "Plus grand"
+       ]
+      ]
+     }
+    ],
+    "paires": [
+     [
+      "Psychologue",
+      "Offre la psychothérapie et l’évaluation. Ne prescrit pas."
+     ],
+     [
+      "Psychiatre",
+      "Médecin spécialiste. Diagnostique et prescrit. Couvert par la RAMQ."
+     ],
+     [
+      "Travailleur social",
+      "Agit sur la situation de vie et les relations. Peut être psychothérapeute s’il a le permis."
+     ]
+    ],
+    "faire": [
+     [
+      "Vérifier son assurance",
+      "Au travail, aux études ou par un conjoint. Demandez le montant remboursé par année."
+     ],
+     [
+      "Demander un programme d’aide aux employés",
+      "Certains employeurs paient quelques rencontres."
+     ],
+     [
+      "Vérifier le permis",
+      "Au Québec, il faut un permis pour offrir la psychothérapie."
+     ]
+    ],
+    "pieges": [
+     [
+      "Commencer sans connaître le prix",
+      "Demandez le tarif et les frais d’annulation avant le premier rendez-vous."
+     ]
+    ],
+    "dabord": true
+   },
+   {
+    "titre": "Aider un proche",
+    "sous": "Quoi dire, quoi éviter",
+    "faire": [
+     [
+      "Écouter d’abord",
+      "Montrez que vous comprenez, sans faire la morale."
+     ],
+     [
+      "Parler au « je »",
+      "« Je m’inquiète pour toi » passe mieux que « Tu ne fais plus rien »."
+     ],
+     [
+      "Poser la question du suicide",
+      "Demandez-le clairement et directement. Si la réponse est oui, appelez de l’aide avec la personne."
+     ],
+     [
+      "Offrir de l’accompagner",
+      "Un appel ou un rendez-vous est plus facile à deux."
+     ],
+     [
+      "Se faire aider aussi",
+      "Le 811, option 2, répond aux proches."
+     ]
+    ],
+    "pieges": [
+     [
+      "Promettre de garder le secret",
+      "En cas de danger, il faut demander de l’aide."
+     ],
+     [
+      "Se fier à un mieux soudain",
+      "Après une période très sombre, un calme subit peut être un signe de danger."
+     ],
+     [
+      "Tout porter seul",
+      "Vous n’êtes pas responsable des gestes de l’autre."
+     ]
+    ]
+   },
+   {
+    "titre": "Enfants, ados et jeunes adultes",
+    "sous": "Des services faits pour eux",
+    "paires": [
+     [
+      "Tel-jeunes",
+      "1 800 263‑2266, de 6 h à 2 h. Texto : 514 600‑1002, de 8 h à 22 h 30. Pour les 12 à 17 ans, gratuit et confidentiel."
+     ],
+     [
+      "Aire ouverte",
+      "Des services gratuits pour les 12 à 25 ans. Demandez au 811 où est la plus proche."
+     ],
+     [
+      "Tel-jeunes parents",
+      "1 800 361‑5085, de 6 h à minuit. Pour les parents d’un enfant de 0 à 20 ans."
+     ],
+     [
+      "L’école",
+      "Demandez à parler à un professionnel ou à un adulte de confiance."
+     ]
+    ],
+    "pieges": [
+     [
+      "Penser que c’est juste l’adolescence",
+      "Si le changement dure ou inquiète, demandez conseil."
+     ]
+    ],
+    "liens": [
+     [
+      "E:intimidation",
+      "Mon enfant se fait intimider."
+     ],
+     [
+      "E:psychologue-scolaire",
+      "La psychologie à l’école."
+     ]
+    ]
+   },
+   {
+    "titre": "Des outils gratuits en ligne",
+    "sous": "À faire seul, à son rythme",
+    "texte": [
+     "Ces outils ne remplacent pas une personne, mais ils peuvent aider pendant l’attente."
+    ],
+    "paires": [
+     [
+      "MesOutils.ca",
+      "Respiration, journal, évaluation de soi et plan de sécurité."
+     ],
+     [
+      "AppSanteMentale.ca",
+      "Une vingtaine d’applications vérifiées par des spécialistes."
+     ],
+     [
+      "Aller mieux à ma façon",
+      "Pour l’anxiété, la dépression ou le trouble bipolaire."
+     ],
+     [
+      "Retrouver son entrain",
+      "Un programme avec accompagnement, à partir de 14 ans."
+     ]
+    ],
+    "pieges": [
+     [
+      "S’en contenter quand ça empire",
+      "Si la détresse augmente, appelez."
+     ]
+    ]
+   },
+   {
+    "titre": "Où trouver de l’aide",
+    "sous": "Les numéros à garder",
+    "paires": [
+     [
+      "1 866 APPELLE (277‑3553)",
+      "Prévention du suicide, jour et nuit. Texto : 535353."
+     ],
+     [
+      "811, option 2",
+      "Écoute et conseils, jour et nuit."
+     ],
+     [
+      "911",
+      "Danger immédiat."
+     ],
+     [
+      "Votre CLSC",
+      "Accueil psychosocial, sans référence."
+     ],
+     [
+      "Pair·e·s aidant·e·s famille",
+      "1 800 349‑9915, pour les proches."
      ]
     ]
    }
-  ],
-  "intervenants": [
-   [
-    "Info-Social 811, option 2",
-    "Première écoute, jour et nuit"
-   ],
-   [
-    "Accueil psychosocial du CLSC",
-    "Évalue le besoin, sans référence"
-   ],
-   [
-    "Psychologues et psychothérapeutes",
-    "Offrent la psychothérapie"
-   ],
-   [
-    "Psychiatres et IPS en santé mentale",
-    "Diagnostiquent et traitent"
-   ],
-   [
-    "Pairs aidants et organismes",
-    "Partagent leur expérience et brisent l’isolement"
-   ]
-  ],
-  "cas": "Depuis deux mois, Mélanie dort mal et évite ses amis. Elle appelle le 811, option 2, puis rencontre une intervenante au CLSC. Un groupe sur l’anxiété lui convient. Une thérapie individuelle reste possible.",
-  "confondre": [
-   [
-    "Psychologue",
-    "Offre la psychothérapie et l’évaluation. Ne prescrit pas."
-   ],
-   [
-    "Psychiatre",
-    "Médecin spécialiste. Diagnostique et prescrit."
-   ],
-   [
-    "Travailleur social",
-    "Agit sur la situation de vie et les relations. Peut être psychothérapeute s’il a le permis."
-   ]
   ],
   "mots": [
    [
@@ -1586,12 +3314,20 @@
     "Programme québécois pour les troubles mentaux : des autosoins à la psychothérapie."
    ],
    [
+    "Autosoins",
+    "Des gestes ou des exercices qu’on fait soi-même, seul ou avec un peu d’aide."
+   ],
+   [
     "Pair aidant",
     "Une personne qui a vécu un trouble mental et qui soutient les autres grâce à son expérience."
    ],
    [
     "Centre de crise",
     "Un service gratuit et spécialisé pour traverser une crise, ouvert à la personne et à ses proches."
+   ],
+   [
+    "Diagnostic",
+    "Le nom donné à un problème de santé, après une évaluation par un professionnel habilité."
    ]
   ]
  },

@@ -30,7 +30,8 @@ const SECTIONS = {
   confondre: l => `<h3>À ne pas confondre</h3>${paires(l)}`,
   mots: l => `<div class="mots"><h3>Mots à connaître</h3>${paires(l)}</div>`
 };
-/* Un chapitre : ce que c'est, les avantages, quoi faire, les pièges, puis un exemple chiffré. Ses parties s'affichent dans cet ordre. */
+/* Un chapitre : ce que c'est, les avantages, quoi faire, les pièges, puis un exemple chiffré. Ses parties s'affichent dans cet ordre.
+   Avec `dabord: true`, le schéma passe avant les conseils : les signes de danger se lisent en premier. */
 const PARTIES = {
   texte: l => l.map(t => `<p>${esc(t)}</p>`).join(''),
   avantages: l => `<h4>Les avantages</h4><ul class="points">${l.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`,
@@ -40,7 +41,8 @@ const PARTIES = {
   paires,
   liens: l => liste(l)
 };
-const chapitre = c => `<details class="chapitre"><summary><h3>${esc(c.titre)}</h3><span>${esc(c.sous)}</span></summary><div>${Object.entries(PARTIES).map(([k, f]) => c[k] ? f(c[k]) : '').join('')}</div></details>`;
+const DABORD = [...new Set(['texte', 'schemas', ...Object.keys(PARTIES)])];
+const chapitre = c => `<details class="chapitre"><summary><h3>${esc(c.titre)}</h3><span>${esc(c.sous)}</span></summary><div>${(c.dabord ? DABORD : Object.keys(PARTIES)).map(k => c[k] ? PARTIES[k](c[k]) : '').join('')}</div></details>`;
 /* Les autres liens expliqués, à l'intérieur d'une même carte. */
 const voisins = s => s.avec.length ? `<details class="voisins"><summary>À lire aussi (${s.avec.length})</summary>${liste(s.avec)}</details>` : '';
 const toutLire = s => s.complet?.chapitres ? `<div class="complet ${s.c}">${[...s.complet.chapitres, { titre: 'Mots à connaître', sous: 'Les mots importants, en clair', paires: s.complet.mots }].map(chapitre).join('')}${voisins(s)}</div>` : s.complet ? `<details class="complet ${s.c}"><summary><span class="ferme">Tout lire</span><span class="ouvert">Réduire</span></summary><div>${Object.entries(s.complet).map(([k, v]) => SECTIONS[k](v)).join('')}${voisins(s)}</div></details>` : '';
