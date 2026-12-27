@@ -43,6 +43,6 @@ const PARTIES = {
 const chapitre = c => `<details class="chapitre"><summary><h3>${esc(c.titre)}</h3><span>${esc(c.sous)}</span></summary><div>${Object.entries(PARTIES).map(([k, f]) => c[k] ? f(c[k]) : '').join('')}</div></details>`;
 /* Les autres liens expliqués, à l'intérieur d'une même carte. */
 const voisins = s => s.avec.length ? `<details class="voisins"><summary>À lire aussi (${s.avec.length})</summary>${liste(s.avec)}</details>` : '';
-const toutLire = s => s.complet?.chapitres ? `<div class="complet ${s.c}">${[...s.complet.chapitres, { titre: 'Mots à connaître', sous: 'Les mots du contrat, en clair', paires: s.complet.mots }].map(chapitre).join('')}${voisins(s)}</div>` : s.complet ? `<details class="complet ${s.c}"><summary><span class="ferme">Tout lire</span><span class="ouvert">Réduire</span></summary><div>${Object.entries(s.complet).map(([k, v]) => SECTIONS[k](v)).join('')}${voisins(s)}</div></details>` : '';
+const toutLire = s => s.complet?.chapitres ? `<div class="complet ${s.c}">${[...s.complet.chapitres, { titre: 'Mots à connaître', sous: 'Les mots importants, en clair', paires: s.complet.mots }].map(chapitre).join('')}${voisins(s)}</div>` : s.complet ? `<details class="complet ${s.c}"><summary><span class="ferme">Tout lire</span><span class="ouvert">Réduire</span></summary><div>${Object.entries(s.complet).map(([k, v]) => SECTIONS[k](v)).join('')}${voisins(s)}</div></details>` : '';
 return { toutLire };
 })();

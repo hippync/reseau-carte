@@ -460,5 +460,13 @@
   "sources": [
    "plainte-ecole"
   ]
+ },
+ {
+  "de": "F:perte-de-revenu",
+  "vers": "D:salaire-impaye",
+  "texte": "L’emploi est fini, mais il manque une paie ou un préavis ? On peut porter plainte à la CNESST.",
+  "sources": [
+   "educaloi-fin-emploi"
+  ]
  }
 ];

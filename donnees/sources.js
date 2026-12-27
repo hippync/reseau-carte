@@ -2518,5 +2518,341 @@
   "organisme": "Agence de la consommation en matière financière du Canada",
   "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dettes/consolidation-dettes.html",
   "relue": true
+ },
+ "ae-reguliere": {
+  "titre": "Assurance-emploi régulière",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-reguliere.html",
+  "relue": true
+ },
+ "ae-admissible": {
+  "titre": "Assurance-emploi : êtes-vous admissible ?",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-reguliere/admissibilite.html",
+  "relue": true
+ },
+ "ae-montant": {
+  "titre": "Assurance-emploi : le montant",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-reguliere/montant-prestation.html",
+  "relue": true
+ },
+ "ae-demande": {
+  "titre": "Assurance-emploi : présenter une demande",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-reguliere/demande.html",
+  "relue": true
+ },
+ "ae-apres": {
+  "titre": "Assurance-emploi : après la demande",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-reguliere/apres-demande.html",
+  "relue": true
+ },
+ "ae-pendant": {
+  "titre": "Assurance-emploi : pendant les prestations",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-reguliere/pendant-que-vous-recevez.html",
+  "relue": true
+ },
+ "ae-mesures": {
+  "titre": "Assurance-emploi : mesures temporaires",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/mesures-temporaires-pour-conditions-economiques-majeures.html",
+  "relue": true
+ },
+ "ae-depart": {
+  "titre": "Assurance-emploi : départ volontaire",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/emploi-developpement-social/programmes/assurance-emploi/ae-liste/depart-volontaire.html",
+  "relue": true
+ },
+ "ae-inconduite": {
+  "titre": "Assurance-emploi : inconduite",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/emploi-developpement-social/programmes/assurance-emploi/ae-liste/perte-emploi-inconduite.html",
+  "relue": true
+ },
+ "ae-revision": {
+  "titre": "Assurance-emploi : faire réviser une décision",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-revision-decision.html",
+  "relue": true
+ },
+ "ae-maladie": {
+  "titre": "Assurance-emploi : prestations de maladie",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-maladie.html",
+  "relue": true
+ },
+ "ae-maladie-admissible": {
+  "titre": "Prestations de maladie : êtes-vous admissible ?",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-maladie/admissibilite.html",
+  "relue": true
+ },
+ "ae-coordonnees": {
+  "titre": "Assurance-emploi : nous joindre",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/emploi-developpement-social/ministere/coordonnees/assurance-emploi-individus.html",
+  "relue": true
+ },
+ "aide-sociale-demande": {
+  "titre": "Aide sociale : faire une demande",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere/demande-aide-financiere-dernier-recours",
+  "relue": true
+ },
+ "aide-sociale-montants": {
+  "titre": "Aide sociale : montants des prestations",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere/montants-dates-versements-prestations/montant-prestation-reguliere/montants-prestations-programme-aide-sociale",
+  "relue": true
+ },
+ "aide-sociale-calcul": {
+  "titre": "Aide sociale : calcul de la prestation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere/montants-dates-versements-prestations/calcul-prestation",
+  "relue": true
+ },
+ "aide-sociale-programme": {
+  "titre": "Programmes d’aide sociale et de solidarité sociale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere/presentation-programmes-aide-financiere/programme-aide-sociale-programme-solidarite-sociale",
+  "relue": true
+ },
+ "aide-sociale-droits": {
+  "titre": "Aide sociale : droits, recours et obligations",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere/droits-recours-obligations",
+  "relue": true
+ },
+ "aide-sociale-revision": {
+  "titre": "Aide sociale : demander une révision",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere/consulter-modifier-informations-dossier/demande-revision-reexamen-administratif",
+  "relue": true
+ },
+ "aide-emploi-services": {
+  "titre": "Services d’aide à l’emploi",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/emploi/trouver-emploi-stage/programmes/integrer-emploi/services",
+  "relue": true
+ },
+ "aide-emploi-demande": {
+  "titre": "Demander des services d’aide à l’emploi",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/emploi/demande-information-services-aide-emploi",
+  "relue": true
+ },
+ "aide-alimentaire": {
+  "titre": "Où trouver de l’aide alimentaire",
+  "organisme": "Banques alimentaires du Québec",
+  "url": "https://banquesalimentaires.org/en/help/",
+  "relue": false
+ },
+ "budget-faire": {
+  "titre": "Faire un budget",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/faire-budget.html",
+  "relue": true
+ },
+ "budget-urgence": {
+  "titre": "Établir un fonds d’urgence",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/epargnes-investissements/etablir-fonds-durgence.html",
+  "relue": true
+ },
+ "budget-frais-modiques": {
+  "titre": "Comptes à frais modiques et sans frais",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/activites-bancaires/comptes-bancaires/frais-modiques-sans-frais.html",
+  "relue": true
+ },
+ "budget-dettes": {
+  "titre": "Limiter ses dettes",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dettes/limiter-dettes.html",
+  "relue": true
+ },
+ "epargne-objectifs": {
+  "titre": "Objectifs d’épargne et d’investissement",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/epargnes-investissements/objectifs-epargne-investissement.html",
+  "relue": true
+ },
+ "assurance-depots": {
+  "titre": "Assurance-dépôts",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/activites-bancaires/assurance-depots.html",
+  "relue": true
+ },
+ "plafonds-regimes": {
+  "titre": "Plafonds du CELI et du REER",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/administrateurs-regimes-enregistres/fesp/plafonds-cd-reer-rpdb-celi-mgap.html",
+  "relue": true
+ },
+ "celi-excedent": {
+  "titre": "CELI : cotisations en trop",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/cotiser/en-trop.html",
+  "relue": true
+ },
+ "celi-retrait": {
+  "titre": "CELI : retirer de l’argent",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/retirer.html",
+  "relue": true
+ },
+ "celi-droits": {
+  "titre": "CELI : calculer ses droits",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/cotiser/calculer-droits.html",
+  "relue": true
+ },
+ "reer-dates": {
+  "titre": "REER : dates importantes",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/dates-importantes-reer-reei-reep.html",
+  "relue": true
+ },
+ "reer-excedent": {
+  "titre": "REER : cotisations en trop",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/cotiser-a-reer-a-rpac-a/consequences-cotisations-excedentaires-a-votre-reer-rpac.html",
+  "relue": true
+ },
+ "reer-retenue": {
+  "titre": "REER : impôt retenu au retrait",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/faire-retrait/taux-retenue.html",
+  "relue": true
+ },
+ "celiapp-ouvrir": {
+  "titre": "CELIAPP : ouvrir un compte",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/ouvrir-vos-celiapp.html",
+  "relue": true
+ },
+ "celiapp-cotiser": {
+  "titre": "CELIAPP : cotiser",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/cotiser-un-celiapp.html",
+  "relue": true
+ },
+ "celiapp-retrait": {
+  "titre": "CELIAPP : retirer de l’argent",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/retraits-transferts-vos-celiapp.html",
+  "relue": true
+ },
+ "reee-subvention": {
+  "titre": "REEE : subvention pour l’épargne-études",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/regime-enregistre-epargne-etudes-reee/programmes-canadiens-epargne-etudes-pcee/subvention-canadienne-epargne-etudes-scee.html",
+  "relue": true
+ },
+ "reee-bon": {
+  "titre": "REEE : Bon d’études canadien",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/regime-enregistre-epargne-etudes-reee/programmes-canadiens-epargne-etudes-pcee/etudes-canadien.html",
+  "relue": true
+ },
+ "reee-cotisations": {
+  "titre": "REEE : cotisations",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/regime-enregistre-epargne-etudes-reee/cotisations-a-reee.html",
+  "relue": true
+ },
+ "impots-tranches": {
+  "titre": "Taux et tranches d’imposition fédéraux",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/taux-imposition-tranches-revenu/annee-en-cours.html",
+  "relue": true
+ },
+ "impots-parametres-quebec": {
+  "titre": "Paramètres du régime d’imposition des particuliers, 2027 (PDF)",
+  "organisme": "Ministère des Finances du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTFR_RegimeImpot2027.pdf",
+  "relue": true
+ },
+ "impots-production": {
+  "titre": "Dates limites de production",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/dates-importantes-particuliers/dates-limites-production-declaration-revenus.html",
+  "relue": true
+ },
+ "impots-penalite": {
+  "titre": "Pénalité pour production tardive",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/interets-penalites/penalite-production-tardive.html",
+  "relue": true
+ },
+ "impots-conserver": {
+  "titre": "Combien de temps garder ses documents",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/combien-temps-devez-vous-conserver-vos-dossiers-impot-revenu.html",
+  "relue": true
+ },
+ "impots-prestations": {
+  "titre": "Prestations pour enfants et familles",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/services/impots/prestations-pour-enfants-et-familles.html",
+  "relue": true
+ },
+ "impots-indexation": {
+  "titre": "Montants des prestations et indexation",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+  "relue": true
+ },
+ "impots-ace": {
+  "titre": "Allocation canadienne pour enfants : montants",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/allocation-canadienne-enfants/combien-recevoir.html",
+  "relue": true
+ },
+ "impots-ace-versements": {
+  "titre": "Allocation canadienne pour enfants : continuer à la recevoir",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/allocation-canadienne-enfants/recevoir-versements.html",
+  "relue": true
+ },
+ "impots-benevoles": {
+  "titre": "Comptoirs d’impôts gratuits",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/programme-communautaire-benevoles-matiere-impot/besoin-coup-main-remplir-votre-declaration-revenus.html",
+  "relue": true
+ },
+ "impots-entente": {
+  "titre": "Entente de paiement avec l’ARC",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/paiements/paiements-arc/entente-paiement.html",
+  "relue": true
+ },
+ "impots-opposition": {
+  "titre": "Présenter une opposition à l’ARC",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/a-propos-agence-revenu-canada-arc/plaintes-differends/presenter-opposition-appel-rpcae-ministre.html",
+  "relue": true
+ },
+ "impots-fraude": {
+  "titre": "Reconnaître une arnaque",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/organisation/arnaques-fraudes/reconnaitre-arnaque.html",
+  "relue": true
+ },
+ "educaloi-assurance-emploi": {
+  "titre": "L’assurance-emploi",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/lassurance-emploi/",
+  "relue": true
+ },
+ "educaloi-fin-emploi": {
+  "titre": "Fin d’emploi : comprendre les indemnités et le préavis",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/fin-emploi-comprendre-indemnites-preavis/",
+  "relue": true
  }
 };

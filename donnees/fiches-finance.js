@@ -2,6 +2,517 @@
    La question et la définition sont dans finance.js. Après le signe =, tout est du JSON valide. */
 ((window.RESEAU ??= {}).fiches ??= {}).finance = {
  "budget": {
+  "chapitres": [
+   {
+    "titre": "Faire son budget",
+    "sous": "Cinq étapes, avec un papier et un crayon",
+    "texte": [
+     "Un budget répond à deux questions : combien arrive, et où ça va ? Il sert à choisir avant de dépenser, pas à se punir."
+    ],
+    "avantages": [
+     "On voit venir les mois difficiles.",
+     "On sait ce qu’on peut dépenser sans inquiétude.",
+     "On peut enfin prévoir un projet."
+    ],
+    "faire": [
+     [
+      "Écrire ce qui entre",
+      "Prenez le montant qui arrive vraiment dans le compte, pas le salaire annoncé."
+     ],
+     [
+      "Écrire ce qui sort",
+      "Regardez les factures et les relevés récents."
+     ],
+     [
+      "Séparer besoins et désirs",
+      "Un besoin est essentiel : toit, nourriture, vêtements, médicaments. Un désir peut attendre."
+     ],
+     [
+      "Donner un rôle au reste",
+      "Une dette, une réserve ou un plaisir : décidez-le d’avance."
+     ],
+     [
+      "Comparer chaque mois",
+      "Si le budget et la réalité ne se ressemblent pas, corrigez le budget."
+     ]
+    ],
+    "pieges": [
+     [
+      "Compter sur la paie brute",
+      "Les impôts et les cotisations partent avant que l’argent arrive."
+     ],
+     [
+      "Oublier tous les plaisirs",
+      "Un budget trop dur ne dure pas. Gardez une petite somme libre."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "etapes",
+      "titre": "Le parcours d’une paie",
+      "sous": "Un ordre courant pour répartir son argent. À adapter à votre situation.",
+      "etapes": [
+       [
+        "Paie brute",
+        "Le montant avant toute retenue"
+       ],
+       [
+        "Retenues",
+        "Impôts, RRQ, assurance-emploi, RQAP"
+       ],
+       [
+        "Paie nette",
+        "Ce que vous pouvez vraiment utiliser"
+       ],
+       [
+        "Besoins",
+        "Logement, nourriture, transport"
+       ],
+       [
+        "Dettes",
+        "Paiements minimums, puis taux élevés"
+       ],
+       [
+        "Sécurité",
+        "Fonds d’urgence, assurances"
+       ],
+       [
+        "Avenir et plaisir",
+        "CELI, REER, projets, sorties"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Un budget complet",
+    "sous": "L’exemple de Samira, qui vit seule",
+    "texte": [
+     "Samira reçoit 2 800 $ par mois, après les retenues. Voici où va son argent."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Le mois de Samira",
+      "sous": "Exemple inventé.",
+      "lignes": [
+       [
+        "2 800 $",
+        "Ce qui entre"
+       ],
+       [
+        "− 1 050 $",
+        "Loyer et électricité"
+       ],
+       [
+        "− 450 $",
+        "Épicerie et pharmacie"
+       ],
+       [
+        "− 250 $",
+        "Transport"
+       ],
+       [
+        "− 140 $",
+        "Téléphone, internet, assurance habitation"
+       ],
+       [
+        "− 200 $",
+        "Paiements de dettes"
+       ],
+       [
+        "− 160 $",
+        "Dépenses de l’année, mises de côté"
+       ],
+       [
+        "− 300 $",
+        "Sorties, vêtements, cadeaux"
+       ],
+       [
+        "− 150 $",
+        "Épargne, le jour de la paie"
+       ],
+       [
+        "100 $",
+        "Ce qui reste, pour les surprises"
+       ]
+      ]
+     }
+    ],
+    "pieges": [
+     [
+      "Copier le budget d’un autre",
+      "Le loyer, la famille et la santé changent tout. Votre budget n’a pas à ressembler à celui-ci."
+     ]
+    ]
+   },
+   {
+    "titre": "Trouver où l’argent disparaît",
+    "sous": "Les petites sommes et les paiements oubliés",
+    "texte": [
+     "Souvent, ce n’est pas un gros achat qui vide le compte. Ce sont de petites sommes qui reviennent."
+    ],
+    "faire": [
+     [
+      "Tout noter pendant un ou deux mois",
+      "Un carnet ou le téléphone suffit. Notez aussi le café et le stationnement."
+     ],
+     [
+      "Relire son relevé ligne par ligne",
+      "Cherchez les abonnements que vous n’utilisez plus."
+     ],
+     [
+      "Choisir une ou deux coupes",
+      "Mieux vaut une coupe facile à garder que dix coupes abandonnées."
+     ]
+    ],
+    "pieges": [
+     [
+      "Attendre d’avoir fini de compter",
+      "Annulez dès aujourd’hui ce qui ne sert plus."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Un café de 3 $ par jour",
+      "sous": "Sur une année.",
+      "lignes": [
+       [
+        "3 $",
+        "Par jour"
+       ],
+       [
+        "× 365",
+        "Jours dans l’année"
+       ],
+       [
+        "1 095 $",
+        "Par année"
+       ]
+      ],
+      "note": "Le but n’est pas d’interdire le café, mais de savoir ce qu’il coûte et de choisir."
+     }
+    ]
+   },
+   {
+    "titre": "Les dépenses d’une fois par année",
+    "sous": "Celles qui surprennent tout le monde",
+    "texte": [
+     "Les pneus, la rentrée, les cadeaux ou l’immatriculation ne sont pas de vraies surprises. On sait qu’elles viendront."
+    ],
+    "faire": [
+     [
+      "Faire la liste",
+      "Relisez les relevés des 12 derniers mois."
+     ],
+     [
+      "Diviser le total par 12",
+      "C’est la somme à mettre de côté chaque mois."
+     ],
+     [
+      "Ranger cet argent ailleurs",
+      "Un compte séparé évite de le dépenser."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Étaler les grosses dépenses",
+      "sous": "Exemple inventé.",
+      "lignes": [
+       [
+        "600 $",
+        "Entretien de l’auto"
+       ],
+       [
+        "500 $",
+        "Cadeaux et fêtes"
+       ],
+       [
+        "420 $",
+        "Rentrée et vêtements"
+       ],
+       [
+        "400 $",
+        "Dentiste et lunettes"
+       ],
+       [
+        "1 920 $",
+        "Total de l’année"
+       ],
+       [
+        "160 $",
+        "À mettre de côté par mois"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Il manque de l’argent",
+    "sous": "Quand on dépense plus qu’on reçoit",
+    "texte": [
+     "Si cela arrive chaque mois, la différence devient une dette. Agissez tôt : il reste alors plus de choix."
+    ],
+    "faire": [
+     [
+      "Protéger l’essentiel",
+      "Le loyer, la nourriture, les médicaments et l’électricité passent en premier."
+     ],
+     [
+      "Arrêter les nouveaux achats à crédit",
+      "Sinon, le trou se creuse pendant que vous le remplissez."
+     ],
+     [
+      "Appeler avant la date",
+      "Un prêteur peut parfois étaler ou réduire un paiement."
+     ],
+     [
+      "Vérifier les aides",
+      "Une déclaration de revenus à jour peut ouvrir le droit à des versements."
+     ],
+     [
+      "Voir une ACEF",
+      "Quelqu’un regarde les chiffres avec vous, sans juger."
+     ]
+    ],
+    "pieges": [
+     [
+      "Payer celui qui crie le plus fort",
+      "Un appel insistant n’est pas toujours la dette la plus urgente."
+     ],
+     [
+      "Emprunter pour finir le mois",
+      "Le mois prochain commence alors avec un paiement de plus."
+     ]
+    ],
+    "liens": [
+     [
+      "F:perte-de-revenu",
+      "Je n’ai plus de paie."
+     ],
+     [
+      "F:credit",
+      "Je n’arrive plus à payer mes dettes."
+     ],
+     [
+      "D:dettes-et-recouvrement",
+      "Une agence m’appelle."
+     ]
+    ]
+   },
+   {
+    "titre": "Un revenu qui change",
+    "sous": "Pourboires, contrats, heures variables",
+    "faire": [
+     [
+      "Partir du plus petit mois",
+      "Faites votre budget avec le revenu le plus bas des derniers mois."
+     ],
+     [
+      "Remplir une réserve les bons mois",
+      "Elle paie les factures des mois plus faibles."
+     ],
+     [
+      "Mettre l’impôt à part",
+      "Si personne ne le retient pour vous, il faudra le payer plus tard."
+     ]
+    ],
+    "pieges": [
+     [
+      "Dépenser le bon mois au complet",
+      "Il doit souvent payer aussi le mois d’après."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "barres",
+      "titre": "Quatre mois de pourboires",
+      "sous": "Exemple inventé. Le budget se fait sur 2 100 $.",
+      "lignes": [
+       {
+        "nom": "Mai",
+        "valeur": 2600,
+        "part": 2100,
+        "affiche": "2 600 $"
+       },
+       {
+        "nom": "Juin",
+        "valeur": 3100,
+        "part": 2100,
+        "affiche": "3 100 $"
+       },
+       {
+        "nom": "Juillet",
+        "valeur": 3000,
+        "part": 2100,
+        "affiche": "3 000 $"
+       },
+       {
+        "nom": "Août",
+        "valeur": 2100,
+        "part": 2100,
+        "affiche": "2 100 $"
+       }
+      ],
+      "legende": [
+       "Budget du mois",
+       "Réserve"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Partager les dépenses à deux",
+    "sous": "Moitié-moitié, ou selon le revenu",
+    "texte": [
+     "Il n’y a pas une seule bonne façon. L’important est d’en parler avant qu’une facture fasse mal."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "2 500 $ de dépenses communes",
+      "sous": "Exemple inventé : Léa reçoit 3 000 $ et Noé, 2 000 $.",
+      "colonnes": [
+       "Façon de faire",
+       "Léa paie",
+       "Noé paie",
+       "Il reste à Noé"
+      ],
+      "lignes": [
+       [
+        "Moitié-moitié",
+        "1 250 $",
+        "1 250 $",
+        "750 $"
+       ],
+       [
+        "Selon le revenu",
+        "1 500 $",
+        "1 000 $",
+        "1 000 $"
+       ]
+      ]
+     }
+    ],
+    "faire": [
+     [
+      "Choisir ce qui est commun",
+      "Loyer, épicerie, enfants : faites la liste ensemble."
+     ],
+     [
+      "Se reparler si un revenu change",
+      "Un congé ou une perte d’emploi change ce qui est juste."
+     ]
+    ],
+    "pieges": [
+     [
+      "Ne rien savoir des comptes",
+      "Chacun devrait connaître les factures, les dettes et les dates de paiement du ménage."
+     ]
+    ],
+    "liens": [
+     [
+      "L:colocation",
+      "Partager un loyer avec un colocataire."
+     ],
+     [
+      "D:separation",
+      "Quand le couple se sépare."
+     ]
+    ]
+   },
+   {
+    "titre": "Payer moins de frais à la banque",
+    "sous": "Les comptes à frais modiques",
+    "texte": [
+     "Plusieurs banques offrent un compte simple et peu cher. Il est ouvert à tous."
+    ],
+    "avantages": [
+     "4 $ par mois au maximum.",
+     "Au moins 18 paiements ou retraits par mois.",
+     "Aucuns frais pour certaines personnes, comme les jeunes, les étudiants et des aînés à faible revenu."
+    ],
+    "faire": [
+     [
+      "Compter ses opérations",
+      "Regardez combien de paiements vous faites par mois."
+     ],
+     [
+      "Demander le compte à frais modiques",
+      "Nommez-le ainsi au comptoir ou au téléphone."
+     ],
+     [
+      "Comparer",
+      "L’Agence de la consommation en matière financière du Canada a un outil gratuit."
+     ]
+    ],
+    "pieges": [
+     [
+      "Payer un forfait trop gros",
+      "Un compte à 15 $ par mois coûte 180 $ par année."
+     ]
+    ]
+   },
+   {
+    "titre": "Savoir où j’en suis vraiment",
+    "sous": "La valeur nette",
+    "texte": [
+     "Le budget regarde le mois. La valeur nette regarde l’ensemble : ce que vous avez, moins ce que vous devez."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Une valeur nette",
+      "sous": "Exemple inventé.",
+      "lignes": [
+       [
+        "25 000 $",
+        "Ce que vous possédez"
+       ],
+       [
+        "− 10 000 $",
+        "Ce que vous devez"
+       ],
+       [
+        "15 000 $",
+        "Votre valeur nette"
+       ]
+      ],
+      "note": "Elle peut être négative, par exemple après des études. Ce qui compte, c’est qu’elle s’améliore."
+     }
+    ],
+    "faire": [
+     [
+      "La calculer une fois par année",
+      "Choisissez toujours le même mois pour comparer."
+     ]
+    ]
+   },
+   {
+    "titre": "Où trouver de l’aide",
+    "sous": "Des gens et des outils",
+    "paires": [
+     [
+      "Une ACEF",
+      "Une association de consommateurs qui aide à refaire un budget et à régler ses dettes."
+     ],
+     [
+      "Le Planificateur budgétaire",
+      "Un outil gratuit du gouvernement du Canada, en ligne."
+     ],
+     [
+      "Services Québec",
+      "Si le revenu ne suffit plus pour l’essentiel : 1 877 767‑8773."
+     ],
+     [
+      "211",
+      "Pour trouver une ressource près de chez vous, comme une banque alimentaire."
+     ]
+    ]
+   }
+  ],
   "mots": [
    [
     "Revenu net",
@@ -9,159 +520,670 @@
    ],
    [
     "Dépenses fixes",
-    "Loyer, assurances, forfaits : presque identiques chaque mois."
+    "Loyer, assurances, forfaits : presque identiques chaque mois."
    ],
    [
     "Dépenses variables",
-    "Épicerie, sorties, vêtements : c’est là que vous avez le plus de contrôle."
+    "Épicerie, sorties, vêtements : c’est là que vous avez le plus de contrôle."
    ],
    [
     "Valeur nette",
     "Tout ce que vous possédez, moins tout ce que vous devez."
+   ],
+   [
+    "Compte à frais modiques",
+    "Un compte bancaire simple, à 4 $ par mois au maximum."
+   ],
+   [
+    "ACEF",
+    "Une association qui aide les gens à faire leur budget et à régler leurs dettes."
    ]
-  ],
-  "cas": "Vous possédez 25 000 $ et devez 10 000 $ : votre valeur nette est de 15 000 $.",
-  "schemas": [
-   {
-    "type": "etapes",
-    "titre": "Le parcours d’une paie",
-    "sous": "Un ordre courant pour répartir son argent. À adapter à votre situation.",
-    "etapes": [
-     [
-      "Paie brute",
-      "Le montant avant toute retenue"
-     ],
-     [
-      "Retenues",
-      "Impôts, RRQ, assurance-emploi, RQAP"
-     ],
-     [
-      "Paie nette",
-      "Ce que vous pouvez vraiment utiliser"
-     ],
-     [
-      "Besoins",
-      "Logement, nourriture, transport"
-     ],
-     [
-      "Dettes",
-      "Paiements minimums, puis taux élevés"
-     ],
-     [
-      "Sécurité",
-      "Fonds d’urgence, assurances"
-     ],
-     [
-      "Avenir et plaisir",
-      "CELI, REER, projets, sorties"
-     ]
-    ]
-   }
   ]
  },
  "epargne": {
+  "chapitres": [
+   {
+    "titre": "Par où commencer",
+    "sous": "L’ordre qui protège le mieux",
+    "texte": [
+     "Épargner, ce n’est pas garder ce qui reste. C’est mettre une petite somme de côté en premier, avec un but précis."
+    ],
+    "faire": [
+     [
+      "Garder un petit coussin",
+      "Quelques centaines de dollars évitent déjà d’emprunter pour une réparation."
+     ],
+     [
+      "Rembourser les dettes chères",
+      "Une carte de crédit coûte souvent plus que ce qu’un placement rapporte."
+     ],
+     [
+      "Compléter le fonds d’urgence",
+      "Visez de 3 à 6 mois de dépenses."
+     ],
+     [
+      "Penser aux projets",
+      "Maison, études, retraite : chaque but a son compte."
+     ]
+    ],
+    "pieges": [
+     [
+      "Attendre d’avoir plus d’argent",
+      "L’habitude compte plus que le montant, au début."
+     ],
+     [
+      "Tout bloquer",
+      "Gardez toujours une somme facile à retirer."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Rembourser ou épargner ?",
+      "sous": "1 000 $ pendant un an. Taux inventés.",
+      "lignes": [
+       [
+        "190 $",
+        "Intérêts évités sur une carte à 19 %"
+       ],
+       [
+        "30 $",
+        "Intérêts gagnés dans un compte à 3 %"
+       ],
+       [
+        "160 $",
+        "L’avantage de rembourser d’abord"
+       ]
+      ]
+     }
+    ],
+    "liens": [
+     [
+      "F:credit",
+      "Rembourser sa carte plus vite."
+     ],
+     [
+      "F:budget",
+      "Trouver la somme à mettre de côté."
+     ]
+    ]
+   },
+   {
+    "titre": "Fonds d’urgence",
+    "sous": "L’argent des vrais imprévus",
+    "texte": [
+     "C’est une réserve pour un besoin important et soudain : une perte d’emploi, une réparation, un problème de santé."
+    ],
+    "avantages": [
+     "Il évite d’emprunter à un taux élevé.",
+     "Il donne du temps pour réfléchir.",
+     "Il reste disponible sans pénalité."
+    ],
+    "faire": [
+     [
+      "Choisir un premier but",
+      "Un mois de dépenses, puis trois."
+     ],
+     [
+      "Ouvrir un compte d’épargne séparé",
+      "Prenez-en un avec peu de frais et sans pénalité de retrait."
+     ],
+     [
+      "Programmer un virement",
+      "Il part tout seul, le jour de la paie."
+     ],
+     [
+      "Le remplir après usage",
+      "Reprenez les virements dès que possible."
+     ]
+    ],
+    "pieges": [
+     [
+      "S’en servir pour un solde ou un voyage",
+      "Ce sont des projets. Ils méritent leur propre compte."
+     ],
+     [
+      "Le placer en bourse",
+      "Sa valeur peut baisser juste au moment où vous en avez besoin."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "barres",
+      "titre": "Un peu chaque semaine",
+      "sous": "Ce qu’on a après un an, sans compter les intérêts.",
+      "lignes": [
+       {
+        "nom": "5 $",
+        "valeur": 260,
+        "affiche": "260 $"
+       },
+       {
+        "nom": "10 $",
+        "valeur": 520,
+        "affiche": "520 $"
+       },
+       {
+        "nom": "15 $",
+        "valeur": 780,
+        "affiche": "780 $"
+       },
+       {
+        "nom": "20 $",
+        "valeur": 1040,
+        "affiche": "1 040 $"
+       }
+      ]
+     },
+     {
+      "type": "calcul",
+      "titre": "Combien viser ?",
+      "sous": "Exemple inventé.",
+      "lignes": [
+       [
+        "2 500 $",
+        "Dépenses par mois"
+       ],
+       [
+        "× 3",
+        "Mois de protection"
+       ],
+       [
+        "7 500 $",
+        "Le fonds d’urgence"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "CELI",
+    "sous": "Pour presque tous les projets",
+    "texte": [
+     "Le compte d’épargne libre d’impôt est une enveloppe. On peut y mettre un simple compte d’épargne ou des placements. Ce qu’il rapporte n’est pas imposé."
+    ],
+    "avantages": [
+     "Vous retirez quand vous voulez, sans payer d’impôt.",
+     "Les droits non utilisés s’ajoutent à ceux des années suivantes.",
+     "Il convient à un petit revenu comme à un grand."
+    ],
+    "faire": [
+     [
+      "Vérifier ses droits",
+      "Regardez dans Mon dossier, sur le site de l’Agence du revenu du Canada."
+     ],
+     [
+      "Tenir son propre compte",
+      "L’Agence met les droits à jour une fois par année, au printemps. Notez vos dépôts depuis."
+     ],
+     [
+      "Choisir ce qu’on met dedans",
+      "Argent pour bientôt : compte d’épargne. Argent pour longtemps : des placements sont possibles."
+     ]
+    ],
+    "pieges": [
+     [
+      "Remettre l’argent la même année",
+      "Après un retrait, la place revient seulement le 1er janvier suivant."
+     ],
+     [
+      "Dépasser le plafond du CELI",
+      "L’excédent coûte 1 % par mois."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Un dépôt de trop",
+      "sous": "Exemple inventé.",
+      "lignes": [
+       [
+        "2 000 $",
+        "Déposés au-dessus des droits"
+       ],
+       [
+        "20 $",
+        "Pénalité par mois, à 1 %"
+       ],
+       [
+        "120 $",
+        "Après 6 mois"
+       ]
+      ],
+      "note": "Le plafond annuel est de 7 000 $ en 2026 et de 7 500 $ en 2027."
+     }
+    ]
+   },
+   {
+    "titre": "REER",
+    "sous": "Pour la retraite, avec moins d’impôt maintenant",
+    "texte": [
+     "L’argent déposé dans un REER réduit le revenu imposable de l’année. L’impôt se paie plus tard, au retrait."
+    ],
+    "avantages": [
+     "Il réduit l’impôt aujourd’hui.",
+     "Les placements grandissent sans impôt tant qu’ils restent dans le compte.",
+     "Votre employeur ajoute parfois sa part : demandez-le."
+    ],
+    "faire": [
+     [
+      "Trouver son maximum",
+      "Il est écrit sur votre avis de cotisation fédéral."
+     ],
+     [
+      "Cotiser à temps",
+      "Pour l’année 2026, la date limite est le 1er mars 2027."
+     ],
+     [
+      "Placer le remboursement",
+      "Mettez-le dans l’épargne ou sur une dette, au lieu de le dépenser."
+     ]
+    ],
+    "pieges": [
+     [
+      "Retirer avant la retraite",
+      "Une partie est retenue tout de suite pour l’impôt, et le retrait s’ajoute à votre revenu."
+     ],
+     [
+      "Cotiser avec un très petit revenu",
+      "L’économie d’impôt est faible. Le CELI peut être plus utile."
+     ],
+     [
+      "Dépasser son maximum",
+      "Au-delà de 2 000 $ de trop, la pénalité est de 1 % par mois."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Une cotisation de 1 000 $",
+      "sous": "Avec un taux marginal supposé de 36 %.",
+      "lignes": [
+       [
+        "1 000 $",
+        "Déposés dans le REER"
+       ],
+       [
+        "− 360 $",
+        "Impôt en moins"
+       ],
+       [
+        "640 $",
+        "Le coût réel, cette année"
+       ]
+      ],
+      "note": "Le maximum est de 18 % du revenu gagné, jusqu’à 33 810 $ en 2026 et 35 390 $ en 2027. La dernière cotisation se fait l’année des 71 ans."
+     }
+    ],
+    "liens": [
+     [
+      "F:retraite",
+      "Préparer sa retraite."
+     ],
+     [
+      "F:impots",
+      "Comprendre le taux marginal."
+     ]
+    ]
+   },
+   {
+    "titre": "CELIAPP",
+    "sous": "Pour une première maison",
+    "texte": [
+     "Ce compte combine deux avantages : le dépôt réduit l’impôt, et le retrait pour acheter une première propriété n’est pas imposé."
+    ],
+    "avantages": [
+     "Jusqu’à 8 000 $ par année.",
+     "Jusqu’à 40 000 $ dans toute la vie."
+    ],
+    "faire": [
+     [
+      "Vérifier les conditions",
+      "Il faut résider au Canada, être majeur et ne pas avoir habité récemment une maison dont vous étiez propriétaire."
+     ],
+     [
+      "Prévoir le temps",
+      "Le compte peut rester ouvert 15 ans au maximum."
+     ],
+     [
+      "Demander avant de retirer",
+      "Le retrait doit respecter des règles pour ne pas être imposé."
+     ]
+    ],
+    "pieges": [
+     [
+      "Retirer pour autre chose",
+      "Le montant s’ajoute alors à votre revenu imposable."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Cinq ans de dépôts",
+      "sous": "Le chemin le plus rapide.",
+      "lignes": [
+       [
+        "8 000 $",
+        "Par année, au maximum"
+       ],
+       [
+        "× 5",
+        "Années"
+       ],
+       [
+        "40 000 $",
+        "Le maximum à vie"
+       ]
+      ]
+     }
+    ],
+    "liens": [
+     [
+      "L:mise-de-fonds",
+      "Rassembler la mise de fonds."
+     ]
+    ]
+   },
+   {
+    "titre": "REEE",
+    "sous": "Pour les études d’un enfant",
+    "texte": [
+     "Vous déposez de l’argent pour les études d’un enfant. Les gouvernements en ajoutent."
+    ],
+    "avantages": [
+     "Ottawa ajoute 20 %, jusqu’à 500 $ par année et 7 200 $ en tout.",
+     "Québec ajoute 10 %.",
+     "Avec un faible revenu, le Bon d’études peut donner jusqu’à 2 000 $, sans aucun dépôt de votre part."
+    ],
+    "faire": [
+     [
+      "Obtenir le numéro d’assurance sociale de l’enfant",
+      "Il est nécessaire pour ouvrir le compte."
+     ],
+     [
+      "Demander le Bon d’études",
+      "Posez la question, même si vous ne pouvez rien déposer."
+     ],
+     [
+      "Comparer les frais",
+      "Demandez ce qui arrive si vous arrêtez les dépôts."
+     ]
+    ],
+    "pieges": [
+     [
+      "Croire qu’il faut être riche",
+      "Le Bon d’études vise justement les familles à faible revenu."
+     ],
+     [
+      "Dépasser 50 000 $",
+      "C’est le maximum à vie pour un même enfant, tous comptes réunis."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Un dépôt de 2 500 $",
+      "sous": "Pour une année.",
+      "lignes": [
+       [
+        "2 500 $",
+        "Votre dépôt"
+       ],
+       [
+        "500 $",
+        "Ajoutés par Ottawa"
+       ],
+       [
+        "250 $",
+        "Ajoutés par Québec"
+       ],
+       [
+        "3 250 $",
+        "Dans le compte"
+       ]
+      ]
+     }
+    ],
+    "liens": [
+     [
+      "E:prets-et-bourses",
+      "L’aide financière pendant les études."
+     ]
+    ]
+   },
+   {
+    "titre": "Faire grandir son épargne",
+    "sous": "Le temps et les intérêts",
+    "texte": [
+     "Les intérêts rapportent à leur tour des intérêts. Plus on commence tôt, plus l’effet est grand."
+    ],
+    "faire": [
+     [
+      "Choisir selon la date",
+      "Besoin d’ici 2 ans : la sécurité d’abord. Dans 6 ans ou plus : le temps aide à traverser les baisses."
+     ],
+     [
+      "Demander les frais",
+      "Un petit pourcentage, chaque année, finit par compter beaucoup."
+     ],
+     [
+      "Comprendre avant de signer",
+      "Si vous ne pouvez pas l’expliquer, posez encore des questions."
+     ]
+    ],
+    "pieges": [
+     [
+      "Croire à un rendement garanti et élevé",
+      "C’est un signe courant de fraude."
+     ],
+     [
+      "Vendre dans la panique",
+      "Une baisse devient une perte réelle quand on vend."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "barres",
+      "titre": "La force du temps",
+      "sous": "200 $ par mois à un rendement supposé de 5 % par an, avant inflation et frais.",
+      "lignes": [
+       {
+        "nom": "10 ans",
+        "valeur": 31056,
+        "part": 24000,
+        "affiche": "31 056 $"
+       },
+       {
+        "nom": "20 ans",
+        "valeur": 82207,
+        "part": 48000,
+        "affiche": "82 207 $"
+       },
+       {
+        "nom": "30 ans",
+        "valeur": 166452,
+        "part": 72000,
+        "affiche": "166 452 $"
+       },
+       {
+        "nom": "40 ans",
+        "valeur": 305204,
+        "part": 96000,
+        "affiche": "305 204 $"
+       }
+      ],
+      "legende": [
+       "Argent versé",
+       "Intérêts composés"
+      ]
+     }
+    ],
+    "liens": [
+     [
+      "F:actifs",
+      "Actions, obligations et autres placements."
+     ],
+     [
+      "F:risque",
+      "Comprendre le risque."
+     ]
+    ]
+   },
+   {
+    "titre": "Mon argent est-il protégé ?",
+    "sous": "Si la banque fait faillite",
+    "texte": [
+     "L’assurance-dépôts protège l’argent déposé dans une institution membre. Elle est automatique et gratuite pour vous."
+    ],
+    "avantages": [
+     "À la banque : jusqu’à 100 000 $ par catégorie de dépôt.",
+     "Dans une caisse du Québec : un régime du Québec s’applique."
+    ],
+    "faire": [
+     [
+      "Vérifier que l’institution est membre",
+      "Regardez sur le site de la Société d’assurance-dépôts du Canada."
+     ],
+     [
+      "Séparer les grosses sommes",
+      "Au-delà de la limite, demandez comment rester protégé."
+     ]
+    ],
+    "pieges": [
+     [
+      "Croire que tout est couvert",
+      "Les actions, les fonds, les obligations et la cryptomonnaie ne le sont pas."
+     ]
+    ],
+    "liens": [
+     [
+      "F:surveillance",
+      "Qui surveille les banques."
+     ]
+    ]
+   },
+   {
+    "titre": "Quel compte choisir ?",
+    "sous": "Les quatre comptes côte à côte",
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Quatre comptes à avantage fiscal",
+      "colonnes": [
+       "Compte",
+       "Sert surtout à",
+       "Le dépôt réduit l’impôt",
+       "Le retrait est imposé",
+       "Plafond"
+      ],
+      "lignes": [
+       [
+        "CELI",
+        "Tout projet",
+        "Non",
+        "Non",
+        "7 500 $ en 2027"
+       ],
+       [
+        "REER",
+        "Retraite",
+        "Oui",
+        "Oui",
+        "18 % du revenu gagné, maximum 35 390 $ en 2027"
+       ],
+       [
+        "CELIAPP",
+        "Première propriété",
+        "Oui",
+        "Non, pour un achat admissible",
+        "8 000 $ par an, 40 000 $ à vie"
+       ],
+       [
+        "REEE",
+        "Études d’un enfant",
+        "Non",
+        "Subventions et revenus : oui, pour l’étudiant",
+        "50 000 $ à vie par enfant"
+       ]
+      ]
+     }
+    ],
+    "paires": [
+     [
+      "Je n’ai pas de réserve",
+      "Un compte d’épargne simple, dans un CELI ou non."
+     ],
+     [
+      "Je veux acheter une première maison",
+      "Le CELIAPP d’abord, puis le CELI."
+     ],
+     [
+      "J’ai un enfant",
+      "Le REEE, au moins pour les subventions."
+     ],
+     [
+      "J’ai un bon revenu et je pense à la retraite",
+      "Le REER, souvent avec un CELI."
+     ],
+     [
+      "J’ai un petit revenu",
+      "Le CELI, en général."
+     ]
+    ]
+   },
+   {
+    "titre": "Où trouver de l’aide",
+    "sous": "Avant de signer",
+    "paires": [
+     [
+      "Agence du revenu du Canada",
+      "Pour vos droits de cotisation, dans Mon dossier."
+     ],
+     [
+      "Autorité des marchés financiers",
+      "Pour vérifier qu’un conseiller a le droit de vous vendre un placement."
+     ],
+     [
+      "Une ACEF",
+      "Une association de consommateurs qui aide à refaire un budget et à régler ses dettes."
+     ],
+     [
+      "Votre employeur",
+      "Pour savoir s’il cotise avec vous à un régime de retraite."
+     ]
+    ]
+   }
+  ],
   "mots": [
    [
     "Fonds d’urgence",
-    "Un repère courant : 3 à 6 mois de dépenses, dans un compte facile d’accès."
+    "Un repère courant : 3 à 6 mois de dépenses, dans un compte facile d’accès."
+   ],
+   [
+    "Droits de cotisation",
+    "La somme que vous avez encore le droit de déposer."
    ],
    [
     "Court terme",
-    "Moins de 3 ans : la sécurité passe avant le rendement."
+    "Un besoin d’ici 2 ans environ : la sécurité passe avant le rendement."
    ],
    [
     "Long terme",
-    "Plus de 10 ans : le temps permet d’absorber les baisses des marchés."
+    "Un besoin dans 6 ans ou plus : le temps aide à absorber les baisses."
    ],
    [
     "Intérêt composé",
     "Vos intérêts rapportent à leur tour des intérêts."
+   ],
+   [
+    "Rendement",
+    "Ce qu’un placement rapporte, en pourcentage."
+   ],
+   [
+    "Assurance-dépôts",
+    "La protection de l’argent déposé, si l’institution fait faillite."
    ]
-  ],
-  "cas": "Avec 2 500 $ de dépenses par mois, un fonds de 3 mois représente 7 500 $.",
-  "schemas": [
-   {
-    "type": "barres",
-    "titre": "La force du temps",
-    "sous": "200 $ par mois à un rendement supposé de 5 % par an, avant inflation et frais.",
-    "lignes": [
-     {
-      "nom": "10 ans",
-      "valeur": 31056,
-      "part": 24000,
-      "affiche": "31 056 $"
-     },
-     {
-      "nom": "20 ans",
-      "valeur": 82207,
-      "part": 48000,
-      "affiche": "82 207 $"
-     },
-     {
-      "nom": "30 ans",
-      "valeur": 166452,
-      "part": 72000,
-      "affiche": "166 452 $"
-     },
-     {
-      "nom": "40 ans",
-      "valeur": 305204,
-      "part": 96000,
-      "affiche": "305 204 $"
-     }
-    ],
-    "legende": [
-     "Argent versé",
-     "Intérêts composés"
-    ]
-   },
-   {
-    "type": "tableau",
-    "titre": "Quatre comptes à avantage fiscal",
-    "colonnes": [
-     "Compte",
-     "Sert surtout à",
-     "Cotisation déductible",
-     "Retrait imposable",
-     "Plafond"
-    ],
-    "lignes": [
-     [
-      "CELI",
-      "Tout projet",
-      "Non",
-      "Non",
-      "7 500 $ en 2027"
-     ],
-     [
-      "REER",
-      "Retraite",
-      "Oui",
-      "Oui",
-      "18 % du revenu gagné, maximum 35 390 $ en 2027"
-     ],
-     [
-      "CELIAPP",
-      "Première propriété",
-      "Oui",
-      "Non, pour un achat admissible",
-      "8 000 $ par an, 40 000 $ à vie"
-     ],
-     [
-      "REEE",
-      "Études d’un enfant",
-      "Non",
-      "Subventions et revenus : oui, pour l’étudiant",
-      "50 000 $ à vie par enfant"
-     ]
-    ],
-    "note": "REEE : Ottawa ajoute 20 % et Québec 10 % sur les premiers 2 500 $ cotisés par an, soit jusqu’à 750 $."
-   }
-  ],
-  "piege": {
-   "titre": "Dépasser le plafond du CELI",
-   "texte": "L’excédent coûte 1 % par mois en pénalité."
-  }
+  ]
  },
  "credit": {
   "chapitres": [
@@ -725,14 +1747,495 @@
   "cas": "Au Québec, la SAAQ couvre les blessures de la route. Les dommages au véhicule relèvent de votre assureur privé."
  },
  "impots": {
+  "chapitres": [
+   {
+    "titre": "Comment l’impôt est calculé",
+    "sous": "Par tranches, comme un escalier",
+    "texte": [
+     "Le revenu est coupé en tranches. Chaque tranche a son taux. Le taux le plus haut touche seulement les derniers dollars gagnés."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Les tranches fédérales de 2026",
+      "colonnes": [
+       "Revenu imposable",
+       "Taux"
+      ],
+      "lignes": [
+       [
+        "Jusqu’à 58 523 $",
+        "14 %"
+       ],
+       [
+        "De 58 523 $ à 117 045 $",
+        "20,5 %"
+       ],
+       [
+        "De 117 045 $ à 181 440 $",
+        "26 %"
+       ],
+       [
+        "De 181 440 $ à 258 482 $",
+        "29 %"
+       ],
+       [
+        "Plus de 258 482 $",
+        "33 %"
+       ]
+      ],
+      "note": "Le Québec a aussi ses propres tranches. La première s’arrête à 54 345 $ en 2026 et à 56 055 $ en 2027."
+     },
+     {
+      "type": "calcul",
+      "titre": "Avec 65 000 $ de revenu imposable",
+      "sous": "Calcul fédéral, avant les crédits. Il montre l’idée, pas votre impôt réel.",
+      "lignes": [
+       [
+        "8 193 $",
+        "14 % sur les premiers 58 523 $"
+       ],
+       [
+        "1 328 $",
+        "20,5 % sur les 6 477 $ qui restent"
+       ],
+       [
+        "9 521 $",
+        "Au total, soit environ 14,6 % du revenu"
+       ]
+      ]
+     }
+    ],
+    "pieges": [
+     [
+      "Refuser une augmentation à cause de l’impôt",
+      "Le nouveau taux touche seulement les dollars au-dessus de la limite. Certaines aides peuvent baisser, mais pas toute la paie."
+     ]
+    ]
+   },
+   {
+    "titre": "Faire ses déclarations",
+    "sous": "Deux au Québec : une par gouvernement",
+    "texte": [
+     "Chaque année, vous envoyez une déclaration à Revenu Québec et une autre à l’Agence du revenu du Canada."
+    ],
+    "faire": [
+     [
+      "Rassembler ses papiers",
+      "Les feuillets de l’employeur, de la banque et des programmes d’aide, puis les reçus."
+     ],
+     [
+      "Choisir sa façon",
+      "Un logiciel, des bénévoles ou un professionnel."
+     ],
+     [
+      "Envoyer à temps",
+      "Au fédéral, la date habituelle est le 30 avril. Un travailleur autonome a jusqu’au 15 juin, mais doit payer au 30 avril."
+     ],
+     [
+      "Lire l’avis de cotisation",
+      "Ce document confirme le résultat. Comparez-le à votre déclaration."
+     ],
+     [
+      "Garder les papiers 6 ans",
+      "Le gouvernement peut demander des preuves."
+     ]
+    ],
+    "pieges": [
+     [
+      "Oublier un petit revenu",
+      "Un deuxième emploi, un contrat ou des pourboires se déclarent aussi."
+     ],
+     [
+      "Ne pas dire qu’on a déménagé ou changé de situation",
+      "Un versement peut être retardé, ou devoir être remboursé."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "etapes",
+      "titre": "Une année d’impôt",
+      "etapes": [
+       [
+        "Janvier et février",
+        "Les feuillets arrivent. On les range au même endroit."
+       ],
+       [
+        "Mars et avril",
+        "On prépare et on envoie les deux déclarations."
+       ],
+       [
+        "Le 30 avril",
+        "Date habituelle pour envoyer et payer, au fédéral."
+       ],
+       [
+        "Après",
+        "L’avis de cotisation arrive. On le vérifie et on le garde."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "De l’argent à réclamer",
+    "sous": "Même avec un très petit revenu",
+    "texte": [
+     "Plusieurs versements dépendent de la déclaration de revenus. Sans elle, le gouvernement ne peut pas les calculer."
+    ],
+    "faire": [
+     [
+      "Déclarer même zéro",
+      "C’est utile pour les aides, pas seulement pour l’impôt."
+     ],
+     [
+      "Le faire à deux",
+      "Pour l’allocation pour enfants, votre conjoint doit aussi envoyer sa déclaration."
+     ],
+     [
+      "Tenir son dossier à jour",
+      "Adresse, compte bancaire, naissance, séparation : annoncez les changements."
+     ]
+    ],
+    "pieges": [
+     [
+      "Payer quelqu’un pour toucher ces aides",
+      "Elles sont gratuites à demander. Voyez d’abord les bénévoles."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Quatre aides à connaître",
+      "sous": "Montants maximaux. Ils baissent quand le revenu monte.",
+      "colonnes": [
+       "Aide",
+       "Pour qui",
+       "Maximum"
+      ],
+      "lignes": [
+       [
+        "Allocation canadienne pour enfants",
+        "Familles, de juillet 2026 à juin 2027",
+        "8 157 $ par année par enfant de moins de 6 ans, 6 883 $ de 6 à 17 ans"
+       ],
+       [
+        "Crédit pour la solidarité (Québec)",
+        "Revenu faible ou moyen, de juillet 2026 à juin 2027",
+        "1 281 $ par année pour une personne vivant seule"
+       ],
+       [
+        "Prime au travail (Québec)",
+        "Travailleurs à faible revenu",
+        "1 207 $ pour une personne seule, en 2026"
+       ],
+       [
+        "Allocation pour l’épicerie et les besoins essentiels",
+        "Revenu faible ou moyen",
+        "445 $ par adulte et 234 $ par enfant"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Déduction ou crédit ?",
+    "sous": "Deux façons de payer moins",
+    "texte": [
+     "La déduction réduit le revenu sur lequel l’impôt est calculé. Le crédit réduit l’impôt lui-même."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Une déduction de 1 000 $",
+      "sous": "Une cotisation REER, avec un taux marginal supposé de 36 %.",
+      "lignes": [
+       [
+        "1 000 $",
+        "Retirés du revenu imposable"
+       ],
+       [
+        "× 36 %",
+        "Le taux sur ces dollars"
+       ],
+       [
+        "360 $",
+        "Impôt en moins, environ"
+       ]
+      ]
+     }
+    ],
+    "paires": [
+     [
+      "Crédit remboursable",
+      "Il peut être versé même si vous ne devez aucun impôt."
+     ],
+     [
+      "Crédit non remboursable",
+      "Il réduit l’impôt, mais ne descend pas sous zéro."
+     ],
+     [
+      "Gain en capital",
+      "Le profit à la vente d’un placement. En règle générale, la moitié est imposable."
+     ]
+    ],
+    "pieges": [
+     [
+      "Dépenser pour économiser de l’impôt",
+      "Une dépense de 100 $ ne vous rend jamais 100 $."
+     ],
+     [
+      "Confondre remboursement et cadeau",
+      "Un remboursement d’impôt, c’est souvent votre propre argent payé en trop pendant l’année."
+     ]
+    ],
+    "liens": [
+     [
+      "F:epargne",
+      "CELI, REER, CELIAPP et REEE."
+     ],
+     [
+      "E:contribution-parentale",
+      "Les frais de garde et l’impôt."
+     ]
+    ]
+   },
+   {
+    "titre": "Les faire remplir gratuitement",
+    "sous": "Les bénévoles en impôt",
+    "texte": [
+     "Des bénévoles remplissent les déclarations des personnes au revenu modeste, quand leur situation est simple. Au Québec, c’est le Service d’aide en impôt."
+    ],
+    "avantages": [
+     "C’est gratuit pour la déclaration fédérale.",
+     "Vous pouvez poser vos questions à une personne."
+    ],
+    "faire": [
+     [
+      "Vérifier son revenu",
+      "Le tableau donne les limites suggérées."
+     ],
+     [
+      "Trouver une clinique près de chez soi",
+      "La liste est sur le site de l’Agence du revenu du Canada."
+     ],
+     [
+      "Apporter tous ses papiers",
+      "Pièce d’identité, feuillets et avis de l’an dernier."
+     ]
+    ],
+    "pieges": [
+     [
+      "Attendre la fin d’avril",
+      "Les places se remplissent."
+     ],
+     [
+      "Une situation plus compliquée",
+      "Une entreprise ou un immeuble loué demande souvent un professionnel."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Les revenus suggérés",
+      "colonnes": [
+       "Taille de la famille",
+       "Revenu total"
+      ],
+      "lignes": [
+       [
+        "1 personne",
+        "40 000 $"
+       ],
+       [
+        "2 personnes",
+        "55 000 $"
+       ],
+       [
+        "3 personnes",
+        "60 000 $"
+       ],
+       [
+        "4 personnes",
+        "65 000 $"
+       ],
+       [
+        "5 personnes",
+        "70 000 $"
+       ]
+      ],
+      "note": "De petits frais peuvent s’ajouter pour la déclaration du Québec."
+     }
+    ]
+   },
+   {
+    "titre": "Je dois de l’impôt",
+    "sous": "Et je ne peux pas tout payer",
+    "texte": [
+     "Le pire est de ne rien envoyer. La pénalité de retard s’évite en produisant la déclaration à temps, même sans payer."
+    ],
+    "faire": [
+     [
+      "Envoyer la déclaration à temps",
+      "Même si le compte est vide."
+     ],
+     [
+      "Payer ce qu’on peut",
+      "Les intérêts se calculent sur ce qui reste."
+     ],
+     [
+      "Proposer une entente",
+      "Au fédéral, faites-le dans Mon dossier ou au 1 866 256‑1147, du lundi au vendredi, de 7 h à 22 h."
+     ],
+     [
+      "Faire de même avec Revenu Québec",
+      "Les deux dettes sont séparées."
+     ]
+    ],
+    "pieges": [
+     [
+      "Ignorer les lettres",
+      "La dette grossit, et les choix diminuent."
+     ],
+     [
+      "Payer l’impôt avec une carte de crédit",
+      "Comparez d’abord avec une entente de paiement."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Trois mois de retard",
+      "sous": "Pour 2 000 $ d’impôt dû au fédéral, avant les intérêts.",
+      "lignes": [
+       [
+        "100 $",
+        "Pénalité de 5 %"
+       ],
+       [
+        "60 $",
+        "1 % par mois, pendant 3 mois"
+       ],
+       [
+        "160 $",
+        "Pénalité totale"
+       ]
+      ],
+      "note": "Le 1 % par mois s’arrête après 12 mois."
+     }
+    ],
+    "liens": [
+     [
+      "D:dettes-et-recouvrement",
+      "Vos droits face à une dette."
+     ]
+    ]
+   },
+   {
+    "titre": "Je ne suis pas d’accord",
+    "sous": "Contester un avis de cotisation",
+    "faire": [
+     [
+      "Relire l’avis",
+      "Trouvez la ligne qui a changé et la raison donnée."
+     ],
+     [
+      "Appeler",
+      "Une erreur simple se règle parfois avec un document."
+     ],
+     [
+      "S’opposer par écrit",
+      "Au fédéral, vous avez 90 jours après l’avis, ou un an après la date limite de production. Le délai le plus long s’applique."
+     ]
+    ],
+    "pieges": [
+     [
+      "Croire qu’un seul avis suffit",
+      "Le Québec et le Canada prennent chacun leur décision. Il faut contester chaque avis."
+     ]
+    ],
+    "liens": [
+     [
+      "D:repondre-a-un-avis",
+      "Répondre à une lettre officielle."
+     ]
+    ]
+   },
+   {
+    "titre": "Reconnaître une fraude",
+    "sous": "Faux textos, faux appels",
+    "texte": [
+     "Les fraudeurs aiment la saison des impôts. Ils promettent un remboursement ou menacent de vous faire arrêter."
+    ],
+    "faire": [
+     [
+      "Raccrocher et ne pas cliquer",
+      "Prenez le temps, même si on vous presse."
+     ],
+     [
+      "Vérifier soi-même",
+      "Ouvrez Mon dossier, ou appelez au numéro du site officiel."
+     ],
+     [
+      "Agir si c’est trop tard",
+      "Appelez votre banque tout de suite."
+     ]
+    ],
+    "paires": [
+     [
+      "Carte-cadeau ou cryptomonnaie",
+      "L’Agence du revenu du Canada n’en demande jamais."
+     ],
+     [
+      "Texto avec un remboursement",
+      "L’Agence n’envoie pas d’argent par texto ni par transfert électronique."
+     ],
+     [
+      "Menace d’arrestation",
+      "L’Agence ne menace jamais de vous arrêter ou de vous expulser."
+     ]
+    ],
+    "liens": [
+     [
+      "D:vol-d-identite",
+      "Quelqu’un utilise mon identité."
+     ]
+    ]
+   },
+   {
+    "titre": "Où trouver de l’aide",
+    "sous": "Selon la question",
+    "paires": [
+     [
+      "Agence du revenu du Canada",
+      "Pour la déclaration fédérale et l’allocation canadienne pour enfants."
+     ],
+     [
+      "Revenu Québec",
+      "Pour la déclaration du Québec, le crédit pour la solidarité et la prime au travail."
+     ],
+     [
+      "Service d’aide en impôt",
+      "Pour des bénévoles, si votre revenu est modeste."
+     ],
+     [
+      "Un comptable ou un fiscaliste",
+      "Pour une entreprise, un immeuble ou une succession."
+     ]
+    ]
+   }
+  ],
   "mots": [
+   [
+    "Revenu imposable",
+    "Le revenu qui reste après les déductions."
+   ],
    [
     "Taux marginal",
     "Le taux payé sur le prochain dollar gagné, pas sur tout le revenu."
    ],
    [
     "Déduction",
-    "Réduit le revenu imposable. Exemple : une cotisation REER."
+    "Réduit le revenu imposable. Exemple : une cotisation REER."
    ],
    [
     "Crédit d’impôt",
@@ -741,14 +2244,16 @@
    [
     "Gain en capital",
     "Profit à la vente d’un placement. En règle générale, la moitié est imposable."
+   ],
+   [
+    "Feuillet",
+    "Le document qui résume un revenu ou une retenue de l’année."
+   ],
+   [
+    "Avis de cotisation",
+    "La lettre qui confirme le résultat de votre déclaration."
    ]
-  ],
-  "cas": "Avec un taux marginal de 36 %, une cotisation REER de 1 000 $ réduit l’impôt d’environ 360 $.",
-  "piege": {
-   "titre": "Confondre remboursement et cadeau",
-   "texte": "Un remboursement d’impôt, c’est souvent votre propre argent payé en trop pendant l’année."
-  },
-  "quebec": "Vous produisez deux déclarations de revenus : une à Revenu Québec, une à l’ARC."
+  ]
  },
  "retraite": {
   "mots": [
@@ -2009,6 +3514,546 @@
     ],
     "note": "Ces domaines se combinent : un robot-conseiller utilise la théorie, le calcul et la technologie."
    }
+  ]
+ },
+ "perte-de-revenu": {
+  "chapitres": [
+   {
+    "titre": "Les premiers jours",
+    "sous": "Quoi faire, dans l’ordre",
+    "texte": [
+     "Le plus urgent n’est pas de trouver un emploi demain. C’est de faire les demandes d’aide, puis de faire durer l’argent qui reste."
+    ],
+    "faire": [
+     [
+      "Demander l’assurance-emploi",
+      "Faites-le en ligne, dès le premier jour sans travail. La demande prend environ une heure."
+     ],
+     [
+      "Rassembler ses papiers",
+      "Il faut le numéro d’assurance sociale, les coordonnées de la banque et la liste des emplois des 52 dernières semaines."
+     ],
+     [
+      "Vérifier la dernière paie",
+      "Un préavis est souvent obligatoire. Sans préavis, l’employeur peut devoir une indemnité."
+     ],
+     [
+      "Couper vite, mais au bon endroit",
+      "Gardez le toit, la nourriture et les médicaments. Mettez en pause ce qui peut attendre."
+     ],
+     [
+      "Prévenir avant les retards",
+      "Appelez vos prêteurs. Ils peuvent parfois baisser ou étaler un paiement."
+     ]
+    ],
+    "pieges": [
+     [
+      "Attendre le relevé d’emploi",
+      "Vous pouvez faire la demande sans lui. Les papiers qui manquent s’envoient après."
+     ],
+     [
+      "Laisser passer 4 semaines",
+      "Après ce délai, vous risquez de perdre des semaines de prestations."
+     ],
+     [
+      "Vivre sur la carte de crédit",
+      "Les intérêts s’ajoutent au moment où la paie manque. Regardez d’abord les aides."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Le préavis minimum",
+      "sous": "Selon le temps passé chez l’employeur. Sans préavis, l’indemnité est égale au salaire de ces semaines.",
+      "colonnes": [
+       "Temps au travail",
+       "Préavis"
+      ],
+      "lignes": [
+       [
+        "Moins de 3 mois",
+        "Aucun"
+       ],
+       [
+        "3 mois à moins d’un an",
+        "1 semaine"
+       ],
+       [
+        "1 an à moins de 5 ans",
+        "2 semaines"
+       ],
+       [
+        "5 ans à moins de 10 ans",
+        "4 semaines"
+       ],
+       [
+        "10 ans ou plus",
+        "8 semaines"
+       ]
+      ],
+      "note": "Il n’y a pas de préavis à la fin d’un contrat à durée fixe, ni après une faute grave."
+     },
+     {
+      "type": "calcul",
+      "titre": "Combien de temps l’argent peut durer",
+      "sous": "Exemple inventé.",
+      "lignes": [
+       [
+        "3 000 $",
+        "Ce qui reste à la banque"
+       ],
+       [
+        "1 500 $",
+        "Le strict nécessaire, par mois"
+       ],
+       [
+        "2 mois",
+        "Le temps devant soi, sans aucune aide"
+       ]
+      ]
+     }
+    ],
+    "liens": [
+     [
+      "D:salaire-impaye",
+      "Il manque de l’argent sur la dernière paie."
+     ]
+    ]
+   },
+   {
+    "titre": "Assurance-emploi",
+    "sous": "Une partie de la paie, pendant un temps",
+    "texte": [
+     "C’est une assurance que vous payez sur chaque paie. Elle verse de l’argent si vous perdez votre emploi sans que ce soit votre faute, et si vous êtes prêt à travailler."
+    ],
+    "avantages": [
+     "Pour la plupart des gens, elle verse 55 % de la paie moyenne, jusqu’à 729 $ par semaine en 2026.",
+     "Elle dure de 14 à 45 semaines, selon la région et les heures travaillées.",
+     "Vous pouvez travailler un peu et garder une partie des prestations."
+    ],
+    "faire": [
+     [
+      "Compter ses heures",
+      "Il faut de 420 à 700 heures de travail assurées, en général dans les 52 dernières semaines. Le nombre dépend du chômage dans votre région."
+     ],
+     [
+      "Faire la demande en ligne",
+      "Choisissez le dépôt direct pour recevoir l’argent plus simplement."
+     ],
+     [
+      "Remplir une déclaration toutes les 2 semaines",
+      "Sans elle, pas de paiement. Vous avez 3 semaines pour l’envoyer."
+     ],
+     [
+      "Déclarer chaque heure travaillée",
+      "Inscrivez-la dans la semaine où le travail a été fait, même si la paie arrive plus tard."
+     ],
+     [
+      "Prévoir l’attente",
+      "Le premier paiement arrive environ 28 jours après la demande."
+     ]
+    ],
+    "pieges": [
+     [
+      "Oublier l’impôt",
+      "Les prestations sont imposables. De l’impôt est retenu sur chaque paiement."
+     ],
+     [
+      "Compter sur la première semaine",
+      "D’habitude, elle n’est pas payée. Une mesure temporaire annule cette attente pour les demandes qui commencent avant le 10 octobre 2027. Confirmez-le auprès de Service Canada."
+     ],
+     [
+      "Cacher un petit revenu",
+      "Il faut tout déclarer. Une fausse déclaration peut augmenter le nombre d’heures exigé la prochaine fois."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Une paie de 800 $ par semaine",
+      "sous": "Montants avant l’impôt.",
+      "lignes": [
+       [
+        "440 $",
+        "La prestation : 55 % de 800 $"
+       ],
+       [
+        "200 $",
+        "Une petite journée de travail, ajoutée"
+       ],
+       [
+        "− 100 $",
+        "La moitié de ce revenu est retirée"
+       ],
+       [
+        "540 $",
+        "Le total de la semaine"
+       ]
+      ],
+      "note": "Le maximum de 729 $ est celui de 2026. Service Canada peut vous donner celui de 2027."
+     }
+    ]
+   },
+   {
+    "titre": "On me refuse l’assurance-emploi",
+    "sous": "Démission, congédiement, révision",
+    "texte": [
+     "Un refus n’est pas toujours la fin. La raison du départ compte beaucoup, et une décision peut être revue."
+    ],
+    "faire": [
+     [
+      "Lire la raison du refus",
+      "Heures manquantes, démission ou inconduite : la réponse n’est pas la même."
+     ],
+     [
+      "Rassembler ses preuves",
+      "Gardez les messages, les dates, le nom des témoins et les papiers médicaux."
+     ],
+     [
+      "Demander une révision",
+      "Vous avez 30 jours après avoir reçu la décision. C’est gratuit, en personne ou par la poste, à Service Canada."
+     ],
+     [
+      "Aller plus loin",
+      "Toujours non ? Vous avez encore 30 jours pour vous adresser au Conseil d’appel en assurance-emploi."
+     ],
+     [
+      "Demander l’aide sociale en attendant",
+      "N’attendez pas la réponse si vous n’avez plus rien pour vivre."
+     ]
+    ],
+    "pieges": [
+     [
+      "Démissionner sans réfléchir",
+      "Il faut montrer que partir était la seule solution raisonnable. Des conditions dangereuses ou du harcèlement peuvent compter."
+     ],
+     [
+      "Confondre erreur et inconduite",
+      "Manquer de compétences n’est généralement pas une inconduite."
+     ]
+    ],
+    "liens": [
+     [
+      "D:harcelement-au-travail",
+      "Partir ou rester quand le travail fait du mal."
+     ],
+     [
+      "D:information-juridique",
+      "Comprendre une lettre ou préparer une contestation."
+     ]
+    ]
+   },
+   {
+    "titre": "Aide sociale",
+    "sous": "Le dernier filet, quand il ne reste presque rien",
+    "texte": [
+     "C’est une aide du Québec pour la nourriture, le logement et les vêtements. On l’appelle aide de dernier recours. Avec des contraintes sévères de santé, c’est plutôt le programme de solidarité sociale."
+    ],
+    "avantages": [
+     "En 2026, une personne seule et sans contrainte de santé peut recevoir 870 $ par mois.",
+     "Vous pouvez posséder une maison et une auto, jusqu’à une certaine valeur.",
+     "Une personne de votre choix peut vous accompagner dans vos démarches."
+    ],
+    "faire": [
+     [
+      "Vérifier si vous y avez droit",
+      "L’outil en ligne SimulAide donne une idée en quelques questions."
+     ],
+     [
+      "Déposer la demande vite",
+      "L’aide se calcule à partir du jour où le bureau reçoit vos formulaires. C’est possible en ligne, par la poste ou à un bureau de Services Québec."
+     ],
+     [
+      "Envoyer tous les papiers",
+      "La décision vient dans les 5 jours ouvrables après le dernier document essentiel."
+     ],
+     [
+      "Annoncer les changements",
+      "Un emploi, une séparation, une naissance : dites-le dès que ça arrive."
+     ],
+     [
+      "Contester au besoin",
+      "Vous pouvez demander la révision d’une décision."
+     ]
+    ],
+    "pieges": [
+     [
+      "Avoir trop d’argent le jour de la demande",
+      "En 2026, la limite est de 887 $ pour une personne seule, et de 1 319 $ pour un couple sans enfant."
+     ],
+     [
+      "Donner ses biens pour y avoir droit",
+      "C’est interdit. L’aide peut être réduite ou arrêtée."
+     ],
+     [
+      "Oublier le revenu des parents",
+      "Dans certains cas, il compte dans le calcul, même si vous êtes adulte. Demandez-le à l’agent."
+     ],
+     [
+      "Recevoir trop",
+      "Si une somme est versée en trop, il faudra la rembourser."
+     ]
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Une personne seule, en 2026",
+      "sous": "L’aide sociale pour un mois.",
+      "lignes": [
+       [
+        "825 $",
+        "La prestation de base"
+       ],
+       [
+        "45 $",
+        "L’ajustement"
+       ],
+       [
+        "870 $",
+        "Total, sans contrainte de santé"
+       ]
+      ],
+      "note": "Les montants changent le 1er janvier de chaque année. Avec des contraintes de santé, le total est de 1 044 $."
+     }
+    ]
+   },
+   {
+    "titre": "Arrêter pour maladie",
+    "sous": "Quand c’est la santé qui empêche de travailler",
+    "texte": [
+     "Regardez d’abord si votre employeur ou votre syndicat a une assurance salaire. Sinon, l’assurance-emploi a des prestations de maladie."
+    ],
+    "avantages": [
+     "Jusqu’à 26 semaines de prestations de maladie.",
+     "Le même calcul que l’assurance-emploi : 55 % de la paie, jusqu’à 729 $ par semaine en 2026."
+    ],
+    "faire": [
+     [
+      "Demander un certificat médical",
+      "Il est obligatoire."
+     ],
+     [
+      "Compter ses heures",
+      "Il faut 600 heures de travail assurées dans les 52 dernières semaines."
+     ],
+     [
+      "Faire la demande sans attendre",
+      "Là aussi, n’attendez pas le relevé d’emploi."
+     ]
+    ],
+    "pieges": [
+     [
+      "Frapper à la mauvaise porte",
+      "Blessure au travail : c’est la CNESST. Accident de la route : c’est la SAAQ."
+     ]
+    ],
+    "liens": [
+     [
+      "S:info-811",
+      "Parler à une infirmière, ou à une personne du service social."
+     ],
+     [
+      "F:protection",
+      "Comprendre l’assurance invalidité."
+     ]
+    ]
+   },
+   {
+    "titre": "Manger et garder son toit",
+    "sous": "Les besoins qui n’attendent pas",
+    "faire": [
+     [
+      "Appeler le 211",
+      "Ce service aide à trouver une ressource près de chez vous, comme une banque alimentaire. Demandez les conditions avant de vous déplacer."
+     ],
+     [
+      "Parler au propriétaire avant le retard",
+      "Proposez une date et un montant précis. Gardez une trace écrite."
+     ],
+     [
+      "Vérifier l’aide au loyer",
+      "L’Allocation-logement peut aider certains ménages à faible revenu."
+     ],
+     [
+      "Être à jour dans ses impôts",
+      "Plusieurs aides, comme les allocations pour enfants, dépendent de la déclaration de revenus."
+     ]
+    ],
+    "pieges": [
+     [
+      "Arrêter de payer le loyer sans rien dire",
+      "Le propriétaire peut s’adresser au Tribunal administratif du logement."
+     ],
+     [
+      "Le prêt rapide et cher",
+      "Il règle une semaine et complique les mois suivants."
+     ]
+    ],
+    "liens": [
+     [
+      "L:allocation-logement",
+      "Une aide pour payer le loyer."
+     ],
+     [
+      "L:tribunal-du-logement",
+      "Si un avis du tribunal arrive."
+     ],
+     [
+      "F:credit",
+      "Je n’arrive plus à payer : l’ordre à suivre."
+     ]
+    ]
+   },
+   {
+    "titre": "Retrouver un emploi",
+    "sous": "De l’aide existe, même sans chômage",
+    "texte": [
+     "Services Québec aide les personnes qui reçoivent l’assurance-emploi ou l’aide sociale, et aussi celles qui n’ont ni emploi ni aide."
+    ],
+    "avantages": [
+     "Un accompagnement pour chercher, choisir un métier ou garder un emploi.",
+     "Certains frais peuvent être remboursés, comme la garde des enfants ou le transport.",
+     "De courts stages permettent d’essayer un métier."
+    ],
+    "faire": [
+     [
+      "Faire une demande de services",
+      "En ligne, par la poste ou à un bureau de Services Québec, avec une pièce d’identité."
+     ],
+     [
+      "Rencontrer un agent",
+      "Il regarde votre situation et propose un programme."
+     ],
+     [
+      "Consulter les offres",
+      "Le site Québec emploi en affiche partout au Québec."
+     ]
+    ],
+    "pieges": [
+     [
+      "S’inscrire à une formation sans prévenir",
+      "Pour l’assurance-emploi, il faut rester prêt à travailler. Parlez-en avant de vous inscrire."
+     ]
+    ],
+    "liens": [
+     [
+      "E:formation-professionnelle",
+      "Apprendre un métier."
+     ],
+     [
+      "E:formation-continue",
+      "Reprendre des cours comme adulte."
+     ]
+    ]
+   },
+   {
+    "titre": "Quelle aide pour moi ?",
+    "sous": "Le tableau pour choisir",
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Selon votre situation",
+      "colonnes": [
+       "Votre situation",
+       "À demander",
+       "Où"
+      ],
+      "lignes": [
+       [
+        "Mise à pied, fin de contrat",
+        "L’assurance-emploi",
+        "Service Canada"
+       ],
+       [
+        "Pas assez d’heures, presque plus d’argent",
+        "L’aide sociale",
+        "Services Québec"
+       ],
+       [
+        "Trop malade pour travailler",
+        "L’assurance salaire, sinon l’assurance-emploi maladie",
+        "L’employeur, puis Service Canada"
+       ],
+       [
+        "Blessure au travail",
+        "Une indemnité",
+        "La CNESST"
+       ],
+       [
+        "Naissance ou adoption",
+        "L’assurance parentale",
+        "Le RQAP"
+       ],
+       [
+        "Accident de la route",
+        "Une indemnité",
+        "La SAAQ"
+       ],
+       [
+        "Paie ou préavis non versé",
+        "Une plainte",
+        "La CNESST"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Où trouver de l’aide",
+    "sous": "Les numéros à garder",
+    "paires": [
+     [
+      "Service Canada, assurance-emploi",
+      "1 800 808‑6352, du lundi au vendredi, de 8 h 30 à 16 h 30."
+     ],
+     [
+      "Services Québec, aide sociale",
+      "1 877 767‑8773, ou 514 873‑4000 dans la région de Montréal."
+     ],
+     [
+      "211",
+      "Pour trouver une banque alimentaire ou un organisme."
+     ],
+     [
+      "811, option 2",
+      "Pour parler à une personne du service social, si tout devient trop lourd."
+     ],
+     [
+      "Une ACEF",
+      "Pour refaire le budget et parler des dettes."
+     ]
+    ]
+   }
+  ],
+  "mots": [
+   [
+    "Relevé d’emploi",
+    "Le document où l’employeur écrit vos heures, votre paie et la raison du départ."
+   ],
+   [
+    "Heures assurables",
+    "Les heures de travail qui comptent pour l’assurance-emploi."
+   ],
+   [
+    "Prestation",
+    "L’argent versé par un programme d’aide."
+   ],
+   [
+    "Mise à pied",
+    "L’arrêt du travail, souvent parce qu’il en manque. Il peut être temporaire."
+   ],
+   [
+    "Congédiement",
+    "La fin d’emploi décidée par l’employeur à cause de la personne ou de son travail."
+   ],
+   [
+    "Inconduite",
+    "Une faute volontaire au travail, assez grave pour perdre son emploi."
+   ],
+   [
+    "Révision",
+    "La demande pour qu’une décision soit regardée de nouveau."
+   ]
   ]
  }
 };
