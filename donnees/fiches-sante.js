@@ -3214,7 +3214,7 @@
     "paires": [
      [
       "Tel-jeunes",
-      "1 800 263‑2266, de 6 h à 2 h. Texto : 514 600‑1002, de 8 h à 22 h 30. Pour les 12 à 17 ans, gratuit et confidentiel."
+      "1 800 263‑2266, au moins de 8 h à minuit. Texto : 514 600‑1002, de 8 h à 22 h 30. Pour les jeunes, gratuit et confidentiel."
      ],
      [
       "Aire ouverte",
@@ -3222,7 +3222,7 @@
      ],
      [
       "Tel-jeunes parents",
-      "1 800 361‑5085, de 6 h à minuit. Pour les parents d’un enfant de 0 à 20 ans."
+      "1 800 361‑5085, au moins de 8 h à minuit. Pour les parents d’un enfant de 0 à 20 ans."
      ],
      [
       "L’école",

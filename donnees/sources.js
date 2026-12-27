@@ -2860,5 +2860,77 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/securite-situations-urgence/urgence-9-1-1/quand-et-comment-utiliser-le-911-au-quebec",
   "relue": true
+ },
+ "intimidation-definition": {
+  "titre": "À propos de l’intimidation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/intimidation/a-propos",
+  "relue": true
+ },
+ "cyberintimidation": {
+  "titre": "Cyberintimidation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/intimidation/cyberintimidation",
+  "relue": true
+ },
+ "intimidation-aide": {
+  "titre": "Ressources d’aide en cas d’intimidation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/intimidation/ressources/aide",
+  "relue": true
+ },
+ "pret-guide": {
+  "titre": "Une aide à votre portée : guide des prêts et bourses 2026-2027 (PDF)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/aide-financiere-aux-etudes/prets-bourses/annee-en-cours/aide-votre-portee.pdf",
+  "relue": true
+ },
+ "pret-rembourser": {
+  "titre": "Rembourser son prêt étudiant",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/remboursement/rembourser-pret",
+  "relue": true
+ },
+ "pret-recouvrement": {
+  "titre": "Service du recouvrement de l’aide financière aux études",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/remboursement/service-recouvrement",
+  "relue": true
+ },
+ "pret-trop-verse": {
+  "titre": "Aide versée en trop",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/remboursement/aide-versee-en-trop",
+  "relue": true
+ },
+ "bourses-parcours": {
+  "titre": "Bourses Parcours",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/bourses-parcours-mobilite-etudiante",
+  "relue": true
+ },
+ "bourses-perspective": {
+  "titre": "Bourses Perspective Québec",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/bourses-perspective",
+  "relue": true
+ },
+ "bourses-stagiaires": {
+  "titre": "Bourses de soutien pour les stagiaires",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/bourses-soutien-stagiaires",
+  "relue": true
+ },
+ "allocation-besoins": {
+  "titre": "Allocation pour besoins particuliers, adultes",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/allocation-besoins-particuliers-adultes",
+  "relue": true
+ },
+ "eleves-hdaa": {
+  "titre": "Élèves handicapés ou en difficulté",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/ressources-outils-reseau-scolaire/eleves-handicapes-difficultes-adaptation-apprentissage",
+  "relue": true
  }
 };

@@ -31,7 +31,7 @@ const SECTIONS = {
   mots: l => `<div class="mots"><h3>Mots à connaître</h3>${paires(l)}</div>`
 };
 /* Un chapitre : ce que c'est, les avantages, quoi faire, les pièges, puis un exemple chiffré. Ses parties s'affichent dans cet ordre.
-   Avec `dabord: true`, le schéma passe avant les conseils : les signes de danger se lisent en premier. */
+   Avec `dabord: true`, les schémas et les paires passent avant les conseils : on comprend d'abord, on agit ensuite. */
 const PARTIES = {
   texte: l => l.map(t => `<p>${esc(t)}</p>`).join(''),
   avantages: l => `<h4>Les avantages</h4><ul class="points">${l.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`,
@@ -41,7 +41,7 @@ const PARTIES = {
   paires,
   liens: l => liste(l)
 };
-const DABORD = [...new Set(['texte', 'schemas', ...Object.keys(PARTIES)])];
+const DABORD = [...new Set(['texte', 'schemas', 'paires', ...Object.keys(PARTIES)])];
 const chapitre = c => `<details class="chapitre"><summary><h3>${esc(c.titre)}</h3><span>${esc(c.sous)}</span></summary><div>${(c.dabord ? DABORD : Object.keys(PARTIES)).map(k => c[k] ? PARTIES[k](c[k]) : '').join('')}</div></details>`;
 /* Les autres liens expliqués, à l'intérieur d'une même carte. */
 const voisins = s => s.avec.length ? `<details class="voisins"><summary>À lire aussi (${s.avec.length})</summary>${liste(s.avec)}</details>` : '';

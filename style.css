@@ -37,6 +37,7 @@ svg { display: block; } :is(.bouton, .barre, .ico, .zoom) svg { width: 20px; hei
 /* Boutons et pastilles */
 .bouton { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 8px 16px; border: 1px solid var(--bord); border-radius: 9px; background: var(--surface); font-weight: 600; font-size: 15px; line-height: 1.25; text-decoration: none; text-align: center; } .bouton:hover { border-color: var(--texte); background: #F9F6FB; }
 .b { display: inline-grid; place-items: center; flex: none; min-width: 32px; height: 28px; padding: 3px 6px 0; border-radius: 8px; font: 750 16px/1 var(--titre); color: var(--t, #fff); background: var(--c); }
+.complet .b { color: #fff; }
 .ico { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 8px; } .ico:hover { background: #24133012; }
 
 /* L'accueil : la vue éclatée */
