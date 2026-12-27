@@ -108,8 +108,8 @@
    ],
    "encre": "#B3265A",
    "borne": [
-    1312,
-    680
+    1090,
+    370
    ],
    "question": "Comment fonctionne la prise en charge spécialisée ?",
    "resume": "Quand la première ligne ne suffit pas, l’hôpital et les spécialistes prennent le relais : urgence, psychiatrie, examens, opérations, séjours et formation de la relève."
@@ -136,10 +136,7 @@
     ]
    ],
    "encre": "#6A3FB5",
-   "borne": [
-    1400,
-    518
-   ],
+   "borne": [1400, 530],
    "question": "Comment accompagner une personne au-delà d’une consultation ?",
    "resume": "Certains besoins durent des mois ou des années. Cette ligne suit l’accompagnement : santé mentale, domicile, réadaptation, hébergement, soutien social et fin de vie."
   },
@@ -193,11 +190,11 @@
      920
     ],
     [
-     1620,
+     1580,
      850
     ],
     [
-     1620,
+     1580,
      300
     ],
     [
@@ -1307,7 +1304,7 @@
    "id": "acces",
    "nom": "Accès et attente",
    "ligne": 5,
-   "x": 1620,
+   "x": 1580,
    "y": 450,
    "cote": "ag",
    "question": "Pourquoi attend-on, et pour quoi au juste ?",
@@ -1345,7 +1342,7 @@
    "id": "ia",
    "nom": "IA et données",
    "ligne": 5,
-   "x": 1620,
+   "x": 1580,
    "y": 330,
    "cote": "g",
    "question": "Que change l’intelligence artificielle dans les soins ?",

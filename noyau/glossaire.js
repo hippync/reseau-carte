@@ -1,10 +1,10 @@
-/* Le glossaire commun : un mot est écrit une seule fois, dans sa fiche. Les mots en plus viennent de donnees/glossaire.js. */
+/* Le glossaire : dans une fiche, un mot connu est souligné et s'explique sur place. Les mots viennent des fiches et de donnees/glossaire.js. */
 const Glossaire = (() => {
-const { N, COUCHES } = Registre, nu = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/œ/g, 'oe'), cleMot = t => nu(t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), par = new Map();
-const ajouter = (mot, def, k, exemple) => { const id = cleMot(mot); if (!par.has(id)) par.set(id, { id, mot, sens: [] }); const m = par.get(id); if (!m.sens.some(s => s.def === def)) m.sens.push({ def, k, exemple }); };
+const { N, COUCHES } = Registre, cleMot = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/œ/g, 'oe').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), par = new Map();
+const ajouter = (mot, def, k) => { const id = cleMot(mot); if (!par.has(id)) par.set(id, { id, mot, sens: [] }); const m = par.get(id); if (!m.sens.some(s => s.def === def)) m.sens.push({ def, k }); };
 for (const s of Object.values(N)) for (const [m, d] of s.complet?.mots || []) ajouter(m, d, s.k);
-for (const m of RESEAU.motsEnPlus) ajouter(m.terme, m.definition, m.station, m.exemple);
-const MOTS = [...par.values()].sort((a, b) => a.mot.localeCompare(b.mot, 'fr')), champs = m => [...new Set(m.sens.map(s => s.k[0]))];
+for (const m of RESEAU.motsEnPlus) ajouter(m.terme, m.definition, m.station);
+const MOTS = [...par.values()], champs = m => [...new Set(m.sens.map(s => s.k[0]))];
 /* Le bon sens d'un mot selon la couche où on le lit. */
 const sens = (m, c) => m.sens.find(s => s.k[0] === c) || m.sens[0];
 /* Les tournures à souligner. Finance et Santé ont leur liste ; ailleurs, le mot lui-même suffit. */
@@ -14,7 +14,7 @@ const TOURNURES = RESEAU.tournures.map(([c, motif, mot]) => ({ c, motif, m: par.
 }));
 /* Souligne la première apparition de chaque mot dans une fiche déjà affichée. */
 function souligner(racine, c) {
-  const R = REGLES[c]; if (!R) return; const vus = new Set(), textes = [], w = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT, { acceptNode: t => t.parentElement.closest('a, button, summary, h2, h3, h4, dt, svg, figure, .alerte, .sources, .ariane, .fil, .question, .mots, .lecteur') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const R = REGLES[c]; if (!R) return; const vus = new Set(), textes = [], w = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT, { acceptNode: t => t.parentElement.closest('a, button, summary, h2, h3, h4, dt, svg, figure, .alerte, .sources, .ligne-de, .question, .mots, .liste, .lecteur') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
   while (w.nextNode()) textes.push(w.currentNode);
   for (const t of textes) {
     const s = t.data; let fin = 0; const morceaux = [];
@@ -22,5 +22,10 @@ function souligner(racine, c) {
     if (morceaux.length) t.replaceWith(...morceaux, s.slice(fin));
   }
 }
-return { MOTS, trouver: id => par.get(id), sens, champs, souligner, nu, orphelines: TOURNURES.filter(t => !t.m).length };
+/* Ouvre ou ferme la définition, juste après le mot touché. */
+function definir(b) {
+  const ouvert = b.getAttribute('aria-expanded') === 'true'; b.setAttribute('aria-expanded', !ouvert); if (ouvert) { b.nextElementSibling?.matches('.def') && b.nextElementSibling.remove(); return; }
+  const m = par.get(b.dataset.mot), s = sens(m, document.querySelector('[data-sujet]')?.dataset.sujet); b.insertAdjacentHTML('afterend', `<span class="def" role="note"><b>${UI.esc(m.mot)}.</b> ${UI.esc(s.def)}</span>`);
+}
+return { souligner, definir };
 })();

@@ -8,25 +8,22 @@
    "couleur": "#0B7285",
    "trace": [
     [
-     140,
-     130
+     160,
+     140
     ],
     [
-     140,
-     640
+     160,
+     600
     ],
     [
-     220,
-     720
+     240,
+     680
     ],
-    [
-     430,
-     720
-    ]
+    [460, 680]
    ],
    "encre": "#0B7285",
    "borne": [
-    140,
+    160,
     68
    ]
   },
@@ -35,26 +32,26 @@
    "couleur": "#C92A2A",
    "trace": [
     [
-     330,
-     110
+     340,
+     130
     ],
     [
      900,
-     110
+     130
     ],
     [
-     1000,
+     980,
      210
     ],
     [
-     1000,
-     390
+     980,
+     360
     ]
    ],
    "encre": "#C92A2A",
    "borne": [
-    268,
-    110
+    330,
+    68
    ]
   },
   {
@@ -62,26 +59,34 @@
    "couleur": "#1971C2",
    "trace": [
     [
-     330,
-     590
+     250,
+     420
+    ],
+    [
+     250,
+     340
     ],
     [
      330,
-     390
+     260
     ],
     [
-     430,
-     290
+     700,
+     260
     ],
     [
-     860,
-     290
+     780,
+     340
+    ],
+    [
+     780,
+     510
     ]
    ],
    "encre": "#1864AB",
    "borne": [
-    330,
-    652
+    250,
+    482
    ]
   },
   {
@@ -89,26 +94,18 @@
    "couleur": "#6741D9",
    "trace": [
     [
-     580,
-     880
+     170,
+     810
     ],
     [
-     580,
-     590
-    ],
-    [
-     670,
-     500
-    ],
-    [
-     1190,
-     500
+     1275,
+     810
     ]
    ],
    "encre": "#5F3DC4",
    "borne": [
-    580,
-    942
+    108,
+    810
    ]
   },
   {
@@ -116,216 +113,74 @@
    "couleur": "#2F7A33",
    "trace": [
     [
-     1170,
-     110
+     1070,
+     470
     ],
     [
-     1470,
-     110
+     1070,
+     210
+    ],
+    [
+     1150,
+     130
+    ],
+    [
+     1480,
+     130
     ],
     [
      1560,
-     200
+     210
     ],
     [
      1560,
+     600
+    ],
+    [
+     1480,
+     680
+    ],
+    [
+     1275,
      680
     ]
    ],
    "encre": "#2F7A33",
    "borne": [
-    1108,
-    110
+    1310,
+    68
    ]
   },
   {
    "nom": "Grands enjeux",
    "couleur": "#364A5E",
    "trace": [
+    [600, 680],
     [
-     770,
-     880
+     900,
+     680
     ],
     [
-     1260,
-     880
+     980,
+     600
     ],
     [
-     1370,
-     770
-    ],
-    [
-     1370,
-     290
+     980,
+     470
     ]
    ],
    "encre": "#364A5E",
-   "borne": [
-    1370,
-    228
-   ]
+   "borne": [700, 580]
   }
  ],
  "stations": [
   {
-   "id": "chercher-un-logement",
-   "nom": "Chercher un logement",
-   "ligne": 0,
-   "x": 140,
-   "y": 130,
-   "cote": "d",
-   "motsCles": "appartement loyer louer trouver",
-   "question": "Qui peut m’aider à chercher ?",
-   "definition": "Le Service d’aide à la recherche de logement est gratuit. On le trouve auprès de certains offices d’habitation.",
-   "points": [
-    "On peut aussi y apprendre comment demander un logement subventionné ou adapté."
-   ],
-   "verifie": "2026-12-26",
-   "sources": [
-    "aide-recherche"
-   ]
-  },
-  {
-   "id": "bail",
-   "nom": "Bail",
-   "ligne": 0,
-   "x": 140,
-   "y": 297,
-   "cote": "d",
-   "motsCles": "loyer locataire propriétaire dépôt appartement louer TAL",
-   "question": "Que dois-je savoir avant de signer ?",
-   "definition": "Le contrat qui fixe les engagements du propriétaire et du locataire. Le formulaire du Tribunal administratif du logement est obligatoire.",
-   "points": [
-    "Le propriétaire ne peut exiger d’avance que le premier paiement de loyer, et aucun dépôt de garantie.",
-    "À la fin, le bail se renouvelle en général automatiquement.",
-    "Céder son bail libère le locataire. Sous-louer, non : il reste responsable."
-   ],
-   "verifie": "2026-12-26",
-   "sources": [
-    "bail",
-    "loyer",
-    "depot-garantie"
-   ]
-  },
-  {
-   "id": "colocation",
-   "nom": "Colocation",
-   "ligne": 0,
-   "x": 140,
-   "y": 463,
-   "cote": "d",
-   "motsCles": "coloc loyer appartement",
-   "question": "Qui paie si un colocataire ne paie pas ?",
-   "definition": "Louer à plusieurs avec un même bail. En principe, chaque colocataire répond seulement de sa part du loyer.",
-   "points": [
-    "Une clause de solidarité, si elle est écrite, peut rendre chacun responsable du loyer complet.",
-    "Le propriétaire a droit au loyer au complet. Après trois semaines de retard, le bail peut être résilié pour tous."
-   ],
-   "verifie": "2026-12-26",
-   "sources": [
-    "colocation"
-   ]
-  },
-  {
-   "id": "hausse-de-loyer",
-   "nom": "Hausse de loyer",
-   "ligne": 0,
-   "x": 140,
-   "y": 630,
-   "cote": "d",
-   "motsCles": "augmentation refuser tribunal pourcentage 3,1 % calcul avis propriétaire",
-   "question": "Combien peut-on m’augmenter ?",
-   "definition": "Le propriétaire est libre de demander la hausse qu’il juge juste et raisonnable. Le locataire peut la refuser. S’ils ne s’entendent pas, le propriétaire peut demander au Tribunal de fixer le loyer.",
-   "points": [
-    "La hausse s’annonce par un avis écrit. Pour un bail de 12 mois ou plus, il est donné entre 3 et 6 mois avant la fin du bail.",
-    "En général, on peut refuser et garder son logement. Il y a des exceptions, comme certaines coopératives et certains immeubles de cinq ans ou moins.",
-    "Pour calculer un loyer de 2026, le pourcentage de base du Tribunal est de 3,1 % si l’avis a été donné à compter du 1er janvier 2026. Des hausses de taxes ou de gros travaux peuvent s’ajouter. Ce pourcentage change chaque année.",
-    "Le Tribunal offre un outil de calcul en ligne pour aider les deux parties à s’entendre."
-   ],
-   "reperes": {
-    "preuves": "L’avis, la date où vous l’avez reçu et une copie de votre réponse écrite.",
-    "delai": "Un mois après avoir reçu l’avis pour refuser. Sans réponse, la hausse est considérée comme acceptée.",
-    "contact": "Le Tribunal administratif du logement : 1 800 683-2245.",
-    "cout": null
-   },
-   "verifie": "2026-12-26",
-   "sources": [
-    "tal-hausse",
-    "tal-avis",
-    "tal-pourcentages"
-   ]
-  },
-  {
-   "id": "assurance-habitation",
-   "nom": "Assurance habitation",
-   "ligne": 0,
-   "x": 263,
-   "y": 720,
-   "cote": "h",
-   "motsCles": "assurance locataire feu dégât d’eau vol biens responsabilité civile franchise sinistre AMF",
-   "question": "L’assurance du propriétaire protège-t-elle mes meubles ?",
-   "definition": "En général, non : elle couvre l’immeuble. L’assurance habitation du locataire vise ses propres biens, et sa responsabilité s’il cause un dommage à quelqu’un d’autre.",
-   "points": [
-    "Après un sinistre, un propriétaire n’a pas l’obligation légale de reloger ses locataires.",
-    "Un règlement d’immeuble peut exiger une assurance responsabilité. En 2019, le Tribunal administratif du logement a jugé une telle clause valable.",
-    "L’aide du gouvernement après un sinistre est un dernier recours. Elle ne remplace pas une assurance."
-   ],
-   "reperes": {
-    "preuves": "Le contrat d’assurance, des photos de ses biens et les factures importantes.",
-    "delai": null,
-    "contact": "Son assureur. Pour comprendre ses droits : l’Autorité des marchés financiers.",
-    "cout": null
-   },
-   "complet": {
-    "etapes": [
-     "Faire le tour du logement et photographier ce qu’on possède.",
-     "Demander ce qui est couvert, ce qui est exclu et combien il reste à payer soi-même.",
-     "Relire le bail et le règlement de l’immeuble : une assurance y est peut-être exigée.",
-     "Prévenir son assureur quand on déménage ou quand sa situation change.",
-     "Après un sinistre, appeler d’abord son assureur, avant toute demande d’aide au gouvernement."
-    ],
-    "exemple": "Un feu parti de chez un voisin abîme deux logements. Dans le premier, la personne est assurée : son assureur l’indemnise, puis réclame à celui du voisin. Dans le second, sans assurance, il faut réclamer soi-même à l’assureur du voisin. Si le voisin n’est pas assuré non plus, aucun assureur ne prend le dossier en charge.",
-    "confondre": [
-     [
-      "Assurance prêt hypothécaire",
-      "Elle s’ajoute au prêt quand la mise de fonds est de moins de 20 %. Elle ne protège pas les meubles."
-     ],
-     [
-      "Assurance de l’immeuble",
-      "Celle du propriétaire ou du syndicat de copropriété. Elle ne remplace pas la sienne."
-     ]
-    ],
-    "mots": [
-     [
-      "Franchise",
-      "La part des dommages qu’on paie soi-même."
-     ],
-     [
-      "Responsabilité civile",
-      "L’obligation de réparer le tort causé à quelqu’un d’autre."
-     ],
-     [
-      "Exclusion",
-      "Ce que le contrat ne couvre pas."
-     ]
-    ]
-   },
-   "verifie": "2026-12-26",
-   "sources": [
-    "shq-sinistre",
-    "aide-sinistre",
-    "tal-bail-decisions",
-    "canada-locataire",
-    "amf-habitation"
-   ]
-  },
-  {
    "id": "demenager",
    "nom": "Déménager",
    "ligne": 0,
-   "x": 430,
-   "y": 720,
-   "cote": "h",
+   "x": 160,
+   "y": 140,
+   "cote": "d",
    "motsCles": "déménagement déménageur camion changement adresse 1er juillet acompte boîtes contrat",
    "question": "Qui prévenir quand on change d’adresse ?",
    "definition": "Un service en ligne du gouvernement du Québec prévient sept organismes d’un seul coup. Il reste ensuite les autres, comme l’école, la banque et l’assureur.",
@@ -385,12 +240,164 @@
    ]
   },
   {
+   "id": "assurance-habitation",
+   "nom": "Assurance habitation",
+   "ligne": 0,
+   "x": 160,
+   "y": 215,
+   "cote": "d",
+   "motsCles": "assurance locataire feu dégât d’eau vol biens responsabilité civile franchise sinistre AMF",
+   "question": "L’assurance du propriétaire protège-t-elle mes meubles ?",
+   "definition": "En général, non : elle couvre l’immeuble. L’assurance habitation du locataire vise ses propres biens, et sa responsabilité s’il cause un dommage à quelqu’un d’autre.",
+   "points": [
+    "Après un sinistre, un propriétaire n’a pas l’obligation légale de reloger ses locataires.",
+    "Un règlement d’immeuble peut exiger une assurance responsabilité. En 2019, le Tribunal administratif du logement a jugé une telle clause valable.",
+    "L’aide du gouvernement après un sinistre est un dernier recours. Elle ne remplace pas une assurance."
+   ],
+   "reperes": {
+    "preuves": "Le contrat d’assurance, des photos de ses biens et les factures importantes.",
+    "delai": null,
+    "contact": "Son assureur. Pour comprendre ses droits : l’Autorité des marchés financiers.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Faire le tour du logement et photographier ce qu’on possède.",
+     "Demander ce qui est couvert, ce qui est exclu et combien il reste à payer soi-même.",
+     "Relire le bail et le règlement de l’immeuble : une assurance y est peut-être exigée.",
+     "Prévenir son assureur quand on déménage ou quand sa situation change.",
+     "Après un sinistre, appeler d’abord son assureur, avant toute demande d’aide au gouvernement."
+    ],
+    "exemple": "Un feu parti de chez un voisin abîme deux logements. Dans le premier, la personne est assurée : son assureur l’indemnise, puis réclame à celui du voisin. Dans le second, sans assurance, il faut réclamer soi-même à l’assureur du voisin. Si le voisin n’est pas assuré non plus, aucun assureur ne prend le dossier en charge.",
+    "confondre": [
+     [
+      "Assurance prêt hypothécaire",
+      "Elle s’ajoute au prêt quand la mise de fonds est de moins de 20 %. Elle ne protège pas les meubles."
+     ],
+     [
+      "Assurance de l’immeuble",
+      "Celle du propriétaire ou du syndicat de copropriété. Elle ne remplace pas la sienne."
+     ]
+    ],
+    "mots": [
+     [
+      "Franchise",
+      "La part des dommages qu’on paie soi-même."
+     ],
+     [
+      "Responsabilité civile",
+      "L’obligation de réparer le tort causé à quelqu’un d’autre."
+     ],
+     [
+      "Exclusion",
+      "Ce que le contrat ne couvre pas."
+     ]
+    ]
+   },
+   "verifie": "2026-12-26",
+   "sources": [
+    "shq-sinistre",
+    "aide-sinistre",
+    "tal-bail-decisions",
+    "canada-locataire",
+    "amf-habitation"
+   ]
+  },
+  {
+   "id": "hausse-de-loyer",
+   "nom": "Hausse de loyer",
+   "ligne": 0,
+   "x": 160,
+   "y": 420,
+   "cote": "g",
+   "motsCles": "augmentation refuser tribunal pourcentage 3,1 % calcul avis propriétaire",
+   "question": "Combien peut-on m’augmenter ?",
+   "definition": "Le propriétaire est libre de demander la hausse qu’il juge juste et raisonnable. Le locataire peut la refuser. S’ils ne s’entendent pas, le propriétaire peut demander au Tribunal de fixer le loyer.",
+   "points": [
+    "La hausse s’annonce par un avis écrit. Pour un bail de 12 mois ou plus, il est donné entre 3 et 6 mois avant la fin du bail.",
+    "En général, on peut refuser et garder son logement. Il y a des exceptions, comme certaines coopératives et certains immeubles de cinq ans ou moins.",
+    "Pour calculer un loyer de 2026, le pourcentage de base du Tribunal est de 3,1 % si l’avis a été donné à compter du 1er janvier 2026. Des hausses de taxes ou de gros travaux peuvent s’ajouter. Ce pourcentage change chaque année.",
+    "Le Tribunal offre un outil de calcul en ligne pour aider les deux parties à s’entendre."
+   ],
+   "reperes": {
+    "preuves": "L’avis, la date où vous l’avez reçu et une copie de votre réponse écrite.",
+    "delai": "Un mois après avoir reçu l’avis pour refuser. Sans réponse, la hausse est considérée comme acceptée.",
+    "contact": "Le Tribunal administratif du logement : 1 800 683-2245.",
+    "cout": null
+   },
+   "verifie": "2026-12-26",
+   "sources": [
+    "tal-hausse",
+    "tal-avis",
+    "tal-pourcentages"
+   ]
+  },
+  {
+   "id": "colocation",
+   "nom": "Colocation",
+   "ligne": 0,
+   "x": 160,
+   "y": 560,
+   "cote": "g",
+   "motsCles": "coloc loyer appartement",
+   "question": "Qui paie si un colocataire ne paie pas ?",
+   "definition": "Louer à plusieurs avec un même bail. En principe, chaque colocataire répond seulement de sa part du loyer.",
+   "points": [
+    "Une clause de solidarité, si elle est écrite, peut rendre chacun responsable du loyer complet.",
+    "Le propriétaire a droit au loyer au complet. Après trois semaines de retard, le bail peut être résilié pour tous."
+   ],
+   "verifie": "2026-12-26",
+   "sources": [
+    "colocation"
+   ]
+  },
+  {
+   "id": "bail",
+   "nom": "Bail",
+   "ligne": 0,
+   "x": 330,
+   "y": 680,
+   "cote": "h",
+   "motsCles": "loyer locataire propriétaire dépôt appartement louer TAL",
+   "question": "Que dois-je savoir avant de signer ?",
+   "definition": "Le contrat qui fixe les engagements du propriétaire et du locataire. Le formulaire du Tribunal administratif du logement est obligatoire.",
+   "points": [
+    "Le propriétaire ne peut exiger d’avance que le premier paiement de loyer, et aucun dépôt de garantie.",
+    "À la fin, le bail se renouvelle en général automatiquement.",
+    "Céder son bail libère le locataire. Sous-louer, non : il reste responsable."
+   ],
+   "verifie": "2026-12-26",
+   "sources": [
+    "bail",
+    "loyer",
+    "depot-garantie"
+   ]
+  },
+  {
+   "id": "chercher-un-logement",
+   "nom": "Chercher un logement",
+   "ligne": 0,
+   "x": 460,
+   "y": 680,
+   "cote": "h",
+   "motsCles": "appartement loyer louer trouver",
+   "question": "Qui peut m’aider à chercher ?",
+   "definition": "Le Service d’aide à la recherche de logement est gratuit. On le trouve auprès de certains offices d’habitation.",
+   "points": [
+    "On peut aussi y apprendre comment demander un logement subventionné ou adapté."
+   ],
+   "verifie": "2026-12-26",
+   "sources": [
+    "aide-recherche"
+   ]
+  },
+  {
    "id": "mise-de-fonds",
    "nom": "Mise de fonds",
    "ligne": 1,
-   "x": 330,
-   "y": 110,
-   "cote": "h",
+   "x": 340,
+   "y": 130,
+   "cote": "b",
    "motsCles": "maison condo achat acheter comptant",
    "question": "Combien faut-il au départ ?",
    "definition": "La part du prix payée par l’acheteur lui-même. Le reste est emprunté.",
@@ -408,9 +415,9 @@
    "id": "hypotheque",
    "nom": "Hypothèque",
    "ligne": 1,
-   "x": 508,
-   "y": 110,
-   "cote": "h",
+   "x": 495,
+   "y": 130,
+   "cote": "b",
    "motsCles": "maison condo prêt taux achat acheter",
    "question": "Fixe ou variable ?",
    "definition": "Le prêt qui finance l’achat d’une propriété.",
@@ -428,8 +435,8 @@
    "id": "inspection",
    "nom": "Inspection",
    "ligne": 1,
-   "x": 687,
-   "y": 110,
+   "x": 645,
+   "y": 130,
    "cote": "h",
    "motsCles": "maison inspecteur préachat certificat rbq registre fissure rapport défaut",
    "question": "À qui confier l’inspection avant l’achat ?",
@@ -456,8 +463,8 @@
    "id": "notaire",
    "nom": "Notaire",
    "ligne": 1,
-   "x": 865,
-   "y": 110,
+   "x": 840,
+   "y": 130,
    "cote": "h",
    "motsCles": "acte de vente achat maison signature registre foncier titres hypothèque quittance certificat de localisation",
    "question": "Que fait le notaire quand on achète ?",
@@ -520,9 +527,9 @@
    "id": "copropriete",
    "nom": "Copropriété",
    "ligne": 1,
-   "x": 1000,
-   "y": 212,
-   "cote": "d",
+   "x": 980,
+   "y": 235,
+   "cote": "g",
    "motsCles": "condo condominium syndicat charges communes frais fonds de prévoyance carnet entretien attestation toit",
    "question": "Que vérifier avant d’acheter un condo ?",
    "definition": "En copropriété divise, on possède son appartement et, avec les autres, les parties communes, comme la structure et les corridors. Ensemble, les copropriétaires forment un syndicat.",
@@ -581,17 +588,17 @@
    "id": "taxes-municipales",
    "nom": "Taxes municipales",
    "ligne": 1,
-   "x": 1000,
-   "y": 390,
-   "cote": "d",
+   "x": 980,
+   "y": 360,
+   "cote": "g",
    "motsCles": "impôt foncier"
   },
   {
    "id": "tribunal-du-logement",
    "nom": "Tribunal du logement",
    "ligne": 2,
-   "x": 330,
-   "y": 590,
+   "x": 250,
+   "y": 420,
    "cote": "d",
    "motsCles": "TAL régie du logement juge audience conciliation demande litige propriétaire locataire recours frais",
    "question": "À qui s’adresser quand on ne s’entend plus ?",
@@ -654,8 +661,8 @@
    "id": "reparations",
    "nom": "Réparations",
    "ligne": 2,
-   "x": 330,
-   "y": 436,
+   "x": 290,
+   "y": 300,
    "cote": "d",
    "motsCles": "propriétaire fuite dégât travaux",
    "question": "Qui doit réparer ?",
@@ -670,32 +677,12 @@
    ]
   },
   {
-   "id": "salubrite",
-   "nom": "Salubrité",
-   "ligne": 2,
-   "x": 407,
-   "y": 313,
-   "cote": "d",
-   "motsCles": "moisissure humidité insalubre coquerelles",
-   "question": "Mon logement peut-il me rendre malade ?",
-   "definition": "Le propriétaire doit livrer un logement en bon état, habitable et propre, puis le maintenir habitable.",
-   "points": [
-    "Les moisissures naissent d’un excès d’eau ou d’humidité.",
-    "Réparer et assécher en 24 à 48 heures aide à les éviter."
-   ],
-   "verifie": "2026-12-26",
-   "sources": [
-    "obligations-locateur",
-    "moisissures"
-   ]
-  },
-  {
    "id": "reprise-et-eviction",
    "nom": "Reprise et éviction",
    "ligne": 2,
-   "x": 551,
-   "y": 290,
-   "cote": "h",
+   "x": 490,
+   "y": 260,
+   "cote": "b",
    "motsCles": "expulsion rénoviction moratoire indemnité déménagement 65 ans avis propriétaire",
    "question": "Mon propriétaire peut-il reprendre mon logement ?",
    "definition": "Oui, dans certains cas. Reprendre un logement, c’est vouloir s’y loger ou y loger certains proches. Évincer, c’est vouloir le subdiviser, l’agrandir ou en changer l’usage. Il faut un avis écrit dans les deux cas.",
@@ -719,12 +706,32 @@
    ]
   },
   {
+   "id": "salubrite",
+   "nom": "Salubrité",
+   "ligne": 2,
+   "x": 645,
+   "y": 260,
+   "cote": "b",
+   "motsCles": "moisissure humidité insalubre coquerelles",
+   "question": "Mon logement peut-il me rendre malade ?",
+   "definition": "Le propriétaire doit livrer un logement en bon état, habitable et propre, puis le maintenir habitable.",
+   "points": [
+    "Les moisissures naissent d’un excès d’eau ou d’humidité.",
+    "Réparer et assécher en 24 à 48 heures aide à les éviter."
+   ],
+   "verifie": "2026-12-26",
+   "sources": [
+    "obligations-locateur",
+    "moisissures"
+   ]
+  },
+  {
    "id": "comites-logement",
    "nom": "Comités logement",
    "ligne": 2,
-   "x": 860,
-   "y": 290,
-   "cote": "h",
+   "x": 780,
+   "y": 510,
+   "cote": "g",
    "motsCles": "association de locataires défense droits organisme communautaire 211 aide",
    "question": "Qui défend les locataires près de chez moi ?",
    "definition": "Des organismes communautaires qui défendent les droits des locataires. Selon l’endroit, on dit « comité logement » ou « association de locataires ».",
@@ -749,9 +756,9 @@
    "id": "hlm",
    "nom": "HLM",
    "ligne": 3,
-   "x": 580,
-   "y": 880,
-   "cote": "d",
+   "x": 170,
+   "y": 810,
+   "cote": "b",
    "motsCles": "loyer modique subventionné office habitation 25 % faible revenu demande liste attente",
    "verifie": "2026-12-26",
    "question": "Combien paie-t-on, et comment en demander un ?",
@@ -809,9 +816,9 @@
    "id": "cooperatives",
    "nom": "Coopératives",
    "ligne": 3,
-   "x": 580,
-   "y": 693,
-   "cote": "d",
+   "x": 330,
+   "y": 810,
+   "cote": "b",
    "motsCles": "coop membre assemblée vote parts locataire administrateur bail",
    "question": "Peut-on être locataire et décider avec les autres ?",
    "definition": "Un immeuble qui appartient à une coopérative. Ses membres y louent leur logement et participent aux décisions. En assemblée, chaque membre a un vote.",
@@ -873,9 +880,9 @@
    "id": "supplement-au-loyer",
    "nom": "Supplément au loyer",
    "ligne": 3,
-   "x": 640,
-   "y": 530,
-   "cote": "d",
+   "x": 500,
+   "y": 810,
+   "cote": "h",
    "motsCles": "PSL PSLQ subventionné coopérative privé 25 %",
    "verifie": "2026-12-26",
    "question": "Peut-on payer moins ailleurs qu’en HLM ?",
@@ -900,9 +907,9 @@
    "id": "allocation-logement",
    "nom": "Allocation-logement",
    "ligne": 3,
-   "x": 815,
-   "y": 500,
-   "cote": "h",
+   "x": 680,
+   "y": 810,
+   "cote": "b",
    "motsCles": "aide loyer faible revenu 170 $ revenu québec 50 ans famille enfants fraude texto",
    "verifie": "2026-12-26",
    "question": "Mon loyer prend trop de place. Quelle aide ?",
@@ -952,12 +959,30 @@
    ]
   },
   {
+   "id": "itinerance",
+   "nom": "Itinérance",
+   "ligne": 3,
+   "x": 860,
+   "y": 810,
+   "cote": "b",
+   "motsCles": "sans-abri refuge",
+   "question": "Que fait l’État ?",
+   "definition": "Un plan d’action réunit 23 ministères et organismes pour prévenir l’itinérance et accompagner les personnes vers un logement stable.",
+   "points": [
+    "Il combine un logement abordable, des services d’accompagnement et des soins adaptés."
+   ],
+   "verifie": "2026-12-26",
+   "sources": [
+    "itinerance"
+   ]
+  },
+  {
    "id": "habitation-des-aines",
    "nom": "Habitation des aînés",
    "ligne": 3,
-   "x": 1003,
-   "y": 500,
-   "cote": "h",
+   "x": 1275,
+   "y": 810,
+   "cote": "b",
    "motsCles": "résidence RPA personnes âgées parent",
    "question": "Qu’est-ce qu’une résidence privée pour aînés ?",
    "definition": "Un immeuble locatif destiné surtout aux 65 ans et plus, avec des services comme les repas, l’entretien ou les soins infirmiers.",
@@ -971,53 +996,35 @@
    ]
   },
   {
-   "id": "itinerance",
-   "nom": "Itinérance",
-   "ligne": 3,
-   "x": 1190,
-   "y": 500,
-   "cote": "h",
-   "motsCles": "sans-abri refuge",
-   "question": "Que fait l’État ?",
-   "definition": "Un plan d’action réunit 23 ministères et organismes pour prévenir l’itinérance et accompagner les personnes vers un logement stable.",
-   "points": [
-    "Il combine un logement abordable, des services d’accompagnement et des soins adaptés."
-   ],
-   "verifie": "2026-12-26",
-   "sources": [
-    "itinerance"
-   ]
-  },
-  {
    "id": "urbanisme-et-zonage",
    "nom": "Urbanisme et zonage",
    "ligne": 4,
-   "x": 1170,
-   "y": 110,
-   "cote": "h"
-  },
-  {
-   "id": "permis",
-   "nom": "Permis",
-   "ligne": 4,
-   "x": 1351,
-   "y": 110,
-   "cote": "h"
+   "x": 1070,
+   "y": 470,
+   "cote": "d"
   },
   {
    "id": "promoteurs",
    "nom": "Promoteurs",
    "ligne": 4,
-   "x": 1514,
-   "y": 154,
-   "cote": "g"
+   "x": 1070,
+   "y": 235,
+   "cote": "d"
+  },
+  {
+   "id": "permis",
+   "nom": "Permis",
+   "ligne": 4,
+   "x": 1220,
+   "y": 130,
+   "cote": "b"
   },
   {
    "id": "construction",
    "nom": "Construction",
    "ligne": 4,
    "x": 1560,
-   "y": 317,
+   "y": 330,
    "cote": "g",
    "motsCles": "chantier charpentier métier",
    "question": "Quels métiers bâtissent les logements ?",
@@ -1031,31 +1038,12 @@
    ]
   },
   {
-   "id": "renover-et-adapter",
-   "nom": "Rénover et adapter",
-   "ligne": 4,
-   "x": 1560,
-   "y": 499,
-   "cote": "g",
-   "motsCles": "handicap rénovation subvention PAD salle de bain",
-   "question": "Peut-on être aidé pour adapter son domicile ?",
-   "definition": "Le Programme d’adaptation de domicile aide à payer des travaux pour qu’une personne handicapée puisse rester chez elle.",
-   "points": [
-    "Une option comprend l’accompagnement d’un ergothérapeute.",
-    "Une autre permet de choisir des travaux dans une liste établie."
-   ],
-   "verifie": "2026-12-26",
-   "sources": [
-    "adaptation"
-   ]
-  },
-  {
    "id": "efficacite-energetique",
    "nom": "Efficacité énergétique",
    "ligne": 4,
-   "x": 1560,
+   "x": 1450,
    "y": 680,
-   "cote": "g",
+   "cote": "b",
    "motsCles": "rénoclimat thermopompe isolation chauffage facture fenêtres subvention logisvert courant d’air",
    "question": "Par où commencer pour réduire la facture de chauffage ?",
    "definition": "Par une évaluation de la maison, avant les travaux. Le programme Rénoclimat envoie un conseiller, qui repère les fuites d’air et dresse la liste des travaux utiles. Une aide financière existe ensuite pour certains travaux.",
@@ -1078,53 +1066,72 @@
    ]
   },
   {
+   "id": "renover-et-adapter",
+   "nom": "Rénover et adapter",
+   "ligne": 4,
+   "x": 1275,
+   "y": 680,
+   "cote": "h",
+   "motsCles": "handicap rénovation subvention PAD salle de bain",
+   "question": "Peut-on être aidé pour adapter son domicile ?",
+   "definition": "Le Programme d’adaptation de domicile aide à payer des travaux pour qu’une personne handicapée puisse rester chez elle.",
+   "points": [
+    "Une option comprend l’accompagnement d’un ergothérapeute.",
+    "Une autre permet de choisir des travaux dans une liste établie."
+   ],
+   "verifie": "2026-12-26",
+   "sources": [
+    "adaptation"
+   ]
+  },
+  {
    "id": "penurie-de-logements",
    "nom": "Pénurie de logements",
    "ligne": 5,
-   "x": 770,
-   "y": 880,
+   "x": 600,
+   "y": 680,
+   "cote": "b"
+  },
+  {
+   "id": "financiarisation",
+   "nom": "Financiarisation",
+   "ligne": 5,
+   "x": 745,
+   "y": 680,
    "cote": "h"
   },
   {
    "id": "abordabilite",
    "nom": "Abordabilité",
    "ligne": 5,
-   "x": 995,
-   "y": 880,
-   "cote": "h"
-  },
-  {
-   "id": "financiarisation",
-   "nom": "Financiarisation",
-   "ligne": 5,
-   "x": 1220,
-   "y": 880,
-   "cote": "h"
+   "x": 860,
+   "y": 680,
+   "cote": "sd"
   },
   {
    "id": "location-a-court-terme",
    "nom": "Location à court terme",
    "ligne": 5,
-   "x": 1370,
-   "y": 740,
+   "x": 945,
+   "y": 635,
    "cote": "d",
    "motsCles": "Airbnb"
-  },
-  {
-   "id": "densite",
-   "nom": "Densité",
-   "ligne": 5,
-   "x": 1370,
-   "y": 515,
-   "cote": "d"
   },
   {
    "id": "climat-et-inondations",
    "nom": "Climat et inondations",
    "ligne": 5,
-   "x": 1370,
-   "y": 290,
+   "x": 980,
+   "y": 553,
    "cote": "d"
+  },
+  {
+   "id": "densite",
+   "nom": "Densité",
+   "ligne": 5,
+   "x": 980,
+   "y": 470,
+   "cote": "g"
   }
  ],
  "liens": [
@@ -1146,7 +1153,8 @@
   [
    "hausse-de-loyer",
    "tribunal-du-logement",
-   "Sans entente sur la hausse, le propriétaire peut demander au Tribunal de fixer le loyer."
+   "Sans entente sur la hausse, le propriétaire peut demander au Tribunal de fixer le loyer.",
+   1
   ],
   [
    "salubrite",
@@ -1186,7 +1194,8 @@
   [
    "cooperatives",
    "bail",
-   "La coopérative et le membre sont liés par un bail, comme tout locataire."
+   "La coopérative et le membre sont liés par un bail, comme tout locataire.",
+   1
   ],
   [
    "itinerance",
@@ -1196,7 +1205,8 @@
   [
    "habitation-des-aines",
    "renover-et-adapter",
-   "Adapter son domicile, ou choisir un immeuble avec des services : deux façons de vieillir."
+   "Adapter son domicile, ou choisir un immeuble avec des services : deux façons de vieillir.",
+   1
   ],
   [
    "mise-de-fonds",
@@ -1224,7 +1234,9 @@
   ],
   [
    "penurie-de-logements",
-   "chercher-un-logement"
+   "chercher-un-logement",
+   "Moins il y a de logements libres, plus la recherche est longue.",
+   1
   ],
   [
    "hlm",
@@ -1232,11 +1244,15 @@
   ],
   [
    "urbanisme-et-zonage",
-   "densite"
+   "densite",
+   "Les règles d’urbanisme encadrent ce qu’on peut construire, et où.",
+   1
   ],
   [
    "promoteurs",
-   "copropriete"
+   "copropriete",
+   "Avant d’acheter un condo neuf d’un promoteur, on vérifie où l’acompte sera gardé.",
+   1
   ],
   [
    "reprise-et-eviction",
@@ -1248,11 +1264,19 @@
   ],
   [
    "itinerance",
-   "abordabilite"
+   "abordabilite",
+   "Le plan d’action contre l’itinérance combine un logement abordable, de l’accompagnement et des soins.",
+   1
   ],
   [
    "allocation-logement",
    "bail"
+  ],
+  [
+   "inspection",
+   "salubrite",
+   "Avant d’acheter ou de louer, l’état du bâtiment se regarde de près.",
+   1
   ]
  ]
 };

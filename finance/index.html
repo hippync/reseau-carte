@@ -2,21 +2,20 @@
 <html lang="fr-CA">
 <head>
 <meta charset="utf-8">
-<title>Carte Finance · La municipalité en couches</title>
+<title>Carte Finance · La municipalité</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="../#finance">
 </head>
 <body style="font:18px/1.5 system-ui,sans-serif;margin:15vh auto;max-width:34em;padding:0 20px">
-<p>La carte Finance se trouve maintenant dans la municipalité. <a id="suite" href="../#finance">Ouvrir la carte Finance</a></p>
+<p>La carte Finance se trouve maintenant dans La municipalité. <a id="suite" href="../#finance">Ouvrir la carte Finance</a></p>
 <script src="../donnees/finance.js"></script>
 <script>
-/* Les anciennes adresses mènent au même sujet, à la même route ou au même parcours sur la nouvelle carte. */
+/* Les anciennes adresses mènent au même sujet ou à la même ligne sur la nouvelle carte. */
 (() => {
   let h = ''; try { h = decodeURIComponent(location.hash.slice(1)); } catch {}
   const routes = ['personnelles', 'systeme', 'placements', 'entreprise', 'publiques', 'specialises'], sujets = RESEAU.finance.stations, est = id => sujets.some(s => s.id === id), nu = h.replace(/^carte-/, ''), [, r, n] = /^(.+?)(?:-([1-6]))?$/.exec(nu) || [], i = routes.indexOf(r);
-  const vies = { propriete: 'maison', proche: 'parent', naissance: 'enfant', 'nouvel-arrivant': 'arrivee' }, vie = /^trajet-(.+)$/.exec(h)?.[1];
-  const vers = est(h) ? 'carte-f-'+h : est(nu) ? 'carte-f-'+nu : i >= 0 ? n ? 'carte-f-'+sujets.filter(s => s.ligne === i)[n-1].id : 'finance-'+(i+1) : vie ? 'vie-'+(vies[vie] || vie) : ['consulter', 'parcours', 'reperes', 'qui-fait-quoi', 'public-ou-prive', 'glossaire', 'favoris'].includes(h) ? h : 'finance';
+  const vers = est(h) ? 'carte-f-'+h : est(nu) ? 'carte-f-'+nu : i >= 0 ? n ? 'carte-f-'+sujets.filter(s => s.ligne === i)[n-1].id : 'finance-'+(i+1) : h === 'consulter' ? h : 'finance';
   document.getElementById('suite').href = '../#'+vers; location.replace('../#'+vers);
 })();
 </script>

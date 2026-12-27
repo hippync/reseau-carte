@@ -11,24 +11,24 @@
    "trace": [
     [
      820,
-     110
+     330
     ],
     [
      820,
-     250
+     210
     ],
     [
-     920,
-     350
+     900,
+     130
     ],
     [
-     1110,
-     350
+     1120,
+     130
     ]
    ],
    "borne": [
     820,
-    48
+    402
    ],
    "encre": "#B93A08"
   },
@@ -37,25 +37,33 @@
    "couleur": "#C92A2A",
    "trace": [
     [
-     160,
-     660
+     130,
+     360
     ],
     [
-     160,
-     300
+     130,
+     210
     ],
     [
-     260,
-     200
+     210,
+     130
     ],
     [
-     640,
-     200
+     500,
+     130
+    ],
+    [
+     580,
+     210
+    ],
+    [
+     580,
+     385
     ]
    ],
    "borne": [
-    160,
-    722
+    130,
+    430
    ],
    "encre": "#C92A2A"
   },
@@ -64,25 +72,33 @@
    "couleur": "#2B8A3E",
    "trace": [
     [
-     330,
-     640
+     300,
+     630
     ],
     [
-     330,
+     300,
      780
     ],
     [
-     430,
-     880
+     380,
+     860
     ],
     [
-     1040,
-     880
+     880,
+     860
+    ],
+    [
+     960,
+     780
+    ],
+    [
+     960,
+     575
     ]
    ],
    "borne": [
-    330,
-    578
+    300,
+    558
    ],
    "encre": "#237032"
   },
@@ -91,25 +107,25 @@
    "couleur": "#7048E8",
    "trace": [
     [
-     1250,
-     110
+     1240,
+     130
     ],
     [
-     1250,
-     640
+     1240,
+     660
     ],
     [
-     1150,
+     1160,
      740
     ],
     [
-     860,
+     1055,
      740
     ]
    ],
    "borne": [
-    1250,
-    48
+    1240,
+    45
    ],
    "encre": "#5F3DC4"
   },
@@ -118,16 +134,16 @@
    "couleur": "#1864AB",
    "trace": [
     [
-     300,
+     210,
      480
     ],
     [
-     1420,
+     1145,
      480
     ]
    ],
    "borne": [
-    238,
+    138,
     480
    ],
    "encre": "#1864AB"
@@ -138,24 +154,32 @@
    "trace": [
     [
      1540,
-     200
+     130
+    ],
+    [
+     1410,
+     130
+    ],
+    [
+     1330,
+     210
+    ],
+    [
+     1330,
+     660
+    ],
+    [
+     1410,
+     740
     ],
     [
      1540,
-     760
-    ],
-    [
-     1440,
-     860
-    ],
-    [
-     1280,
-     860
+     740
     ]
    ],
    "borne": [
     1540,
-    138
+    68
    ],
    "encre": "#364A5E"
   }
@@ -184,7 +208,7 @@
    ],
    "verifie": "2026-12-26",
    "x": 820,
-   "y": 240,
+   "y": 330,
    "cote": "d"
   },
   {
@@ -192,18 +216,45 @@
    "nom": "Salaire impayé",
    "ligne": 0,
    "motsCles": "paye employeur normes travail CNESST heures supplémentaires",
-   "x": 1100,
-   "y": 350,
-   "cote": "h"
+   "x": 870,
+   "y": 160,
+   "cote": "d"
   },
   {
    "id": "harcelement-au-travail",
    "nom": "Harcèlement au travail",
    "ligne": 0,
    "motsCles": "psychologique sexuel employeur CNESST",
-   "x": 820,
-   "y": 120,
+   "x": 1120,
+   "y": 130,
+   "cote": "b"
+  },
+  {
+   "id": "vol-d-identite",
+   "nom": "Vol d’identité",
+   "ligne": 1,
+   "motsCles": "fraude arnaque renseignements personnels",
+   "x": 130,
+   "y": 360,
    "cote": "d"
+  },
+  {
+   "id": "dettes-et-recouvrement",
+   "nom": "Dettes et recouvrement",
+   "ligne": 1,
+   "motsCles": "agence huissier saisie faillite",
+   "x": 250,
+   "y": 130,
+   "cote": "h"
+  },
+  {
+   "id": "garanties",
+   "nom": "Garanties",
+   "ligne": 1,
+   "motsCles": "garantie légale prolongée appareil brisé commerçant",
+   "x": 460,
+   "y": 130,
+   "cote": "h"
   },
   {
    "id": "vendeur-itinerant",
@@ -229,36 +280,9 @@
     "opc-itinerant"
    ],
    "verifie": "2026-12-26",
-   "x": 630,
-   "y": 200,
-   "cote": "h"
-  },
-  {
-   "id": "garanties",
-   "nom": "Garanties",
-   "ligne": 1,
-   "motsCles": "garantie légale prolongée appareil brisé commerçant",
-   "x": 340,
-   "y": 200,
-   "cote": "h"
-  },
-  {
-   "id": "dettes-et-recouvrement",
-   "nom": "Dettes et recouvrement",
-   "ligne": 1,
-   "motsCles": "agence huissier saisie faillite",
-   "x": 160,
-   "y": 400,
-   "cote": "d"
-  },
-  {
-   "id": "vol-d-identite",
-   "nom": "Vol d’identité",
-   "ligne": 1,
-   "motsCles": "fraude arnaque renseignements personnels",
-   "x": 160,
-   "y": 650,
-   "cote": "d"
+   "x": 580,
+   "y": 385,
+   "cote": "g"
   },
   {
    "id": "residence-familiale",
@@ -285,17 +309,17 @@
     "residence-conjoints"
    ],
    "verifie": "2026-12-26",
-   "x": 330,
-   "y": 650,
+   "x": 300,
+   "y": 630,
    "cote": "d"
   },
   {
-   "id": "separation",
-   "nom": "Séparation et garde",
+   "id": "testament-et-succession",
+   "nom": "Testament et succession",
    "ligne": 2,
-   "motsCles": "divorce garde enfants pension alimentaire médiation familiale",
-   "x": 470,
-   "y": 880,
+   "motsCles": "héritage décès liquidateur notaire",
+   "x": 560,
+   "y": 860,
    "cote": "h"
   },
   {
@@ -303,18 +327,18 @@
    "nom": "Mandat de protection",
    "ligne": 2,
    "motsCles": "inaptitude curateur public notaire",
-   "x": 1030,
-   "y": 880,
-   "cote": "h"
+   "x": 960,
+   "y": 740,
+   "cote": "g"
   },
   {
-   "id": "testament-et-succession",
-   "nom": "Testament et succession",
+   "id": "separation",
+   "nom": "Séparation et garde",
    "ligne": 2,
-   "motsCles": "héritage décès liquidateur notaire",
-   "x": 750,
-   "y": 880,
-   "cote": "b"
+   "motsCles": "divorce garde enfants pension alimentaire médiation familiale",
+   "x": 960,
+   "y": 575,
+   "cote": "g"
   },
   {
    "id": "discrimination",
@@ -341,9 +365,18 @@
     "cdpdj-annonces"
    ],
    "verifie": "2026-12-26",
-   "x": 1250,
-   "y": 120,
-   "cote": "d"
+   "x": 1240,
+   "y": 130,
+   "cote": "h"
+  },
+  {
+   "id": "vie-privee",
+   "nom": "Vie privée",
+   "ligne": 3,
+   "motsCles": "renseignements personnels caméra données consentement CAI",
+   "x": 1240,
+   "y": 300,
+   "cote": "g"
   },
   {
    "id": "violences-campus",
@@ -369,9 +402,9 @@
     "aide-agression"
    ],
    "verifie": "2026-12-26",
-   "x": 1250,
-   "y": 600,
-   "cote": "d"
+   "x": 1240,
+   "y": 480,
+   "cote": "so"
   },
   {
    "id": "maltraitance",
@@ -397,18 +430,9 @@
     "maltraitance-loi"
    ],
    "verifie": "2026-12-26",
-   "x": 880,
+   "x": 1055,
    "y": 740,
-   "cote": "h"
-  },
-  {
-   "id": "vie-privee",
-   "nom": "Vie privée",
-   "ligne": 3,
-   "motsCles": "renseignements personnels caméra données consentement CAI",
-   "x": 1250,
-   "y": 290,
-   "cote": "d"
+   "cote": "b"
   },
   {
    "id": "repondre-a-un-avis",
@@ -434,7 +458,7 @@
     "tal-reprise"
    ],
    "verifie": "2026-12-26",
-   "x": 310,
+   "x": 210,
    "y": 480,
    "cote": "h"
   },
@@ -462,9 +486,9 @@
     "mise-en-demeure"
    ],
    "verifie": "2026-12-26",
-   "x": 530,
+   "x": 390,
    "y": 480,
-   "cote": "b"
+   "cote": "h"
   },
   {
    "id": "petites-creances",
@@ -494,9 +518,9 @@
     "creances-cout"
    ],
    "verifie": "2026-12-26",
-   "x": 740,
+   "x": 580,
    "y": 480,
-   "cote": "h"
+   "cote": "b"
   },
   {
    "id": "information-juridique",
@@ -522,7 +546,7 @@
     "creances-seances"
    ],
    "verifie": "2026-12-26",
-   "x": 950,
+   "x": 770,
    "y": 480,
    "cote": "b"
   },
@@ -548,7 +572,7 @@
     "guide-aines"
    ],
    "verifie": "2026-12-26",
-   "x": 1140,
+   "x": 960,
    "y": 480,
    "cote": "h"
   },
@@ -557,119 +581,9 @@
    "nom": "Victimes d’un crime",
    "ligne": 4,
    "motsCles": "IVAC indemnisation police agression CAVAC",
-   "x": 1400,
+   "x": 1145,
    "y": 480,
-   "cote": "b"
-  },
-  {
-   "id": "plainte-ecole",
-   "nom": "Plainte à l’école",
-   "ligne": 5,
-   "motsCles": "protecteur de l’élève intimidation centre de services scolaire direction parent",
-   "pourquoi": "La première étape se passe à l’école, avec la personne concernée ou son supérieur.",
-   "question": "À qui dire que ça ne va pas ?",
-   "definition": "Un élève ou son parent peut porter plainte sur les services reçus, ou qui auraient dû l’être. La démarche a trois étapes, au public comme au privé.",
-   "points": [
-    "1. La personne concernée ou son supérieur : réponse en 10 jours ouvrables.",
-    "2. Le responsable du traitement des plaintes : 15 jours ouvrables.",
-    "3. Le protecteur régional de l’élève : 20 jours ouvrables pour examiner la plainte.",
-    "Pour une violence à caractère sexuel, on peut s’adresser directement au protecteur régional."
-   ],
-   "reperes": {
-    "preuves": "Une plainte écrite, de préférence, et des notes sur les dates et les réponses.",
-    "delai": "Si la réponse ne vient pas à temps, on peut passer à l’étape suivante.",
-    "contact": "Le Protecteur national de l’élève, par téléphone ou texto : 1 833 420-5233.",
-    "cout": null
-   },
-   "sources": [
-    "plainte-ecole"
-   ],
-   "verifie": "2026-12-26",
-   "x": 1540,
-   "y": 560,
-   "cote": "g"
-  },
-  {
-   "id": "plainte-garderie",
-   "nom": "Plainte sur une garderie",
-   "ligne": 5,
-   "motsCles": "CPE service de garde éducatrice expulsion sécurité ministère de la Famille",
-   "pourquoi": "On en parle d’abord avec le service de garde lui-même.",
-   "question": "Que faire si quelque chose m’inquiète ?",
-   "definition": "Toute personne peut porter plainte au ministère de la Famille et de la Jeunesse, par exemple pour la santé et la sécurité, une expulsion ou la gestion d’une liste d’attente.",
-   "points": [
-    "En milieu familial, on s’adresse au bureau coordonnateur.",
-    "Le Ministère peut intervenir par téléphone, inspecter ou enquêter.",
-    "Le Ministère s’engage à garder confidentielle l’identité de la personne qui se plaint."
-   ],
-   "reperes": {
-    "preuves": "Les dates, les faits et les échanges avec le service de garde.",
-    "delai": "Le Ministère fait un suivi en 45 jours ouvrables au maximum. Une révision se demande dans les 30 jours ouvrables.",
-    "contact": "Le ministère de la Famille et de la Jeunesse : 1 855 336-8568.",
-    "cout": null
-   },
-   "sources": [
-    "plainte-garde"
-   ],
-   "verifie": "2026-12-26",
-   "x": 1540,
-   "y": 720,
-   "cote": "g"
-  },
-  {
-   "id": "plainte-pharmacien",
-   "nom": "Problème avec un pharmacien",
-   "ligne": 5,
-   "motsCles": "ordre des pharmaciens syndic enquête erreur refus servir plainte",
-   "pourquoi": "Le premier geste peut être d’en parler au comptoir.",
-   "question": "Qui surveille les pharmaciens ?",
-   "definition": "L’Ordre des pharmaciens protège le public. On peut lui faire un signalement, même anonyme, ou une demande d’enquête, avec suivi.",
-   "points": [
-    "Un pharmacien peut refuser de servir une personne pour un motif juste, mais jamais pour un motif de discrimination.",
-    "Il doit alors s’assurer que la personne pourra être servie ailleurs.",
-    "La démarche ne donne pas d’argent. Pour une compensation, il faut un autre recours."
-   ],
-   "reperes": {
-    "preuves": "L’étiquette du médicament, le reçu, les dates et les échanges.",
-    "delai": "Une enquête dure en moyenne 12 mois. Pour contester la décision du syndic : 30 jours.",
-    "contact": "L’Ordre des pharmaciens du Québec : 1 800 363-0324.",
-    "cout": null
-   },
-   "sources": [
-    "opq-plainte",
-    "opq-droits",
-    "recours-ordres"
-   ],
-   "verifie": "2026-12-26",
-   "x": 1300,
-   "y": 860,
    "cote": "h"
-  },
-  {
-   "id": "acces-information",
-   "nom": "Accès à l’information",
-   "ligne": 5,
-   "motsCles": "document public demande ministère CAI dossier personnel rectification",
-   "pourquoi": "Ce qui se décide au loin laisse des documents, et on peut les demander.",
-   "question": "Puis-je voir un document du gouvernement ?",
-   "definition": "Oui, en général. Toute personne peut demander un document d’un organisme public, ou les renseignements que l’organisme détient sur elle, et les faire corriger.",
-   "points": [
-    "Une demande de document peut être orale ou écrite. Pour ses propres renseignements, elle doit être écrite.",
-    "En cas de refus ou de silence, on peut demander une révision à la Commission d’accès à l’information."
-   ],
-   "reperes": {
-    "preuves": "Une copie de la demande et sa date d’envoi.",
-    "delai": "L’organisme a 20 jours pour répondre, plus 10 au besoin. Pour demander une révision : 30 jours.",
-    "contact": "Le responsable de l’accès de l’organisme.",
-    "cout": "Consulter est généralement gratuit. Des copies peuvent être facturées."
-   },
-   "sources": [
-    "acces-information"
-   ],
-   "verifie": "2026-12-26",
-   "x": 1540,
-   "y": 360,
-   "cote": "g"
   },
   {
    "id": "protecteur-du-citoyen",
@@ -696,8 +610,118 @@
    ],
    "verifie": "2026-12-26",
    "x": 1540,
-   "y": 210,
-   "cote": "g"
+   "y": 130,
+   "cote": "b"
+  },
+  {
+   "id": "acces-information",
+   "nom": "Accès à l’information",
+   "ligne": 5,
+   "motsCles": "document public demande ministère CAI dossier personnel rectification",
+   "pourquoi": "Ce qui se décide au loin laisse des documents, et on peut les demander.",
+   "question": "Puis-je voir un document du gouvernement ?",
+   "definition": "Oui, en général. Toute personne peut demander un document d’un organisme public, ou les renseignements que l’organisme détient sur elle, et les faire corriger.",
+   "points": [
+    "Une demande de document peut être orale ou écrite. Pour ses propres renseignements, elle doit être écrite.",
+    "En cas de refus ou de silence, on peut demander une révision à la Commission d’accès à l’information."
+   ],
+   "reperes": {
+    "preuves": "Une copie de la demande et sa date d’envoi.",
+    "delai": "L’organisme a 20 jours pour répondre, plus 10 au besoin. Pour demander une révision : 30 jours.",
+    "contact": "Le responsable de l’accès de l’organisme.",
+    "cout": "Consulter est généralement gratuit. Des copies peuvent être facturées."
+   },
+   "sources": [
+    "acces-information"
+   ],
+   "verifie": "2026-12-26",
+   "x": 1330,
+   "y": 300,
+   "cote": "d"
+  },
+  {
+   "id": "plainte-ecole",
+   "nom": "Plainte à l’école",
+   "ligne": 5,
+   "motsCles": "protecteur de l’élève intimidation centre de services scolaire direction parent",
+   "pourquoi": "La première étape se passe à l’école, avec la personne concernée ou son supérieur.",
+   "question": "À qui dire que ça ne va pas ?",
+   "definition": "Un élève ou son parent peut porter plainte sur les services reçus, ou qui auraient dû l’être. La démarche a trois étapes, au public comme au privé.",
+   "points": [
+    "1. La personne concernée ou son supérieur : réponse en 10 jours ouvrables.",
+    "2. Le responsable du traitement des plaintes : 15 jours ouvrables.",
+    "3. Le protecteur régional de l’élève : 20 jours ouvrables pour examiner la plainte.",
+    "Pour une violence à caractère sexuel, on peut s’adresser directement au protecteur régional."
+   ],
+   "reperes": {
+    "preuves": "Une plainte écrite, de préférence, et des notes sur les dates et les réponses.",
+    "delai": "Si la réponse ne vient pas à temps, on peut passer à l’étape suivante.",
+    "contact": "Le Protecteur national de l’élève, par téléphone ou texto : 1 833 420-5233.",
+    "cout": null
+   },
+   "sources": [
+    "plainte-ecole"
+   ],
+   "verifie": "2026-12-26",
+   "x": 1330,
+   "y": 480,
+   "cote": "d"
+  },
+  {
+   "id": "plainte-garderie",
+   "nom": "Plainte sur une garderie",
+   "ligne": 5,
+   "motsCles": "CPE service de garde éducatrice expulsion sécurité ministère de la Famille",
+   "pourquoi": "On en parle d’abord avec le service de garde lui-même.",
+   "question": "Que faire si quelque chose m’inquiète ?",
+   "definition": "Toute personne peut porter plainte au ministère de la Famille et de la Jeunesse, par exemple pour la santé et la sécurité, une expulsion ou la gestion d’une liste d’attente.",
+   "points": [
+    "En milieu familial, on s’adresse au bureau coordonnateur.",
+    "Le Ministère peut intervenir par téléphone, inspecter ou enquêter.",
+    "Le Ministère s’engage à garder confidentielle l’identité de la personne qui se plaint."
+   ],
+   "reperes": {
+    "preuves": "Les dates, les faits et les échanges avec le service de garde.",
+    "delai": "Le Ministère fait un suivi en 45 jours ouvrables au maximum. Une révision se demande dans les 30 jours ouvrables.",
+    "contact": "Le ministère de la Famille et de la Jeunesse : 1 855 336-8568.",
+    "cout": null
+   },
+   "sources": [
+    "plainte-garde"
+   ],
+   "verifie": "2026-12-26",
+   "x": 1330,
+   "y": 620,
+   "cote": "d"
+  },
+  {
+   "id": "plainte-pharmacien",
+   "nom": "Problème avec un pharmacien",
+   "ligne": 5,
+   "motsCles": "ordre des pharmaciens syndic enquête erreur refus servir plainte",
+   "pourquoi": "Le premier geste peut être d’en parler au comptoir.",
+   "question": "Qui surveille les pharmaciens ?",
+   "definition": "L’Ordre des pharmaciens protège le public. On peut lui faire un signalement, même anonyme, ou une demande d’enquête, avec suivi.",
+   "points": [
+    "Un pharmacien peut refuser de servir une personne pour un motif juste, mais jamais pour un motif de discrimination.",
+    "Il doit alors s’assurer que la personne pourra être servie ailleurs.",
+    "La démarche ne donne pas d’argent. Pour une compensation, il faut un autre recours."
+   ],
+   "reperes": {
+    "preuves": "L’étiquette du médicament, le reçu, les dates et les échanges.",
+    "delai": "Une enquête dure en moyenne 12 mois. Pour contester la décision du syndic : 30 jours.",
+    "contact": "L’Ordre des pharmaciens du Québec : 1 800 363-0324.",
+    "cout": null
+   },
+   "sources": [
+    "opq-plainte",
+    "opq-droits",
+    "recours-ordres"
+   ],
+   "verifie": "2026-12-26",
+   "x": 1540,
+   "y": 740,
+   "cote": "b"
   }
  ],
  "liens": [
@@ -744,7 +768,44 @@
   [
    "violences-campus",
    "plainte-ecole",
-   "À l’école, une violence à caractère sexuel permet d’aller directement au protecteur régional."
+   "À l’école, une violence à caractère sexuel permet d’aller directement au protecteur régional.",
+   1
+  ],
+  [
+   "vendeur-itinerant",
+   "petites-creances",
+   "Si le commerçant ne rembourse pas, un litige de 15 000 $ ou moins peut aller aux petites créances.",
+   1
+  ],
+  [
+   "separation",
+   "aide-juridique",
+   "Une personne admissible peut recevoir de l’aide juridique, gratuitement ou avec une contribution.",
+   1
+  ],
+  [
+   "mandat-de-protection",
+   "maltraitance",
+   "Dans les deux cas, il s’agit de protéger une personne en situation de vulnérabilité.",
+   1
+  ],
+  [
+   "victimes-d-un-crime",
+   "violences-campus",
+   "La personne choisit sa démarche. Elle peut s’adresser à la police en tout temps.",
+   1
+  ],
+  [
+   "acces-information",
+   "vie-privee",
+   "On peut demander à un organisme public les renseignements qu’il détient sur soi, et les faire corriger.",
+   1
+  ],
+  [
+   "harcelement-au-travail",
+   "discrimination",
+   "La Charte interdit aussi la discrimination au travail.",
+   1
   ]
  ]
 };

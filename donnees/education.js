@@ -8,26 +8,34 @@
    "couleur": "#C2255C",
    "trace": [
     [
-     120,
-     860
-    ],
-    [
-     120,
-     540
+     530,
+     150
     ],
     [
      200,
-     460
+     150
     ],
     [
-     560,
-     460
+     120,
+     230
+    ],
+    [
+     120,
+     400
+    ],
+    [
+     200,
+     480
+    ],
+    [
+     430,
+     480
     ]
    ],
    "encre": "#A61E4D",
    "borne": [
-    120,
-    922
+    602,
+    150
    ]
   },
   {
@@ -35,26 +43,26 @@
    "couleur": "#1C7ED6",
    "trace": [
     [
-     320,
-     880
+     530,
+     480
     ],
     [
-     620,
-     880
+     920,
+     480
     ],
     [
-     720,
-     780
+     1000,
+     400
     ],
     [
-     720,
-     330
+     1000,
+     195
     ]
    ],
    "encre": "#1864AB",
    "borne": [
-    720,
-    268
+    1000,
+    118
    ]
   },
   {
@@ -62,26 +70,34 @@
    "couleur": "#2B8A3E",
    "trace": [
     [
-     870,
-     560
+     1090,
+     350
     ],
     [
-     870,
-     330
+     1090,
+     170
     ],
     [
-     960,
-     240
+     1170,
+     90
     ],
     [
-     1500,
-     240
+     1480,
+     90
+    ],
+    [
+     1560,
+     170
+    ],
+    [
+     1560,
+     380
     ]
    ],
    "encre": "#237032",
    "borne": [
-    1562,
-    240
+    1090,
+    412
    ]
   },
   {
@@ -89,26 +105,42 @@
    "couleur": "#7048E8",
    "trace": [
     [
-     400,
-     620
+     530,
+     570
     ],
     [
-     1060,
-     620
+     530,
+     700
     ],
     [
-     1160,
-     520
+     610,
+     780
     ],
     [
-     1160,
-     340
+     1200,
+     780
+    ],
+    [
+     1280,
+     700
+    ],
+    [
+     1280,
+     460
+    ],
+    [
+     1360,
+     380
+    ],
+    [
+     1470,
+     380
     ]
    ],
    "encre": "#5F3DC4",
    "borne": [
-    338,
-    620
+    468,
+    570
    ]
   },
   {
@@ -116,26 +148,26 @@
    "couleur": "#D9480F",
    "trace": [
     [
-     250,
-     330
+     150,
+     650
     ],
     [
-     250,
-     190
+     150,
+     790
     ],
     [
-     350,
-     90
+     230,
+     870
     ],
     [
-     1080,
-     90
+     1370,
+     870
     ]
    ],
    "encre": "#B93A08",
    "borne": [
-    250,
-    392
+    150,
+    578
    ]
   },
   {
@@ -143,26 +175,34 @@
    "couleur": "#364A5E",
    "trace": [
     [
-     1530,
-     400
+     1610,
+     690
     ],
     [
-     1530,
-     760
+     1610,
+     590
     ],
     [
-     1420,
-     870
+     1520,
+     500
     ],
     [
-     860,
-     870
+     1460,
+     500
+    ],
+    [
+     1370,
+     590
+    ],
+    [
+     1370,
+     803
     ]
    ],
    "encre": "#364A5E",
    "borne": [
-    1530,
-    338
+    1610,
+    762
    ]
   }
  ],
@@ -171,18 +211,18 @@
    "id": "developpement-de-l-enfant",
    "nom": "Développement de l’enfant",
    "ligne": 0,
-   "x": 120,
-   "y": 860,
-   "cote": "d",
+   "x": 530,
+   "y": 150,
+   "cote": "h",
    "motsCles": "bébé tout-petit"
   },
   {
    "id": "cpe-et-garderies",
    "nom": "CPE et garderies",
    "ligne": 0,
-   "x": 120,
-   "y": 701,
-   "cote": "d",
+   "x": 350,
+   "y": 150,
+   "cote": "b",
    "motsCles": "garderie service de garde milieu familial"
   },
   {
@@ -190,7 +230,7 @@
    "nom": "Trouver une place",
    "ligne": 0,
    "x": 120,
-   "y": 543,
+   "y": 250,
    "cote": "d",
    "motsCles": "garderie CPE place 0-5 liste d’attente inscription",
    "question": "Où faire la demande ?",
@@ -208,9 +248,9 @@
    "id": "contribution-parentale",
    "nom": "Contribution parentale",
    "ligne": 0,
-   "x": 243,
-   "y": 460,
-   "cote": "h",
+   "x": 120,
+   "y": 370,
+   "cote": "d",
    "motsCles": "garderie CPE tarif prix frais de garde",
    "question": "Combien coûte une place subventionnée ?",
    "definition": "Un tarif réduit et unique, payé pour chaque jour de garde dans un service subventionné.",
@@ -227,8 +267,8 @@
    "id": "maternelle-4-ans",
    "nom": "Maternelle 4 ans",
    "ligne": 0,
-   "x": 401,
-   "y": 460,
+   "x": 265,
+   "y": 480,
    "cote": "h",
    "motsCles": "prématernelle inscription",
    "question": "Mon enfant y a-t-il droit ?",
@@ -246,9 +286,9 @@
    "id": "maternelle-5-ans",
    "nom": "Maternelle 5 ans",
    "ligne": 0,
-   "x": 560,
-   "y": 460,
-   "cote": "h",
+   "x": 430,
+   "y": 480,
+   "cote": "b",
    "motsCles": "inscription rentrée",
    "question": "Quand l’inscrire ?",
    "definition": "L’entrée à l’école pour les enfants qui ont 5 ans au 30 septembre.",
@@ -264,8 +304,8 @@
    "id": "primaire",
    "nom": "Primaire",
    "ligne": 1,
-   "x": 320,
-   "y": 880,
+   "x": 530,
+   "y": 480,
    "cote": "h",
    "motsCles": "école inscription vaccin enfant",
    "question": "Que faut-il pour une première inscription ?",
@@ -283,9 +323,9 @@
    "id": "choisir-son-ecole",
    "nom": "Choisir son école",
    "ligne": 1,
-   "x": 498,
-   "y": 880,
-   "cote": "h",
+   "x": 690,
+   "y": 480,
+   "cote": "b",
    "motsCles": "école de quartier bassin inscription",
    "question": "Quelle école pour mon adresse ?",
    "definition": "Le centre de services scolaire du territoire assigne à chaque adresse une école publique, l’école de bassin.",
@@ -301,42 +341,42 @@
    "id": "bulletin-et-examens",
    "nom": "Bulletin et examens",
    "ligne": 1,
-   "x": 660,
-   "y": 840,
-   "cote": "d"
+   "x": 850,
+   "y": 480,
+   "cote": "h"
   },
   {
    "id": "secondaire",
    "nom": "Secondaire",
    "ligne": 1,
-   "x": 720,
-   "y": 687,
-   "cote": "d",
+   "x": 1000,
+   "y": 350,
+   "cote": "g",
    "motsCles": "école adolescent"
   },
   {
    "id": "projets-particuliers",
    "nom": "Projets particuliers",
    "ligne": 1,
-   "x": 720,
-   "y": 508,
-   "cote": "d"
+   "x": 1000,
+   "y": 272,
+   "cote": "g"
   },
   {
    "id": "diplome-d-etudes-secondaires",
    "nom": "Diplôme d’études secondaires",
    "ligne": 1,
-   "x": 720,
-   "y": 330,
-   "cote": "d",
+   "x": 1000,
+   "y": 195,
+   "cote": "g",
    "motsCles": "DES"
   },
   {
    "id": "formation-professionnelle",
    "nom": "Formation professionnelle",
    "ligne": 2,
-   "x": 870,
-   "y": 560,
+   "x": 1090,
+   "y": 350,
    "cote": "d",
    "motsCles": "DEP métier",
    "question": "Peut-on apprendre un métier sans passer par l’université ?",
@@ -355,8 +395,8 @@
    "id": "cegep",
    "nom": "Cégep",
    "ligne": 2,
-   "x": 870,
-   "y": 381,
+   "x": 1090,
+   "y": 195,
    "cote": "d",
    "motsCles": "collégial DEC"
   },
@@ -364,8 +404,8 @@
    "id": "universite",
    "nom": "Université",
    "ligne": 2,
-   "x": 962,
-   "y": 240,
+   "x": 1200,
+   "y": 90,
    "cote": "h",
    "motsCles": "baccalauréat maîtrise doctorat crédits session",
    "question": "Comment sont organisées les études ?",
@@ -383,17 +423,17 @@
    "id": "frais-de-scolarite",
    "nom": "Frais de scolarité",
    "ligne": 2,
-   "x": 1141,
-   "y": 240,
-   "cote": "h",
+   "x": 1340,
+   "y": 90,
+   "cote": "b",
    "motsCles": "droits de scolarité coût"
   },
   {
    "id": "prets-et-bourses",
    "nom": "Prêts et bourses",
    "ligne": 2,
-   "x": 1321,
-   "y": 240,
+   "x": 1470,
+   "y": 90,
    "cote": "h",
    "motsCles": "AFE aide financière aux études dette étudiante",
    "question": "Faut-il tout rembourser ?",
@@ -412,18 +452,18 @@
    "id": "formation-continue",
    "nom": "Formation continue",
    "ligne": 2,
-   "x": 1500,
-   "y": 240,
-   "cote": "h",
+   "x": 1560,
+   "y": 380,
+   "cote": "b",
    "motsCles": "éducation des adultes"
   },
   {
    "id": "soutien-a-l-eleve",
    "nom": "Soutien à l’élève",
    "ligne": 3,
-   "x": 400,
-   "y": 620,
-   "cote": "h",
+   "x": 530,
+   "y": 570,
+   "cote": "d",
    "motsCles": "orthopédagogue orthophoniste TES difficulté apprentissage",
    "question": "Quelle aide existe à l’école ?",
    "definition": "Des services éducatifs complémentaires accompagnent l’élève tout au long de son parcours.",
@@ -440,9 +480,9 @@
    "id": "plan-d-intervention",
    "nom": "Plan d’intervention",
    "ligne": 3,
-   "x": 596,
-   "y": 620,
-   "cote": "h",
+   "x": 530,
+   "y": 675,
+   "cote": "d",
    "motsCles": "EHDAA handicap difficulté apprentissage comportement rencontre direction parents mesures",
    "question": "À quoi sert le plan d’intervention de mon enfant ?",
    "definition": "À écrire ses forces, ses besoins et les moyens prévus pour l’aider à l’école. La direction l’établit avec les parents, le personnel et l’élève lui-même, s’il en est capable.",
@@ -466,8 +506,8 @@
    "id": "psychologue-scolaire",
    "nom": "Psychologue scolaire",
    "ligne": 3,
-   "x": 793,
-   "y": 620,
+   "x": 690,
+   "y": 780,
    "cote": "h",
    "motsCles": "psy anxiété santé mentale",
    "question": "Peut-on voir un psychologue à l’école ?",
@@ -486,8 +526,8 @@
    "id": "intimidation",
    "nom": "Intimidation",
    "ligne": 3,
-   "x": 989,
-   "y": 620,
+   "x": 880,
+   "y": 780,
    "cote": "h",
    "motsCles": "violence harcèlement cour récréation cyberintimidation victime témoin plan de lutte",
    "question": "Que faire si mon enfant se fait intimider ?",
@@ -511,12 +551,21 @@
    ]
   },
   {
+   "id": "decrochage",
+   "nom": "Décrochage",
+   "ligne": 3,
+   "x": 1280,
+   "y": 640,
+   "cote": "g",
+   "motsCles": "abandon"
+  },
+  {
    "id": "francisation",
    "nom": "Francisation",
    "ligne": 3,
-   "x": 1148,
-   "y": 532,
-   "cote": "d",
+   "x": 1470,
+   "y": 380,
+   "cote": "h",
    "motsCles": "cours de français immigration",
    "question": "Où apprendre le français ?",
    "definition": "Le gouvernement du Québec offre des cours de français gratuits aux personnes de 16 ans et plus qui vivent au Québec.",
@@ -530,21 +579,38 @@
    ]
   },
   {
-   "id": "decrochage",
-   "nom": "Décrochage",
-   "ligne": 3,
-   "x": 1160,
-   "y": 340,
+   "id": "ecole-publique-ou-privee",
+   "nom": "École publique ou privée",
+   "ligne": 4,
+   "x": 150,
+   "y": 650,
    "cote": "d",
-   "motsCles": "abandon"
+   "motsCles": "école privée"
+  },
+  {
+   "id": "conseil-d-etablissement",
+   "nom": "Conseil d’établissement",
+   "ligne": 4,
+   "x": 330,
+   "y": 870,
+   "cote": "h"
+  },
+  {
+   "id": "centre-de-services-scolaire",
+   "nom": "Centre de services scolaire",
+   "ligne": 4,
+   "x": 600,
+   "y": 870,
+   "cote": "b",
+   "motsCles": "commission scolaire CSS"
   },
   {
    "id": "protecteur-de-l-eleve",
    "nom": "Protecteur de l’élève",
    "ligne": 4,
-   "x": 250,
-   "y": 330,
-   "cote": "d",
+   "x": 880,
+   "y": 870,
+   "cote": "b",
    "motsCles": "plainte ombudsman protecteur national régional recours école",
    "question": "Qui peut intervenir quand l’école n’a pas réglé le problème ?",
    "definition": "Le Protecteur national de l’élève. C’est l’ombudsman de l’éducation, indépendant du réseau scolaire. Des protecteurs régionaux examinent les plaintes.",
@@ -566,37 +632,20 @@
    ]
   },
   {
-   "id": "conseil-d-etablissement",
-   "nom": "Conseil d’établissement",
-   "ligne": 4,
-   "x": 294,
-   "y": 146,
-   "cote": "d"
-  },
-  {
-   "id": "centre-de-services-scolaire",
-   "nom": "Centre de services scolaire",
-   "ligne": 4,
-   "x": 473,
-   "y": 90,
-   "cote": "h",
-   "motsCles": "commission scolaire CSS"
-  },
-  {
    "id": "ministere-de-l-education",
    "nom": "Ministère de l’Éducation",
    "ligne": 4,
-   "x": 675,
-   "y": 90,
-   "cote": "h"
+   "x": 1130,
+   "y": 870,
+   "cote": "b"
   },
   {
    "id": "financement-des-ecoles",
    "nom": "Financement des écoles",
    "ligne": 4,
-   "x": 878,
-   "y": 90,
-   "cote": "h",
+   "x": 1370,
+   "y": 870,
+   "cote": "b",
    "motsCles": "budget argent",
    "question": "D’où vient l’argent ?",
    "definition": "L’éducation est le deuxième plus gros portefeuille du budget du Québec, après la santé.",
@@ -610,61 +659,52 @@
    ]
   },
   {
-   "id": "ecole-publique-ou-privee",
-   "nom": "École publique ou privée",
-   "ligne": 4,
-   "x": 1080,
-   "y": 90,
-   "cote": "h",
-   "motsCles": "école privée"
-  },
-  {
    "id": "numerique-et-ia",
    "nom": "Numérique et IA",
    "ligne": 5,
-   "x": 1530,
-   "y": 400,
+   "x": 1610,
+   "y": 690,
    "cote": "g"
   },
   {
    "id": "penurie-d-enseignants",
    "nom": "Pénurie d’enseignants",
    "ligne": 5,
-   "x": 1530,
-   "y": 615,
+   "x": 1610,
+   "y": 610,
    "cote": "g"
-  },
-  {
-   "id": "inegalites-scolaires",
-   "nom": "Inégalités scolaires",
-   "ligne": 5,
-   "x": 1480,
-   "y": 810,
-   "cote": "g"
-  },
-  {
-   "id": "reussite",
-   "nom": "Réussite",
-   "ligne": 5,
-   "x": 1290,
-   "y": 870,
-   "cote": "h"
-  },
-  {
-   "id": "ecoles-a-renover",
-   "nom": "Écoles à rénover",
-   "ligne": 5,
-   "x": 1075,
-   "y": 870,
-   "cote": "h"
   },
   {
    "id": "litteratie",
    "nom": "Littératie",
    "ligne": 5,
-   "x": 860,
-   "y": 870,
-   "cote": "h"
+   "x": 1490,
+   "y": 500,
+   "cote": "b"
+  },
+  {
+   "id": "reussite",
+   "nom": "Réussite",
+   "ligne": 5,
+   "x": 1370,
+   "y": 640,
+   "cote": "d"
+  },
+  {
+   "id": "inegalites-scolaires",
+   "nom": "Inégalités scolaires",
+   "ligne": 5,
+   "x": 1370,
+   "y": 722,
+   "cote": "d"
+  },
+  {
+   "id": "ecoles-a-renover",
+   "nom": "Écoles à rénover",
+   "ligne": 5,
+   "x": 1370,
+   "y": 803,
+   "cote": "d"
   }
  ],
  "liens": [
@@ -676,7 +716,8 @@
   [
    "maternelle-5-ans",
    "primaire",
-   "L’entrée à l’école se fait par la maternelle 5 ans. Le primaire suit."
+   "L’entrée à l’école se fait par la maternelle 5 ans. Le primaire suit.",
+   1
   ],
   [
    "trouver-une-place",
@@ -691,7 +732,8 @@
   [
    "primaire",
    "soutien-a-l-eleve",
-   "Les services d’aide accompagnent l’élève tout au long de son parcours."
+   "Les services d’aide accompagnent l’élève tout au long de son parcours.",
+   1
   ],
   [
    "soutien-a-l-eleve",
@@ -711,7 +753,8 @@
   [
    "intimidation",
    "protecteur-de-l-eleve",
-   "Si le suivi de l’école ne convient pas, le Protecteur est la troisième étape."
+   "Si le suivi de l’école ne convient pas, le Protecteur est la troisième étape.",
+   1
   ],
   [
    "formation-professionnelle",
@@ -725,11 +768,15 @@
   ],
   [
    "secondaire",
-   "formation-professionnelle"
+   "formation-professionnelle",
+   "La formation professionnelle fait partie du secondaire et prépare à un métier.",
+   1
   ],
   [
    "diplome-d-etudes-secondaires",
-   "cegep"
+   "cegep",
+   "Le cégep vient après le secondaire.",
+   1
   ],
   [
    "penurie-d-enseignants",
@@ -737,7 +784,9 @@
   ],
   [
    "financement-des-ecoles",
-   "ecoles-a-renover"
+   "ecoles-a-renover",
+   "Rénover une école publique, c’est aussi une question de budget.",
+   1
   ],
   [
    "ecole-publique-ou-privee",
@@ -749,7 +798,9 @@
   ],
   [
    "francisation",
-   "formation-continue"
+   "formation-continue",
+   "Des cours de français gratuits sont offerts à partir de 16 ans, aussi à temps partiel ou en ligne.",
+   1
   ],
   [
    "inegalites-scolaires",
@@ -758,6 +809,12 @@
   [
    "maternelle-4-ans",
    "soutien-a-l-eleve"
+  ],
+  [
+   "decrochage",
+   "reussite",
+   "La même question vue des deux côtés : partir avant le diplôme, ou s’y rendre.",
+   1
   ]
  ]
 };

@@ -1,7 +1,7 @@
-/* « Tout lire » : la suite d'une fiche, dans le même panneau, pour toutes les couches.
+/* « Tout lire » : la suite d'une fiche, dans le même panneau, pour toutes les cartes.
    Les sections s'affichent dans l'ordre des clés de la fiche. Une clé absente n'affiche rien. */
 const Schemas = (() => {
-const { esc, code } = UI, { N, ref } = Registre;
+const { esc, liste } = UI;
 const duo = ([t, d]) => `<li><b>${esc(t)}</b><span>${esc(d)}</span></li>`, bout = ([t, d]) => `<p class="bout"><b>${esc(t)}</b><span>${esc(d)}</span></p>`;
 const paires = l => `<dl>${l.map(([m, t]) => `<div><dt>${esc(m)}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl>`;
 const TYPES = {
@@ -29,8 +29,8 @@ const SECTIONS = {
   confondre: l => `<h3>À ne pas confondre</h3>${paires(l)}`,
   mots: l => `<div class="mots"><h3>Mots à connaître</h3>${paires(l)}</div>`
 };
-/* Les liens expliqués, à l'intérieur d'une même couche. */
-const voisins = s => s.avec.length ? `<details class="plus voisins"><summary>À lire aussi (${s.avec.length})</summary><ul class="liste avec-code">${s.avec.map(([q, t]) => `<li><a href="#${ref(q)}">${code(q)}<span><b>${esc(N[q].nom)}</b><span class="second">${esc(t)}</span></span></a></li>`).join('')}</ul></details>` : '';
+/* Les autres liens expliqués, à l'intérieur d'une même carte. */
+const voisins = s => s.avec.length ? `<details class="voisins"><summary>À lire aussi (${s.avec.length})</summary>${liste(s.avec)}</details>` : '';
 const toutLire = s => s.complet ? `<details class="complet ${s.c}"><summary><span class="ferme">Tout lire</span><span class="ouvert">Réduire</span></summary><div>${Object.entries(s.complet).map(([k, v]) => SECTIONS[k](v)).join('')}${voisins(s)}</div></details>` : '';
 return { toutLire };
 })();
