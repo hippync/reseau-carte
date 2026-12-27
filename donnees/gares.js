@@ -411,5 +411,13 @@
   "sources": [
    "dossier-credit-droits"
   ]
+ },
+ {
+  "de": "D:vie-privee",
+  "vers": "L:chercher-un-logement",
+  "texte": "Un propriétaire peut regarder une pièce d’identité, mais il ne peut pas la photocopier.",
+  "sources": [
+   "tal-renseignements"
+  ]
  }
 ];

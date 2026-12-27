@@ -1582,6 +1582,9 @@
    "pourquoi": "Un refus peut arriver dès l’annonce ou la visite d’un logement.",
    "question": "Peut-on me refuser un logement parce que j’ai des enfants ?",
    "definition": "La Charte interdit de traiter une personne différemment pour un motif comme l’origine, l’âge, le handicap, la grossesse ou la condition sociale. Elle s’applique au logement, au travail et aux services.",
+   "x": 1240,
+   "y": 130,
+   "cote": "h",
    "points": [
     "Un propriétaire ne peut pas exiger de caution parce qu’une personne reçoit de l’aide sociale.",
     "Une annonce de logement ne peut pas non plus être discriminatoire.",
@@ -1593,24 +1596,287 @@
     "contact": "La Commission des droits de la personne : 1 800 361-6477.",
     "cout": "Gratuit. Un avocat n’est pas obligatoire."
    },
+   "complet": {
+    "etapes": [
+     "Noter tout de suite la date, les paroles et les noms des témoins. Garder l’annonce et les messages.",
+     "Appeler la Commission des droits de la personne. Elle dit si elle peut aider et aide à formuler la plainte.",
+     "Remplir le formulaire en ligne, en une seule fois. On peut envoyer les documents plus tard.",
+     "Dire oui ou non à la médiation. Elle peut régler le problème plus vite.",
+     "Sans entente, la Commission enquête, puis envoie sa décision par écrit."
+    ],
+    "schemas": [
+     {
+      "type": "colonnes",
+      "titre": "Les 14 motifs interdits",
+      "colonnes": [
+       {
+        "titre": "Qui je suis",
+        "lignes": [
+         [
+          "Race",
+          ""
+         ],
+         [
+          "Couleur",
+          "La couleur de la peau"
+         ],
+         [
+          "Origine ethnique ou nationale",
+          ""
+         ],
+         [
+          "Sexe",
+          ""
+         ],
+         [
+          "Identité ou expression de genre",
+          "Par exemple, une personne trans"
+         ],
+         [
+          "Orientation sexuelle",
+          ""
+         ],
+         [
+          "Âge",
+          "Sauf si la loi fixe un âge minimum"
+         ]
+        ]
+       },
+       {
+        "titre": "Ma situation",
+        "lignes": [
+         [
+          "Grossesse",
+          "Et le congé de maternité"
+         ],
+         [
+          "État civil",
+          "Marié, célibataire, parent"
+         ],
+         [
+          "Handicap",
+          "Et le moyen de le pallier, comme un chien guide"
+         ],
+         [
+          "Condition sociale",
+          "Le revenu, l’aide sociale, le métier"
+         ],
+         [
+          "Langue",
+          "Et l’accent"
+         ],
+         [
+          "Religion",
+          "Ou l’absence de religion"
+         ],
+         [
+          "Convictions politiques",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "type": "etapes",
+      "titre": "Le chemin d’une plainte",
+      "etapes": [
+       [
+        "Réception",
+        "La Commission confirme qu’elle a reçu la plainte."
+       ],
+       [
+        "Évaluation",
+        "Elle dit par écrit si elle peut la traiter. Elle offre la médiation."
+       ],
+       [
+        "Enquête",
+        "Elle cherche des preuves et entend chaque personne."
+       ],
+       [
+        "Décision",
+        "Trois membres de la Commission décident si la preuve suffit."
+       ],
+       [
+        "Réparation",
+        "Par exemple, cesser l’acte, payer une somme ou changer une pratique."
+       ]
+      ],
+      "note": "La Commission vise un délai de 15 mois. Un dossier complexe peut prendre plus de temps."
+     }
+    ],
+    "exemple": "Amélie visite un appartement avec ses deux enfants. Le propriétaire lui écrit ensuite : « Je préfère un couple sans enfants. » Amélie garde le message et note la date. Elle appelle la Commission, puis remplit le formulaire. Le propriétaire accepte la médiation. Ils s’entendent sur une somme d’argent.",
+    "confondre": [
+     [
+      "Injustice et discrimination",
+      "Une situation peut être injuste sans être de la discrimination. Il faut un lien avec un des 14 motifs. Au travail, les antécédents judiciaires peuvent aussi compter."
+     ],
+     [
+      "Discrimination et harcèlement",
+      "La discrimination, c’est être exclu ou traité autrement. Le harcèlement, ce sont des paroles ou des gestes hostiles et répétés. La Charte interdit les deux."
+     ],
+     [
+      "Québec et fédéral",
+      "Pour une banque, une compagnie de téléphone ou une compagnie aérienne, il faut s’adresser à la Commission canadienne des droits de la personne."
+     ]
+    ],
+    "mots": [
+     [
+      "Charte",
+      "La Charte des droits et libertés de la personne : une loi du Québec qui protège les droits de tous."
+     ],
+     [
+      "Motif interdit",
+      "Une raison que la Charte défend d’utiliser pour exclure quelqu’un."
+     ],
+     [
+      "Médiation",
+      "Une rencontre où une personne neutre aide les deux côtés à s’entendre."
+     ],
+     [
+      "Accommodement raisonnable",
+      "Un changement à une règle pour qu’une personne ne soit pas exclue. Par exemple, adapter un poste de travail à un handicap."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "cdpdj-plainte",
     "cdpdj-logement",
-    "cdpdj-annonces"
-   ],
-   "verifie": "2026-12-26",
-   "x": 1240,
-   "y": 130,
-   "cote": "h"
+    "cdpdj-annonces",
+    "cdpdj-egalite",
+    "cdpdj-travail",
+    "cdpdj-services",
+    "cdpdj-enquete",
+    "cdpdj-accommodement"
+   ]
   },
   {
    "id": "vie-privee",
    "nom": "Vie privée",
    "ligne": 3,
-   "motsCles": "renseignements personnels caméra données consentement CAI",
+   "motsCles": "renseignements personnels caméra données consentement CAI photo image intime droit à l’image numéro d’assurance sociale pièce d’identité entreprise dossier",
    "x": 1240,
    "y": 300,
-   "cote": "g"
+   "cote": "g",
+   "pourquoi": "Un propriétaire, un employeur ou un commerce ne peut pas tout demander.",
+   "question": "Qui a le droit d’utiliser ma photo ou mes données ?",
+   "definition": "En principe, il faut votre accord. Une entreprise ou un organisme ne peut demander que les renseignements nécessaires, et doit dire à quoi ils serviront.",
+   "points": [
+    "Image intime partagée, ou menace de le faire : un juge peut ordonner très vite d’arrêter et de tout effacer.",
+    "On peut demander pourquoi un renseignement est nécessaire avant de le donner.",
+    "On peut voir le dossier qu’une entreprise ou un organisme garde sur nous, et faire corriger une erreur."
+   ],
+   "reperes": {
+    "preuves": "Des captures d’écran, l’adresse de la page, les dates et une copie des demandes envoyées.",
+    "delai": "Après un refus ou une absence de réponse pour un dossier : 30 jours pour aller à la Commission d’accès à l’information.",
+    "contact": "La Commission d’accès à l’information : 1 888 528-7741.",
+    "cout": "Voir son dossier est gratuit en principe. Des copies peuvent coûter quelque chose. Pour une image intime, la demande au juge est gratuite de 14 à 17 ans. Un adulte paie des frais."
+   },
+   "complet": {
+    "etapes": [
+     "Garder une preuve : une capture d’écran, la date, l’adresse de la page.",
+     "Pour une image intime, remplir le formulaire de demande d’ordonnance du gouvernement. Un juge la traite en urgence.",
+     "Pour une autre photo, demander à la personne ou au réseau social de la retirer.",
+     "Pour des renseignements personnels, écrire à la personne responsable dans l’entreprise ou l’organisme.",
+     "Si la réponse est non, ou s’il n’y a pas de réponse, s’adresser à la Commission d’accès à l’information."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Ce qu’on peut me demander",
+      "colonnes": [
+       "Qui",
+       "Permis",
+       "Pas permis"
+      ],
+      "lignes": [
+       [
+        "Un propriétaire, avant le bail",
+        "Voir une pièce d’identité. Vérifier le crédit, avec mon accord.",
+        "Photocopier la pièce. Exiger mon salaire ou le nom de mon employeur."
+       ],
+       [
+        "Un employeur, à l’entrevue",
+        "Ce qui est utile pour le poste.",
+        "Le numéro d’assurance sociale. Il se donne après le début de l’emploi."
+       ],
+       [
+        "Une entreprise",
+        "Ce qui est nécessaire pour le service.",
+        "Utiliser mes renseignements pour autre chose sans mon accord, sauf exception."
+       ]
+      ]
+     },
+     {
+      "type": "etapes",
+      "titre": "Voir mon dossier",
+      "etapes": [
+       [
+        "Écrire",
+        "Demander à voir ses renseignements, ou à corriger une erreur. La Commission offre des modèles de lettres."
+       ],
+       [
+        "Attendre la réponse",
+        "Une entreprise a 30 jours. Un organisme public a 20 jours, parfois 10 de plus."
+       ],
+       [
+        "Refus ou silence",
+        "Ne pas répondre à temps compte comme un refus. On a alors 30 jours pour écrire à la Commission d’accès à l’information."
+       ]
+      ]
+     }
+    ],
+    "exemple": "Samuel veut louer un appartement. Le propriétaire demande une photo de sa carte d’assurance maladie. Samuel répond : « Vous pouvez regarder ma carte, mais pas la copier. » Le propriétaire insiste. Samuel appelle la Commission d’accès à l’information pour savoir comment porter plainte.",
+    "confondre": [
+     [
+      "Recours et plainte",
+      "Le recours sert à obtenir son dossier ou une correction : on a 30 jours. La plainte sert à dénoncer une mauvaise pratique, et elle peut être anonyme. La Commission ne peut pas accorder d’argent."
+     ],
+     [
+      "Prendre une photo et la publier",
+      "Pour publier une photo où on me reconnaît, il faut mon accord. Il y a des exceptions : par exemple, une foule, une place publique ou une personnalité connue."
+     ],
+     [
+      "Surveiller un peu et surveiller sans arrêt",
+      "Au travail, filmer les employés sans arrêt est généralement une atteinte à leurs droits. Une caméra dans les toilettes ou les vestiaires est interdite, selon la Commission des droits de la personne."
+     ],
+     [
+      "Donner son accord une fois et pour toujours",
+      "Pour une image intime, on peut changer d’avis. La personne avertie doit faire son possible pour que l’image ne soit plus accessible."
+     ]
+    ],
+    "mots": [
+     [
+      "Renseignement personnel",
+      "Une information qui permet de reconnaître une personne. Par exemple, son nom, son adresse ou son dossier médical."
+     ],
+     [
+      "Consentement",
+      "Un accord donné en comprenant ce qu’on accepte."
+     ],
+     [
+      "Image intime",
+      "Une photo, une vidéo ou un son où une personne est nue ou a une activité sexuelle. Une fausse image faite par ordinateur compte aussi."
+     ],
+     [
+      "Ordonnance",
+      "Un ordre donné par un juge."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "cai-droits",
+    "cai-recours",
+    "cai-embauche",
+    "renseignements-protection",
+    "renseignements-recours",
+    "images-intimes",
+    "droit-image",
+    "cdpdj-cameras",
+    "tal-renseignements"
+   ]
   },
   {
    "id": "violences-campus",
@@ -1620,25 +1886,133 @@
    "pourquoi": "Chaque cégep et chaque université doit avoir une politique pour prévenir et combattre ces violences.",
    "question": "Que doit faire mon établissement ?",
    "definition": "L’établissement doit offrir de l’accueil, de l’accompagnement et du soutien, que la personne porte plainte ou non.",
+   "x": 1240,
+   "y": 480,
+   "cote": "so",
    "points": [
-    "Un signalement n’est pas une plainte. La personne choisit sa démarche, et peut aussi s’adresser à la police en tout temps.",
-    "L’établissement doit mettre en place les accommodements possibles dans un délai d’au plus 7 jours et traiter la plainte dans un délai d’au plus 90 jours.",
-    "En danger maintenant : 911."
+    "En danger maintenant : 911. Pour parler à quelqu’un, jour et nuit : 1 888 933-9007.",
+    "On a droit à du soutien même sans porter plainte. La personne choisit sa démarche, et peut aller à la police en tout temps.",
+    "L’établissement a au plus 7 jours pour offrir du soutien et des accommodements, et au plus 90 jours pour traiter une plainte."
    ],
    "reperes": {
     "preuves": "Rien n’est exigé pour demander du soutien.",
     "delai": "Aucun délai pour signaler ou pour déposer une plainte à l’établissement.",
-    "contact": "Info-aide violence sexuelle : 1 888 933-9007, ou la ressource spécialisée du campus.",
-    "cout": "Info-aide est gratuit, anonyme et confidentiel."
+    "contact": "Info-aide violence sexuelle : 1 888 933-9007, 24 heures sur 24, ou la ressource spécialisée du campus.",
+    "cout": "Info-aide est gratuit, anonyme et confidentiel. Rebâtir offre 4 heures de conseils juridiques gratuits."
    },
+   "complet": {
+    "etapes": [
+     "En danger, appeler le 911.",
+     "Parler à quelqu’un : Info-aide violence sexuelle, ou une personne de confiance.",
+     "Écrire ou téléphoner à la ressource spécialisée du cégep ou de l’université. Ses coordonnées sont dans la politique de l’établissement.",
+     "Dire de quoi on a besoin : du soutien, un changement de groupe, un examen reporté.",
+     "Décider, à son rythme, si on veut signaler, porter plainte ou aller à la police."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "La personne choisit",
+      "colonnes": [
+       "Démarche",
+       "Ce que ça donne"
+      ],
+      "lignes": [
+       [
+        "Demander du soutien",
+        "De l’écoute, de l’accompagnement et des accommodements."
+       ],
+       [
+        "Signaler",
+        "L’établissement est au courant. Ce n’est pas une plainte."
+       ],
+       [
+        "Porter plainte à l’établissement",
+        "Une décision, et des sanctions possibles selon la politique."
+       ],
+       [
+        "Porter plainte à la police",
+        "Une enquête, qui peut mener à des accusations criminelles."
+       ]
+      ],
+      "note": "On peut faire plusieurs démarches. La ressource du campus peut accompagner la personne à la police."
+     },
+     {
+      "type": "colonnes",
+      "titre": "Des accommodements possibles",
+      "colonnes": [
+       {
+        "titre": "Pour les études",
+        "lignes": [
+         [
+          "Reporter un examen",
+          "Sans pénalité"
+         ],
+         [
+          "Abandonner un cours",
+          "Sans pénalité"
+         ],
+         [
+          "Changer de groupe",
+          "Pour éviter la personne"
+         ]
+        ]
+       },
+       {
+        "titre": "Pour la vie de tous les jours",
+        "lignes": [
+         [
+          "S’absenter",
+          "Sans pénalité"
+         ],
+         [
+          "Quitter la résidence",
+          "Mettre fin au bail sans pénalité"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "exemple": "Un étudiant de son groupe a fait des gestes sexuels que Noémie ne voulait pas. Elle appelle Info-aide, puis écrit à la ressource du cégep. Elle ne veut pas porter plainte pour l’instant. Le cégep lui offre quand même du soutien et la change de groupe. Deux mois plus tard, elle décide de porter plainte. Il n’est pas trop tard.",
+    "confondre": [
+     [
+      "Signalement et plainte",
+      "Signaler, c’est informer l’établissement. Porter plainte, c’est lui demander d’examiner les faits et de décider."
+     ],
+     [
+      "L’établissement et la police",
+      "L’établissement peut donner des sanctions selon sa politique. Seule la police fait une enquête criminelle."
+     ],
+     [
+      "Confidentialité et silence",
+      "L’établissement protège la confidentialité. Mais il ne peut pas forcer une personne à se taire juste pour protéger sa réputation."
+     ],
+     [
+      "Adulte et mineur",
+      "Si la victime a moins de 18 ans et que sa sécurité peut être en danger, le personnel doit avertir la protection de la jeunesse."
+     ]
+    ],
+    "mots": [
+     [
+      "Signalement",
+      "Le fait d’informer un responsable d’une situation, sans forcément porter plainte."
+     ],
+     [
+      "Accommodement",
+      "Un changement qui aide une personne à continuer ses études malgré ce qu’elle a vécu."
+     ],
+     [
+      "Rebâtir",
+      "Un service gratuit de conseils juridiques pour les victimes de violence sexuelle ou conjugale : 1 833 732-2847."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "violences-campus",
-    "aide-agression"
-   ],
-   "verifie": "2026-12-26",
-   "x": 1240,
-   "y": 480,
-   "cote": "so"
+    "aide-agression",
+    "violence-conjugale-aide"
+   ]
   },
   {
    "id": "maltraitance",
@@ -1647,26 +2021,146 @@
    "motsCles": "abus négligence signaler personne âgée résidence CHSLD LAMAA commissaire",
    "pourquoi": "Les résidences pour aînés doivent afficher une politique contre la maltraitance.",
    "question": "Vers qui me tourner si je m’inquiète ?",
-   "definition": "Une loi protège les aînés et les autres adultes en situation de vulnérabilité. Tout témoin peut signaler une situation, et certains cas doivent obligatoirement l’être.",
+   "definition": "La maltraitance fait du tort à une personne dans une relation de confiance. Une loi protège les aînés et les autres adultes vulnérables. Tout témoin peut signaler une situation.",
+   "x": 1055,
+   "y": 740,
+   "cote": "b",
    "points": [
-    "La loi protège contre les représailles.",
-    "La ligne d’aide écoute, évalue la situation et dirige vers la bonne ressource.",
-    "Urgence : 911."
+    "Danger immédiat : 911. Pour un conseil, la Ligne Aide Maltraitance : 1 888 489-2287.",
+    "On peut appeler juste pour s’informer. La ligne écoute, évalue la situation et dirige vers la bonne ressource.",
+    "La loi protège contre les représailles la personne qui signale de bonne foi. On ne peut pas non plus la poursuivre pour cela."
    ],
    "reperes": {
     "preuves": "Des notes datées de ce qui a été vu ou entendu.",
-    "delai": "Un signalement volontaire peut se faire en tout temps.",
-    "contact": "Ligne Aide Maltraitance : 1 888 489-2287, de 8 h à 20 h, 7 jours sur 7.",
-    "cout": null
+    "delai": "Un signalement volontaire peut se faire en tout temps. Pour une plainte d’exploitation : 3 ans après avoir appris les faits.",
+    "contact": "Ligne Aide Maltraitance : 1 888 489-2287, de 8 à 20 heures, 7 jours sur 7. La nuit : Info-Social, au 811.",
+    "cout": "Porter plainte à la Commission des droits de la personne est gratuit."
    },
+   "complet": {
+    "etapes": [
+     "S’il y a un danger, appeler le 911.",
+     "Parler à la personne, si c’est possible. Lui demander ce qu’elle souhaite.",
+     "Noter ce qu’on voit ou entend, avec les dates.",
+     "Appeler la Ligne Aide Maltraitance. Elle explique les choix et peut faire un suivi, avec l’accord de la personne.",
+     "Signaler la situation au bon endroit, selon le tableau."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Où signaler ?",
+      "colonnes": [
+       "La situation",
+       "À qui parler"
+      ],
+      "lignes": [
+       [
+        "Un danger, une violence physique ou sexuelle",
+        "La police : 911 en cas d’urgence"
+       ],
+       [
+        "Je ne sais pas trop",
+        "Ligne Aide Maltraitance : 1 888 489-2287"
+       ],
+       [
+        "La personne reçoit des services du réseau de la santé",
+        "Le commissaire aux plaintes de l’établissement"
+       ],
+       [
+        "On profite de la personne ou de son argent",
+        "1 800 361-6477, à la Commission des droits de la personne"
+       ],
+       [
+        "Un placement ou une assurance suspecte",
+        "Autorité des marchés financiers : 1 877 525-0337"
+       ],
+       [
+        "La personne ne peut plus décider seule",
+        "Curateur public : 1 844 532-8278"
+       ]
+      ]
+     },
+     {
+      "type": "colonnes",
+      "titre": "Des signes à reconnaître",
+      "colonnes": [
+       {
+        "titre": "Les paroles et les gestes",
+        "lignes": [
+         [
+          "Psychologique",
+          "Humilier, menacer, décider à sa place"
+         ],
+         [
+          "Physique",
+          "Bousculer, mal donner les médicaments, négliger"
+         ],
+         [
+          "Sexuelle",
+          "Des gestes ou des paroles non voulus"
+         ]
+        ]
+       },
+       {
+        "titre": "L’argent et les droits",
+        "lignes": [
+         [
+          "Financière",
+          "Utiliser sa carte, faire pression pour changer un testament"
+         ],
+         [
+          "Organisationnelle",
+          "Des règles qui nuisent aux résidents"
+         ],
+         [
+          "Âgisme et droits",
+          "Ignorer ses choix à cause de son âge"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "exemple": "Depuis quelques mois, le neveu de Rita garde sa carte bancaire. Rita n’a plus d’argent pour ses médicaments. Sa voisine, Claire, est inquiète, mais pas certaine. Elle appelle la Ligne Aide Maltraitance. On l’écoute et on lui explique les choix. Claire en parle à Rita, qui accepte d’appeler à son tour.",
+    "confondre": [
+     [
+      "Fraude et maltraitance",
+      "Un fraudeur est souvent un inconnu. La maltraitance vient d’une personne en qui on a confiance."
+     ],
+     [
+      "Signaler par choix et par obligation",
+      "Un témoin peut choisir de signaler. Mais dans certains cas, le personnel de la santé et les professionnels sont obligés de le faire. Par exemple, pour une personne qui vit en CHSLD."
+     ],
+     [
+      "Exploitation et âgisme",
+      "Profiter d’une personne vulnérable, c’est de l’exploitation. La traiter moins bien à cause de son âge, c’est de la discrimination."
+     ]
+    ],
+    "mots": [
+     [
+      "Maltraitance",
+      "Un geste, une parole ou un manque de soins qui fait du tort à une personne, dans une relation de confiance."
+     ],
+     [
+      "CHSLD",
+      "Un centre d’hébergement et de soins de longue durée."
+     ],
+     [
+      "Commissaire aux plaintes",
+      "La personne qui reçoit les plaintes et les signalements dans un établissement de santé."
+     ],
+     [
+      "Curateur public",
+      "L’organisme qui protège les personnes qui ne peuvent plus décider seules."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "maltraitance-aide",
-    "maltraitance-loi"
-   ],
-   "verifie": "2026-12-26",
-   "x": 1055,
-   "y": 740,
-   "cote": "b"
+    "maltraitance-loi",
+    "maltraitance-types",
+    "cdpdj-exploitation"
+   ]
   },
   {
    "id": "repondre-a-un-avis",
@@ -2110,6 +2604,21 @@
    "vol-d-identite",
    "dettes-et-recouvrement",
    "Si une agence réclame une dette qui n’est pas la vôtre, dites-le-lui dès le premier contact."
+  ],
+  [
+   "vie-privee",
+   "violences-campus",
+   "Si une image intime circule, un juge peut ordonner vite de la retirer."
+  ],
+  [
+   "vie-privee",
+   "vol-d-identite",
+   "Donner seulement les renseignements nécessaires réduit les risques en cas de fuite."
+  ],
+  [
+   "maltraitance",
+   "discrimination",
+   "Traiter une personne moins bien à cause de son âge peut être de la discrimination."
   ]
  ]
 };

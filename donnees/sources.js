@@ -2086,5 +2086,95 @@
   "organisme": "Office de la protection du consommateur",
   "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/vente-itinerante/delai-service",
   "relue": true
+ },
+ "cdpdj-egalite": {
+  "titre": "Le droit à l’égalité : les 14 motifs interdits",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/vos-droits/qu-est-ce-que/le-droit-legalite",
+  "relue": true
+ },
+ "cdpdj-enquete": {
+  "titre": "L’enquête sur les droits de la personne",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/nos-services/activites-et-services/enquete-charte",
+  "relue": true
+ },
+ "cdpdj-accommodement": {
+  "titre": "L’accommodement raisonnable",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/vos-droits/qu-est-ce-que/laccommodement-raisonnable",
+  "relue": true
+ },
+ "cdpdj-travail": {
+  "titre": "Vos droits au travail",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/vos-droits/droits/au-travail",
+  "relue": true
+ },
+ "cdpdj-services": {
+  "titre": "Vos droits dans les services, les transports et les lieux publics",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/vos-droits/droits/dans-les-services-de-transports-et-lieux-publics",
+  "relue": true
+ },
+ "cdpdj-exploitation": {
+  "titre": "Porter plainte pour exploitation",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/porter-plainte/je-veux/porter-plainte-ou-denoncer-une-situation-dexploitation",
+  "relue": true
+ },
+ "cdpdj-cameras": {
+  "titre": "Foire aux questions : embauche et emploi",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/foire-aux-questions/embauche-et-emploi-employeurs",
+  "relue": true
+ },
+ "maltraitance-types": {
+  "titre": "Reconnaître la maltraitance",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/maltraitance-aines-personnes-vulnerables/a-propos-maltraitance-aines-personnes-vulnerables",
+  "relue": true
+ },
+ "images-intimes": {
+  "titre": "Partage sans consentement d’une image intime",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/partage-sans-consentement-image-intime",
+  "relue": true
+ },
+ "droit-image": {
+  "titre": "Le droit à l’image",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-droit-a-limage/",
+  "relue": true
+ },
+ "cai-droits": {
+  "titre": "Vos droits sur vos renseignements personnels",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/protection-renseignements-personnels/citoyens-protection-renseignements-personnels/acces-et-protection-renseignements-personnels",
+  "relue": true
+ },
+ "cai-recours": {
+  "titre": "Vos recours devant la Commission",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/protection-renseignements-personnels/citoyens-protection-renseignements-personnels/recours-devant-commission",
+  "relue": true
+ },
+ "cai-embauche": {
+  "titre": "Recrutement et emploi",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/operation-recrutemement-emploi",
+  "relue": true
+ },
+ "renseignements-recours": {
+  "titre": "Renseignements personnels : vos droits et recours",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/renseignements-personnels-mieux-connaitre-vos-droits-et-recours/",
+  "relue": true
+ },
+ "renseignements-protection": {
+  "titre": "Quand pouvez-vous protéger vos renseignements personnels ?",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/quand-pouvez-vous-proteger-vos-renseignements-personnels/",
+  "relue": true
  }
 };
