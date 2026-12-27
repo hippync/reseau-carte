@@ -2,7 +2,10 @@
 const Fiche = (() => {
 const { parCouche, N, VERIFIE } = Registre, { esc, nb, pastille, cles, sources, liste } = UI, $ = id => document.getElementById(id), boite = $('fiche'), corps = $('corps-fiche');
 const REPERES = [['preuves', 'À garder'], ['delai', 'Délai'], ['contact', 'À qui parler'], ['cout', 'Coût']];
-function peindre(html) { Confort.taire(); corps.innerHTML = html; boite.hidden = false; corps.scrollTop = 0; }
+let part = 0;      /* la fiche glisse vers la sortie avant de disparaître */
+const cacher = () => { clearTimeout(part); part = 0; boite.classList.remove('sort'); boite.inert = false; boite.hidden = true; corps.innerHTML = ''; };
+function peindre(html) { if (part) cacher(); Confort.taire(); corps.innerHTML = html; boite.hidden = false; corps.scrollTop = 0; }
+function fermer(net) { Confort.taire(); if (net || UI.calme()) cacher(); else if (!boite.hidden && !part) { boite.classList.add('sort'); boite.inert = true; part = setTimeout(cacher, 240); } }
 const ligneDe = (C, i) => `<a class="ligne-de" href="#${C.cle}-${i+1}">${pastille(C.id, i)}<span>${esc(C.lignes[i].nom)}</span></a>`;
 const section = (titre, paires) => paires.length ? `<h3>${titre}</h3>${liste(paires)}` : '';
 function sujet(k) {
@@ -20,5 +23,5 @@ function ligne(C, i) {
     <h3>${nb(ks.length, 'station')} sur cette ligne</h3>${liste(ks)}<a class="bouton" href="#${C.cle}-${suite+1}">Ligne suivante : ${esc(C.lignes[suite].nom)}</a>`);
 }
 const tout = C => peindre(`<h2 tabindex="-1">${C.nom} : tous les sujets</h2>${C.lignes.map((l, i) => `<h3>${ligneDe(C, i)}</h3>${liste(deLigne(C, i))}`).join('')}`);
-return { corps, sujet, ligne, tout, fermer() { Confort.taire(); boite.hidden = true; corps.innerHTML = ''; }, get ouverte() { return !boite.hidden; }, titre: () => corps.querySelector('h2') };
+return { corps, sujet, ligne, tout, fermer, get ouverte() { return !boite.hidden && !part; }, titre: () => corps.querySelector('h2') };
 })();

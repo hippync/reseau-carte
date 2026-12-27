@@ -24,6 +24,15 @@ Sur l'accueil, les noms sont une liste ordinaire à côté du dessin, jamais pos
 - Le site reste clair même sur un appareil en mode sombre. Toute nouvelle fenêtre doit avoir sa couleur de fond.
 - Tout se fait au clavier : la carte suit la station choisie.
 
+## Le mouvement
+
+Un mouvement dit d'où vient une chose ou ce qui vient de changer. Il n'est jamais un décor et ne fait jamais attendre.
+
+- Une station touchée émet une onde, la carte glisse vers elle, la fiche arrive et repart par le même côté.
+- Une fenêtre sort du coin de son bouton. Une case se coche d'un trait. « Écouter » devient « Arrêter ».
+- Si l'appareil demande moins d'animations, tout déplacement devient un fondu. « Sans animation », dans « Affichage », retire aussi le fondu.
+- Pas de confettis, de secousses ni de reflets : on lit ici des sujets sérieux.
+
 ## Où en sont les fiches
 
 | Carte | Fiches écrites |

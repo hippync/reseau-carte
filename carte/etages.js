@@ -38,7 +38,15 @@ function ouvrir(id) {
   accueil.className = 'accueil'+(id ? ' vu '+id : ''); liste.querySelectorAll('a').forEach(a => a.classList.toggle('ici', a.dataset.etage === id));
 }
 /* On voit l'étage s'ouvrir avant d'y entrer. S'il est déjà ouvert, on entre tout de suite. */
-function entrer(id) { const deja = ouvert === id && performance.now() > verrou, va = () => { location.hash = COUCHES.find(C => C.id === id).cle; }; ouvrir(id); if (deja || calme()) va(); else setTimeout(va, 340); }
+function entrer(id) {
+  const deja = ouvert === id && performance.now() > verrou, va = () => { location.hash = COUCHES.find(C => C.id === id).cle; }; ouvrir(id); if (calme()) return va();
+  const monte = remonter(); if (deja && !monte) va(); else setTimeout(va, monte ? 520 : 340);
+}
+/* Au téléphone, l'immeuble peut être plus haut que l'écran : on remonte pour le voir s'ouvrir. */
+function remonter() {
+  const y = accueil.scrollTop; if (y < 1 || svg.parentNode.getBoundingClientRect().top >= accueil.getBoundingClientRect().top) return false;
+  const t0 = performance.now(), pas = t => { const u = Math.min(1, Math.max(0, t-t0)/380); accueil.scrollTop = y*(1-u)**3; if (u < 1) requestAnimationFrame(pas); }; requestAnimationFrame(pas); return true;
+}
 
 /* ---------- De l'immeuble à la carte, et retour ---------- */
 const net = f => { accueil.classList.add('net'); f(); svg.getBoundingClientRect(); accueil.classList.remove('net'); };

@@ -20,7 +20,7 @@ function dessiner(v) {
   const lignes = C.lignes.map((l, i) => { const d = chemin(l.trace), on = garde(i); return `<g data-route="${i}"><path d="${d}" stroke="transparent" stroke-width="44"/><path d="${d}" stroke="${on ? l.couleur : '#CFC6D6'}" stroke-width="17"/><path d="${d}" stroke="#fff" stroke-width="2.6" stroke-dasharray="15 13" opacity=".9"/></g>`; }).join('');
   const correspondances = C.liens.filter(l => l[3]).map(([a, b]) => { const [p, q] = [N[C.id+':'+a], N[C.id+':'+b]], on = !choix || (v.sujet ? [p.k, q.k].includes(v.sujet) : [p.ligne, q.ligne].includes(v.route)), d = `M${p.x} ${p.y}L${q.x} ${q.y}`; return `<path d="${d}" stroke="${on ? '#2A1539' : '#CFC6D6'}" stroke-width="18"/><path d="${d}" stroke="#fff" stroke-width="9"/>`; }).join('');
   const arcs = v.sujet ? N[v.sujet].avec.map(([k]) => `<path d="${arc(N[v.sujet], N[k])}" stroke="#2A1539" stroke-width="2" opacity=".28"/>`).join('') : '';
-  return `<g fill="none" stroke-linecap="round" stroke-linejoin="round">${lignes}${correspondances}${arcs}</g>`;
+  return `<g fill="none" stroke-linecap="round" stroke-linejoin="round">${lignes}${correspondances}<g class="arcs" data-cle="${v.sujet || ''}">${arcs}</g></g>`;
 }
 /* Les stations sans leur nom : sur un plancher de l'immeuble, et pendant que ce plancher se redresse. */
 const points = c => `<g class="points" fill="#fff" stroke="#241330" stroke-width="5">${sujets(c).map(s => `<circle cx="${s.x}" cy="${s.y}" r="10"/>`).join('')}</g>`;
@@ -39,13 +39,13 @@ function surRoute(segs, s, x, y, w, h) {
 function serrer(t) { if (t.offsetHeight < 28) return; const r = document.createRange(); r.selectNodeContents(t); t.style.width = Math.ceil(r.getBoundingClientRect().width)+9+'px'; }
 let mesures = null, faites = 0;
 /* Les noms ne se touchent pas : le sujet choisi d'abord, puis ses voisins. Un nom sans place est caché, son arrêt reste ; en zoomant, il revient. */
-function poser(etiq, cam, c) {
-  const tous = [...etiq.children]; if (mesures?.un !== tous[0]) { mesures = { un: tous[0], segs: [...parCouche[c].lignes.flatMap(l => l.trace.slice(1).map((q, i) => [l.trace[i], q])), ...parCouche[c].liens.filter(l => l[3]).map(l => l.slice(0, 2).map(id => [N[c+':'+id].x, N[c+':'+id].y]))], l: tous.map((e, i) => { const t = e.querySelector('span'); serrer(t); return { e, t, w: t.offsetWidth, h: t.offsetHeight, x: +e.dataset.x, y: +e.dataset.y, borne: !e.dataset.k, ici: !!e.ariaCurrent, loin: e.classList.contains('loin'), i }; }) }; mesures.l.sort((a, b) => b.ici-a.ici || a.loin-b.loin || b.borne-a.borne || a.i-b.i); faites = 0; }
+function poser(etiq, cam, c, s = cam.s) {      /* s : l'échelle d'arrivée. Pendant un trajet, les noms prennent tout de suite leur place finale au lieu de changer de côté en route. */
+  const tous = [...etiq.children]; if (mesures?.un !== tous[0]) { mesures = { un: tous[0], segs: [...parCouche[c].lignes.flatMap(l => l.trace.slice(1).map((q, i) => [l.trace[i], q])), ...parCouche[c].liens.filter(l => l[3]).map(l => l.slice(0, 2).map(id => [N[c+':'+id].x, N[c+':'+id].y]))], l: tous.map((e, i) => { const t = e.querySelector('span'); t.style.width = ''; serrer(t); return { e, t, w: t.offsetWidth, h: t.offsetHeight, x: +e.dataset.x, y: +e.dataset.y, borne: !e.dataset.k, ici: !!e.ariaCurrent, loin: e.classList.contains('loin'), i }; }) }; mesures.l.sort((a, b) => b.ici-a.ici || a.loin-b.loin || b.borne-a.borne || a.i-b.i); faites = 0; }
   for (const o of mesures.l) o.e.style.transform = `translate(${(cam.x+cam.s*o.x).toFixed(1)}px, ${(cam.y+cam.s*o.y).toFixed(1)}px)`;
-  if (Math.abs(faites-cam.s) < .004) return; faites = cam.s;
+  if (Math.abs(faites-s) < .004) return; faites = s;
   /* Les noms mal placés passent en premier à l'essai suivant. On garde le meilleur essai. */
-  const large = etiq.clientWidth, marge = large < 761 ? 35 : Math.max(0, (large-cam.s*(MONDE[2]-MONDE[0]))/2-6); let ordre = mesures.l, mieux = null;
-  for (let essai = 0; essai < 8; essai++) { const r = essayer(ordre, cam.s, marge); if (!mieux || r.prix < mieux.prix) mieux = r; if (!r.mal.length) break; ordre = [...r.mal, ...ordre.filter(o => !r.mal.includes(o))]; }
+  const large = etiq.clientWidth, marge = large < 761 ? 35 : Math.max(0, (large-s*(MONDE[2]-MONDE[0]))/2-6); let ordre = mesures.l, mieux = null;
+  for (let essai = 0; essai < 8; essai++) { const r = essayer(ordre, s, marge); if (!mieux || r.prix < mieux.prix) mieux = r; if (!r.mal.length) break; ordre = [...r.mal, ...ordre.filter(o => !r.mal.includes(o))]; }
   for (const o of mesures.l) { const ok = mieux.places.get(o); o.e.classList.toggle('muet', !ok); if (ok) { o.t.style.transform = `translate(${ok[0].toFixed(1)}px, ${ok[1].toFixed(1)}px)`; o.t.style.textAlign = ok[0] < -o.w ? 'right' : ok[0] === -o.w/2 ? 'center' : 'left'; } }
 }
 function essayer(ordre, s, marge) {
@@ -68,5 +68,5 @@ function cadre(v) {
 }
 /* Au téléphone, ce qu'il faut voir d'abord : le début de la ligne, avec son panneau. */
 const debut = v => { const i = v.route ?? 0, b = boite(sujets(v.champ).filter(s => s.ligne === i).map(s => s.k).slice(0, v.route == null ? 99 : 3), 0, 0), y = parCouche[v.champ].lignes[i].borne[1]; if (v.route == null) { b[1] = Math.min(b[1], y); b[3] = Math.max(b[3], y); } return b; };
-return { dessiner, etiquettes, poser, cadre, debut, points, MONDE, SOL };
+return { dessiner, etiquettes, poser, remesurer() { mesures = null; }, cadre, debut, points, MONDE, SOL };
 })();
