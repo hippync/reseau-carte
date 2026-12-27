@@ -1042,5 +1042,71 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/gouvernement/ministeres-organismes/education/coordonnees-structure/generales",
   "relue": true
+ },
+ "guide-ia": {
+  "titre": "Guide sur l’utilisation de l’IA générative en éducation (PDF)",
+  "organisme": "Ministère de l’Éducation nationale",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/Numerique/guide-utilisation-pedagogique-ethique-legale-IAG.pdf",
+  "relue": true
+ },
+ "ia-education": {
+  "titre": "Documents et outils sur l’intelligence artificielle en éducation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/numerique/intelligence-artificielle/reseau-education/documents-outils-ia",
+  "relue": true
+ },
+ "rapport-education": {
+  "titre": "Rapport annuel de gestion 2024-2025 (PDF)",
+  "organisme": "Ministère de l’Éducation nationale",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/education/rapport-annuel/MEQ_RAG_2024-2025.pdf",
+  "relue": true
+ },
+ "bac-enseignement": {
+  "titre": "Baccalauréats adaptés aux enseignants non légalement qualifiés, 13 février 2026",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/de-nouveaux-baccalaureats-en-enseignement-adaptes-aux-enseignants-non-legalement-qualifies-68517",
+  "relue": true
+ },
+ "peica": {
+  "titre": "Compétences des 16 à 65 ans : faits saillants du PEICA 2022 (PDF)",
+  "organisme": "Ministère de l’Éducation nationale",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/recherches/Faits_saillants_peica_2022.pdf",
+  "relue": true
+ },
+ "pacte": {
+  "titre": "Cadre du programme d’action communautaire en éducation, PACTE (PDF)",
+  "organisme": "Ministère de l’Éducation nationale",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/soutien-eleves/Cadre-normatif-PACTE.pdf",
+  "relue": true
+ },
+ "lecture-enfants": {
+  "titre": "Développer les habitudes de lecture des enfants",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/accompagnement-soutien-eleves/habitudes-lecture-enfants",
+  "relue": true
+ },
+ "defavorisation": {
+  "titre": "Indices de défavorisation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/indicateurs-statistiques/prescolaire-primaire-secondaire/indices-defavorisation",
+  "relue": true
+ },
+ "ecoles-etat": {
+  "titre": "Plans annuels de gestion des infrastructures 2026-2027 (PDF)",
+  "organisme": "Secrétariat du Conseil du trésor",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/secretariat-du-conseil-du-tresor/publications-adm/budgets/2026-2027/7_plans_annuels_gestion_investissements.pdf",
+  "relue": true
+ },
+ "infrastructures-plan": {
+  "titre": "Plan québécois des infrastructures 2026-2036 (PDF)",
+  "organisme": "Secrétariat du Conseil du trésor",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/secretariat-du-conseil-du-tresor/publications-adm/budgets/2026-2027/6_plan_quebecois_infrastructures.pdf",
+  "relue": true
+ },
+ "ecoles-investissements": {
+  "titre": "Investissements dans les infrastructures scolaires",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/infrastructures-scolaires/investissements-infrastructures",
+  "relue": true
  }
 };

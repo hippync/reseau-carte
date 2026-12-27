@@ -40,7 +40,7 @@ Un mouvement dit d'où vient une chose ou ce qui vient de changer. Il n'est jama
 | Finance | 36 sur 36 |
 | Santé | 36 sur 36 |
 | Logement | 25 sur 35 |
-| Éducation | 30 sur 36 |
+| Éducation | 36 sur 36 |
 | Droits | 16 sur 26 |
 
 Un sujet sans fiche est en pointillé, « prévue ».

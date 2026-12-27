@@ -1747,7 +1747,83 @@
    "ligne": 5,
    "x": 1610,
    "y": 690,
-   "cote": "g"
+   "cote": "g",
+   "motsCles": "intelligence artificielle ChatGPT robot conversationnel devoirs triche plagiat cellulaire téléphone écran ordinateur tablette Internet",
+   "question": "Mon enfant peut-il utiliser l’IA pour ses devoirs ?",
+   "definition": "Ça dépend du travail et des règles de son école. L’enseignant doit dire ce qui est permis et ce qui ne l’est pas. En cas de doute, on demande avant.",
+   "points": [
+    "Si l’IA est permise, l’élève doit le dire clairement et vérifier ce qu’elle écrit.",
+    "On ne donne jamais son nom, son adresse ni d’autres renseignements personnels à une IA.",
+    "Pour le cellulaire, il faut lire les règles de conduite de l’école."
+   ],
+   "reperes": {
+    "preuves": "La consigne du travail et les règles de conduite de l’école.",
+    "delai": null,
+    "contact": "L’enseignant, puis la direction. C’est l’organisme scolaire qui choisit les outils permis.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Lire la consigne. Si elle ne parle pas d’IA, poser la question à l’enseignant.",
+     "Commencer seul, puis s’en servir pour comprendre une notion ou trouver des idées, si c’est permis.",
+     "Comparer la réponse avec une autre source. Une IA peut se tromper ou montrer un point de vue biaisé.",
+     "Écrire quel outil a servi, et à quoi.",
+     "Garder ses brouillons. Ils montrent son propre travail."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Ce que dit le guide du Ministère",
+      "sous": "Guide destiné surtout au personnel enseignant, version 2026",
+      "colonnes": [
+       "Sujet",
+       "Ce qui est attendu"
+      ],
+      "lignes": [
+       [
+        "Notes et corrections",
+        "L’IA peut aider, mais l’enseignant garde le jugement et révise le résultat."
+       ],
+       [
+        "Vie privée",
+        "Aucun renseignement personnel, sauf accord des responsables de l’organisme scolaire."
+       ],
+       [
+        "Honnêteté",
+        "L’enseignant explique les usages acceptables et non acceptables."
+       ],
+       [
+        "Choix des outils",
+        "Seulement ceux que l’organisme scolaire autorise."
+       ]
+      ]
+     }
+    ],
+    "exemple": "Un élève ne comprend pas les fractions. Son enseignante permet l’IA pour réviser, mais pas pour l’examen. Il demande une autre explication, refait les exercices seul et note l’outil utilisé.",
+    "confondre": [
+     [
+      "Aide et réponse toute faite",
+      "Demander une explication peut aider à apprendre. Remettre un texte écrit par l’IA comme si c’était le sien pose un problème d’honnêteté."
+     ],
+     [
+      "IA générative et autres IA",
+      "L’IA générative crée du texte ou des images. D’autres systèmes analysent des données. En 2024-2025, 57 % des centres de services scolaires et des commissions scolaires en avaient déployé un pour aider à prévenir le décrochage."
+     ]
+    ],
+    "mots": [
+     [
+      "IA générative",
+      "Un outil qui crée un texte, une image ou un son à partir d’une demande."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "guide-ia",
+    "ia-education",
+    "rapport-education",
+    "conseil-pouvoirs"
+   ]
   },
   {
    "id": "penurie-d-enseignants",
@@ -1755,7 +1831,81 @@
    "ligne": 5,
    "x": 1610,
    "y": 610,
-   "cote": "g"
+   "cote": "g",
+   "motsCles": "manque de profs remplaçant suppléant non légalement qualifié NLQ tolérance d’engagement brevet enseigner sans diplôme postes à pourvoir",
+   "question": "L’école ne trouve pas d’enseignant qualifié. Qui peut alors donner le cours ?",
+   "definition": "Une personne sans autorisation d’enseigner, si le ministre le permet. Cette permission temporaire et exceptionnelle s’appelle une tolérance d’engagement.",
+   "points": [
+    "L’école doit d’abord être incapable de trouver une personne qualifiée.",
+    "Le Ministère compte ces personnes, et les postes où personne n’est assigné, dans son tableau de bord.",
+    "Pour une inquiétude sur les apprentissages, on parle à l’enseignant, puis à la direction."
+   ],
+   "reperes": {
+    "preuves": "Vos notes : ce que l’enfant n’a pas vu ou ne comprend pas.",
+    "delai": null,
+    "contact": "La direction de l’école.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Parler à la personne qui enseigne. Demander ce qui a été vu et ce qui s’en vient.",
+     "Au besoin, demander à la direction comment les apprentissages seront suivis.",
+     "Demander quelle aide existe à l’école : tutorat, récupération, soutien à l’élève.",
+     "Pour enseigner soi-même, se renseigner sur les parcours universitaires qui mènent au brevet."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Former plus d’enseignants",
+      "sous": "Résultats du Ministère pour 2024-2025",
+      "colonnes": [
+       "Mesure",
+       "Résultat",
+       "Cible"
+      ],
+      "lignes": [
+       [
+        "Nouvelles inscriptions dans une voie rapide vers le brevet",
+        "976",
+        "1 500"
+       ],
+       [
+        "Hausse des étudiants en enseignement",
+        "2,4 % (provisoire)",
+        "4 %"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une classe change d’enseignant deux fois avant Noël. Un parent écrit à la direction. Il demande quelles notions ont été vues et si du tutorat est offert. Il ne vise pas la personne en poste, il cherche un suivi.",
+    "confondre": [
+     [
+      "Poste à pourvoir et enseignant non qualifié",
+      "Un poste est à pourvoir quand personne n’y est assigné. S’il est occupé par une personne sans autorisation, il ne compte plus comme poste à pourvoir."
+     ],
+     [
+      "Le chiffre d’août et celui de l’hiver",
+      "Le nombre de postes à pourvoir change pendant l’année. Pour comparer, il faut prendre la même date."
+     ]
+    ],
+    "mots": [
+     [
+      "Tolérance d’engagement",
+      "La permission temporaire d’engager une personne qui n’a pas d’autorisation d’enseigner."
+     ],
+     [
+      "Brevet d’enseignement",
+      "L’autorisation permanente d’enseigner au Québec."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "tableau-education",
+    "rapport-education",
+    "bac-enseignement",
+    "tutorat"
+   ]
   },
   {
    "id": "litteratie",
@@ -1763,7 +1913,106 @@
    "ligne": 5,
    "x": 1490,
    "y": 500,
-   "cote": "b"
+   "cote": "b",
+   "motsCles": "lire écrire lecture analphabétisme alphabétisation analphabète difficulté adultes Info-Alpha PEICA comprendre un texte",
+   "question": "Où apprendre à mieux lire et écrire quand on est adulte ?",
+   "definition": "Dans un centre d’éducation des adultes ou un organisme communautaire d’alphabétisation. La littératie, c’est la capacité de comprendre et d’utiliser des textes dans la vie de tous les jours.",
+   "points": [
+    "Au centre d’éducation des adultes, l’alphabétisation est gratuite pour les résidents du Québec.",
+    "Info-Alpha est une ligne d’écoute et de référence pour les adultes qui ont de la difficulté à lire, à écrire ou à compter.",
+    "Au Québec, environ un adulte sur cinq a des capacités très limitées en lecture, selon une enquête de 2022-2023."
+   ],
+   "reperes": {
+    "preuves": null,
+    "delai": "En formation générale des adultes, on peut s’inscrire en tout temps pendant l’année scolaire.",
+    "contact": "Le centre de services scolaire de sa région, ou la ligne Info-Alpha.",
+    "cout": "Gratuit au centre d’éducation des adultes, pour les résidents du Québec."
+   },
+   "complet": {
+    "etapes": [
+     "En parler à une personne de confiance. Elle peut faire le premier appel avec vous.",
+     "Dire ce qu’on veut faire : lire une lettre, aider son enfant, passer un permis, trouver un emploi.",
+     "Choisir le lieu : un centre d’éducation des adultes, ou un organisme communautaire, moins formel.",
+     "Pour les enfants, lire ensemble souvent, même des textes courts : une recette, une carte, une bande dessinée."
+    ],
+    "schemas": [
+     {
+      "type": "barres",
+      "titre": "La lecture chez les adultes du Québec",
+      "sous": "16 à 65 ans, enquête PEICA, 2022-2023",
+      "lignes": [
+       {
+        "nom": "Niveau 1 ou moins",
+        "valeur": 22,
+        "affiche": "22 %"
+       },
+       {
+        "nom": "Niveau 2",
+        "valeur": 30,
+        "affiche": "30 %"
+       },
+       {
+        "nom": "Niveaux 3, 4 et 5",
+        "valeur": 48,
+        "affiche": "48 %"
+       }
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "La lecture en 4e année du primaire",
+      "sous": "Élèves qui ont 70 % ou plus à l’épreuve, écoles publiques francophones",
+      "colonnes": [
+       "Année",
+       "Résultat"
+      ],
+      "lignes": [
+       [
+        "2022-2023",
+        "57,2 %"
+       ],
+       [
+        "2023-2024",
+        "61,5 %"
+       ],
+       [
+        "2024-2025",
+        "69,4 % (provisoire)"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Un livreur évite les formulaires depuis des années. Sa sœur appelle avec lui un centre d’éducation des adultes. Il commence deux soirs par semaine. Son but : lire seul les lettres de l’école de sa fille.",
+    "confondre": [
+     [
+      "Niveau bas et ne pas savoir lire",
+      "L’enquête place les gens sur une échelle. Elle ne sépare pas ceux qui savent lire de ceux qui ne savent pas."
+     ],
+     [
+      "Niveau 3 et note de passage",
+      "On présente souvent le niveau 3 comme un minimum. L’enquête elle-même ne fixe aucun seuil pour dire qu’une personne est compétente ou non."
+     ]
+    ],
+    "mots": [
+     [
+      "Littératie",
+      "La capacité de comprendre, d’évaluer et d’utiliser des textes écrits."
+     ],
+     [
+      "Alphabétisation",
+      "L’apprentissage de la lecture, de l’écriture et du calcul de base."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "peica",
+    "pacte",
+    "formation-adultes",
+    "gratuite-regles",
+    "lecture-enfants",
+    "rapport-education"
+   ]
   },
   {
    "id": "reussite",
@@ -1771,7 +2020,126 @@
    "ligne": 5,
    "x": 1370,
    "y": 640,
-   "cote": "d"
+   "cote": "d",
+   "motsCles": "taux de diplomation qualification garçons filles EHDAA diplôme statistiques cohorte sept ans",
+   "question": "Combien de jeunes obtiennent un diplôme au secondaire ?",
+   "definition": "Environ quatre sur cinq. Parmi les élèves entrés au secondaire en 2018, 82,2 % avaient un premier diplôme ou une première qualification sept ans plus tard. Ce chiffre de 2024-2025 est provisoire.",
+   "points": [
+    "Le taux bouge peu depuis les élèves entrés vers 2010, sauf pour deux groupes touchés par la fermeture des écoles en 2020.",
+    "Les filles réussissent plus souvent que les garçons.",
+    "Le reste n’a pas toujours abandonné : une partie de ces jeunes étudient encore."
+   ],
+   "reperes": {
+    "preuves": "Le bulletin et le relevé des apprentissages de l’élève.",
+    "delai": "Le Ministère publie le taux officiel chaque année, en mai.",
+    "contact": "Pour un élève en difficulté : l’enseignant, puis la direction.",
+    "cout": "Les services de soutien à l’élève sont gratuits à l’école publique."
+   },
+   "complet": {
+    "etapes": [
+     "Le Ministère forme un groupe avec tous les élèves qui entrent au secondaire la même année.",
+     "Il suit ce groupe pendant cinq, six et sept ans.",
+     "Il compte les diplômes et les qualifications obtenus à l’école secondaire, à l’éducation des adultes ou en formation professionnelle.",
+     "Il compare le résultat avec sa cible : 85,4 % pour 2024-2025, et 86,8 % pour 2026-2027."
+    ],
+    "schemas": [
+     {
+      "type": "barres",
+      "titre": "Diplôme ou qualification après sept ans",
+      "sous": "Élèves entrés en 2018, résultats provisoires de 2024-2025",
+      "legende": [
+       "Diplôme ou qualification",
+       "Pas encore, ou pas du tout"
+      ],
+      "lignes": [
+       {
+        "nom": "Ensemble",
+        "valeur": 100,
+        "part": 82.2,
+        "affiche": "82,2 %"
+       },
+       {
+        "nom": "Filles",
+        "valeur": 100,
+        "part": 85.9,
+        "affiche": "85,9 %"
+       },
+       {
+        "nom": "Garçons",
+        "valeur": 100,
+        "part": 78.6,
+        "affiche": "78,6 %"
+       },
+       {
+        "nom": "Élèves ordinaires, école publique",
+        "valeur": 100,
+        "part": 86.7,
+        "affiche": "86,7 %"
+       },
+       {
+        "nom": "Élèves handicapés ou en difficulté, école publique",
+        "valeur": 100,
+        "part": 60.9,
+        "affiche": "60,9 %"
+       }
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Le taux dans le temps",
+      "colonnes": [
+       "Entrée au secondaire",
+       "Taux après sept ans"
+      ],
+      "lignes": [
+       [
+        "2002",
+        "71,9 %"
+       ],
+       [
+        "2010",
+        "80,9 %"
+       ],
+       [
+        "2016",
+        "84,3 %"
+       ],
+       [
+        "2018",
+        "82,2 % (provisoire)"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une élève quitte l’école en 5e secondaire sans diplôme. Deux ans plus tard, elle obtient un diplôme d’études professionnelles. Elle compte dans le taux après sept ans, mais pas dans le taux après cinq ans.",
+    "confondre": [
+     [
+      "Diplôme et qualification",
+      "Un diplôme, comme le DES ou le DEP, vient d’un programme complet. Une qualification est un certificat, par exemple pour un métier semi-spécialisé."
+     ],
+     [
+      "Taux après sept ans et décrochage",
+      "Le premier suit un groupe pendant des années. Le second compte les départs d’une seule année. L’un n’est pas l’inverse de l’autre."
+     ]
+    ],
+    "mots": [
+     [
+      "Taux de diplomation et de qualification",
+      "La part des élèves d’un même groupe qui ont obtenu un premier diplôme ou une première qualification."
+     ],
+     [
+      "Cohorte",
+      "Un groupe d’élèves entrés au secondaire la même année."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "rapport-education",
+    "tableau-education",
+    "pacte",
+    "gratuite-scolaire"
+   ]
   },
   {
    "id": "inegalites-scolaires",
@@ -1779,7 +2147,100 @@
    "ligne": 5,
    "x": 1370,
    "y": 722,
-   "cote": "d"
+   "cote": "d",
+   "motsCles": "pauvreté milieu défavorisé IMSE indice défavorisation rang décile faible revenu repas école frais injustice",
+   "question": "Toutes les écoles reçoivent-elles la même aide ?",
+   "definition": "Non. Le Ministère classe les écoles publiques selon la situation des familles. Ce classement sert à répartir une partie de l’argent selon les besoins.",
+   "points": [
+    "En 2025-2026, 879 écoles étaient considérées comme défavorisées. Elles accueillaient 30,1 % des élèves du réseau public.",
+    "L’indice regarde surtout la scolarité des mères, puis l’emploi des parents.",
+    "Un parent qui ne peut pas payer une activité peut en parler à l’école. Elle doit prévoir des mesures pour que chaque élève y ait accès."
+   ],
+   "reperes": {
+    "preuves": "La facture détaillée de l’école.",
+    "delai": null,
+    "contact": "La direction de l’école. Le conseil d’établissement approuve les frais.",
+    "cout": "Les services éducatifs de l’école publique sont gratuits. Certains services et du matériel peuvent être facturés."
+   },
+   "complet": {
+    "etapes": [
+     "Le recensement donne la situation des familles de chaque petit secteur.",
+     "Le Ministère calcule un indice pour chaque école publique, selon le milieu de ses élèves.",
+     "Il classe les écoles du rang 1 au rang 10. Les rangs 8, 9 et 10 sont dits défavorisés.",
+     "Ce rang aide à répartir de l’argent et à cibler des écoles."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Ce que mesure l’indice",
+      "sous": "Indice de milieu socioéconomique (IMSE)",
+      "colonnes": [
+       "Donnée sur les familles",
+       "Poids"
+      ],
+      "lignes": [
+       [
+        "Mère sans diplôme",
+        "Deux tiers"
+       ],
+       [
+        "Parents sans emploi",
+        "Un tiers"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Les écoles défavorisées",
+      "sous": "Réseau public, 2025-2026",
+      "colonnes": [
+       "Niveau",
+       "Écoles",
+       "Élèves"
+      ],
+      "lignes": [
+       [
+        "Primaire",
+        "675",
+        "158 089"
+       ],
+       [
+        "Secondaire",
+        "204",
+        "118 906"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une sortie scolaire coûte 35 $. Un père a perdu son emploi. Il écrit à la direction, sans donner tous les détails. L’école lui explique l’aide prévue pour que son fils participe.",
+    "confondre": [
+     [
+      "Rang d’une école et qualité de l’école",
+      "Le rang décrit le milieu des familles. Il ne dit rien sur la qualité de l’enseignement."
+     ],
+     [
+      "Changement de rang et changement de quartier",
+      "En 2025-2026, le calcul est passé au recensement de 2021. Beaucoup de rangs ont changé d’un coup, en partie à cause de ces nouvelles données."
+     ]
+    ],
+    "mots": [
+     [
+      "Indice de milieu socioéconomique",
+      "Le calcul qui situe une école publique selon la scolarité des mères et l’emploi des parents. On dit aussi IMSE."
+     ],
+     [
+      "Milieu défavorisé",
+      "Un secteur où plus de familles ont peu de scolarité ou sont sans emploi."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "defavorisation",
+    "gratuite-regles",
+    "frais-scolaires",
+    "conseil-pouvoirs"
+   ]
   },
   {
    "id": "ecoles-a-renover",
@@ -1787,7 +2248,107 @@
    "ligne": 5,
    "x": 1370,
    "y": 803,
-   "cote": "d"
+   "cote": "d",
+   "motsCles": "école vétuste état des bâtiments moisissure ventilation qualité de l’air travaux réparation cote A B C D E infrastructures construction",
+   "question": "Dans quel état sont les écoles du Québec ?",
+   "definition": "Un peu moins de la moitié du parc scolaire est dans un état satisfaisant ou mieux : 47 % en février 2026. Le reste est en mauvais ou en très mauvais état.",
+   "points": [
+    "Le réseau compte environ 4 100 immeubles, qui ont en moyenne 53 ans.",
+    "Québec prévoit 23,5 milliards de dollars en 10 ans, dont 78 % pour maintenir les bâtiments actuels.",
+    "Un problème dans une classe ? On avertit la direction. Le bâtiment appartient au centre de services scolaire."
+   ],
+   "reperes": {
+    "preuves": "Des photos, les dates et une copie de vos messages.",
+    "delai": null,
+    "contact": "La direction de l’école, puis le centre de services scolaire.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Le centre de services scolaire inspecte ses bâtiments et note les travaux à faire d’ici cinq ans.",
+     "On compare le coût de ces travaux à ce que coûterait le remplacement du bâtiment.",
+     "Le bâtiment reçoit une cote de A à E. Au-delà de 15 %, il est en mauvais état.",
+     "Le gouvernement réserve l’argent dans son plan sur 10 ans. Les travaux sont choisis selon les besoins."
+    ],
+    "schemas": [
+     {
+      "type": "barres",
+      "titre": "L’état du parc scolaire",
+      "sous": "Part de la valeur des immeubles, février 2026",
+      "lignes": [
+       {
+        "nom": "Satisfaisant ou mieux (A, B, C)",
+        "valeur": 47,
+        "affiche": "47 %"
+       },
+       {
+        "nom": "Mauvais (D)",
+        "valeur": 35,
+        "affiche": "35 %"
+       },
+       {
+        "nom": "Très mauvais (E)",
+        "valeur": 18,
+        "affiche": "18 %"
+       }
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Primaire et secondaire",
+      "sous": "Part de la valeur des immeubles, février 2026",
+      "colonnes": [
+       "Écoles",
+       "Satisfaisant ou mieux",
+       "Mauvais ou très mauvais"
+      ],
+      "lignes": [
+       [
+        "Préscolaires et primaires",
+        "53 %",
+        "47 %"
+       ],
+       [
+        "Secondaires",
+        "39 %",
+        "61 %"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une mère remarque une tache d’humidité au plafond de la classe. Elle envoie une photo à la direction et demande si le centre de services scolaire a été averti. Elle note la date et la réponse.",
+    "confondre": [
+     [
+      "Mauvais état et danger",
+      "La cote compare des coûts de travaux. À elle seule, elle ne dit pas si une classe est dangereuse."
+     ],
+     [
+      "47 % du parc et 47 % des écoles",
+      "Le calcul se fait selon la valeur des immeubles, pas selon leur nombre. Une grande école pèse donc plus qu’une petite."
+     ],
+     [
+      "39 % en 2023 et 47 % en 2026",
+      "La hausse ne vient pas seulement des travaux : la méthode de calcul a aussi changé."
+     ]
+    ],
+    "mots": [
+     [
+      "Déficit de maintien d’actifs",
+      "Le coût estimé pour remettre les bâtiments en bon état. Pour les écoles : 9,8 milliards de dollars en février 2026."
+     ],
+     [
+      "Indice d’état",
+      "Une cote de A, très bon, à E, très mauvais, donnée à un bâtiment public."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "ecoles-etat",
+    "infrastructures-plan",
+    "ecoles-investissements",
+    "rapport-education"
+   ]
   }
  ],
  "liens": [
@@ -1863,7 +2424,8 @@
   ],
   [
    "penurie-d-enseignants",
-   "decrochage"
+   "ministere-de-l-education",
+   "C’est le ministre qui permet d’engager une personne sans autorisation d’enseigner."
   ],
   [
    "financement-des-ecoles",
@@ -1889,7 +2451,8 @@
   ],
   [
    "inegalites-scolaires",
-   "prets-et-bourses"
+   "prets-et-bourses",
+   "Cette aide permet d’étudier quand les moyens manquent."
   ],
   [
    "maternelle-4-ans",
@@ -2016,6 +2579,36 @@
    "ministere-de-l-education",
    "diplome-d-etudes-secondaires",
    "C’est le Ministère qui délivre les preuves d’études du secondaire."
+  ],
+  [
+   "numerique-et-ia",
+   "bulletin-et-examens",
+   "L’IA peut aider à corriger, mais l’enseignant garde le jugement sur la note."
+  ],
+  [
+   "litteratie",
+   "formation-continue",
+   "L’alphabétisation fait partie des services offerts aux adultes."
+  ],
+  [
+   "litteratie",
+   "primaire",
+   "L’épreuve de lecture de 4e année sert à suivre les progrès des élèves."
+  ],
+  [
+   "reussite",
+   "diplome-d-etudes-secondaires",
+   "Ce diplôme compte dans le taux, tout comme les diplômes de métier et les qualifications."
+  ],
+  [
+   "inegalites-scolaires",
+   "conseil-d-etablissement",
+   "Le conseil doit prévoir des mesures pour que chaque élève ait accès aux activités payantes."
+  ],
+  [
+   "ecoles-a-renover",
+   "centre-de-services-scolaire",
+   "Le centre est propriétaire des écoles et planifie les travaux."
   ]
  ]
 };
