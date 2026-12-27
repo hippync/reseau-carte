@@ -155,7 +155,10 @@
    "nom": "Grands enjeux",
    "couleur": "#364A5E",
    "trace": [
-    [600, 680],
+    [
+     600,
+     680
+    ],
     [
      900,
      680
@@ -170,7 +173,10 @@
     ]
    ],
    "encre": "#364A5E",
-   "borne": [700, 580]
+   "borne": [
+    700,
+    580
+   ]
   }
  ],
  "stations": [
@@ -316,7 +322,7 @@
    "points": [
     "La hausse s’annonce par un avis écrit. Pour un bail de 12 mois ou plus, il est donné entre 3 et 6 mois avant la fin du bail.",
     "En général, on peut refuser et garder son logement. Il y a des exceptions, comme certaines coopératives et certains immeubles de cinq ans ou moins.",
-    "Pour calculer un loyer de 2026, le pourcentage de base du Tribunal est de 3,1 % si l’avis a été donné à compter du 1er janvier 2026. Des hausses de taxes ou de gros travaux peuvent s’ajouter. Ce pourcentage change chaque année.",
+    "Pour calculer un loyer de 2026, le pourcentage de base du Tribunal est de 3,1 % si l’avis a été donné à compter du 1er janvier 2026. Des hausses de taxes ou de gros travaux peuvent s’ajouter. Le Tribunal publie le nouveau pourcentage chaque année, en janvier.",
     "Le Tribunal offre un outil de calcul en ligne pour aider les deux parties à s’entendre."
    ],
    "reperes": {
@@ -325,11 +331,97 @@
     "contact": "Le Tribunal administratif du logement : 1 800 683-2245.",
     "cout": null
    },
-   "verifie": "2026-12-26",
+   "complet": {
+    "etapes": [
+     "Noter la date où l’avis est reçu. Il doit être écrit, et indiquer la hausse et le délai d’un mois pour la refuser.",
+     "Faire le calcul avec l’outil du Tribunal. Demander au propriétaire les chiffres utiles : taxes, assurances et gros travaux.",
+     "Répondre par écrit dans le mois. Trois choix : accepter, refuser et rester, ou partir à la fin du bail.",
+     "Après un refus, le propriétaire a un mois pour s’adresser au Tribunal. S’il ne le fait pas, le bail se renouvelle au même loyer.",
+     "En attendant la décision, continuer de payer le loyer actuel. Les deux parties peuvent encore s’entendre, même devant le Tribunal."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Quand l’avis doit-il arriver ?",
+      "colonnes": [
+       "Le bail",
+       "L’avis du propriétaire"
+      ],
+      "lignes": [
+       [
+        "12 mois ou plus",
+        "Entre 3 et 6 mois avant la fin"
+       ],
+       [
+        "Moins de 12 mois",
+        "Entre 1 et 2 mois avant la fin"
+       ],
+       [
+        "Sans date de fin",
+        "Entre 1 et 2 mois avant le changement"
+       ],
+       [
+        "Une chambre",
+        "Entre 10 et 20 jours avant la fin ou le changement"
+       ]
+      ]
+     },
+     {
+      "type": "calcul",
+      "titre": "Le Tribunal a tranché : combien payer ?",
+      "sous": "Un exemple du Tribunal, pour un bail renouvelé le 1er juillet",
+      "lignes": [
+       [
+        "800 $",
+        "Loyer payé en attendant"
+       ],
+       [
+        "820 $",
+        "Loyer fixé par la décision du 8 septembre"
+       ],
+       [
+        "4 × 20 $",
+        "Différence pour juillet, août, septembre et octobre"
+       ],
+       [
+        "80 $",
+        "À payer le 9 octobre, en une fois"
+       ]
+      ]
+     }
+    ],
+    "exemple": "En janvier 2026, Karim paie 1 000 $ et reçoit un avis de hausse de 60 $. Avec le pourcentage de base de 3,1 %, l’outil arrive à 31 $. Il n’y a pas eu de gros travaux et les taxes ont peu bougé. Karim refuse par écrit et propose 31 $. Le propriétaire accepte.",
+    "confondre": [
+     [
+      "Refuser et payer moins à coup sûr",
+      "Le Tribunal fait son propre calcul. Le loyer fixé peut dépasser la hausse demandée au départ."
+     ],
+     [
+      "Le silence, selon l’avis",
+      "Pour une hausse, ne pas répondre veut dire oui. Pour une reprise de logement, ne pas répondre veut dire non."
+     ]
+    ],
+    "mots": [
+     [
+      "Pourcentage de base",
+      "Le point de départ du calcul. Il suit la moyenne de l’inflation au Québec sur trois ans."
+     ],
+     [
+      "Fixation de loyer",
+      "La décision du Tribunal sur le montant du loyer."
+     ],
+     [
+      "Dépenses d’immobilisation",
+      "De gros travaux, comme un toit ou des fenêtres. Seuls les locataires qui en profitent en paient une part."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "tal-hausse",
     "tal-avis",
-    "tal-pourcentages"
+    "tal-pourcentages",
+    "tal-reprise"
    ]
   },
   {
@@ -346,9 +438,72 @@
     "Une clause de solidarité, si elle est écrite, peut rendre chacun responsable du loyer complet.",
     "Le propriétaire a droit au loyer au complet. Après trois semaines de retard, le bail peut être résilié pour tous."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Le bail, l’entente écrite entre colocataires et la preuve de ce que chacun a payé.",
+    "delai": "Pour partir à la fin d’un bail de 12 mois ou plus : prévenir le propriétaire entre 3 et 6 mois avant. Si un avis de hausse est arrivé : un mois pour répondre.",
+    "contact": "Le Tribunal administratif du logement : 1 800 683-2245.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Décider qui signe le bail. Une personne qui habite là sans l’avoir signé n’a pas de contrat avec le propriétaire.",
+     "Chercher une clause de solidarité dans le bail et en parler avant de signer.",
+     "Écrire une entente entre colocataires : part du loyer, électricité, meubles, assurance, tâches et départ de l’un d’eux.",
+     "Répondre chacun pour soi à un avis de hausse. Si une seule personne refuse, le propriétaire doit s’adresser au Tribunal pour faire fixer le loyer au complet.",
+     "Avant de partir, prévenir le propriétaire et ses colocataires. À la fin du bail, la personne qui reste devient seule responsable du loyer."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Un loyer de 600 $, à deux",
+      "sous": "Un exemple du Tribunal",
+      "colonnes": [
+       "La situation",
+       "Maximum par personne"
+      ],
+      "lignes": [
+       [
+        "Sans clause de solidarité",
+        "300 $, sa part"
+       ],
+       [
+        "Avec une clause de solidarité",
+        "600 $, le loyer complet"
+       ],
+       [
+        "Colocataires mariés",
+        "600 $ : en principe, la solidarité est automatique"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Maya et Théo louent à deux, sans clause de solidarité. Théo ne paie plus. Maya ne doit que sa part. Mais après plus de trois semaines de retard, le propriétaire peut demander la fin du bail pour les deux. Maya paie donc la part de Théo pour garder le logement, puis la lui réclame.",
+    "confondre": [
+     [
+      "Colocataire et occupant",
+      "Le colocataire a un bail avec le propriétaire. L’occupant n’en a pas : ses droits viennent de son entente avec les locataires."
+     ],
+     [
+      "Mésentente et fin du bail",
+      "Ne plus s’entendre ne met pas fin au bail. Pour partir plus tôt, on peut chercher quelqu’un qui reprend sa part, avec l’accord du propriétaire et des colocataires."
+     ]
+    ],
+    "mots": [
+     [
+      "Clause de solidarité",
+      "Une phrase du bail qui permet de réclamer le loyer complet à une seule personne."
+     ],
+     [
+      "Convention de colocation",
+      "L’entente écrite entre les personnes qui partagent un logement."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "colocation"
+    "colocation",
+    "tal-avis",
+    "tal-cession"
    ]
   },
   {
@@ -366,11 +521,90 @@
     "À la fin, le bail se renouvelle en général automatiquement.",
     "Céder son bail libère le locataire. Sous-louer, non : il reste responsable."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Le bail signé, l’avis sur le loyer payé avant vous et les preuves de paiement. Le Tribunal conseille de garder ces preuves 3 ans.",
+    "delai": "Pour contester un loyer plus haut que celui de l’avis : 10 jours après la signature. Si l’avis n’a pas été remis : deux mois après le début du bail.",
+    "contact": "Le Tribunal administratif du logement : 1 800 683-2245.",
+    "cout": "À la signature, un mois de loyer au maximum."
+   },
+   "complet": {
+    "etapes": [
+     "Demander le formulaire obligatoire. Si l’entente est verbale, le propriétaire doit remettre un document appelé « Écrit obligatoire » dans les 10 jours.",
+     "Lire la section G. Elle indique le loyer le plus bas payé dans les 12 mois avant le début du bail.",
+     "Lire la section F. Dans une coopérative ou un immeuble de cinq ans ou moins, elle peut limiter le droit de faire fixer le loyer par le Tribunal.",
+     "Payer le premier mois, rien de plus. Le propriétaire ne peut exiger ni dépôt de garantie, ni dépôt pour les clés, ni chèques postdatés.",
+     "S’entendre par écrit sur le jour, le lieu et la façon de payer. Demander un reçu.",
+     "Pour partir avant la fin, chercher une entente écrite avec le propriétaire. Sinon, céder son bail ou sous-louer."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Céder son bail ou sous-louer ?",
+      "sous": "Dans les deux cas, on avise le propriétaire par écrit",
+      "colonnes": [
+       "La question",
+       "Céder",
+       "Sous-louer"
+      ],
+      "lignes": [
+       [
+        "Peut-on revenir ?",
+        "Non",
+        "Oui"
+       ],
+       [
+        "Qui répond du loyer ?",
+        "La personne qui reprend le bail",
+        "Le locataire de départ"
+       ],
+       [
+        "Quel prix demander ?",
+        "Rien : la cession est gratuite",
+        "Pas plus que son propre loyer, sauf pour des services ou des meubles"
+       ],
+       [
+        "Le propriétaire ne répond pas en 15 jours ?",
+        "Il est considéré comme d’accord",
+        "Il est considéré comme d’accord"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Lina signe un bail à 1 150 $ par mois. La section G indique que le loyer le plus bas de la dernière année était de 900 $. Lina a 10 jours après la signature pour demander au Tribunal de fixer le loyer.",
+    "confondre": [
+     [
+      "« Briser » son bail",
+      "Un avis de trois mois ne suffit pas. Acheter une maison, se séparer ou changer d’emploi ne permet pas d’imposer la fin du bail. La loi prévoit quatre situations, comme l’attribution d’un HLM ou la violence conjugale."
+     ],
+     [
+      "Fin du bail et départ",
+      "Le bail se renouvelle tout seul. Pour partir, il faut prévenir le propriétaire dans les délais."
+     ]
+    ],
+    "mots": [
+     [
+      "Locateur",
+      "Le mot de la loi pour le propriétaire qui loue un logement."
+     ],
+     [
+      "Reconduction",
+      "Le renouvellement du bail."
+     ],
+     [
+      "Cession de bail",
+      "Donner son bail à une autre personne, qui prend sa place pour de bon."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "bail",
     "loyer",
-    "depot-garantie"
+    "depot-garantie",
+    "tal-formulaire-bail",
+    "tal-nouveau-locataire",
+    "tal-cession",
+    "tal-avis"
    ]
   },
   {
@@ -384,11 +618,100 @@
    "question": "Qui peut m’aider à chercher ?",
    "definition": "Le Service d’aide à la recherche de logement est gratuit. On le trouve auprès de certains offices d’habitation.",
    "points": [
-    "On peut aussi y apprendre comment demander un logement subventionné ou adapté."
+    "Il est ouvert à tous, peu importe le revenu. Il aide à chercher un logement privé ou subventionné.",
+    "Le 211 peut donner la liste des organismes de votre région qui aident à chercher.",
+    "Le propriétaire peut vérifier votre identité et vos habitudes de paiement. Il ne peut pas exiger votre salaire ni le nom de votre employeur."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Une lettre d’un ancien propriétaire, ou la preuve de paiements réguliers, comme un compte d’électricité.",
+    "delai": null,
+    "contact": "Le service d’aide de votre office d’habitation. Si c’est urgent et que vous l’avez déjà appelé : 1 800 463-4315, à la Société d’habitation du Québec.",
+    "cout": "Le service est gratuit."
+   },
+   "complet": {
+    "etapes": [
+     "Définir ses besoins : nombre de chambres, quartier, transport. Calculer un budget avec l’électricité, le chauffage et l’assurance.",
+     "Créer des alertes sur les sites d’annonces. En parler autour de soi et repérer les affiches « à louer ».",
+     "Appeler le service d’aide à la recherche. S’il n’y en a pas dans sa municipalité et qu’on risque de se retrouver sans logement, appeler l’office d’habitation de sa région.",
+     "Préparer de quoi montrer qu’on paie bien : une lettre, un compte payé régulièrement ou une attestation de sa banque.",
+     "Montrer une pièce d’identité si on la demande, sans la laisser copier ni photographier."
+    ],
+    "schemas": [
+     {
+      "type": "colonnes",
+      "titre": "Ce que le propriétaire peut demander",
+      "sous": "Avant la signature du bail",
+      "colonnes": [
+       {
+        "titre": "Il peut",
+        "lignes": [
+         [
+          "Voir une pièce d’identité",
+          "Pour vérifier votre nom et votre adresse."
+         ],
+         [
+          "Joindre vos anciens propriétaires",
+          "Pour vos habitudes de paiement, avec votre accord."
+         ],
+         [
+          "Faire une enquête de crédit",
+          "Avec votre accord. Nom, adresse et date de naissance suffisent en général."
+         ]
+        ]
+       },
+       {
+        "titre": "Il ne peut pas exiger",
+        "lignes": [
+         [
+          "Une copie de vos cartes",
+          "Ni les numéros du permis de conduire ou de l’assurance maladie."
+         ],
+         [
+          "Votre emploi ou votre salaire",
+          "Ni les coordonnées de votre employeur."
+         ],
+         [
+          "Vos coordonnées bancaires",
+          "Ni un spécimen de chèque."
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "exemple": "Sofia vient d’arriver au Québec et n’a pas de dossier de crédit ici. Un propriétaire veut photocopier son passeport. Elle le lui montre, mais refuse la copie. Elle propose plutôt une lettre de son ancien propriétaire.",
+    "confondre": [
+     [
+      "Choisir et discriminer",
+      "Un propriétaire peut vérifier si vous payez bien. Il ne peut pas vous refuser à cause de votre origine, de vos enfants ou de l’aide sociale."
+     ],
+     [
+      "Aide à la recherche et logement subventionné",
+      "Le service informe et oriente. Pour un loyer lié au revenu, il faut faire une demande de logement subventionné."
+     ]
+    ],
+    "mots": [
+     [
+      "SARL",
+      "Service d’aide à la recherche de logement. Il est offert par des offices d’habitation."
+     ],
+     [
+      "Enquête de crédit",
+      "Une vérification de votre façon de payer vos dettes, auprès d’un bureau de crédit."
+     ],
+     [
+      "Spécimen de chèque",
+      "Un chèque annulé qui montre les numéros de votre compte."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "aide-recherche"
+    "aide-recherche",
+    "recherche-logement",
+    "tal-renseignements",
+    "cdpdj-logement",
+    "cdpdj-annonces"
    ]
   },
   {
@@ -1240,7 +1563,8 @@
   ],
   [
    "hlm",
-   "demenager"
+   "demenager",
+   "Quand on obtient un HLM, on peut mettre fin à son bail en cours."
   ],
   [
    "urbanisme-et-zonage",
@@ -1270,13 +1594,34 @@
   ],
   [
    "allocation-logement",
-   "bail"
+   "bail",
+   "Le bail et les preuves de paiement du loyer sont à garder pour son dossier."
   ],
   [
    "inspection",
    "salubrite",
    "Avant d’acheter ou de louer, l’état du bâtiment se regarde de près.",
    1
+  ],
+  [
+   "bail",
+   "hausse-de-loyer",
+   "Le bail se renouvelle tout seul. Le propriétaire peut alors proposer un nouveau loyer, par écrit."
+  ],
+  [
+   "bail",
+   "demenager",
+   "Le bail se renouvelle tout seul. Pour partir, il faut prévenir le propriétaire dans les délais."
+  ],
+  [
+   "colocation",
+   "hausse-de-loyer",
+   "Chaque colocataire peut refuser une hausse, même si les autres l’acceptent."
+  ],
+  [
+   "chercher-un-logement",
+   "hlm",
+   "Le service d’aide à la recherche explique aussi comment demander un logement subventionné."
   ]
  ]
 };

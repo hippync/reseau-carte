@@ -1240,5 +1240,29 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/sante/sante-mentale/s-informer-sur-sante-mentale-et-troubles-mentaux/reconnaitre-signes-detresse-et-prevenir-suicide",
   "relue": true
+ },
+ "tal-formulaire-bail": {
+  "titre": "Qu’est-ce qu’un bail ?",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/qu-est-ce-qu-un-bail",
+  "relue": true
+ },
+ "tal-nouveau-locataire": {
+  "titre": "Avis au nouveau locataire",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/avis-au-nouveau-locataire",
+  "relue": true
+ },
+ "tal-cession": {
+  "titre": "Cession de bail et sous-location",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/cession-d-un-bail-ou-sous-location/contrat-de-cession-de-bail-et-avis-de-sous-location",
+  "relue": true
+ },
+ "tal-renseignements": {
+  "titre": "Bail et protection des renseignements personnels",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/bail-et-protection-des-renseignements-personnels",
+  "relue": true
  }
 };
