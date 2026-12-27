@@ -1598,7 +1598,7 @@
    "points": [
     "Pour un bail de plus de 6 mois, l’avis est donné au moins 6 mois avant la fin du bail.",
     "Si le locataire refuse ou ne répond pas, le propriétaire doit s’adresser au Tribunal et prouver que son projet est réel.",
-    "Les évictions pour subdiviser, agrandir ou changer l’usage d’un logement sont interdites jusqu’au 6 juin 2029, sauf exceptions prévues par la loi. Elle pourrait finir plus tôt si, en décembre 2027 ou 2028, on annonce que 3 % des logements à louer sont libres au Québec.",
+    "Les évictions pour subdiviser, agrandir ou changer l’usage d’un logement sont interdites jusqu’au 6 juin 2029, sauf exceptions prévues par la loi. L’interdiction pourrait finir plus tôt si, en décembre 2027 ou 2028, le taux officiel de logements libres atteint 3 % au Québec. Celui de 2026 ne compte pas.",
     "Quand une éviction est permise, la loi prévoit des frais raisonnables de déménagement et un mois de loyer par année de location, avec un minimum de 3 mois et un maximum de 24.",
     "Certains locataires de 65 ans ou plus ont une protection supplémentaire."
    ],
@@ -3113,9 +3113,9 @@
    "question": "Manque-t-il encore de logements ?",
    "definition": "Il y a pénurie quand trop peu de logements sont libres pour les gens qui en cherchent. En 2026, la situation s’est améliorée dans plusieurs villes. Mais les logements les moins chers restent rares.",
    "points": [
-    "Dans les villes de 10 000 habitants et plus du Québec, 1,3 % des logements à louer étaient libres en 2023, puis 2,7 % en 2025.",
-    "À l’automne 2026, ce taux atteint 5 % dans la région de Montréal. C’est le plus haut niveau en près de 30 ans.",
-    "La détente profite surtout aux loyers élevés. À Gatineau, 13 % des logements les plus chers sont libres, contre 0,8 % des moins chers."
+    "Au Québec, 4,4 % des logements à louer sont libres à l’automne 2026. C’était 1,3 % en 2023. Ces chiffres viennent des villes de 10 000 habitants et plus.",
+    "La situation varie : 6,5 % dans la région de Gatineau, 5 % dans celle de Montréal et 2,8 % dans celle de Québec.",
+    "Les logements libres sont surtout chers. Parmi les moins chers, seulement 2 % sont libres."
    ],
    "complet": {
     "etapes": [
@@ -3129,25 +3129,57 @@
      {
       "type": "barres",
       "titre": "Combien de logements sont libres ?",
-      "sous": "Part des logements à louer, automne 2026, par région",
+      "sous": "Part des logements à louer au Québec, en octobre",
       "lignes": [
        {
-        "nom": "Gatineau",
-        "valeur": 6.5,
-        "affiche": "6,5 %"
+        "nom": "2023",
+        "valeur": 1.3,
+        "affiche": "1,3 %"
        },
        {
-        "nom": "Montréal",
-        "valeur": 5,
-        "affiche": "5,0 %"
+        "nom": "2024",
+        "valeur": 1.8,
+        "affiche": "1,8 %"
        },
        {
-        "nom": "Québec",
-        "valeur": 2.8,
-        "affiche": "2,8 %"
+        "nom": "2025",
+        "valeur": 2.7,
+        "affiche": "2,7 %"
+       },
+       {
+        "nom": "2026",
+        "valeur": 4.4,
+        "affiche": "4,4 %"
+       }
+      ]
+     },
+     {
+      "type": "barres",
+      "titre": "Libres, mais à quel prix ?",
+      "sous": "Québec, octobre 2026. Les logements sont classés en quatre groupes, du moins cher au plus cher.",
+      "lignes": [
+       {
+        "nom": "Les moins chers",
+        "valeur": 2,
+        "affiche": "2,0 %"
+       },
+       {
+        "nom": "Un peu plus chers",
+        "valeur": 3.3,
+        "affiche": "3,3 %"
+       },
+       {
+        "nom": "Encore plus chers",
+        "valeur": 4.4,
+        "affiche": "4,4 %"
+       },
+       {
+        "nom": "Les plus chers",
+        "valeur": 7.2,
+        "affiche": "7,2 %"
        }
       ],
-      "note": "À Québec, 2,8 % est dans le bas de ce qui est jugé équilibré."
+      "note": "Chaque barre montre la part des logements libres dans ce groupe."
      },
      {
       "type": "colonnes",
@@ -3199,6 +3231,8 @@
    "verifie": "2026-12-27",
    "sources": [
     "schl-marche-locatif",
+    "schl-inoccupation",
+    "schl-inoccupation-loyers",
     "moratoire-evictions",
     "schl-filtrage",
     "projets-derogatoires",

@@ -1541,6 +1541,18 @@
   "url": "https://www.cmhc-schl.gc.ca/professionnels/marche-du-logement-donnees-et-recherche/marches-de-lhabitation/rapports-sur-le-marche-locatif",
   "relue": true
  },
+ "schl-inoccupation": {
+  "titre": "Taux d’inoccupation au Québec, 1990 à 2026",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www03.cmhc-schl.gc.ca/hmip-pimh/fr/TableMapChart/TableMatchingCriteria?GeographyType=Province&GeographyId=24&CategoryLevel1=March%C3%A9%20locatif%20primaire&CategoryLevel2=Taux%20d%27inoccupation%20%28%25%29&ColumnField=2&RowField=TIMESERIES",
+  "relue": true
+ },
+ "schl-inoccupation-loyers": {
+  "titre": "Taux d’inoccupation au Québec selon le loyer, 2026",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www03.cmhc-schl.gc.ca/hmip-pimh/fr/TableMapChart/TableMatchingCriteria?GeographyType=Province&GeographyId=24&CategoryLevel1=March%C3%A9%20locatif%20primaire&CategoryLevel2=Taux%20d%27inoccupation%20%28%25%29&ColumnField=RENTQUARTILE&RowField=20",
+  "relue": true
+ },
  "logement-abordable": {
   "titre": "Portraits régionaux de l’habitation : définitions",
   "organisme": "Société d’habitation du Québec",
