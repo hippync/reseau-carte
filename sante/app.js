@@ -110,7 +110,6 @@ const rappel911 = '<p class="alerte rouge"><b>Danger immédiat ? Composez le 911
 const REPERES_PAGES = [
   ['qui-fait-quoi', 'Qui fait quoi dans le réseau ?', 'Ministère, Santé Québec, établissements, RAMQ : posez une question, le schéma s’éclaire.', 'responsabilités organisation gouvernance décide gère paie schéma'],
   ['public-ou-prive', 'Public ou privé ?', 'Qui offre le service, qui le paie et quoi vérifier avant, dans 15 situations.', 'gratuit payant frais assurance clinique dentiste psychologue physiothérapie ambulance prix coût'],
-  ['quiz', 'Quiz', 'Douze questions pour vérifier vos repères, avec une explication à chaque réponse.', 'test jeu question'],
   ['glossaire', 'Glossaire', 'Les sigles et les mots du réseau, en langage clair.', 'définition sigle mot vocabulaire'],
   ['consulter', 'Où consulter ?', 'Le 911, le 811 et les autres portes d’entrée, pour le corps et pour l’esprit.', 'urgence aide téléphone numéro rendez-vous crise détresse psy']
 ];
@@ -201,7 +200,7 @@ const pageConsulter = () => `<section class="secours haut"><div class="bande"><h
 
 const pageParcours = () => `<section class="bande tete">${tete('Parcours', 'Des situations courantes, racontées station par station.')}<p class="note">${noteParcours}</p></section><section class="bande">${cartesParcours(PARCOURS)}</section>`;
 
-const pageReperes = () => `<section class="bande tete">${tete('Repères', 'Quatre outils pour comprendre l’ensemble avant les détails.')}${listeReperes()}</section>
+const pageReperes = () => `<section class="bande tete">${tete('Repères', 'Trois outils pour comprendre l’ensemble avant les détails.')}${listeReperes()}</section>
   <section class="bande"><div data-hasard>${carteHasard()}</div></section>`;
 
 function pageQuiFaitQuoi() {
@@ -242,25 +241,6 @@ function filtrerGlossaire(q) {
   $('#glossaire-vide').hidden = n > 0;
   $('#compte-glossaire').textContent = nb(n, 'mot');
 }
-
-/* ---------- Quiz ---------- */
-let quiz = { rang: 0, reponses: [] };
-const pageQuiz = () => { quiz = { rang: 0, reponses: [] }; return `<section class="bande tete">${tete('Quiz', 'Douze questions pour vérifier vos repères. Rien n’est enregistré.')}<div id="quiz">${vueQuiz()}</div></section>`; };
-function vueQuiz() {
-  const Q = OUTILS.quiz, q = Q[quiz.rang], choisi = quiz.reponses[quiz.rang];
-  if (!q) {
-    const ratees = Q.filter((x, i) => quiz.reponses[i] !== x.bonne);
-    return `<h2 tabindex="-1">${Q.length - ratees.length} bonnes réponses sur ${Q.length}</h2>${ratees.length ? `<p>Les stations à revoir :</p><ul class="corr">${[...new Set(ratees.map(r => r.station))].map(i => STATION[i]).map(s => `<li><a href="#${s.id}">${pastille(s)}<span><b>${esc(s.titre)}</b>${esc(s.question)}</span></a></li>`).join('')}</ul>` : '<p>Vous connaissez bien le réseau.</p>'}
-      <p class="actions"><button type="button" class="bouton plein" data-action="quiz-debut">Recommencer</button><a class="bouton" href="#carte">Explorer la carte</a></p>`;
-  }
-  return `<p class="numero">Question ${quiz.rang + 1} sur ${Q.length}</p><h2 tabindex="-1">${esc(q.question)}</h2>
-    <ul class="reponses">${q.choix.map((c, i) => `<li><button type="button" data-reponse="${i}" ${choisi != null ? 'disabled' : ''} class="${choisi == null ? '' : i === q.bonne ? 'juste' : i === choisi ? 'faux' : ''}">${esc(c)}${choisi != null && i === q.bonne ? '<em>Bonne réponse</em>' : choisi === i ? '<em>Votre réponse</em>' : ''}</button></li>`).join('')}</ul>
-    ${choisi == null ? '' : `<div class="retour" tabindex="-1"><p><b>${choisi === q.bonne ? 'Exact.' : 'Pas tout à fait.'}</b> ${esc(q.explication)}</p><p class="actions"><button type="button" class="bouton plein" data-action="quiz-suite">${quiz.rang + 1 < Q.length ? 'Question suivante' : 'Voir le résultat'}</button><a class="bouton" href="#${q.station}">Lire la station</a></p></div>`}`;
-}
-function majQuiz(cible) { $('#quiz').innerHTML = vueQuiz(); $(cible, page)?.focus({ preventScroll: true }); }
-function repondre(i) { quiz.reponses[quiz.rang] = i; majQuiz('.retour'); }
-function quizSuite() { quiz.rang++; majQuiz('#quiz h2'); }
-function quizDebut() { quiz = { rang: 0, reponses: [] }; majQuiz('#quiz h2'); }
 
 function pageFavoris() {
   const f = lireFavoris().map(i => STATION[i]);
@@ -457,7 +437,7 @@ function aiguiller() {
   document.body.classList.toggle('mode-carte', surCarte);
   $('#bulle').hidden = true;
 
-  const PAGES = { consulter: ['Où consulter ?', pageConsulter], parcours: ['Parcours', pageParcours], reperes: ['Repères', pageReperes], 'qui-fait-quoi': ['Qui fait quoi dans le réseau ?', pageQuiFaitQuoi], 'public-ou-prive': ['Public ou privé ?', pagePublicPrive], glossaire: ['Glossaire', pageGlossaire], quiz: ['Quiz', pageQuiz], favoris: ['Mes favoris', pageFavoris] };
+  const PAGES = { consulter: ['Où consulter ?', pageConsulter], parcours: ['Parcours', pageParcours], reperes: ['Repères', pageReperes], 'qui-fait-quoi': ['Qui fait quoi dans le réseau ?', pageQuiFaitQuoi], 'public-ou-prive': ['Public ou privé ?', pagePublicPrive], glossaire: ['Glossaire', pageGlossaire], favoris: ['Mes favoris', pageFavoris] };
   const onglet = surCarte ? (cle.startsWith('trajet-') ? 'parcours' : 'carte') : cle !== 'consulter' && REPERES_PAGES.some(p => p[0] === cle) ? 'reperes' : cle;
   let titre;
   if (surCarte) titre = vueExplorer(cle.replace(/^carte-?/, ''));
@@ -494,14 +474,11 @@ document.addEventListener('click', e => {
     const autres = STATIONS.filter(s => s !== hasard); hasard = autres[Math.floor(Math.random() * autres.length)];
     const zone = t.closest('[data-hasard]'); zone.innerHTML = carteHasard(); $('[data-action=hasard]', zone).focus();
   }
-  const etape = t.closest('[data-etape]'), question = t.closest('[data-question]'), domaine = t.closest('[data-domaine]'), reponse = t.closest('[data-reponse]');
+  const etape = t.closest('[data-etape]'), question = t.closest('[data-question]'), domaine = t.closest('[data-domaine]');
   if (etape) { arreterTrajet(); allerEtape(+etape.dataset.etape); }
   if (action === 'lecture') basculerLecture();
   if (question) choisirQuestion(+question.dataset.question);
   if (domaine) filtrerDomaine(domaine.dataset.domaine);
-  if (reponse) repondre(+reponse.dataset.reponse);
-  if (action === 'quiz-suite') quizSuite();
-  if (action === 'quiz-debut') quizDebut();
   if (favori) basculerFavori(favori.dataset.favori);
   if (retirer) { basculerFavori(retirer.dataset.retirer); page.innerHTML = pageFavoris(); $('h1', page).focus(); }
   if (resultat) { e.preventDefault(); if (resultat.dataset.resultatTerme) termeEnAttente = +resultat.dataset.resultatTerme; dialogue.close(); aller(resultat.getAttribute('href').slice(1)); }

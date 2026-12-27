@@ -411,15 +411,6 @@ tbody th { font: 600 15px/1.4 var(--titre); }
 .champ { display: block; max-width: 380px; } .champ span { display: block; font-weight: 550; margin-bottom: 6px; }
 .champ input { width: 100%; height: 48px; padding-inline: 14px; font: 400 16px var(--corps); color: inherit; border: 1px solid #B4C0CF; border-radius: 8px; background: #fff; }
 .mots { margin-top: 20px; max-width: 900px; }
-#quiz { max-width: 720px; min-height: 420px; padding-bottom: 60px; } #quiz h2 { margin: 8px 0 20px; font-size: 28px; }
-#quiz h2:focus, .retour:focus { outline: none; }
-.reponses { display: grid; gap: 10px; }
-.reponses button { width: 100%; min-height: 56px; padding: 12px 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; text-align: left; border: 2px solid var(--filet); border-radius: 12px; background: #fff; font-size: 17px; font-weight: 500; }
-.reponses button:not(:disabled):hover { border-color: var(--texte); }
-.reponses button:disabled { cursor: default; color: inherit; }
-.reponses .juste { border-color: #00736C; background: #E3F5F2; } .reponses .faux { border-color: #B0410F; background: #FDEDE6; }
-.reponses em { flex: none; font-style: normal; font-size: 14px; font-weight: 600; }
-.retour { margin-top: 20px; display: grid; gap: 16px; }
 
 /* Parcours sur la carte */
 .lecteur-trajet { display: flex; gap: 8px; }

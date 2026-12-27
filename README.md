@@ -19,7 +19,7 @@ Tout se lit dans la municipalité : aucun bouton n'ouvre une autre carte. Seules
 
 | Dossier | Rôle |
 | --- | --- |
-| `finance/`, `sante/` | Anciennes cartes autonomes, sans lien depuis la municipalité. Gardées le temps de reprendre leurs outils (glossaire, parcours, quiz, « Où consulter »). Ne plus y corriger de contenu : la version à jour est dans `donnees/`. |
+| `finance/`, `sante/` | Anciennes cartes autonomes, sans lien depuis la municipalité. Gardées le temps de reprendre leurs outils (cartes par champ, glossaire, parcours, « Où consulter »). Ne plus y corriger de contenu : la version à jour est dans `donnees/`. |
 | `donnees/` | Le contenu seulement. `couches.js` est le registre des couches, `objets.js` dit où chaque sujet se passe dans chaque lieu. |
 | `noyau/registre.js` | Relie couches, sujets, lieux, objets et gares. |
 | `noyau/calques.js` | L'état des couches (visibilité, opacité, sous-catégories, filtre, isolement, favoris). Mémorisé dans le navigateur. Seul endroit qui le modifie. |

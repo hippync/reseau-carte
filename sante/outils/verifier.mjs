@@ -33,7 +33,7 @@ termes.forEach((t, i) => { if (termes.indexOf(t) !== i) ko(`terme en double : ${
 for (const g of C.glossaire) if (!S[g.station]) ko(`glossaire ${g.terme}`);
 for (const [, t] of C.reperes) if (!termes.includes(t)) ko(`repère sans terme : ${t}`);
 const o = C.outils, acteurs = new Set(o.quiFaitQuoi.acteurs.map(a => a.id));
-for (const x of [...o.quiFaitQuoi.acteurs, ...o.publicPrive, ...o.quiz]) if (!S[x.station]) ko(`outil : ${x.station}`);
+for (const x of [...o.quiFaitQuoi.acteurs, ...o.publicPrive]) if (!S[x.station]) ko(`outil : ${x.station}`);
 for (const q of o.quiFaitQuoi.questions) for (const a of q.chemin) if (!acteurs.has(a)) ko(`acteur ${a}`);
 for (const k in C.sources) if (!stations.some(s => s.sources.includes(k))) avis.push(`source jamais citée : ${k}`);
 const lum = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(c => c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4).reduce((t, c, i) => t + c * [.2126, .7152, .0722][i], 0);
