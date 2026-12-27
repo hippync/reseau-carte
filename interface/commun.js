@@ -6,6 +6,8 @@ const nb = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`, NET = '<span class="lec
 const jour = d => { const [a, m, j] = d.split('-').map(Number); return new Intl.DateTimeFormat('fr-CA', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(a, m-1, j)); };
 /* La pastille d'une ligne : sa lettre de carte et son numéro, dans sa couleur. */
 const pastille = (c, i) => `<span class="b" style="background:${parCouche[c].lignes[i].encre}">${parCouche[c].lettre}${i+1}</span>`, code = k => pastille(k[0], N[k].ligne), lettre = c => `<span class="b ${c}">${parCouche[c].lettre}</span>`;
+/* Le pictogramme d'une carte. calme : la personne ne veut pas d'animation. */
+const signe = c => `<svg class="signe" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="${parCouche[c].signe}"/></svg>`, calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.classList.contains('calme');
 const cles = t => (t || []).map(k => typeof k === 'string' ? SOURCES[k] : k);
 function sources(liste, date, note = '') {
   const vues = new Set(), l = liste.filter(s => s && !vues.has(s.url) && vues.add(s.url)); if (!l.length && !note) return '';
@@ -13,5 +15,5 @@ function sources(liste, date, note = '') {
 }
 /* Une liste de sujets : la pastille, le nom, et une phrase (la raison du lien, ou la question de la fiche). */
 const liste = paires => `<ul class="liste">${paires.map(([k, t]) => `<li><a href="#${ref(k)}">${code(k)}<span><b>${esc(N[k].nom)}${N[k].vide ? ' <small>prévue</small>' : ''}</b>${t || N[k].question ? `<span class="second">${esc(t || N[k].question)}</span>` : ''}</span></a></li>`).join('')}</ul>`;
-return { esc, nb, NET, jour, pastille, code, lettre, cles, sources, liste };
+return { signe, calme, esc, nb, NET, jour, pastille, code, lettre, cles, sources, liste };
 })();

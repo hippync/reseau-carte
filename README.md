@@ -6,7 +6,7 @@ Projet indépendant, sans lien avec le gouvernement du Québec. Information édu
 
 ## Trois gestes, pas plus
 
-1. **L'accueil** : un immeuble fermé, un étage par carte. Viser un étage l'ouvre : son plancher est la vraie carte, vue en biais. On entre, et le plancher se redresse pour devenir la carte.
+1. **L'accueil** : un immeuble fermé, un étage par carte. Viser un étage l'ouvre : son plancher est la vraie carte, vue en biais. On entre, et ce même plancher se redresse pour devenir la carte. Le bouton « Immeuble », ou dézoomer jusqu'au bout, fait le chemin inverse. D'une carte à l'autre, on prend l'ascenseur : vers le bas ou vers le haut, dans l'ordre des étages.
 2. **La carte** : six lignes, une station par sujet. Un trait blanc bordé de noir est une correspondance : on change de ligne.
 3. **La fiche** : la réponse courte, puis « Tout lire » pour qui veut la suite.
 
@@ -15,6 +15,13 @@ La recherche mène partout. Avant d'ajouter une page, un bouton ou un réglage, 
 La version d'avant (ville dessinée, panneau des couches, régions, parcours, glossaire en page) est entière dans git, au commit `e599acd`.
 
 Sur l'accueil, les noms sont une liste ordinaire à côté du dessin, jamais posés dessus : rien ne peut se chevaucher.
+
+## Pour tout le monde
+
+- Chaque carte a une couleur, un nom et un pictogramme, les mêmes partout : façade, liste, menu.
+- « Affichage » : texte plus grand, contraste plus fort, sans animation. Le choix reste dans le navigateur.
+- « Écouter » lit la fiche et surligne le passage lu, avec la voix de l'appareil.
+- Tout se fait au clavier : la carte suit la station choisie.
 
 ## Où en sont les fiches
 
@@ -37,7 +44,7 @@ Un sujet sans fiche est en pointillé, « prévue ».
 | `noyau/glossaire.js` | Souligne et explique les mots difficiles dans les fiches. |
 | `carte/dessin.js`, `carte/etages.js` | Les formes isométriques, puis l'immeuble de l'accueil. Les planchers viennent de `champ.js` : modifier une carte change son étage. |
 | `carte/champ.js`, `carte/carte.js` | Le dessin d'une carte et le placement des noms, puis la caméra. |
-| `interface/` | La fiche, les deux pages (`consulter`, `sources`), les schémas, la recherche. |
+| `interface/` | La fiche, les deux pages (`consulter`, `sources`), les schémas, la recherche, le confort de lecture. |
 | `app.js` | Adresses et gestes : `#finance`, `#finance-2` (une ligne), `#finance-liste`, `#f-budget` (un sujet). |
 | `finance/`, `sante/` | Redirections des anciennes adresses. |
 

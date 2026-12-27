@@ -17,6 +17,7 @@
     <span>La municipalité</span>
   </a>
   <nav class="onglets" id="onglets" aria-label="Les cartes"></nav>
+  <button type="button" class="bouton confort" data-act="confort" aria-label="Affichage : taille du texte, contraste, animations"><b>Aa</b><span>Affichage</span></button>
   <button type="button" class="bouton chercher" data-act="recherche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><span>Rechercher</span></button>
 </header>
 
@@ -51,6 +52,9 @@
   </form>
   <div id="resultats" role="listbox" aria-label="Résultats"></div>
 </dialog>
+<dialog id="confort" aria-labelledby="titre-confort">
+  <form method="dialog"><h2 id="titre-confort">Affichage</h2><ul></ul><button type="submit" class="bouton">Fermer</button></form>
+</dialog>
 <p class="lecteur" id="annonce" role="status"></p>
 
 <noscript><p style="padding:24px">Ce site a besoin de JavaScript pour s’afficher.</p></noscript>
@@ -74,6 +78,7 @@
 <script src="carte/etages.js"></script>
 <script src="carte/carte.js"></script>
 <script src="interface/schemas.js"></script>
+<script src="interface/confort.js"></script>
 <script src="interface/fiche.js"></script>
 <script src="interface/pages.js"></script>
 <script src="interface/recherche.js"></script>
