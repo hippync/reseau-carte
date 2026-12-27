@@ -127,7 +127,7 @@ main { flex: 1; min-height: 0; display: flex; position: relative; }
 @media (max-width: 1300px) { .tete p:not(.cle) { display: none; } }
 @media (max-width: 1240px) { .confort span { display: none; } .confort { min-width: 46px; padding: 0; } }
 @media (max-width: 960px) { .cle span span { display: none; } .chercher { width: 46px; padding: 0; } .chercher span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
-@media (max-width: 1180px) { .marque span, .tete p:not(.cle) { display: none; } .entete { gap: 10px; } .onglets a { padding-inline: 11px; } .fiche { width: 360px; } }
+@media (max-width: 1180px) { .marque span, .tete p:not(.cle) { display: none; } .entete { gap: 10px; } .onglets a { padding-inline: 11px; } .confort + .chercher { margin-left: -2px; } .fiche { width: 360px; } }
 @media (max-width: 900px) {
   .accueil { grid-template: "intro" auto "tour" auto "etages" auto "urgence" auto / minmax(0, 560px); align-content: start; justify-content: center; gap: 16px; padding: 20px 16px 24px; } .intro { text-align: center; } .intro h1 { font-size: 30px; } .intro p { margin-top: 6px; font-size: 16px; } .etages { margin: 0; }
   .tour { position: static; height: clamp(230px, 36dvh, 380px); min-height: 0; } .tour svg { height: 100%; } .immeuble { transform-box: view-box; transform-origin: center; } .ouvert .immeuble { transform: scale(.76); }
