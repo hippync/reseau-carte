@@ -2033,7 +2033,6 @@
    "y": 810,
    "cote": "h",
    "motsCles": "PSL PSLQ subventionné coopérative privé 25 %",
-   "verifie": "2026-12-26",
    "question": "Peut-on payer moins ailleurs qu’en HLM ?",
    "definition": "Un programme qui permet à des ménages à faible revenu d’habiter un logement privé, une coopérative ou un organisme sans but lucratif, avec un loyer semblable à celui d’un HLM.",
    "points": [
@@ -2044,12 +2043,91 @@
    "reperes": {
     "preuves": "Une copie de la demande et de chaque réponse reçue.",
     "delai": null,
-    "contact": "L’office d’habitation de sa région, ou une coopérative.",
-    "cout": null
+    "contact": "L’office d’habitation de sa région. On peut aussi demander à une coopérative ou à un organisme sans but lucratif.",
+    "cout": "25 % du revenu total, plus certains frais selon le bail."
    },
+   "complet": {
+    "etapes": [
+     "Appeler l’office d’habitation. Dans la région de Montréal, on peut s’adresser à n’importe quel office du territoire.",
+     "Demander la liste des papiers à fournir et les délais.",
+     "Remplir la demande. Plusieurs offices l’acceptent en ligne.",
+     "Expliquer toute situation critique : perte de logement, violence, itinérance, sortie d’un centre jeunesse.",
+     "L’office vérifie si le ménage est admissible.",
+     "Si un logement est accordé, le programme paie la différence au propriétaire."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Qui paie quoi ?",
+      "sous": "Exemple inventé : 24 000 $ de revenu par an",
+      "lignes": [
+       [
+        "1 100 $",
+        "Loyer convenu avec le propriétaire"
+       ],
+       [
+        "500 $",
+        "Part du ménage : 25 % de 2 000 $ par mois"
+       ],
+       [
+        "600 $",
+        "Part payée par le programme"
+       ]
+      ],
+      "note": "On regarde le revenu de l’année civile avant le début du bail."
+     },
+     {
+      "type": "colonnes",
+      "titre": "Deux portes d’entrée",
+      "colonnes": [
+       {
+        "titre": "Volet régulier",
+        "lignes": [
+         [
+          "Pour qui ?",
+          "Les ménages à faible revenu qui respectent toutes les règles d’attribution des HLM."
+         ]
+        ]
+       },
+       {
+        "titre": "Besoins exceptionnels",
+        "lignes": [
+         [
+          "Pour qui ?",
+          "Les ménages à faible revenu dans une situation critique, qui ne peuvent pas répondre à ces règles rapidement."
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "exemple": "Après une éviction, Maya et sa fille n’ont plus de logement. Maya appelle l’office d’habitation et explique la situation. L’office vérifie son dossier pour le volet des besoins exceptionnels. En attendant, il aide Maya à chercher.",
+    "confondre": [
+     [
+      "HLM",
+      "L’immeuble appartient au réseau public. Avec le supplément, le logement est privé, coopératif ou communautaire."
+     ],
+     [
+      "Allocation-logement",
+      "Une somme versée au ménage, qui reste dans son logement. Le supplément est lié à un logement précis."
+     ]
+    ],
+    "mots": [
+     [
+      "Office d’habitation",
+      "L’organisme local qui gère des logements subventionnés et reçoit les demandes."
+     ],
+     [
+      "OSBL d’habitation",
+      "Un organisme sans but lucratif qui loue des logements."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "supplement-loyer",
-    "logement-subventionne"
+    "logement-subventionne",
+    "aide-recherche-logement"
    ]
   },
   {
@@ -2118,11 +2196,111 @@
    "question": "Que fait l’État ?",
    "definition": "Un plan d’action réunit 23 ministères et organismes pour prévenir l’itinérance et accompagner les personnes vers un logement stable.",
    "points": [
-    "Il combine un logement abordable, des services d’accompagnement et des soins adaptés."
+    "Il combine un logement abordable, des services d’accompagnement et des soins adaptés.",
+    "Dans la nuit du 15 avril 2025, on a estimé à 12 077 le nombre de personnes en situation d’itinérance visible au Québec.",
+    "Un ménage sans logement, ou qui risque de le perdre, peut demander de l’aide à son office d’habitation."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "L’avis d’éviction, le bail et les messages du propriétaire, si on risque de perdre son logement.",
+    "delai": "Appeler dès qu’on sait qu’on pourrait perdre son logement.",
+    "contact": "Info-Social, au 811 : gratuit, jour et nuit. Pour chercher un logement, l’office d’habitation. En danger immédiat : 911.",
+    "cout": "L’appel au 811 est gratuit."
+   },
+   "complet": {
+    "etapes": [
+     "Prévenir : aider avant la perte du logement, et préparer la sortie d’un hôpital, d’un centre jeunesse ou d’une prison.",
+     "Accueillir : offrir un lit, des repas et une écoute dans une ressource temporaire.",
+     "Accompagner : aider pour la santé, les papiers, le revenu et l’emploi.",
+     "Loger : trouver un logement abordable et sûr, avec un suivi au besoin."
+    ],
+    "schemas": [
+     {
+      "type": "barres",
+      "titre": "Où étaient ces personnes ?",
+      "sous": "Itinérance visible, nuit du 15 avril 2025",
+      "lignes": [
+       {
+        "nom": "Ressources temporaires",
+        "valeur": 9518,
+        "affiche": "9 518"
+       },
+       {
+        "nom": "Dehors, hors campement",
+        "valeur": 1476,
+        "affiche": "1 476"
+       },
+       {
+        "nom": "Lieux de détention",
+        "valeur": 426,
+        "affiche": "426"
+       },
+       {
+        "nom": "Campements",
+        "valeur": 411,
+        "affiche": "411"
+       },
+       {
+        "nom": "Hôpitaux",
+        "valeur": 246,
+        "affiche": "246"
+       }
+      ],
+      "note": "Résultats préliminaires. C’est une seule nuit : le nombre de personnes touchées dans une année est plus élevé."
+     },
+     {
+      "type": "colonnes",
+      "titre": "Visible ou cachée ?",
+      "colonnes": [
+       {
+        "titre": "Itinérance visible",
+        "lignes": [
+         [
+          "Où ?",
+          "Dehors, dans un véhicule, dans un refuge ou dans une institution."
+         ]
+        ]
+       },
+       {
+        "titre": "Itinérance cachée",
+        "lignes": [
+         [
+          "Où ?",
+          "Chez des proches, à l’hôtel ou dans une maison de chambres, sans logement stable."
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "exemple": "Alex dort chez des amis depuis deux mois et ne peut plus rester. Alex appelle le 811 et choisit Info-Social. La personne au bout du fil écoute, puis donne le nom d’une ressource proche. L’office d’habitation aide ensuite Alex à chercher un logement.",
+    "confondre": [
+     [
+      "Refuge",
+      "Un lit pour une nuit ou une courte période. Ce n’est pas un logement."
+     ],
+     [
+      "Pauvreté",
+      "Elle augmente le risque, mais l’itinérance a souvent plusieurs causes à la fois."
+     ]
+    ],
+    "mots": [
+     [
+      "Dénombrement",
+      "Un comptage fait partout la même nuit, pour estimer combien de personnes sont touchées."
+     ],
+     [
+      "Plan d’action 2021-2026",
+      "Le plan du gouvernement en itinérance. Ses mesures ont été prolongées d’un an."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "itinerance"
+    "itinerance",
+    "itinerance-prolongation",
+    "denombrement-2025",
+    "aide-recherche-logement",
+    "info-social"
    ]
   },
   {
@@ -2137,11 +2315,111 @@
    "definition": "Un immeuble locatif destiné surtout aux 65 ans et plus, avec des services comme les repas, l’entretien ou les soins infirmiers.",
    "points": [
     "La résidence doit détenir un certificat de conformité.",
-    "Un registre public permet de vérifier si elle est certifiée."
+    "Un registre public permet de vérifier si elle est certifiée.",
+    "On y signe un vrai bail. Les services, comme les repas et les soins, sont écrits dans une annexe avec leur prix."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Le bail et son annexe, avec le prix de chaque service.",
+    "delai": "Pour partir à cause de sa santé : 2 mois d’avis si le bail dure 12 mois ou plus, 1 mois s’il est plus court.",
+    "contact": "Pour le bail, le Tribunal administratif du logement : 1 800 683-2245. Pour la qualité des services, le Commissaire aux plaintes.",
+    "cout": "Le loyer, plus les services choisis. L’aide pour porter plainte est gratuite."
+   },
+   "complet": {
+    "etapes": [
+     "Faire la liste des besoins : repas, médicaments, aide pour le bain, soins infirmiers.",
+     "Vérifier dans le registre public que la résidence est certifiée.",
+     "Visiter, poser des questions et demander le prix de chaque service.",
+     "Mettre fin à son bail actuel dans les règles, avant de signer le nouveau.",
+     "Signer le bail obligatoire du Tribunal, avec l’annexe des services.",
+     "Si on reçoit un avis de hausse, on a un mois pour répondre. Sans réponse, la hausse est acceptée."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Les délais selon le bail",
+      "colonnes": [
+       "Durée du bail",
+       "Le locataire part pour sa santé",
+       "Le propriétaire annonce une hausse"
+      ],
+      "lignes": [
+       [
+        "12 mois ou plus",
+        "2 mois avant",
+        "De 3 à 6 mois avant la fin"
+       ],
+       [
+        "Moins de 12 mois",
+        "1 mois avant",
+        "De 1 à 2 mois avant la fin"
+       ],
+       [
+        "Durée indéterminée",
+        "1 mois avant",
+        "De 1 à 2 mois avant la hausse"
+       ]
+      ],
+      "note": "Pour partir, il faut un avis écrit et des preuves, dont l’attestation d’admission à la résidence."
+     },
+     {
+      "type": "colonnes",
+      "titre": "Si ça va mal",
+      "colonnes": [
+       {
+        "titre": "La résidence ferme",
+        "lignes": [
+         [
+          "Préavis",
+          "Elle doit avertir au moins six mois d’avance."
+         ],
+         [
+          "Aide",
+          "L’établissement de santé de la région aide à trouver une autre résidence."
+         ]
+        ]
+       },
+       {
+        "titre": "Un service ne va pas",
+        "lignes": [
+         [
+          "Plainte",
+          "On peut s’adresser au Commissaire aux plaintes et à la qualité des services."
+         ],
+         [
+          "Aide",
+          "Un centre d’assistance aide à écrire la plainte, gratuitement."
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "exemple": "Denise, 82 ans, a besoin d’aide pour ses médicaments. Son bail d’appartement dure 12 mois. Denise envoie un avis écrit deux mois avant de partir, avec l’attestation de la résidence et un certificat du CLSC. Dans le nouveau bail, l’annexe indique le prix de l’aide pour les médicaments.",
+    "confondre": [
+     [
+      "CHSLD",
+      "Un établissement pour les personnes qui ont besoin de soins et de surveillance. Le Tribunal du logement ne s’en occupe pas."
+     ],
+     [
+      "Ressource intermédiaire",
+      "Un milieu de vie lié par contrat au réseau de la santé. Ses règles sont différentes."
+     ]
+    ],
+    "mots": [
+     [
+      "Certificat de conformité",
+      "La preuve que la résidence respecte les règles de santé et de sécurité."
+     ],
+     [
+      "Annexe au bail",
+      "Le document qui décrit chaque service et son prix."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "rpa"
+    "rpa",
+    "tal-rpa"
    ]
   },
   {
@@ -2150,7 +2428,116 @@
    "ligne": 4,
    "x": 1070,
    "y": 470,
-   "cote": "d"
+   "cote": "d",
+   "motsCles": "règlement municipal plan zone dérogation mineure référendum voisin bigénération logement accessoire droits acquis",
+   "question": "Qui décide de ce qu’on peut construire sur un terrain ?",
+   "definition": "La municipalité. Son plan d’urbanisme dit comment la ville doit évoluer. Son règlement de zonage divise le territoire en zones et dit ce qui est permis dans chacune.",
+   "points": [
+    "Le zonage peut fixer l’usage, la hauteur, la densité, la distance avec les voisins et le stationnement.",
+    "Si un projet s’écarte un peu de la règle, on peut demander une dérogation mineure. Le conseil municipal décide.",
+    "Les gens du secteur peuvent demander un référendum sur certains changements de zonage."
+   ],
+   "reperes": {
+    "preuves": "La grille de zonage de son terrain, le certificat de localisation et les réponses écrites de la ville.",
+    "delai": "Pour demander un référendum : la demande doit arriver au plus tard 8 jours après la publication de l’avis public.",
+    "contact": "Le service d’urbanisme de sa municipalité.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Trouver la zone de son terrain sur le plan de zonage de la municipalité.",
+     "Lire la grille de cette zone : usages permis, hauteur, distances à respecter.",
+     "Appeler le service d’urbanisme pour confirmer, avant d’acheter ou de dessiner des plans.",
+     "Si le projet dépasse un peu la norme, demander une dérogation mineure.",
+     "Si la ville veut changer le zonage, lire l’avis public et aller à l’assemblée pour poser ses questions."
+    ],
+    "schemas": [
+     {
+      "type": "etapes",
+      "titre": "Du grand plan au permis",
+      "etapes": [
+       [
+        "Le schéma de la MRC",
+        "Les grandes orientations pour toute la région."
+       ],
+       [
+        "Le plan d’urbanisme",
+        "La vision de la municipalité, en accord avec le schéma."
+       ],
+       [
+        "Le règlement de zonage",
+        "Les règles précises, zone par zone."
+       ],
+       [
+        "Le permis",
+        "La vérification qu’un projet respecte ces règles."
+       ]
+      ]
+     },
+     {
+      "type": "colonnes",
+      "titre": "La dérogation mineure",
+      "colonnes": [
+       {
+        "titre": "Elle peut être accordée si",
+        "lignes": [
+         [
+          "Pour soi",
+          "Appliquer la règle causerait un tort sérieux."
+         ],
+         [
+          "Pour les voisins",
+          "Ils peuvent continuer de profiter de leur propriété."
+         ]
+        ]
+       },
+       {
+        "titre": "Elle ne sert pas à",
+        "lignes": [
+         [
+          "Changer l’usage",
+          "Par exemple, ouvrir un commerce là où il est interdit."
+         ],
+         [
+          "Effacer une faute",
+          "Des travaux faits sans permis ne peuvent pas être régularisés ainsi."
+         ]
+        ]
+       }
+      ],
+      "note": "Un avis public paraît au moins 15 jours avant la décision du conseil."
+     }
+    ],
+    "exemple": "Lina veut agrandir sa cuisine. Le mur serait 20 cm trop près du terrain voisin. Lina demande une dérogation mineure avant les travaux. L’avis est publié, personne ne s’y oppose, et le conseil accepte.",
+    "confondre": [
+     [
+      "Plan d’urbanisme",
+      "Il donne la vision. Il guide les règlements."
+     ],
+     [
+      "Zonage",
+      "Il fixe les règles à respecter pour chaque terrain."
+     ]
+    ],
+    "mots": [
+     [
+      "Droits acquis",
+      "Le droit de garder un bâtiment ou un usage qui était permis avant un changement de règle."
+     ],
+     [
+      "Logement accessoire",
+      "Un logement indépendant ajouté à une maison. Jusqu’au 20 août 2029, il est en général permis dans une maison unifamiliale isolée, sauf si la municipalité a choisi de s’exclure."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "zonage",
+    "plan-urbanisme",
+    "derogation-mineure",
+    "referendum-urbanisme",
+    "logement-accessoire"
+   ]
   },
   {
    "id": "promoteurs",
@@ -2158,7 +2545,107 @@
    "ligne": 4,
    "x": 1070,
    "y": 235,
-   "cote": "d"
+   "cote": "d",
+   "motsCles": "condo neuf maison neuve sur plan constructeur garantie gcr acompte contrat préliminaire dédit",
+   "question": "Que vérifier avant d’acheter une propriété neuve ?",
+   "definition": "Un promoteur lance un projet immobilier, puis vend ou loue les logements. Parfois, il les construit aussi. Avant de signer, on vérifie l’entreprise, la garantie et le contrat.",
+   "points": [
+    "L’entreprise qui construit doit avoir une licence d’entrepreneur général de la Régie du bâtiment.",
+    "Le Plan de garantie couvre toutes les maisons neuves et plusieurs condos, si l’entrepreneur est accrédité. Il protège un acompte jusqu’à 50 000 $.",
+    "Pour un condo acheté sur plan afin de l’habiter, on a au moins 10 jours pour changer d’idée après avoir reçu la note d’information."
+   ],
+   "reperes": {
+    "preuves": "Le contrat préliminaire, le contrat de garantie, la note d’information et la preuve de l’acompte.",
+    "delai": "Au moins 10 jours pour se retirer, à partir de la réception de la note d’information.",
+    "contact": "Garantie de construction résidentielle (GCR) pour le Plan de garantie. La Régie du bâtiment pour la licence.",
+    "cout": "Si on se retire à temps, le promoteur peut demander au plus 0,5 % du prix."
+   },
+   "complet": {
+    "etapes": [
+     "Vérifier la licence dans le registre de la Régie du bâtiment.",
+     "Chercher l’entreprise dans le répertoire de GCR : est-elle accréditée, et le projet est-il enregistré ?",
+     "Demander des références et regarder d’autres immeubles du même constructeur.",
+     "Lire le contrat : prix, taxes comprises ou non, date de livraison, protection de l’acompte.",
+     "Lire la note d’information : plans, budget, frais de condo, règles de l’immeuble.",
+     "Déclarer tout défaut rapidement. La garantie a des délais."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Est-ce couvert par le Plan de garantie ?",
+      "colonnes": [
+       "Bâtiment neuf",
+       "Couvert ?"
+      ],
+      "lignes": [
+       [
+        "Maison unifamiliale",
+        "Oui"
+       ],
+       [
+        "Du duplex au quintuplex, sans copropriété",
+        "Oui"
+       ],
+       [
+        "Condo, au plus 4 logements l’un sur l’autre",
+        "Oui"
+       ],
+       [
+        "Condo dans une tour plus haute",
+        "Non. Demander s’il y a un plan privé"
+       ]
+      ],
+      "note": "L’entrepreneur doit être accrédité par GCR. La protection est alors automatique."
+     },
+     {
+      "type": "calcul",
+      "titre": "Changer d’idée pour un condo de 400 000 $",
+      "lignes": [
+       [
+        "400 000 $",
+        "Prix du condo"
+       ],
+       [
+        "0,5 %",
+        "Indemnité maximale"
+       ],
+       [
+        "2 000 $",
+        "Ce que le promoteur peut demander, au plus"
+       ]
+      ],
+      "note": "Seulement si l’on respecte le délai du contrat."
+     }
+    ],
+    "exemple": "Inès aime un condo sur plan. Avant de signer, Inès cherche l’entreprise dans le répertoire de GCR : elle est accréditée, mais le projet n’est pas enregistré. Inès demande pourquoi et attend une réponse écrite avant de verser l’acompte.",
+    "confondre": [
+     [
+      "Contrat préliminaire",
+      "Le contrat pour acheter une propriété neuve afin de l’habiter. Il donne un délai pour changer d’idée."
+     ],
+     [
+      "Promesse d’achat",
+      "L’offre habituelle pour une propriété existante. Elle engage dès qu’elle est acceptée."
+     ]
+    ],
+    "mots": [
+     [
+      "Note d’information",
+      "Le document qui décrit le projet : plans, budget, règles, noms des entreprises."
+     ],
+     [
+      "Dédit",
+      "Le droit de se retirer du contrat dans un délai précis."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "rbq-neuf",
+    "rbq-garantie",
+    "educaloi-condo-plan",
+    "regles-copropriete"
+   ]
   },
   {
    "id": "permis",
@@ -2166,7 +2653,88 @@
    "ligne": 4,
    "x": 1220,
    "y": 130,
-   "cote": "b"
+   "cote": "b",
+   "motsCles": "permis de construire rénovation certificat autorisation municipalité cabanon clôture agrandissement démolition",
+   "question": "Faut-il un permis avant de faire des travaux ?",
+   "definition": "Souvent, oui. Chaque municipalité a ses règles. Il faut donc appeler avant de construire, d’agrandir, de transformer ou de démolir.",
+   "points": [
+    "Le permis sert à vérifier que le projet respecte les règles, avant le début des travaux.",
+    "Certains petits projets, comme un petit cabanon, peuvent être exemptés. Les règles d’urbanisme s’appliquent quand même.",
+    "Si la demande est complète, conforme et payée, la municipalité délivre le permis, sauf si une condition spéciale s’applique."
+   ],
+   "reperes": {
+    "preuves": "Les plans, les photos, la demande et le permis reçu.",
+    "delai": null,
+    "contact": "Le service d’urbanisme ou d’inspection de sa municipalité.",
+    "cout": "Le tarif varie selon la municipalité et le type de projet."
+   },
+   "complet": {
+    "etapes": [
+     "Décrire le projet et appeler la municipalité. Demander quel permis il faut et quels documents fournir.",
+     "Vérifier le zonage. Un projet non conforme sera refusé, même s’il est bien construit.",
+     "Préparer les documents : plan d’implantation, plans de construction, photos, formulaire.",
+     "Avec un entrepreneur, écrire dans le contrat qui demande le permis.",
+     "Payer les frais et attendre le permis avant de commencer.",
+     "Suivre les plans acceptés. La ville peut venir vérifier."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Quel permis pour quel projet ?",
+      "colonnes": [
+       "Document",
+       "Pour quoi ?"
+      ],
+      "lignes": [
+       [
+        "Permis de construction",
+        "Construire, transformer ou agrandir un bâtiment"
+       ],
+       [
+        "Certificat d’autorisation",
+        "Démolir, déplacer ou réparer, changer l’usage, poser une clôture, abattre un arbre"
+       ],
+       [
+        "Permis de lotissement",
+        "Diviser un terrain ou en changer les limites"
+       ],
+       [
+        "Certificat d’occupation",
+        "Occuper un bâtiment neuf, modifié, ou dont l’usage a changé"
+       ]
+      ],
+      "note": "La municipalité choisit les projets qui demandent un permis ou un certificat."
+     }
+    ],
+    "exemple": "Hugo veut construire une terrasse. Elle semble trop petite pour un permis. Hugo appelle quand même la ville. On lui répond qu’il en faut un, et que la terrasse doit être plus loin du terrain voisin. Hugo change son plan avant d’acheter le bois.",
+    "confondre": [
+     [
+      "Permis",
+      "La municipalité autorise un projet."
+     ],
+     [
+      "Licence",
+      "La Régie du bâtiment autorise une entreprise à faire des travaux."
+     ]
+    ],
+    "mots": [
+     [
+      "Plan d’implantation",
+      "Le dessin qui montre où le bâtiment sera placé sur le terrain."
+     ],
+     [
+      "Lotissement",
+      "La division d’un terrain en lots."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "permis-certificats",
+    "rbq-soi-meme",
+    "rbq-contrat",
+    "derogation-mineure"
+   ]
   },
   {
    "id": "construction",
@@ -2175,15 +2743,114 @@
    "x": 1560,
    "y": 330,
    "cote": "g",
-   "motsCles": "chantier charpentier métier",
+   "motsCles": "chantier charpentier métier entrepreneur licence rbq rénovation soumission contrat",
    "question": "Quels métiers bâtissent les logements ?",
    "definition": "Plusieurs corps de métier se partagent un chantier. Le charpentier-menuisier peut se former par un diplôme d’études professionnelles (DEP).",
    "points": [
-    "En charpenterie-menuiserie, le salaire horaire médian est de 38 $ (moyenne de 2023 à 2025)."
+    "En charpenterie-menuiserie, le salaire horaire médian est de 38 $ (moyenne de 2023 à 2025).",
+    "Une entreprise qui fait des travaux chez vous doit avoir une licence de la Régie du bâtiment. Le registre est public.",
+    "Certains travaux demandent toujours une licence : l’électricité, le gaz et les équipements pétroliers."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Le contrat écrit, le numéro de licence, les factures, les photos et tous les messages.",
+    "delai": "Si un vendeur itinérant vous a fait signer, on peut annuler dans les 10 jours suivant la réception de sa copie du contrat.",
+    "contact": "La Régie du bâtiment du Québec : 1 800 361-0761.",
+    "cout": "Demander au moins trois soumissions. Verser le plus petit acompte possible avant les travaux."
+   },
+   "complet": {
+    "etapes": [
+     "Décrire les travaux par écrit, puis demander des soumissions à au moins trois entrepreneurs.",
+     "Vérifier la licence dans le registre de la Régie : est-elle valide, et couvre-t-elle ce type de travaux ?",
+     "Regarder les réclamations et demander des références à d’anciens clients.",
+     "Décider qui demande le permis à la municipalité, s’il en faut un.",
+     "Signer un contrat écrit et détaillé : travaux, dates, prix total et paiements.",
+     "En cas de problème, essayer de s’entendre, puis envoyer une mise en demeure. Ensuite, on peut aller devant un tribunal et réclamer au cautionnement."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Puis-je faire les travaux moi-même ?",
+      "colonnes": [
+       "Où ?",
+       "Sans licence",
+       "Avec un entrepreneur licencié"
+      ],
+      "lignes": [
+       [
+        "Ma maison unifamiliale",
+        "Construire et rénover",
+        "Électricité, gaz, équipements pétroliers"
+       ],
+       [
+        "Mon condo, à l’intérieur",
+        "Peinture, planchers, armoires, et réparations de moins de 20 000 $",
+        "Électricité, gaz, équipements pétroliers"
+       ],
+       [
+        "Parties communes du condo",
+        "Rien",
+        "Tous les travaux"
+       ]
+      ],
+      "note": "Sans licence ne veut pas dire sans permis. Avant de commencer, appeler la municipalité et son assureur."
+     },
+     {
+      "type": "colonnes",
+      "titre": "La garantie de la licence",
+      "sous": "Un montant partagé entre tous les clients qui réclament",
+      "colonnes": [
+       {
+        "titre": "Entrepreneur général",
+        "lignes": [
+         [
+          "Montant",
+          "40 000 $"
+         ]
+        ]
+       },
+       {
+        "titre": "Entrepreneur spécialisé",
+        "lignes": [
+         [
+          "Montant",
+          "20 000 $"
+         ]
+        ]
+       }
+      ],
+      "note": "Elle couvre par exemple un acompte perdu, des travaux non terminés, ou des défauts découverts dans l’année après la fin des travaux."
+     }
+    ],
+    "exemple": "Paul veut refaire sa toiture. Une soumission est bien moins chère que les deux autres. Dans le registre, Paul voit que la licence n’est plus valide. Paul choisit une autre entreprise, avec une licence valide et un contrat détaillé.",
+    "confondre": [
+     [
+      "Licence",
+      "Le droit de l’entreprise de faire des travaux. Elle vient de la Régie du bâtiment."
+     ],
+     [
+      "Permis",
+      "L’autorisation pour un projet précis. Il vient de la municipalité."
+     ]
+    ],
+    "mots": [
+     [
+      "Cautionnement",
+      "Une garantie financière que l’entrepreneur doit avoir. Elle peut dédommager ses clients."
+     ],
+     [
+      "Soumission",
+      "Une offre écrite, avec le prix et la description des travaux."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "charpentier"
+    "charpentier",
+    "rbq-choisir",
+    "rbq-contrat",
+    "rbq-soi-meme",
+    "rbq-reclamation",
+    "rbq-recours"
    ]
   },
   {
@@ -2195,23 +2862,124 @@
    "cote": "b",
    "motsCles": "rénoclimat thermopompe isolation chauffage facture fenêtres subvention logisvert courant d’air",
    "question": "Par où commencer pour réduire la facture de chauffage ?",
-   "definition": "Par une évaluation de la maison, avant les travaux. Le programme Rénoclimat envoie un conseiller, qui repère les fuites d’air et dresse la liste des travaux utiles. Une aide financière existe ensuite pour certains travaux.",
+   "definition": "Par repérer où la maison perd sa chaleur, avec une évaluation énergétique. Le programme Rénoclimat aide ensuite à payer certains travaux, comme l’isolation et les fenêtres. Ses règles ont changé le 1er octobre 2026.",
    "points": [
-    "Les travaux commencés avant la première évaluation ne donnent droit à aucune aide de Rénoclimat.",
-    "L’aide de Rénoclimat vise l’isolation, l’étanchéité, les portes et fenêtres et certains systèmes mécaniques. Une maison mobile peut être admissible si elle repose sur des fondations permanentes.",
-    "Rénoclimat ne finance pas les thermopompes. Pour elles, l’aide vient du programme LogisVert d’Hydro-Québec."
+    "L’évaluation avant travaux est maintenant recommandée, mais elle n’est plus obligatoire. Rénoclimat peut en rembourser jusqu’à 500 $.",
+    "Les travaux doivent être faits à partir du 1er octobre 2026, par un entrepreneur qui a la bonne licence. Les travaux faits soi-même ne comptent pas.",
+    "La liste de Rénoclimat ne comprend pas les thermopompes. Pour elles, l’aide vient du programme LogisVert d’Hydro-Québec."
    ],
    "reperes": {
-    "preuves": null,
-    "delai": "Aucun délai n’est imposé pour faire les travaux. Si votre maison a déjà été évaluée selon les anciennes modalités, l’évaluation après travaux doit être obtenue d’ici le 31 mars 2027.",
-    "contact": "Le service à la clientèle de Rénoclimat.",
-    "cout": "150 $ plus taxes pour la première évaluation, remboursables lors du versement de l’aide."
+    "preuves": "La facture détaillée, l’attestation signée par l’entrepreneur, le rôle d’évaluation et les autocollants des fenêtres.",
+    "delai": "Demander l’aide au plus tard 12 mois après la fin des travaux. Dossier commencé avant octobre 2026 : l’évaluation après travaux doit être faite d’ici le 31 mars 2027.",
+    "contact": "Le service à la clientèle de Rénoclimat : 1 866 266-0008.",
+    "cout": "On paie d’abord les travaux. L’aide arrive ensuite."
    },
-   "verifie": "2026-12-26",
+   "complet": {
+    "etapes": [
+     "Chercher les signes : courants d’air, planchers froids, glaçons au bord du toit, grosses factures.",
+     "Faire évaluer la maison, si possible. Le rapport dit quels travaux sont les plus utiles.",
+     "Choisir un entrepreneur et vérifier sa licence.",
+     "Garder toutes les factures. Faire remplir et signer l’attestation par l’entrepreneur.",
+     "Demander à être averti de l’ouverture du portail Rénoclimat. En décembre 2026, il est encore en préparation.",
+     "Quand il sera ouvert, y envoyer la demande et les documents, au plus tard 12 mois après la fin des travaux."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "L’aide maximale de Rénoclimat",
+      "colonnes": [
+       "Travaux",
+       "Maison",
+       "Duplex, triplex, immeuble"
+      ],
+      "lignes": [
+       [
+        "Isolation du toit",
+        "2 000 $",
+        "5 000 $"
+       ],
+       [
+        "Isolation des murs extérieurs",
+        "7 000 $",
+        "11 000 $"
+       ],
+       [
+        "Isolation des fondations",
+        "2 500 $",
+        "3 500 $"
+       ],
+       [
+        "Fenêtres : 300 $ chacune",
+        "4 500 $",
+        "6 000 $"
+       ]
+      ],
+      "note": "On ne peut pas additionner cette aide à celle d’autres programmes du Québec ou du Canada."
+     },
+     {
+      "type": "colonnes",
+      "titre": "Quel programme pour quel besoin ?",
+      "colonnes": [
+       {
+        "titre": "Isoler, changer les fenêtres",
+        "lignes": [
+         [
+          "Rénoclimat",
+          "Pour les propriétaires."
+         ]
+        ]
+       },
+       {
+        "titre": "Installer une thermopompe",
+        "lignes": [
+         [
+          "LogisVert",
+          "D’Hydro-Québec. Un volet gratuit vise 20 000 ménages à revenu modeste."
+         ]
+        ]
+       },
+       {
+        "titre": "Petits travaux gratuits",
+        "lignes": [
+         [
+          "Éconologis",
+          "Pour les propriétaires et les locataires à revenu modeste, d’octobre à mars. Les inscriptions sont closes pour l’hiver 2026-2027."
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "exemple": "La maison d’Ana est froide en hiver. Une évaluation montre que la chaleur sort par le toit. Ana engage un entrepreneur licencié, garde la facture et fait signer l’attestation. Dès que le portail ouvre, Ana envoie sa demande.",
+    "confondre": [
+     [
+      "Isolation",
+      "Elle ralentit la perte de chaleur par le toit, les murs et les fondations."
+     ],
+     [
+      "Étanchéité",
+      "Elle bouche les fuites d’air, par exemple autour des fenêtres et des portes."
+     ]
+    ],
+    "mots": [
+     [
+      "Test d’infiltrométrie",
+      "Un test qui mesure les fuites d’air d’une maison."
+     ],
+     [
+      "Attestation de conformité",
+      "Le formulaire signé par l’entrepreneur, qui décrit les travaux faits."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "renoclimat-apercu",
-    "renoclimat-conditions",
-    "renoclimat-evaluation"
+    "renoclimat-evaluation",
+    "renoclimat-nouveau",
+    "renoclimat-guide",
+    "aides-ecoenergetiques",
+    "econologis",
+    "logisvert-modeste"
    ]
   },
   {
@@ -2221,16 +2989,117 @@
    "x": 1275,
    "y": 680,
    "cote": "h",
-   "motsCles": "handicap rénovation subvention PAD salle de bain",
+   "motsCles": "handicap rénovation subvention PAD salle de bain rampe rénorégion ergothérapeute",
    "question": "Peut-on être aidé pour adapter son domicile ?",
    "definition": "Le Programme d’adaptation de domicile aide à payer des travaux pour qu’une personne handicapée puisse rester chez elle.",
    "points": [
     "Une option comprend l’accompagnement d’un ergothérapeute.",
-    "Une autre permet de choisir des travaux dans une liste établie."
+    "Une autre permet de choisir des travaux dans une liste établie.",
+    "En milieu rural, le programme RénoRégion peut aider un propriétaire à faible revenu à corriger un défaut majeur de sa maison."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Une preuve de l’incapacité, les soumissions et l’autorisation écrite des travaux.",
+    "delai": "Option 1 et RénoRégion : attendre l’autorisation avant de commencer. Sinon, il n’y a pas d’aide.",
+    "contact": "Pour l’adaptation, appeler le 1 800 463-4315, option 1. Pour RénoRégion, la MRC ou la municipalité.",
+    "cout": "Le propriétaire paie ce qui dépasse la subvention."
+   },
+   "complet": {
+    "etapes": [
+     "Noter ce qui est difficile : entrer, se laver, monter l’escalier, cuisiner.",
+     "Choisir une option : avec un ergothérapeute, ou en choisissant soi-même dans la liste.",
+     "Faire la demande en ligne. Un formulaire papier existe sur demande.",
+     "Avec l’option 1, un ergothérapeute évalue les besoins et un inspecteur prépare les plans.",
+     "Attendre l’autorisation, puis faire faire les travaux. L’aide est versée au propriétaire."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Les deux options pour adapter",
+      "colonnes": [
+       "",
+       "Option 1 : accompagné",
+       "Option 2 : on choisit"
+      ],
+      "lignes": [
+       [
+        "Aide maximale",
+        "50 000 $ pour la première personne, 10 000 $ pour chaque autre",
+        "12 000 $ pour l’accès extérieur et 12 000 $ pour l’intérieur"
+       ],
+       [
+        "Travaux",
+        "Selon les recommandations de l’ergothérapeute",
+        "Dans une liste établie"
+       ],
+       [
+        "Attente",
+        "Souvent plusieurs mois",
+        "En général, quelques semaines pour l’analyse"
+       ]
+      ]
+     },
+     {
+      "type": "colonnes",
+      "titre": "RénoRégion en bref",
+      "colonnes": [
+       {
+        "titre": "Pour qui ?",
+        "lignes": [
+         [
+          "La maison",
+          "Habitée par son propriétaire, surtout dans une municipalité de moins de 15 000 habitants."
+         ],
+         [
+          "Le revenu",
+          "Faible, selon la région et la taille du ménage."
+         ]
+        ]
+       },
+       {
+        "titre": "Pour quoi ?",
+        "lignes": [
+         [
+          "Les travaux",
+          "Au moins 3 500 $ pour un défaut majeur : toit, structure, plomberie, chauffage."
+         ],
+         [
+          "L’aide",
+          "Jusqu’à 20 000 $, ou 25 000 $ pour les revenus les plus bas."
+         ]
+        ]
+       }
+      ],
+      "note": "La valeur du bâtiment a aussi un maximum. La MRC le donne."
+     }
+    ],
+    "exemple": "Depuis un accident, Marc utilise un fauteuil roulant. La porte est trop étroite et le bain n’est plus utilisable. Une ergothérapeute recommande une rampe, une porte plus large et une douche sans seuil. La famille attend l’autorisation avant de commencer.",
+    "confondre": [
+     [
+      "Adapter",
+      "Rendre le logement utilisable pour une personne handicapée."
+     ],
+     [
+      "Rénover",
+      "Réparer ou améliorer. Le programme d’adaptation ne paie pas les rénovations ordinaires."
+     ]
+    ],
+    "mots": [
+     [
+      "Ergothérapeute",
+      "Une personne spécialisée qui aide à garder son autonomie dans la vie de tous les jours."
+     ],
+     [
+      "Douche sans seuil",
+      "Une douche sans marche, où l’on peut entrer en fauteuil roulant."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "adaptation"
+    "adaptation",
+    "pad-1",
+    "pad-2",
+    "renoregion"
    ]
   },
   {
@@ -2484,6 +3353,36 @@
    "hypotheque",
    "taxes-municipales",
    "Le prêteur compte l’impôt foncier dans le coût du logement avant de dire oui."
+  ],
+  [
+   "permis",
+   "urbanisme-et-zonage",
+   "Le zonage fixe les règles. Le permis vérifie que le projet les respecte."
+  ],
+  [
+   "permis",
+   "construction",
+   "Avant les travaux, on décide qui demande le permis : le propriétaire ou l’entrepreneur."
+  ],
+  [
+   "permis",
+   "renover-et-adapter",
+   "Agrandir une porte ou ajouter une rampe peut demander un permis. On appelle la municipalité avant."
+  ],
+  [
+   "promoteurs",
+   "construction",
+   "Pour bâtir du neuf, il faut une licence d’entrepreneur général."
+  ],
+  [
+   "efficacite-energetique",
+   "construction",
+   "Pour recevoir l’aide de Rénoclimat, il faut un entrepreneur qui a la bonne licence."
+  ],
+  [
+   "efficacite-energetique",
+   "renover-et-adapter",
+   "Isoler, réparer, adapter : chaque type de travaux a son propre programme d’aide."
   ]
  ]
 };

@@ -39,7 +39,7 @@ Un mouvement dit d'où vient une chose ou ce qui vient de changer. Il n'est jama
 | --- | --- |
 | Finance | 36 sur 36 |
 | Santé | 36 sur 36 |
-| Logement | 26 sur 35 |
+| Logement | 29 sur 35 |
 | Éducation | 36 sur 36 |
 | Droits | 16 sur 26 |
 

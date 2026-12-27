@@ -179,18 +179,6 @@
   "url": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/72310-charpentiers-menuisiers-charpentieres-menuisieres",
   "relue": true
  },
- "renoclimat-apercu": {
-  "titre": "Aperçu du programme Rénoclimat",
-  "organisme": "Gouvernement du Québec",
-  "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/apercu-programme-renoclimat",
-  "relue": true
- },
- "renoclimat-conditions": {
-  "titre": "Conditions d’admissibilité au programme Rénoclimat",
-  "organisme": "Gouvernement du Québec",
-  "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/conditions",
-  "relue": true
- },
  "renoclimat-evaluation": {
   "titre": "Évaluations énergétiques Rénoclimat",
   "organisme": "Gouvernement du Québec",
@@ -1389,6 +1377,162 @@
   "titre": "Le financement et la fiscalité des organismes municipaux (PDF)",
   "organisme": "Ministère des Affaires municipales et de l’Habitation",
   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/affaires-municipales/publications/finances_indicateurs_fiscalite/fiscalite/fiscalite_organismes_municipaux.pdf",
+  "relue": true
+ },
+ "aide-recherche-logement": {
+  "titre": "Hébergement temporaire et aide à la recherche de logement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/aides-financieres-au-logement/programme-hebergement-temporaire-aide-recherche-logement",
+  "relue": true
+ },
+ "denombrement-2025": {
+  "titre": "Dénombrement de l’itinérance visible 2025 : résultats préliminaires (PDF)",
+  "organisme": "Ministère de la Santé et des Services sociaux",
+  "url": "https://publications.msss.gouv.qc.ca/msss/fichiers/2025/25-846-07W.pdf",
+  "relue": true
+ },
+ "itinerance-prolongation": {
+  "titre": "Plan d’action en itinérance : prolongation d’un an",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/pour-assurer-la-continuite-des-actions-en-itinerance-les-soins-de-sante-et-les-services-sociaux-offerts-dans-le-cadre-du-plan-daction-interministeriel-en-itinerance-sont-reconduits-67676",
+  "relue": true
+ },
+ "tal-rpa": {
+  "titre": "Bail avec une résidence privée pour aînés",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/bail-avec-une-residence-privee-pour-aines",
+  "relue": true
+ },
+ "rbq-choisir": {
+  "titre": "Choisir un entrepreneur pour vos rénovations",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/travaux-de-renovation/choisir-un-entrepreneur-pour-vos-renovations/",
+  "relue": true
+ },
+ "rbq-contrat": {
+  "titre": "Signer un contrat de rénovation",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/travaux-de-renovation/signer-un-contrat-de-renovation/",
+  "relue": true
+ },
+ "rbq-soi-meme": {
+  "titre": "Travaux que vous pouvez faire vous-même",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/travaux-de-renovation/travaux-que-vous-pouvez-faire-vous-meme/",
+  "relue": true
+ },
+ "rbq-reclamation": {
+  "titre": "Effectuer une réclamation au cautionnement",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/problemes-avec-un-entrepreneur/effectuer-une-reclamation/",
+  "relue": true
+ },
+ "rbq-recours": {
+  "titre": "Connaître vos recours",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/problemes-avec-un-entrepreneur/connaitre-vos-recours/",
+  "relue": true
+ },
+ "rbq-neuf": {
+  "titre": "Acheter ou faire construire une maison ou un condo neuf",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/achat-ou-construction-dune-propriete/acheter-ou-faire-construire-une-maison-ou-un-condo-neuf/",
+  "relue": true
+ },
+ "rbq-garantie": {
+  "titre": "Plan de garantie des bâtiments résidentiels neufs",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/achat-ou-construction-dune-propriete/plan-de-garantie-des-batiments-residentiels-neufs/",
+  "relue": true
+ },
+ "educaloi-condo-plan": {
+  "titre": "Acheter un condo sur plan",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/acheter-condo-sur-plan/",
+  "relue": true
+ },
+ "renoclimat-nouveau": {
+  "titre": "Nouveautés du programme Rénoclimat",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/nouveautes-adaptation-inondations",
+  "relue": true
+ },
+ "renoclimat-guide": {
+  "titre": "Guide du participant Rénoclimat, octobre 2026 (PDF)",
+  "organisme": "Ministère de l’Environnement du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/environnement/transition-energetique/residentiel-renoclimat/renoclimat-guide-participant.pdf",
+  "relue": true
+ },
+ "aides-ecoenergetiques": {
+  "titre": "Aides pour la rénovation écoénergétique",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique",
+  "relue": true
+ },
+ "econologis": {
+  "titre": "Services gratuits Éconologis",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/services-gratuits-econologis",
+  "relue": true
+ },
+ "logisvert-modeste": {
+  "titre": "LogisVert : travaux gratuits pour des ménages à revenu modeste",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/efficacite-energetique-un-meilleur-acces-aux-thermopompes-et-a-des-travaux-en-efficacite-energetique-pour-les-quebecois-a-revenu-modeste-71490",
+  "relue": true
+ },
+ "pad-1": {
+  "titre": "Adaptation de domicile, option 1 : accompagnement professionnel",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/construction-renovation/adapter-etablissement-domicile-personnes-handicapees/programme-adaptation-domicile/pad-option-1-accompagnement-professionnel",
+  "relue": true
+ },
+ "pad-2": {
+  "titre": "Adaptation de domicile, option 2 : travaux autodéterminés",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/construction-renovation/adapter-etablissement-domicile-personnes-handicapees/programme-adaptation-domicile/pad-option-2-besoins-travaux-autodetermines",
+  "relue": true
+ },
+ "renoregion": {
+  "titre": "Programme RénoRégion",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/construction-renovation/renovation-residentielle/programme-renoregion",
+  "relue": true
+ },
+ "zonage": {
+  "titre": "Règlement de zonage",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/reglementation/reglement-zonage",
+  "relue": true
+ },
+ "plan-urbanisme": {
+  "titre": "Plan d’urbanisme",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/planification/plan-urbanisme",
+  "relue": true
+ },
+ "derogation-mineure": {
+  "titre": "Dérogations mineures",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/reglementation/reglement-derogations-mineures",
+  "relue": true
+ },
+ "referendum-urbanisme": {
+  "titre": "Approbation référendaire en urbanisme",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/procedures/processus-approbation-referendaire",
+  "relue": true
+ },
+ "logement-accessoire": {
+  "titre": "Logements accessoires : autorisation temporaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/reglementation/autorisation-plein-droit-logements-accessoires",
+  "relue": true
+ },
+ "permis-certificats": {
+  "titre": "Permis et certificats d’urbanisme",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/reglementation/reglement-permis-certificats-urbanisme",
   "relue": true
  }
 };
