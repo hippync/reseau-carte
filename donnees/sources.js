@@ -718,5 +718,137 @@
   "organisme": "Éducaloi",
   "url": "https://educaloi.qc.ca/capsules/immobilier-role-notaire/",
   "relue": true
+ },
+ "systeme-scolaire": {
+  "titre": "Système d’éducation au Québec",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/etudier-quebec/systeme-education",
+  "relue": true
+ },
+ "frequentation": {
+  "titre": "Obligation de fréquentation scolaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/obligation-frequentation-scolaire",
+  "relue": true
+ },
+ "gratuite-scolaire": {
+  "titre": "Services éducatifs gratuits à l’école",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/gratuite-services-milieu-scolaire/services-educatifs/services-gratuits",
+  "relue": true
+ },
+ "frais-scolaires": {
+  "titre": "Services éducatifs qui peuvent être payants",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/gratuite-services-milieu-scolaire/services-educatifs/services-non-gratuits",
+  "relue": true
+ },
+ "gratuite-regles": {
+  "titre": "Gratuité scolaire : règles et factures",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/gratuite-services-milieu-scolaire/a-propos",
+  "relue": true
+ },
+ "bulletin-primaire": {
+  "titre": "Pondérations du bulletin au préscolaire et au primaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/epreuves-ministerielles-evaluation-apprentissages/ponderations-libelles-bulletin/prescolaire-primaire",
+  "relue": true
+ },
+ "bulletin-secondaire": {
+  "titre": "Pondérations du bulletin au secondaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/epreuves-ministerielles-evaluation-apprentissages/ponderations-libelles-bulletin/secondaire",
+  "relue": true
+ },
+ "epreuves": {
+  "titre": "À propos des épreuves ministérielles",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/epreuves-ministerielles-evaluation-apprentissages/epreuves-ministerielles/a-propos",
+  "relue": true
+ },
+ "resultats-secondaire": {
+  "titre": "Résultats finaux de la 4e et de la 5e secondaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/epreuves-ministerielles-evaluation-apprentissages/resultats-finaux",
+  "relue": true
+ },
+ "releve-apprentissages": {
+  "titre": "Relevé des apprentissages au secondaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/epreuves-ministerielles-evaluation-apprentissages/releve-apprentissages-secondaire",
+  "relue": true
+ },
+ "programme-secondaire": {
+  "titre": "Programme de formation au secondaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/programme-formation-ecole-quebecoise/secondaire",
+  "relue": true
+ },
+ "sport-etudes": {
+  "titre": "Programmes Sport-études",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/programmes-projets-pedagogiques-particuliers-secondaire/programmes-reconnaissance/programmes-sport-etudes/a-propos",
+  "relue": true
+ },
+ "sport-etudes-inscription": {
+  "titre": "S’inscrire en Sport-études",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/programmes-projets-pedagogiques-particuliers-secondaire/programmes-reconnaissance/programmes-sport-etudes/inscription",
+  "relue": true
+ },
+ "sport-etudes-aide": {
+  "titre": "Aide financière en Sport-études",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/programmes-projets-pedagogiques-particuliers-secondaire/programmes-reconnaissance/programmes-sport-etudes/aide-financiere-sports-etudes",
+  "relue": true
+ },
+ "arts-etudes": {
+  "titre": "Programmes Arts-études",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/programmes-projets-pedagogiques-particuliers-secondaire/programmes-reconnaissance/programmes-arts-etudes/a-propos",
+  "relue": true
+ },
+ "tableau-education": {
+  "titre": "Tableau de bord de l’éducation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/indicateurs-statistiques/prescolaire-primaire-secondaire/tableau-de-bord",
+  "relue": true
+ },
+ "formation-adultes": {
+  "titre": "Étudier en formation générale des adultes",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/formation-professionnelle-education-adultes/formation-generale-adultes/etudier-formation-generale-adultes",
+  "relue": true
+ },
+ "retour-formation": {
+  "titre": "Faire un retour en formation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/accompagnement-soutien-eleves/transitions-scolaires/retour-formation/a-propos",
+  "relue": true
+ },
+ "sarca": {
+  "titre": "Services d’accueil et d’accompagnement (SARCA)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/accompagnement-soutien-eleves/accompagnement-orientation-scolaire-professionnelle/sarca",
+  "relue": true
+ },
+ "perseverance": {
+  "titre": "Pistes d’action pour la persévérance au secondaire, 2009 (PDF)",
+  "organisme": "Ministère de l’Éducation",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/recherches/Cahier-thematique-perseverance-reussite-secondaire.pdf",
+  "relue": true
+ },
+ "horaire-epreuves": {
+  "titre": "Horaire des épreuves ministérielles",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/epreuves-ministerielles-evaluation-apprentissages/epreuves-ministerielles/horaire",
+  "relue": true
+ },
+ "tutorat": {
+  "titre": "Programme de tutorat",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/accompagnement-soutien-eleves/programme-tutorat",
+  "relue": true
  }
 };

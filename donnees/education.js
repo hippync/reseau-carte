@@ -343,7 +343,91 @@
    "ligne": 1,
    "x": 850,
    "y": 480,
-   "cote": "h"
+   "cote": "h",
+   "motsCles": "note notes moyenne épreuve ministérielle examen du ministère échec reprise révision relevé étape",
+   "question": "Combien compte un examen du Ministère ?",
+   "definition": "Il compte pour 20 % du résultat au primaire et en 2e secondaire, et pour 50 % en 4e et en 5e secondaire. Ce poids vise seulement la compétence évaluée, pas toute la matière.",
+   "points": [
+    "L’école remet un bulletin à la fin de chacune des trois étapes de l’année.",
+    "Une matière se divise en compétences. Chacune a sa note et son poids.",
+    "En 4e et en 5e secondaire, il faut 60 % au résultat final pour réussir.",
+    "En cas d’échec à un examen du Ministère, on peut le reprendre ou demander une révision."
+   ],
+   "reperes": {
+    "preuves": "Les bulletins et le relevé des apprentissages.",
+    "delai": "Les épreuves ont lieu en janvier, en juin et en août. Attention : la session d’août 2027 commence dès la fin de juillet.",
+    "contact": "L’école, puis le centre de services scolaire pour une reprise ou une révision de la note de l’école.",
+    "cout": "À l’école publique, une demande de révision de note est gratuite."
+   },
+   "complet": {
+    "etapes": [
+     "Lire le bulletin par compétence. En français de 5e secondaire, par exemple : lire 40 %, écrire 50 %, communiquer oralement 10 %.",
+     "En 4e et en 5e secondaire, le Ministère compare les notes de l’école à celles de l’épreuve. Il peut alors monter ou baisser la note de l’école.",
+     "Les deux notes comptent ensuite à parts égales. Si l’épreuve est la meilleure des deux, elle compte seule.",
+     "Le résultat final arrive par la poste, dans le relevé des apprentissages. Il est aussi en ligne, dans le Dossier scolaire de l’élève.",
+     "En cas d’échec, trois recours : reprendre l’épreuve, faire réviser sa correction, ou faire réviser la note de l’école. Une révision de la correction peut aussi baisser la note."
+    ],
+    "schemas": [
+     {
+      "type": "barres",
+      "titre": "Le poids de l’épreuve du Ministère",
+      "sous": "Dans le résultat de la compétence évaluée",
+      "legende": [
+       "Épreuve du Ministère",
+       "Notes de l’école"
+      ],
+      "lignes": [
+       {
+        "nom": "Primaire et 2e secondaire",
+        "valeur": 100,
+        "part": 20,
+        "affiche": "20 %"
+       },
+       {
+        "nom": "4e et 5e secondaire",
+        "valeur": 100,
+        "part": 50,
+        "affiche": "50 %"
+       }
+      ]
+     }
+    ],
+    "exemple": "En écriture, un élève a 64 % à l’école, après l’ajustement, et 58 % à l’épreuve. Son résultat est de 61 %. Avec 70 % à l’épreuve, il aurait eu 70 %, car l’épreuve aurait compté seule.",
+    "confondre": [
+     [
+      "Bulletin et relevé des apprentissages",
+      "Le bulletin vient de l’école. Le relevé montre les unités obtenues au secondaire et ce qui manque pour le diplôme."
+     ],
+     [
+      "Modération et conversion",
+      "La modération ajuste la note de l’école, vers le haut ou vers le bas. La conversion relève les notes d’une épreuve trop difficile, jamais l’inverse."
+     ]
+    ],
+    "mots": [
+     [
+      "Pondération",
+      "Le poids d’une partie dans la note finale."
+     ],
+     [
+      "Épreuve ministérielle",
+      "Un examen préparé par le ministère de l’Éducation."
+     ],
+     [
+      "Relevé des apprentissages",
+      "Le document qui montre les résultats et les unités obtenus au secondaire."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "bulletin-primaire",
+    "bulletin-secondaire",
+    "epreuves",
+    "resultats-secondaire",
+    "releve-apprentissages",
+    "gratuite-scolaire",
+    "horaire-epreuves"
+   ]
   },
   {
    "id": "secondaire",
@@ -352,7 +436,49 @@
    "x": 1000,
    "y": 350,
    "cote": "g",
-   "motsCles": "école adolescent"
+   "motsCles": "école adolescent polyvalente 12 ans obligatoire 16 ans gratuit cycle",
+   "question": "Jusqu’à quel âge l’école est-elle obligatoire ?",
+   "definition": "Jusqu’à la fin de l’année scolaire où l’élève a 16 ans, ou jusqu’à un premier diplôme du ministre. Le secondaire dure cinq ans et suit les six années du primaire.",
+   "points": [
+    "La formation générale mène au diplôme d’études secondaires (DES).",
+    "Selon le métier visé, on peut entrer en formation professionnelle après la 3e ou la 4e secondaire, parfois plus tard.",
+    "À l’école publique, les cours sont gratuits. Des frais restent possibles pour une sortie ou un projet particulier."
+   ],
+   "complet": {
+    "etapes": [
+     "Vers 12 ans, l’élève passe du primaire à la 1re secondaire.",
+     "Il suit des cours dans cinq domaines : langues, mathématique et science, univers social, arts, développement de la personne.",
+     "En 4e et en 5e secondaire, les matières réussies donnent des unités. On les additionne pour obtenir le diplôme.",
+     "Ensuite viennent le cégep, un métier ou le travail. Sans diplôme, la formation générale des adultes reste ouverte."
+    ],
+    "exemple": "Une élève fête ses 16 ans en novembre, en 4e secondaire. Elle doit continuer jusqu’au dernier jour de cette année scolaire. Si elle veut apprendre un métier, elle peut vérifier dès maintenant si le programme accepte les élèves qui ont réussi leur 4e secondaire.",
+    "confondre": [
+     [
+      "École obligatoire et école gratuite",
+      "L’obligation s’arrête vers 16 ans. La gratuité, elle, dure jusqu’à la fin de l’année scolaire des 18 ans, ou des 21 ans pour une personne handicapée."
+     ],
+     [
+      "Formation générale des jeunes et des adultes",
+      "Les deux peuvent mener au diplôme d’études secondaires. La seconde commence à 16 ans, dans un centre d’éducation des adultes."
+     ]
+    ],
+    "mots": [
+     [
+      "Formation générale des jeunes",
+      "Le parcours habituel : le primaire, puis les cinq années du secondaire."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "systeme-scolaire",
+    "frequentation",
+    "gratuite-regles",
+    "gratuite-scolaire",
+    "frais-scolaires",
+    "programme-secondaire",
+    "tableau-education"
+   ]
   },
   {
    "id": "projets-particuliers",
@@ -360,7 +486,64 @@
    "ligne": 1,
    "x": 1000,
    "y": 272,
-   "cote": "g"
+   "cote": "g",
+   "motsCles": "sport-études arts-études concentration programme international PEI profil douance frais sélection",
+   "question": "Une école publique peut-elle faire payer une concentration ?",
+   "definition": "Oui, pour certains services seulement. Les cours obligatoires restent gratuits, même dans une concentration, un programme Sport-études ou un programme international.",
+   "points": [
+    "Ce qui peut être facturé : un entraîneur ou un spécialiste, la location d’une installation, du matériel spécialisé.",
+    "Le montant ne peut pas dépasser le coût réel. La facture doit être claire et détaillée.",
+    "La sélection et l’ouverture du dossier sont gratuites.",
+    "Une école ordinaire doit aussi offrir un parcours sans ces frais."
+   ],
+   "reperes": {
+    "preuves": "La facture détaillée et les critères d’admission.",
+    "delai": null,
+    "contact": "L’école choisie, pour l’admission. Le conseil d’établissement approuve les frais.",
+    "cout": "Il varie d’une école à l’autre. Une aide du Ministère, jusqu’à 300 $ par élève, est versée au réseau scolaire pour réduire ces frais."
+   },
+   "complet": {
+    "etapes": [
+     "Demander à l’école ses critères d’admission : chaque établissement fixe les siens.",
+     "Demander la liste des frais avant de s’inscrire, et ce que chacun paie.",
+     "Pour Sport-études, être d’abord identifié par sa fédération sportive : Espoir, Relève, Élite ou Excellence.",
+     "Prévoir un rythme plus rapide. En Sport-études et en Arts-études, il y a moins de temps en classe, donc il faut plus d’autonomie.",
+     "Si une facture semble contraire aux règles, en parler à la direction. On peut ensuite porter plainte."
+    ],
+    "exemple": "Une école ajoute 40 $ de « frais de sélection » à une concentration en danse. La sélection doit être gratuite : le parent peut demander qu’on retire ce montant. Le cachet du répétiteur, lui, peut être facturé au coût réel.",
+    "confondre": [
+     [
+      "Sport-études et concentration sportive",
+      "Sport-études est un nom réservé aux programmes reconnus par le Ministère. Une concentration est créée par l’école."
+     ],
+     [
+      "École à projet particulier",
+      "Quelques écoles sont créées exprès pour un projet, avec l’accord du ministre. Elles peuvent demander des frais à tous leurs élèves."
+     ]
+    ],
+    "mots": [
+     [
+      "Projet pédagogique particulier",
+      "Le nom officiel d’une concentration, d’un profil, de Sport-études, d’Arts-études ou d’un programme international."
+     ],
+     [
+      "Appellation réservée",
+      "Un nom qu’une école peut utiliser seulement si son programme est reconnu."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "frais-scolaires",
+    "gratuite-scolaire",
+    "gratuite-regles",
+    "sport-etudes",
+    "sport-etudes-inscription",
+    "sport-etudes-aide",
+    "arts-etudes",
+    "tableau-education",
+    "plainte-ecole"
+   ]
   },
   {
    "id": "diplome-d-etudes-secondaires",
@@ -369,7 +552,66 @@
    "x": 1000,
    "y": 195,
    "cote": "g",
-   "motsCles": "DES"
+   "motsCles": "DES 54 unités secondaire 5 graduation finissant sanction réussir relevé",
+   "question": "Que faut-il réussir pour l’obtenir ?",
+   "definition": "Il faut 54 unités de 4e et de 5e secondaire. Au moins 20 viennent de la 5e secondaire ou de la formation professionnelle. Certaines matières sont obligatoires.",
+   "points": [
+    "De la 4e secondaire : mathématique, science, histoire du Québec et du Canada, arts.",
+    "De la 5e secondaire : langue d’enseignement, langue seconde, et éducation physique ou éthique et culture religieuse.",
+    "La note de passage est de 60 %.",
+    "S’il manque six unités ou moins, un cégep peut admettre l’élève sous condition."
+   ],
+   "reperes": {
+    "preuves": "Le relevé des apprentissages. Il indique ce qui manque et, une fois tout réussi, le diplôme obtenu.",
+    "delai": "Avec une admission sous condition au cégep, les unités manquantes s’obtiennent pendant la première session.",
+    "contact": "L’école ou un conseiller d’orientation. Pour le relevé : la Direction de la sanction des études, 418 643-1761 à Québec ou 514 788-3325 à Montréal.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Ouvrir son relevé des apprentissages, reçu par la poste ou en ligne dans le Dossier scolaire de l’élève.",
+     "Regarder la colonne de gauche : elle montre les unités qui manquent. Une exigence remplie disparaît de la liste.",
+     "Planifier une reprise si une matière est échouée. Les épreuves du Ministère reviennent en janvier, en juin et en août.",
+     "Après 16 ans, un centre d’éducation des adultes peut aussi mener à ce diplôme. Les matières exigées ne sont pas tout à fait les mêmes."
+    ],
+    "exemple": "En juin, le relevé d’un élève affiche 50 unités sur 54. Il lui manque l’histoire de 4e secondaire, qui vaut 4 unités. Il s’inscrit à la reprise d’août et demande à son cégep s’il peut commencer sous condition.",
+    "confondre": [
+     [
+      "Diplôme d’études professionnelles (DEP)",
+      "Il prépare à un métier. Le DES, lui, est un diplôme de formation générale. On peut parfois faire les deux en même temps."
+     ],
+     [
+      "Éthique et culture religieuse",
+      "La page officielle du relevé nomme encore ce cours. Au programme, il a laissé la place à Culture et citoyenneté québécoise."
+     ]
+    ],
+    "mots": [
+     [
+      "Unité",
+      "Ce que donne une matière réussie en 4e ou en 5e secondaire. On additionne les unités jusqu’au diplôme."
+     ],
+     [
+      "Langue d’enseignement",
+      "La langue dans laquelle l’école enseigne : le français ou l’anglais."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "releve-apprentissages",
+    "resultats-secondaire",
+    "epreuves",
+    "horaire-epreuves",
+    "formation-adultes",
+    "retour-formation",
+    "programme-secondaire",
+    {
+     "titre": "Culture et citoyenneté québécoise remplacera Éthique et culture religieuse",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/culture-et-citoyennete-quebecoise-remplacera-lancien-programme-ethique-et-culture-religieuse-35604",
+     "relue": true
+    }
+   ]
   },
   {
    "id": "formation-professionnelle",
@@ -557,7 +799,67 @@
    "x": 1280,
    "y": 640,
    "cote": "g",
-   "motsCles": "abandon"
+   "motsCles": "abandon quitter lâcher l’école absences motivation persévérance raccrocher SARCA",
+   "question": "Mon ado veut quitter l’école. Que faire ?",
+   "definition": "En parler avec lui et avec l’école, sans attendre. Quitter l’école ordinaire ne ferme pas la porte : la formation des adultes et la formation professionnelle mènent aussi à un diplôme.",
+   "points": [
+    "L’école reste obligatoire jusqu’à la fin de l’année scolaire des 16 ans.",
+    "À l’école publique, l’orientation, la psychologie et l’orthopédagogie sont gratuites.",
+    "Si les absences se répètent, la direction cherche une solution avec les parents. Si rien ne change, elle doit le signaler à la protection de la jeunesse, après les avoir avisés par écrit.",
+    "Pour un avis sur sa détresse ou la vôtre : 811, option 2, jour et nuit."
+   ],
+   "reperes": {
+    "preuves": "Le dernier relevé des apprentissages : il montre ce qui manque pour le diplôme.",
+    "delai": "En formation générale des adultes, on peut s’inscrire en tout temps pendant l’année scolaire.",
+    "contact": "La direction de l’école. Dès 16 ans, aussi les services d’accompagnement (SARCA) du centre de services scolaire.",
+    "cout": "L’aide à l’école publique est gratuite pour l’élève."
+   },
+   "complet": {
+    "etapes": [
+     "Écouter d’abord : une matière, un conflit, l’ennui, l’envie de travailler ? La solution n’est pas la même.",
+     "Demander une rencontre à l’école et nommer ce qui bloque.",
+     "Demander quels services existent : tutorat, orientation, soutien à l’élève, plan d’intervention.",
+     "Regarder les autres parcours avec un conseiller : formation professionnelle, métier semi-spécialisé, formation des adultes.",
+     "Dès 16 ans, prendre rendez-vous avec les SARCA. Ils aident à bâtir un plan, même si on n’est plus aux études."
+    ],
+    "exemple": "Une élève de 16 ans manque ses cours depuis un mois. À la rencontre, elle dit qu’elle veut travailler de ses mains. L’école lui propose de visiter un centre de formation professionnelle. Elle termine sa 4e secondaire, qui est exigée par le programme choisi.",
+    "confondre": [
+     [
+      "Sorties sans diplôme ni qualification",
+      "C’est la mesure du Ministère. Elle compte aussi des jeunes partis pour d’autres raisons, comme un déménagement hors du Québec."
+     ],
+     [
+      "Pas de diplôme après sept ans",
+      "Ce n’est pas toujours un décrochage : une partie de ces jeunes étudient encore."
+     ]
+    ],
+    "mots": [
+     [
+      "SARCA",
+      "Services d’accueil, de référence, de conseil et d’accompagnement. Ils aident dès 16 ans à choisir une formation ou à retourner aux études."
+     ],
+     [
+      "Formation générale des adultes",
+      "L’école pour les personnes de 16 ans et plus. Elle peut mener au diplôme d’études secondaires."
+     ],
+     [
+      "Persévérance scolaire",
+      "Le fait de continuer ses études malgré les difficultés."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "frequentation",
+    "gratuite-scolaire",
+    "formation-adultes",
+    "retour-formation",
+    "sarca",
+    "tableau-education",
+    "perseverance",
+    "info-social",
+    "tutorat"
+   ]
   },
   {
    "id": "francisation",
@@ -794,7 +1096,8 @@
   ],
   [
    "decrochage",
-   "diplome-d-etudes-secondaires"
+   "diplome-d-etudes-secondaires",
+   "Après un départ, ce diplôme reste possible dans un centre d’éducation des adultes."
   ],
   [
    "francisation",
@@ -815,6 +1118,31 @@
    "reussite",
    "La même question vue des deux côtés : partir avant le diplôme, ou s’y rendre.",
    1
+  ],
+  [
+   "bulletin-et-examens",
+   "diplome-d-etudes-secondaires",
+   "En 4e et en 5e secondaire, chaque matière réussie donne des unités pour le diplôme."
+  ],
+  [
+   "secondaire",
+   "projets-particuliers",
+   "Ces projets s’ajoutent au parcours habituel du secondaire."
+  ],
+  [
+   "projets-particuliers",
+   "conseil-d-etablissement",
+   "Le conseil approuve les frais demandés aux parents."
+  ],
+  [
+   "decrochage",
+   "formation-professionnelle",
+   "Apprendre un métier est une autre façon d’obtenir un diplôme."
+  ],
+  [
+   "decrochage",
+   "soutien-a-l-eleve",
+   "Ces services peuvent aider avant que le jeune parte."
   ]
  ]
 };
