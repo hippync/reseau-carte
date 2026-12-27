@@ -1672,5 +1672,707 @@
   "organisme": "Ministère des Affaires municipales et de l’Habitation",
   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/affaires-municipales/publications/amenagement_territoire/documentation/FIC_pourquoi_densifier.pdf",
   "relue": true
+ },
+ "testament": {
+  "titre": "Ce qu’est un testament",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/testament/a-propos",
+  "relue": true
+ },
+ "testament-formes": {
+  "titre": "Les formes de testament et leurs exigences",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/testament/formes-reconnues-testament/exigences",
+  "relue": true
+ },
+ "testament-notarie": {
+  "titre": "Testament notarié",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/testament/formes-reconnues-testament/testament-notarie",
+  "relue": true
+ },
+ "testament-temoins": {
+  "titre": "Testament devant témoins",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/testament/formes-reconnues-testament/testament-devant-temoins",
+  "relue": true
+ },
+ "testament-main": {
+  "titre": "Testament olographe",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/testament/formes-reconnues-testament/testament-olographe",
+  "relue": true
+ },
+ "testament-modifier": {
+  "titre": "Modifier un testament",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/testament/modification",
+  "relue": true
+ },
+ "succession-refuser": {
+  "titre": "Accepter ou refuser une succession",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/succession/a-faire/acceptation-refus-succession",
+  "relue": true
+ },
+ "succession-recherche": {
+  "titre": "Recherche de testament",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/succession/a-faire/recherche-testament",
+  "relue": true
+ },
+ "succession-liquidateur": {
+  "titre": "Désignation d’un liquidateur",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/succession/a-faire/liquidateur/designation",
+  "relue": true
+ },
+ "succession-etapes": {
+  "titre": "Régler une succession : étapes à suivre",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/succession/reglement-succession/etapes",
+  "relue": true
+ },
+ "succession-sans-testament": {
+  "titre": "Partage d’un héritage sans testament",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/succession/reglement-succession/deces-sans-testament/tableau-repartition",
+  "relue": true
+ },
+ "union-fait-deces": {
+  "titre": "Union de fait : protections au décès d’un conjoint",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/mariage-union/union-de-fait/protections/deces",
+  "relue": true
+ },
+ "mandat-protection": {
+  "titre": "À propos du mandat de protection",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/protection-legale/mandat-de-protection/a-propos-mandat-de-protection",
+  "relue": true
+ },
+ "mandat-faire": {
+  "titre": "Faire son mandat de protection",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/protection-legale/mandat-de-protection/faire-votre-mandat-de-protection",
+  "relue": true
+ },
+ "mandat-homologuer": {
+  "titre": "Faire homologuer un mandat de protection",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/protection-legale/mandat-de-protection/faire-homologuer-mandat-de-protection",
+  "relue": true
+ },
+ "mandat-mandataire": {
+  "titre": "Rôle et responsabilités d’un mandataire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/protection-legale/mandat-de-protection/role-responsabilites-mandataire",
+  "relue": true
+ },
+ "proche-inapte": {
+  "titre": "Solutions pour aider un proche selon sa situation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/inaptitude-perte-autonomie/accompagner-proteger-proche/solutions-aider-proche",
+  "relue": true
+ },
+ "procuration": {
+  "titre": "Contrat de procuration",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/procuration-protection-legale/procuration/contrat-procuration",
+  "relue": true
+ },
+ "soins-inaptitude": {
+  "titre": "Consentir à des soins en cas d’inaptitude",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/inaptitude-perte-autonomie/consentement-soins-inaptitude",
+  "relue": true
+ },
+ "separation-guide": {
+  "titre": "Quand un couple se sépare",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/quand-couple-separe",
+  "relue": true
+ },
+ "separation-garde": {
+  "titre": "Détermination de la garde d’enfants",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/enfants-responsabilite/determination-garde",
+  "relue": true
+ },
+ "separation-pension": {
+  "titre": "La pension alimentaire pour enfants",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/enfants-responsabilite/obligation-alimentaire/pension-alimentaire-pour-enfants",
+  "relue": true
+ },
+ "mediation-cout": {
+  "titre": "Durée et coût de la médiation familiale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/mediation-familiale/duree-cout",
+  "relue": true
+ },
+ "mediation-sans-enfant": {
+  "titre": "Médiation pour les couples sans enfant à charge",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/mediation-familiale/mediation-couples-sans-enfant-commun-charge",
+  "relue": true
+ },
+ "mediation-apres": {
+  "titre": "Après la médiation familiale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/mediation-familiale/apres",
+  "relue": true
+ },
+ "divorce": {
+  "titre": "À propos du divorce",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/couples-maries-union-civile/divorce/a-propos",
+  "relue": true
+ },
+ "separation-patrimoine": {
+  "titre": "Partage du patrimoine familial",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/couples-maries-union-civile/partage-patrimoine-familial",
+  "relue": true
+ },
+ "separation-pension-conjoint": {
+  "titre": "Pension alimentaire pour un ex-conjoint",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/couples-maries-union-civile/pension-alimentaire-ex-conjoint",
+  "relue": true
+ },
+ "separation-union-fait": {
+  "titre": "Séparation des couples en union de fait",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/couples-union-de-fait",
+  "relue": true
+ },
+ "separation-union-parentale": {
+  "titre": "Partage du patrimoine d’union parentale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/separation-divorce/couples-union-parentale/partage-patrimoine-union-parentale",
+  "relue": true
+ },
+ "violence-conjugale-aide": {
+  "titre": "Aide aux victimes de violence conjugale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/violence-conjugale/aide-ressources",
+  "relue": true
+ },
+ "residence-protection": {
+  "titre": "Protection de la résidence familiale et ses effets",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/mariage-union/effets/protection-residence-familiale/a-propos",
+  "relue": true
+ },
+ "residence-portee": {
+  "titre": "Portée de la protection de la résidence familiale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/mariage-union/effets/protection-residence-familiale/portee",
+  "relue": true
+ },
+ "residence-union-fait": {
+  "titre": "Résidence familiale en union de fait",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/mariage-union/union-de-fait/protections/rupture/residence-familiale",
+  "relue": true
+ },
+ "normes-travail": {
+  "titre": "Les normes du travail au Québec",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/les-normes-du-travail-au-quebec/",
+  "relue": true
+ },
+ "heures-supplementaires": {
+  "titre": "Les heures supplémentaires",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/les-heures-supplementaires/",
+  "relue": true
+ },
+ "salaire-minimum": {
+  "titre": "Le salaire minimum",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-salaire-minimum/",
+  "relue": true
+ },
+ "sanctions-interdites": {
+  "titre": "Sanctions et congédiement : pratiques interdites",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/les-motifs-interdits-de-congediement-et-de-sanctions/",
+  "relue": true
+ },
+ "normes-rapport": {
+  "titre": "Rapport 2025 sur l’application de la Loi sur les normes du travail (PDF)",
+  "organisme": "Ministère du Travail",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/travail/publications-adm/rapports/RAP_APP_LNT_VF.pdf",
+  "relue": true
+ },
+ "harcelement-psychologique": {
+  "titre": "Le harcèlement psychologique au travail",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-harcelement-psychologique-au-travail/",
+  "relue": true
+ },
+ "harcelement-sexuel": {
+  "titre": "Le harcèlement sexuel au travail",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-harcelement-sexuel-au-travail/",
+  "relue": true
+ },
+ "harcelement-rapport": {
+  "titre": "Mettre fin au harcèlement sexuel dans le cadre du travail (PDF)",
+  "organisme": "Ministère du Travail",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/travail/publications-adm/rapports/RAP_Mettre_Fin_Harcelement_Sexuel_TRAV.pdf",
+  "relue": true
+ },
+ "stagiaires-memoire": {
+  "titre": "Protection des stagiaires : mémoire sur le projet de loi (PDF)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/gouvernement/MCE/dossiers-soumis-conseil-ministres/protection_stagiaires_travail_memoire.pdf",
+  "relue": true
+ },
+ "stages-etudiants": {
+  "titre": "Stages étudiants",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/accompagnement-etudiants/soutien-etablissements/stages-etudiants",
+  "relue": true
+ },
+ "opc-garanties": {
+  "titre": "Les garanties au Québec",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/garanties",
+  "relue": true
+ },
+ "opc-bon-fonctionnement": {
+  "titre": "Garantie de bon fonctionnement",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/garantie-bon-fonctionnement",
+  "relue": true
+ },
+ "opc-garantie-achat": {
+  "titre": "Avant d’acheter une garantie supplémentaire",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/conseil-garantie",
+  "relue": true
+ },
+ "opc-garantie-annulation": {
+  "titre": "Annuler une garantie supplémentaire",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/supplementaire/annulation",
+  "relue": true
+ },
+ "opc-recouvrement": {
+  "titre": "Recouvrement : règles encadrant les communications",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/agence-recouvrement/communication",
+  "relue": true
+ },
+ "opc-recouvrement-conseils": {
+  "titre": "Si un agent de recouvrement communique avec vous",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/agence-recouvrement/conseils",
+  "relue": true
+ },
+ "opc-recouvrement-harcelement": {
+  "titre": "Recouvrement : mettre fin à du harcèlement",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/agence-recouvrement/harcelement",
+  "relue": true
+ },
+ "opc-recouvrement-recours": {
+  "titre": "Recours contre un agent de recouvrement",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/agence-recouvrement/recours",
+  "relue": true
+ },
+ "opc-consultation-budgetaire": {
+  "titre": "Services de consultation budgétaire",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/agence-recouvrement/consultation-budgetaire",
+  "relue": true
+ },
+ "saisie-procedure": {
+  "titre": "Types de saisie et procédure",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/saisies/types-saisie-procedure",
+  "relue": true
+ },
+ "saisie-protection": {
+  "titre": "Biens et revenus insaisissables",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/saisies/biens-revenus-insaisissables",
+  "relue": true
+ },
+ "saisie-revenu": {
+  "titre": "Saisie de votre revenu",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/saisies/saisie-mains-tierces/saisie-revenu",
+  "relue": true
+ },
+ "saisie-exemptions": {
+  "titre": "Tableau des exemptions pour la saisie du revenu",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/saisies/saisie-mains-tierces/tableau-exemptions",
+  "relue": true
+ },
+ "saisie-opposition": {
+  "titre": "S’opposer à une saisie",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/saisies/opposition",
+  "relue": true
+ },
+ "faillite": {
+  "titre": "Faillite",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/faillite",
+  "relue": true
+ },
+ "depot-volontaire": {
+  "titre": "Dépôt volontaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/finances-impots-et-taxes/gestion-dettes/depot-volontaire",
+  "relue": true
+ },
+ "cyberattaque": {
+  "titre": "Cyberattaque : étapes à suivre et ressources",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/securite-situations-urgence/cybersecurite/conseils-cybersecurite/quoi-faire-si-vous-etes-victime-dune-cyberattaque",
+  "relue": true
+ },
+ "nas-fraude": {
+  "titre": "Fraude et fuite de données : numéro d’assurance sociale",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/emploi-developpement-social/services/numero-assurance-sociale/fraude-fuite-donnees.html",
+  "relue": true
+ },
+ "dossier-credit-erreurs": {
+  "titre": "Vérifier s’il y a des erreurs ou une fraude au dossier de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dossier-pointage-credit/verifier-erreurs.html",
+  "relue": true
+ },
+ "dossier-credit-droits": {
+  "titre": "Le dossier de crédit",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-dossier-de-credit/",
+  "relue": true
+ },
+ "gel-securite": {
+  "titre": "Entrée en vigueur du gel de sécurité",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/entree-en-vigueur-du-gel-de-securite-le-gouvernement-agit-pour-aider-les-quebecois-a-proteger-leur-dossier-de-credit-45491",
+  "relue": true
+ },
+ "opc-carte-fraude": {
+  "titre": "Perte, vol ou fraude d’une carte de crédit",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/carte-marge-credit/perte-vol-fraude",
+  "relue": true
+ },
+ "opc-itinerant-conseils": {
+  "titre": "Avant d’acheter d’un vendeur itinérant",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/vente-itinerante/conseils",
+  "relue": true
+ },
+ "opc-itinerant-interdits": {
+  "titre": "Vente itinérante : contrats interdits",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/vente-itinerante/contrat-interdit",
+  "relue": true
+ },
+ "opc-itinerant-delai": {
+  "titre": "Vente itinérante : délai avant le service",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/vente-itinerante/delai-service",
+  "relue": true
+ },
+ "cdpdj-egalite": {
+  "titre": "Le droit à l’égalité : les 14 motifs interdits",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/vos-droits/qu-est-ce-que/le-droit-legalite",
+  "relue": true
+ },
+ "cdpdj-enquete": {
+  "titre": "L’enquête sur les droits de la personne",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/nos-services/activites-et-services/enquete-charte",
+  "relue": true
+ },
+ "cdpdj-accommodement": {
+  "titre": "L’accommodement raisonnable",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/vos-droits/qu-est-ce-que/laccommodement-raisonnable",
+  "relue": true
+ },
+ "cdpdj-travail": {
+  "titre": "Vos droits au travail",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/vos-droits/droits/au-travail",
+  "relue": true
+ },
+ "cdpdj-services": {
+  "titre": "Vos droits dans les services, les transports et les lieux publics",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/vos-droits/droits/dans-les-services-de-transports-et-lieux-publics",
+  "relue": true
+ },
+ "cdpdj-exploitation": {
+  "titre": "Porter plainte pour exploitation",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/porter-plainte/je-veux/porter-plainte-ou-denoncer-une-situation-dexploitation",
+  "relue": true
+ },
+ "cdpdj-cameras": {
+  "titre": "Foire aux questions : embauche et emploi",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/foire-aux-questions/embauche-et-emploi-employeurs",
+  "relue": true
+ },
+ "maltraitance-types": {
+  "titre": "Reconnaître la maltraitance",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/maltraitance-aines-personnes-vulnerables/a-propos-maltraitance-aines-personnes-vulnerables",
+  "relue": true
+ },
+ "images-intimes": {
+  "titre": "Partage sans consentement d’une image intime",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/partage-sans-consentement-image-intime",
+  "relue": true
+ },
+ "droit-image": {
+  "titre": "Le droit à l’image",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-droit-a-limage/",
+  "relue": true
+ },
+ "cai-droits": {
+  "titre": "Vos droits sur vos renseignements personnels",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/protection-renseignements-personnels/citoyens-protection-renseignements-personnels/acces-et-protection-renseignements-personnels",
+  "relue": true
+ },
+ "cai-recours": {
+  "titre": "Vos recours devant la Commission",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/protection-renseignements-personnels/citoyens-protection-renseignements-personnels/recours-devant-commission",
+  "relue": true
+ },
+ "cai-embauche": {
+  "titre": "Recrutement et emploi",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/operation-recrutemement-emploi",
+  "relue": true
+ },
+ "renseignements-recours": {
+  "titre": "Renseignements personnels : vos droits et recours",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/renseignements-personnels-mieux-connaitre-vos-droits-et-recours/",
+  "relue": true
+ },
+ "renseignements-protection": {
+  "titre": "Quand pouvez-vous protéger vos renseignements personnels ?",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/quand-pouvez-vous-proteger-vos-renseignements-personnels/",
+  "relue": true
+ },
+ "victimes-aides": {
+  "titre": "Aides financières et congés pour les personnes victimes d’un crime",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/aide-financiere-personnes-victimes",
+  "relue": true
+ },
+ "victimes-plainte": {
+  "titre": "Décider de porter plainte à la police",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/decision-porter-plainte",
+  "relue": true
+ },
+ "victimes-police": {
+  "titre": "Comment porter plainte à la police",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/participation-processus-judiciaire-criminel/comment-porter-plainte-police",
+  "relue": true
+ },
+ "victimes-ressources": {
+  "titre": "Services d’aide et d’information pour les victimes",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/ressources",
+  "relue": true
+ },
+ "victimes-droits": {
+  "titre": "Droits d’une personne victime d’une infraction criminelle",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/droits",
+  "relue": true
+ },
+ "ivac-explique": {
+  "titre": "Le programme d’indemnisation des victimes (IVAC)",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-programme-dindemnisation-des-victimes-dactes-criminels-ivac/",
+  "relue": true
+ },
+ "creances-admissibles": {
+  "titre": "Petites créances : demandes admises et non admises",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/poursuivre/demandes-types/admissibilite",
+  "relue": true
+ },
+ "creances-somme": {
+  "titre": "Petites créances : somme maximale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/poursuivre/somme-maximale",
+  "relue": true
+ },
+ "creances-tarif": {
+  "titre": "Petites créances : tarif des frais judiciaires",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/systeme-judiciaire/tarif-frais-judiciaires/petites-creances",
+  "relue": true
+ },
+ "creances-mediation-detail": {
+  "titre": "Médiation aux petites créances",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/mediation-arbitrage-petites-creances/mediation-petites-creances",
+  "relue": true
+ },
+ "creances-arbitrage": {
+  "titre": "Arbitrage aux petites créances",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/mediation-arbitrage-petites-creances/arbitrage",
+  "relue": true
+ },
+ "creances-reponse": {
+  "titre": "Petites créances : faire connaître sa décision",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/se-defendre/decision",
+  "relue": true
+ },
+ "creances-preparation": {
+  "titre": "Petites créances : se préparer à l’audience",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/processus-judiciaire/preparation",
+  "relue": true
+ },
+ "creances-defaut": {
+  "titre": "Petites créances : jugement par défaut",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/jugement/jugement-defaut",
+  "relue": true
+ },
+ "creances-retractation": {
+  "titre": "Petites créances : rétractation de jugement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/jugement/retractation-jugement",
+  "relue": true
+ },
+ "creances-paiement": {
+  "titre": "Petites créances : payer après le jugement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/jugement/execution-volontaire-jugement",
+  "relue": true
+ },
+ "creances-execution": {
+  "titre": "Petites créances : exécution forcée du jugement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/jugement/execution-forcee",
+  "relue": true
+ },
+ "vice-cache-immeuble": {
+  "titre": "Le vice caché dans un immeuble",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-vice-cache-dans-un-immeuble/",
+  "relue": true
+ },
+ "vice-cache-etapes": {
+  "titre": "Étapes à suivre en cas de vice caché",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/etapes-a-suivre-en-cas-de-vice-cache-dans-un-immeuble/",
+  "relue": true
+ },
+ "aide-juridique-seuils": {
+  "titre": "Aide juridique : les seuils depuis le 31 mai 2026",
+  "organisme": "Commission des services juridiques",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/lacces-a-la-justice-favorise-par-lindexation-des-seuils-de-ladmissibilite-a-laide-juridique-1-70803",
+  "relue": true
+ },
+ "aide-juridique-services": {
+  "titre": "L’aide juridique : les services offerts",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/laide-juridique/",
+  "relue": true
+ },
+ "aide-juridique-cout": {
+  "titre": "Aide juridique : gratuit ou payant ?",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/aide-juridique-gratuit-ou-payant/",
+  "relue": true
+ },
+ "aide-juridique-refus": {
+  "titre": "Contester un refus d’aide juridique",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/contester-refus-aide-juridique/",
+  "relue": true
+ },
+ "services-gratuits": {
+  "titre": "Services juridiques gratuits ou à faible coût",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/services-juridiques-gratuits-faible-cout-pour-personnes-accusees",
+  "relue": true
+ },
+ "protecteur-ministeres": {
+  "titre": "Porter plainte à l’égard d’un ministère ou d’un organisme public",
+  "organisme": "Protecteur du citoyen",
+  "url": "https://protecteurducitoyen.qc.ca/fr/porter-plainte/qui-peut-porter-plainte",
+  "relue": true
+ },
+ "protecteur-traitement": {
+  "titre": "Le traitement de votre plainte",
+  "organisme": "Protecteur du citoyen",
+  "url": "https://protecteurducitoyen.qc.ca/fr/porter-plainte/le-traitement-de-votre-plainte",
+  "relue": true
+ },
+ "cai-demande": {
+  "titre": "Accès aux documents des organismes publics",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/acces-documents-organismes-publics/citoyens-acces-documents-publics/comment-acceder-documents-organismes-publics",
+  "relue": true
+ },
+ "cai-revision": {
+  "titre": "Vos recours devant la Commission (documents publics)",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/acces-documents-organismes-publics/citoyens-acces-documents-publics/comment-avoir-recours-tribunal-administratif",
+  "relue": true
+ },
+ "cai-mediation": {
+  "titre": "Médiation à la Commission d’accès à l’information",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/acces-documents-organismes-publics/service-mediation-confidentiel",
+  "relue": true
+ },
+ "cai-organismes": {
+  "titre": "Organismes publics et documents visés par la Loi",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/acces-documents-organismes-publics/citoyens-acces-documents-publics/organismes-publics-documents_assujettis-loi-acces",
+  "relue": true
+ },
+ "dpj-signalement": {
+  "titre": "Comment faire un signalement au DPJ",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/protection-de-la-jeunesse/faire-un-signalement-au-dpj",
+  "relue": true
+ },
+ "dpj-role": {
+  "titre": "Directeur de la protection de la jeunesse (DPJ)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/protection-de-la-jeunesse/directeur-de-la-protection-de-la-jeunesse-dpj",
+  "relue": true
+ },
+ "ordres-poursuites": {
+  "titre": "Poursuites devant les tribunaux contre un professionnel",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/emploi/informer-metier-profession/ordres-professionnels/porter-plainte-contre-membre-ordre/poursuites",
+  "relue": true
  }
 };

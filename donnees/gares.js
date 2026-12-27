@@ -371,5 +371,94 @@
   "sources": [
    "ministere-plainte"
   ]
+ },
+ {
+  "de": "D:testament-et-succession",
+  "vers": "F:retraite",
+  "texte": "Le testament dit qui recevra l’épargne et les autres biens. Sans testament, c’est la loi qui décide.",
+  "sources": [
+   "testament"
+  ]
+ },
+ {
+  "de": "D:separation",
+  "vers": "L:bail",
+  "texte": "Un conjoint de fait qui n’a pas signé le bail peut rester s’il habite là depuis au moins 6 mois. Il doit aviser le propriétaire dans les 2 mois après le départ de l’autre.",
+  "sources": [
+   "residence-union-fait"
+  ]
+ },
+ {
+  "de": "D:mandat-de-protection",
+  "vers": "S:droits",
+  "texte": "Même avec un mandat de protection, une personne est présumée capable de décider de ses soins. Le professionnel le vérifie chaque fois.",
+  "sources": [
+   "soins-inaptitude"
+  ]
+ },
+ {
+  "de": "D:dettes-et-recouvrement",
+  "vers": "F:budget",
+  "texte": "Une ACEF aide gratuitement à refaire son budget quand les dettes s’accumulent.",
+  "sources": [
+   "opc-consultation-budgetaire"
+  ]
+ },
+ {
+  "de": "D:vol-d-identite",
+  "vers": "F:credit",
+  "texte": "Une alerte ou un gel protège le dossier de crédit après un vol d’identité.",
+  "sources": [
+   "dossier-credit-droits"
+  ]
+ },
+ {
+  "de": "D:vie-privee",
+  "vers": "L:chercher-un-logement",
+  "texte": "Un propriétaire peut regarder une pièce d’identité, mais il ne peut pas la photocopier.",
+  "sources": [
+   "tal-renseignements"
+  ]
+ },
+ {
+  "de": "D:victimes-d-un-crime",
+  "vers": "S:sante-mentale",
+  "texte": "Le CAVAC offre une aide gratuite, et l’IVAC peut payer une psychothérapie après un crime.",
+  "sources": [
+   "victimes-ressources",
+   "ivac-explique"
+  ]
+ },
+ {
+  "de": "D:petites-creances",
+  "vers": "L:renover-et-adapter",
+  "texte": "Des travaux mal faits ? On peut réclamer 15 000 $ ou moins aux petites créances, sans avocat.",
+  "sources": [
+   "creances-somme"
+  ]
+ },
+ {
+  "de": "D:aide-juridique",
+  "vers": "L:tribunal-du-logement",
+  "texte": "Une personne admissible à l’aide juridique peut avoir un avocat au Tribunal administratif du logement.",
+  "sources": [
+   "aide-juridique-services"
+  ]
+ },
+ {
+  "de": "D:protecteur-du-citoyen",
+  "vers": "S:droits",
+  "texte": "En santé, on écrit d’abord au commissaire aux plaintes. Après 45 jours sans réponse, on peut aller au Protecteur du citoyen.",
+  "sources": [
+   "protecteur-sante"
+  ]
+ },
+ {
+  "de": "D:plainte-ecole",
+  "vers": "E:intimidation",
+  "texte": "Toute personne peut signaler de l’intimidation à l’école. Si le suivi ne convient pas, on peut porter plainte.",
+  "sources": [
+   "plainte-ecole"
+  ]
  }
 ];
