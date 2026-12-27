@@ -408,9 +408,104 @@
     "On y crée un dossier familial, avec un compte au Service d’authentification gouvernementale.",
     "On inscrit l’enfant sur les listes d’attente des services de garde choisis."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Le numéro de client de Retraite Québec, qui commence par CL. Il simplifie le dossier.",
+    "delai": "Confirmer l’identité de l’enfant dans les 90 jours suivant la création de son dossier. Répondre sans attendre quand un service de garde appelle.",
+    "contact": "Le centre d’aide du Portail : 1 855 336-8568.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Créer son compte gouvernemental, puis le dossier familial. L’enfant doit être né.",
+     "Choisir plusieurs services de garde. On peut s’inscrire sur autant de listes qu’on veut.",
+     "Indiquer la vraie date d’entrée voulue. Refuser une place offerte fait en général perdre son rang sur cette liste.",
+     "Quand un CPE ou une garderie subventionnée appelle, visiter les lieux et lire les rapports d’inspection.",
+     "Donner sa réponse dans le délai, puis lire l’entente de services avant de signer."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Répondre à une offre",
+      "sous": "Délais minimaux, en jours de semaine, sans les jours fériés",
+      "colonnes": [
+       "La place est libre",
+       "Visite facultative",
+       "Réponse après la visite"
+      ],
+      "lignes": [
+       [
+        "Dans plus de 15 jours",
+        "Proposée dans les 3 jours",
+        "2 jours"
+       ],
+       [
+        "Dans 15 jours ou moins",
+        "Proposée dans les 2 jours",
+        "1 jour"
+       ]
+      ]
+     },
+     {
+      "type": "etapes",
+      "titre": "Qui passe en premier ?",
+      "sous": "CPE et garderies subventionnées. Dans chaque groupe, l’attente la plus longue passe avant.",
+      "etapes": [
+       [
+        "Famille du personnel, avec un enfant déjà admis",
+        "L’enfant habite à la même adresse que l’enfant admis."
+       ],
+       [
+        "Famille du personnel",
+        "Un parent travaille au service de garde."
+       ],
+       [
+        "Fratrie",
+        "L’enfant habite avec un enfant déjà admis."
+       ],
+       [
+        "Enfant sans place subventionnée",
+        "Il n’est admis dans aucun CPE ni garderie subventionnée."
+       ],
+       [
+        "Les autres enfants",
+        "Par exemple, un enfant qui veut changer de garderie."
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une mère inscrit son bébé dans six services de garde. En août, un CPE l’appelle pour une place en septembre. Elle visite le mardi. Le délai de réponse commence le mercredi. Elle accepte le jour même et met son dossier à jour.",
+    "confondre": [
+     [
+      "Demande suspendue et demande retirée",
+      "Suspendue, elle garde son ancienneté : il faut mettre le dossier à jour. Retirée, l’ancienneté sur cette liste est perdue."
+     ],
+     [
+      "Ordre et priorité",
+      "Un CPE ou une garderie subventionnée peut réserver jusqu’à la moitié de ses places, par exemple aux enfants d’un quartier ou aux enfants qui ont des besoins particuliers."
+     ],
+     [
+      "CPE et milieu familial",
+      "Le CPE reçoit le nom du prochain enfant par un système automatique. Le milieu familial et la garderie non subventionnée choisissent eux-mêmes. On peut donc les appeler directement."
+     ]
+    ],
+    "mots": [
+     [
+      "Enfant référé",
+      "L’enfant que le Portail désigne pour la prochaine place libre."
+     ],
+     [
+      "Indicateur de rang",
+      "Une estimation de la place de l’enfant sur une liste d’attente. Elle est refaite le premier jour du mois."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "garde"
+    "garde",
+    "garde-etapes",
+    "garde-delais",
+    "garde-refus",
+    "garde-rang"
    ]
   },
   {
@@ -424,12 +519,98 @@
    "question": "Combien coûte une place subventionnée ?",
    "definition": "Un tarif réduit et unique, payé pour chaque jour de garde dans un service subventionné.",
    "points": [
-    "9,65 $ par jour en 2026. Le montant est indexé chaque 1er janvier.",
+    "9,65 $ par jour en 2026. Le Ministère prévoit 9,95 $ à partir du 1er janvier 2027. Ce montant pourrait encore changer, selon l’avis officiel.",
     "Il couvre jusqu’à 10 heures de garde de suite, un repas et des collations."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "L’entente de services signée et vos reçus.",
+    "delai": "Le tarif change chaque 1er janvier.",
+    "contact": "Le centre d’aide du Portail : 1 855 336-8568.",
+    "cout": "9,65 $ par jour en 2026. Gratuit pour certaines familles, comme celles qui reçoivent l’aide sociale."
+   },
+   "complet": {
+    "etapes": [
+     "Vérifier que le service est subventionné. Sinon, il fixe son propre prix.",
+     "Remettre les documents qui prouvent son droit au tarif réduit : résidence au Québec et statut.",
+     "Lire l’entente : jours, heures et frais en plus.",
+     "Regarder les frais en plus. Ils demandent toujours un consentement écrit, et on peut refuser.",
+     "Avec l’aide sociale ou un programme semblable, demander l’exemption au service de garde."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Quatre semaines de garde",
+      "sous": "Au tarif de 2026, sans frais en plus",
+      "lignes": [
+       [
+        "9,65 $",
+        "Le tarif d’un jour"
+       ],
+       [
+        "× 20",
+        "Le maximum habituel de jours en quatre semaines"
+       ],
+       [
+        "193,00 $",
+        "Le coût pour les parents"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Les frais qui peuvent s’ajouter",
+      "sous": "Dans un service subventionné",
+      "colonnes": [
+       "Frais",
+       "Maximum"
+      ],
+      "lignes": [
+       [
+        "Repas en plus",
+        "4 $, ou 2 $ pour un petit-déjeuner"
+       ],
+       [
+        "Heure en plus, après 10 heures",
+        "5 $ par heure"
+       ],
+       [
+        "Sortie facultative",
+        "Selon le coût de la sortie"
+       ],
+       [
+        "Couches, crème solaire",
+        "Selon l’entente"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Un père reçoit une entente avec 12 $ de sorties par mois. Il ne veut pas les payer. Il le dit par écrit. Au CPE, son fils garde sa place et reste avec un autre groupe pendant la sortie.",
+    "confondre": [
+     [
+      "Tarif réduit et prix non subventionné",
+      "Le prix affiché d’une place non subventionnée est plus haut. Un crédit d’impôt du Québec peut réduire l’écart."
+     ],
+     [
+      "Milieu familial et installation",
+      "Refuser une activité payante ne fait pas perdre sa place en CPE ou en garderie. Cette protection ne s’applique pas en milieu familial."
+     ]
+    ],
+    "mots": [
+     [
+      "Contribution réduite",
+      "Le nom officiel du tarif payé par les parents dans un service de garde subventionné."
+     ],
+     [
+      "Entente de services",
+      "Le contrat entre le parent et le service de garde : jours, heures et frais."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "garde-tarifs"
+    "garde-tarifs",
+    "garde-regles",
+    "garde-comparer"
    ]
   },
   {
@@ -446,9 +627,80 @@
     "L’enfant doit avoir 4 ans au 30 septembre de l’année scolaire.",
     "Le programme se déploie peu à peu : les places peuvent être limitées."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "En général, le certificat de naissance et une preuve de résidence.",
+    "delai": "L’inscription se fait en général entre janvier et mars. Les dates changent selon la région.",
+    "contact": "L’école de bassin ou le centre de services scolaire.",
+    "cout": "L’école publique est gratuite. Le service de garde est à part."
+   },
+   "complet": {
+    "etapes": [
+     "Demander au centre de services scolaire quelles écoles offrent la maternelle 4 ans.",
+     "S’inscrire dès l’ouverture de la période. S’il y a trop de demandes, des critères peuvent s’ajouter.",
+     "Demander si l’école a un service de garde, et à quel prix.",
+     "Garder sa place au CPE ou sa demande au Portail tant que l’école n’a pas confirmé."
+    ],
+    "schemas": [
+     {
+      "type": "etapes",
+      "titre": "Un exemple de journée",
+      "sous": "L’ordre peut changer d’une école à l’autre",
+      "etapes": [
+       [
+        "Accueil",
+        "Puis rassemblement et collation"
+       ],
+       [
+        "Histoire et ateliers",
+        "De 20 à 30 minutes d’ateliers"
+       ],
+       [
+        "Jeux libres",
+        "De 45 à 60 minutes"
+       ],
+       [
+        "Jeux dehors et dîner",
+        "Au moins 50 minutes pour dîner"
+       ],
+       [
+        "Sieste",
+        "Selon les besoins de l’enfant"
+       ],
+       [
+        "Fin de journée",
+        "Collation, histoire et jeux libres"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une enfant a 4 ans le 12 septembre. Elle est donc admissible cette année-là. Son école de bassin n’a pas de classe de 4 ans. Le centre de services scolaire propose une école voisine.",
+    "confondre": [
+     [
+      "Maternelle 4 ans et CPE",
+      "Les deux misent sur le jeu. La maternelle suit le calendrier scolaire et l’horaire de l’école. Le CPE offre jusqu’à 10 heures de garde par jour."
+     ],
+     [
+      "Avoir l’âge et avoir une place",
+      "Tous les enfants de 4 ans au 30 septembre sont admissibles. Mais une place n’est pas garantie."
+     ],
+     [
+      "3 ans et demi et 4 ans",
+      "Il n’y a pas d’exception pour un enfant de 3 ans."
+     ]
+    ],
+    "mots": [
+     [
+      "Éducation préscolaire",
+      "La maternelle 4 ans et la maternelle 5 ans. Elle n’est pas obligatoire."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "ecole-publique"
+    "ecole-publique",
+    "maternelle-4",
+    "maternelle-regles",
+    "derogation"
    ]
   },
   {
@@ -464,9 +716,78 @@
    "points": [
     "L’inscription se fait en général entre janvier et mars, pour l’année scolaire suivante."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "En général, le certificat de naissance et une preuve de résidence.",
+    "delai": "L’inscription se fait en général entre janvier et mars. Les dates changent selon la région.",
+    "contact": "L’école de bassin ou le centre de services scolaire.",
+    "cout": "L’école publique est gratuite. Le service de garde est à part."
+   },
+   "complet": {
+    "etapes": [
+     "Trouver son école de bassin dès l’automne.",
+     "Noter les dates d’inscription du centre de services scolaire.",
+     "Prendre rendez-vous et apporter les documents demandés.",
+     "Demander l’horaire, l’autobus et le service de garde.",
+     "Dire à l’école ce qui aide l’enfant : allergies, langue parlée à la maison, suivi déjà commencé."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Ce que l’enfant développe",
+      "colonnes": [
+       "Domaine",
+       "Compétence au bulletin"
+      ],
+      "lignes": [
+       [
+        "Physique et moteur",
+        "Accroître son développement physique et moteur"
+       ],
+       [
+        "Affectif",
+        "Construire sa conscience de soi"
+       ],
+       [
+        "Social",
+        "Vivre des relations harmonieuses avec les autres"
+       ],
+       [
+        "Langagier",
+        "Communiquer à l’oral et à l’écrit"
+       ],
+       [
+        "Cognitif",
+        "Découvrir le monde qui l’entoure"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Un enfant a 5 ans le 3 octobre. Il n’a pas l’âge au 30 septembre. Ses parents peuvent demander la maternelle 4 ans. Ils peuvent aussi demander une dérogation, s’ils craignent un préjudice grave. Ils paient alors l’évaluation.",
+    "confondre": [
+     [
+      "Maternelle 5 ans et école obligatoire",
+      "La maternelle n’est pas obligatoire. L’école le devient au début de l’année scolaire des 6 ans."
+     ],
+     [
+      "Dérogation et choix des parents",
+      "La dérogation est exceptionnelle. Il faut un rapport d’une personne en psychologie ou en psychoéducation, et l’accord du centre de services scolaire."
+     ]
+    ],
+    "mots": [
+     [
+      "Dérogation scolaire",
+      "Une permission exceptionnelle de commencer l’école plus tôt ou plus tard."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "ecole-publique"
+    "ecole-publique",
+    "maternelle-4",
+    "derogation",
+    "systeme-scolaire",
+    "bulletin-primaire",
+    "garde-scolaire"
    ]
   },
   {
@@ -483,9 +804,79 @@
     "Les documents et la marche à suivre peuvent varier d’une école à l’autre.",
     "Les personnes immigrantes peuvent se faire aider gratuitement par Accompagnement Québec."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "En général, le certificat de naissance et une preuve de résidence.",
+    "delai": "L’école est obligatoire dès le début de l’année scolaire des 6 ans.",
+    "contact": "L’école ou le centre de services scolaire. Accompagnement Québec aide les personnes immigrantes.",
+    "cout": "L’enseignement est gratuit à l’école publique. Certains services et du matériel peuvent être payants."
+   },
+   "complet": {
+    "etapes": [
+     "Trouver son école de bassin.",
+     "Appeler l’école pour connaître les documents et l’horaire d’inscription.",
+     "Se présenter à l’école, si c’est une première inscription.",
+     "Demander si l’enfant a droit à l’autobus, et inscrire l’enfant au service de garde au besoin.",
+     "Si l’enfant y est déjà, suivre la procédure de réinscription envoyée par l’école."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Gratuit ou payant ?",
+      "colonnes": [
+       "Service",
+       "À l’école publique"
+      ],
+      "lignes": [
+       [
+        "Les cours",
+        "Gratuit"
+       ],
+       [
+        "L’autobus du matin et du soir",
+        "Gratuit pour les élèves qui y ont droit"
+       ],
+       [
+        "L’autobus du midi",
+        "Peut être payant"
+       ],
+       [
+        "Le service de garde",
+        "Payant"
+       ],
+       [
+        "Cahiers et matériel personnel",
+        "Peut être payant"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une famille arrive au Québec en novembre avec un garçon de 8 ans. Elle appelle le centre de services scolaire. Le garçon commence sans attendre l’année suivante. L’école regarde quel soutien en français lui convient.",
+    "confondre": [
+     [
+      "Primaire et préscolaire",
+      "Le primaire dure six ans, de la 1re à la 6e année. La maternelle vient avant et n’est pas obligatoire."
+     ],
+     [
+      "Service de garde scolaire et CPE",
+      "Le premier est à l’école, avant et après la classe. Le second accueille les petits, avant l’école."
+     ]
+    ],
+    "mots": [
+     [
+      "Service de garde en milieu scolaire",
+      "L’accueil des élèves à l’école, le matin, le midi et après la classe."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "ecole-publique"
+    "ecole-publique",
+    "systeme-scolaire",
+    "frequentation",
+    "gratuite-scolaire",
+    "frais-scolaires",
+    "transport-scolaire",
+    "garde-scolaire"
    ]
   },
   {
@@ -501,9 +892,67 @@
    "points": [
     "Il est aussi possible de trouver une autre école publique près de chez soi."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Une preuve de résidence.",
+    "delai": "La période d’inscription change selon le centre de services scolaire.",
+    "contact": "Le centre de services scolaire de votre territoire.",
+    "cout": "L’école publique est gratuite, dans le bassin ou hors bassin. L’autobus n’est pas garanti hors de la zone de l’école."
+   },
+   "complet": {
+    "etapes": [
+     "Trouver le centre de services scolaire de son territoire, puis son école de bassin.",
+     "Visiter ou appeler l’école. Demander le soutien offert, le service de garde et les projets particuliers.",
+     "Pour une autre école publique, remplir le formulaire d’entente de scolarisation.",
+     "Demander par écrit si la place est assurée l’année suivante et si l’autobus passe."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Et si on déménage ?",
+      "colonnes": [
+       "Situation",
+       "Quoi faire"
+      ],
+      "lignes": [
+       [
+        "Pendant l’année, même école",
+        "Donner la nouvelle adresse au centre de services scolaire."
+       ],
+       [
+        "Pendant l’année, autre école",
+        "Vérifier qu’il y a une place dans le nouveau secteur. Avertir aussi l’ancien centre."
+       ],
+       [
+        "Pendant l’été, autre école",
+        "Inscrire l’enfant auprès du nouveau centre de services scolaire."
+       ]
+      ]
+     }
+    ],
+    "exemple": "Des parents veulent l’école près de leur travail, hors de leur bassin. Le centre accepte pour un an. Ils prévoient un plan B : la réinscription n’est pas assurée, et il n’y a pas d’autobus.",
+    "confondre": [
+     [
+      "École la plus proche et école de bassin",
+      "Ce n’est pas toujours la même. C’est le centre de services scolaire qui trace les bassins."
+     ],
+     [
+      "Hors bassin et école privée",
+      "Une école publique hors bassin reste gratuite. Une école privée demande des frais."
+     ]
+    ],
+    "mots": [
+     [
+      "Inscription hors bassin",
+      "Une demande pour une école publique qui n’est pas liée à son adresse."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "ecole-publique"
+    "ecole-publique",
+    "trouver-ecole",
+    "transport-scolaire",
+    "ecole-privee"
    ]
   },
   {
@@ -796,10 +1245,86 @@
     "Certains programmes alternent études et travail.",
     "À temps plein, elle peut donner droit aux prêts et bourses."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Le relevé des apprentissages, pour vérifier les conditions du programme.",
+    "delai": "Un DEP demande de 615 à 1 800 heures, soit de quelques semaines à deux ans selon le programme.",
+    "contact": "Les services d’accompagnement (SARCA). Pour s’inscrire : le site AdmissionFP.",
+    "cout": "Les cours sont gratuits jusqu’à 18 ans, ou 21 ans pour une personne handicapée. Après cet âge, demander le détail des frais au centre."
+   },
+   "complet": {
+    "etapes": [
+     "Explorer les métiers. Il y a près de 150 programmes, dans 21 secteurs.",
+     "Lire les conditions du programme choisi. Il faut en général avoir réussi la 3e ou la 4e secondaire.",
+     "S’il manque des matières, demander si on peut les suivre en même temps que le DEP.",
+     "Faire sa demande sur le site AdmissionFP.",
+     "Avec de l’expérience, demander une reconnaissance des acquis avant de commencer."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Trois formations",
+      "colonnes": [
+       "Formation",
+       "Durée",
+       "Pour qui"
+      ],
+      "lignes": [
+       [
+        "DEP",
+        "615 à 1 800 heures",
+        "Pour apprendre un métier"
+       ],
+       [
+        "ASP",
+        "300 à 1 230 heures",
+        "Après un DEP, ou avec un métier lié"
+       ],
+       [
+        "AEP",
+        "240 à 720 heures en général",
+        "Surtout pour les adultes, vers une fonction précise"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une jeune femme a réussi sa 4e secondaire. Elle choisit un DEP en alternance travail-études. Elle fait deux stages en entreprise. Son superviseur l’aide sur place, et son enseignant suit ses progrès.",
+    "confondre": [
+     [
+      "DEP et DEC technique",
+      "Le DEP fait partie du secondaire. Le DEC technique se fait au cégep et dure habituellement trois ans."
+     ],
+     [
+      "DEP et fin des études",
+      "Un DEP peut mener à une ASP ou au cégep. Certains cours peuvent alors être reconnus."
+     ]
+    ],
+    "mots": [
+     [
+      "DEP",
+      "Diplôme d’études professionnelles. Il mène à un métier."
+     ],
+     [
+      "ASP",
+      "Attestation de spécialisation professionnelle. Elle s’ajoute à un métier déjà appris."
+     ],
+     [
+      "AEP",
+      "Attestation d’études professionnelles. Une formation courte, donnée par un centre de services scolaire."
+     ],
+     [
+      "Alternance travail-études",
+      "Un programme avec au moins deux stages en entreprise. Le stage est parfois payé."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "formation-pro",
-    "prets-bourses"
+    "prets-bourses",
+    "formation-pro-etudier",
+    "alternance",
+    "systeme-scolaire",
+    "gratuite-scolaire"
    ]
   },
   {
@@ -882,9 +1407,86 @@
     "Au premier cycle, le temps plein commence à 12 crédits par session, soit environ 4 cours.",
     "Une session dure en général 15 semaines."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Le relevé de notes et le diplôme demandés par l’université.",
+    "delai": "Une session dure habituellement 15 semaines. Les dates d’admission sont fixées par chaque université.",
+    "contact": "L’université choisie.",
+    "cout": "3 117,60 $ de droits de scolarité pour deux sessions à temps plein en 2026-2027, pour un résident du Québec. D’autres frais s’ajoutent."
+   },
+   "complet": {
+    "etapes": [
+     "Lire les conditions du programme sur le site de l’université.",
+     "Vérifier ses préalables. Il faut en général un DEC pour entrer au premier cycle.",
+     "Sans DEC, demander quelles autres voies existent : expérience de travail, études interrompues ou formation préparatoire.",
+     "Faire sa demande directement à l’université.",
+     "Calculer son budget et demander l’aide financière avant la rentrée."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Les principaux diplômes",
+      "colonnes": [
+       "Diplôme",
+       "Crédits",
+       "Durée à temps plein"
+      ],
+      "lignes": [
+       [
+        "Certificat (1er cycle)",
+        "30",
+        "1 an"
+       ],
+       [
+        "Baccalauréat (1er cycle)",
+        "90 à 120",
+        "3 ou 4 ans"
+       ],
+       [
+        "DESS (2e cycle)",
+        "30",
+        "1 an"
+       ],
+       [
+        "Maîtrise (2e cycle)",
+        "45 à 60 en général",
+        "Environ 2 ans"
+       ],
+       [
+        "Doctorat (3e cycle)",
+        "90 et plus",
+        "Environ 4 ans, parfois plus"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Un étudiant suit quatre cours de trois crédits, donc 12 crédits. Il est à temps plein. Mais à ce rythme, son baccalauréat de 90 crédits lui prendra plus de trois ans. Il en faudrait 15 par session.",
+    "confondre": [
+     [
+      "Crédit et heure de cours",
+      "Un crédit représente environ 45 heures de travail, avec l’étude à la maison. Un cours de trois crédits demande donc environ 135 heures."
+     ],
+     [
+      "Certificat et baccalauréat",
+      "Un certificat compte 30 crédits. Dans certains cas, trois certificats peuvent mener à un baccalauréat."
+     ]
+    ],
+    "mots": [
+     [
+      "Baccalauréat",
+      "Le principal diplôme du premier cycle universitaire."
+     ],
+     [
+      "Programme contingenté",
+      "Un programme où le nombre de places est limité. L’université choisit, souvent selon les notes."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "universite"
+    "universite",
+    "universite-admission",
+    "systeme-scolaire",
+    "droits-universite"
    ]
   },
   {
@@ -1012,9 +1614,105 @@
     "Pendant les études à temps plein, le gouvernement paie les intérêts.",
     "Le remboursement commence 6 mois après la fin des études à temps plein."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Le code permanent, le numéro d’assurance sociale et une estimation des revenus de l’année.",
+    "delai": "Demande possible dès mai, en général. Dernier délai : 30 jours après le dernier mois d’études de l’année. Il faut la refaire chaque année.",
+    "contact": "Aide financière aux études, dans votre dossier en ligne.",
+    "cout": "Le prêt se rembourse après les études. La bourse, non."
+   },
+   "complet": {
+    "etapes": [
+     "Essayer le simulateur en ligne pour avoir une idée du montant.",
+     "Remplir la demande avant la rentrée. Envoyer les documents demandés dans les 45 jours.",
+     "Faire remplir la déclaration des parents ou du conjoint, si elle est demandée.",
+     "Signaler tout changement : revenus, couple, enfant.",
+     "À la fin des études, prendre une entente de remboursement avec son institution financière."
+    ],
+    "schemas": [
+     {
+      "type": "chemins",
+      "titre": "Prêt seulement, ou prêt et bourse ?",
+      "depart": [
+       "Mes besoins",
+       "Dépenses admises, moins les revenus pris en compte"
+      ],
+      "voies": [
+       [
+        "Sous le maximum du prêt",
+        "Un prêt seulement"
+       ],
+       [
+        "Au-dessus du maximum",
+        "Un prêt, puis une bourse"
+       ]
+      ],
+      "arrivee": [
+       "Après les études",
+       "Seul le prêt se rembourse"
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Après les études",
+      "colonnes": [
+       "Quand",
+       "Ce qui se passe"
+      ],
+      "lignes": [
+       [
+        "Pendant 6 mois",
+        "Rien à payer, mais les intérêts courent."
+       ],
+       [
+        "Ensuite",
+        "Les paiements commencent."
+       ],
+       [
+        "En difficulté",
+        "On peut demander un remboursement différé, par période de 6 mois."
+       ],
+       [
+        "Dans les 3 ans",
+        "On peut demander une remise de 15 % du prêt, sous conditions."
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une étudiante au cégep vit chez son père. Ses parents sont séparés. Seuls les revenus de son père comptent. Ses besoins dépassent le maximum du prêt. Elle reçoit donc aussi une bourse.",
+    "confondre": [
+     [
+      "Pendant les études et après",
+      "À temps plein, le gouvernement paie les intérêts. Dès la fin des études, ils sont à la charge de l’étudiant, même pendant les six premiers mois."
+     ],
+     [
+      "Remise de dette et remboursement différé",
+      "La remise réduit la dette de 15 % quand on finit à temps et qu’on a reçu une bourse chaque année. Le report donne seulement du temps."
+     ]
+    ],
+    "mots": [
+     [
+      "Étudiant autonome",
+      "Un étudiant dont l’aide est calculée sans les revenus des parents. Par exemple, une personne qui a un enfant."
+     ],
+     [
+      "Remise de dette",
+      "Une réduction de 15 % du prêt étudiant, sous conditions."
+     ],
+     [
+      "Remboursement différé",
+      "Une pause ou une baisse des paiements, quand le revenu est trop bas."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "prets-bourses"
+    "prets-bourses",
+    "pret-conditions",
+    "pret-demande",
+    "pret-calcul",
+    "pret-contribution",
+    "remise-dette",
+    "remboursement-differe"
    ]
   },
   {
@@ -1128,9 +1826,84 @@
     "Orthopédagogie, orthophonie, éducation spécialisée, psychoéducation, psychologie, orientation.",
     "Les services de santé et les services sociaux en font aussi partie."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Des exemples précis de ce qui est difficile, les bulletins et les rapports déjà obtenus.",
+    "delai": null,
+    "contact": "L’enseignant d’abord, puis la direction.",
+    "cout": "Les services de soutien à l’élève sont gratuits à l’école publique."
+   },
+   "complet": {
+    "etapes": [
+     "Noter ce qui bloque : quand, dans quelle matière, depuis quand.",
+     "En parler à l’enseignant. Il voit l’enfant tous les jours.",
+     "Demander à la direction quel professionnel peut aider, et comment.",
+     "Demander ce qui sera fait, par qui, et quand on en reparle.",
+     "Si les difficultés durent, demander un plan d’intervention."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Qui fait quoi ?",
+      "colonnes": [
+       "Professionnel",
+       "Son aide"
+      ],
+      "lignes": [
+       [
+        "Orthopédagogie",
+        "Les difficultés d’apprentissage, comme en lecture ou en maths"
+       ],
+       [
+        "Orthophonie",
+        "Le langage et la communication"
+       ],
+       [
+        "Psychoéducation",
+        "L’adaptation et le comportement"
+       ],
+       [
+        "Psychologie",
+        "L’évaluation : apprentissage, motivation, comportement, développement"
+       ],
+       [
+        "Éducation spécialisée",
+        "L’aide au quotidien, en classe ou en cas de crise"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une fille de 2e année évite la lecture. Son enseignante l’a aussi remarqué. L’orthopédagogue la voit en petit groupe. Six semaines plus tard, ses parents et l’école regardent ce qui a changé.",
+    "confondre": [
+     [
+      "Services complémentaires et services particuliers",
+      "Les premiers s’adressent à tous les élèves. Les seconds visent des cas précis : apprendre le français, ou étudier à la maison ou à l’hôpital pour des raisons de santé."
+     ],
+     [
+      "Service prévu et service disponible",
+      "Les programmes sont prévus partout. Le type d’aide et l’attente peuvent changer d’une école à l’autre."
+     ]
+    ],
+    "mots": [
+     [
+      "Orthopédagogie",
+      "L’aide aux élèves qui ont des difficultés d’apprentissage."
+     ],
+     [
+      "Orthophonie",
+      "L’évaluation et le traitement des troubles du langage."
+     ],
+     [
+      "Éducation spécialisée",
+      "L’aide quotidienne aux élèves qui ont des difficultés d’adaptation. On dit souvent TES."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "complementaires"
+    "complementaires",
+    "ophq-parcours",
+    "gratuite-scolaire",
+    "tutorat"
    ]
   },
   {
@@ -1154,9 +1927,80 @@
     "contact": "La direction de l’école. Pour un enfant handicapé, l’Office des personnes handicapées du Québec peut vous accompagner : 1 800 567-1465.",
     "cout": null
    },
-   "verifie": "2026-12-26",
+   "complet": {
+    "etapes": [
+     "Avant : rassembler les bulletins, les rapports et vos notes. Écrire ce que vous voulez pour votre enfant.",
+     "Pendant : poser des questions et dire ce qui marche à la maison. Votre enfant y participe, s’il en est capable.",
+     "Choisir peu d’objectifs, précis et faciles à mesurer.",
+     "Pour chaque moyen, noter qui s’en occupe et pour quand.",
+     "Fixer la date du prochain suivi et demander une copie."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Ce que contient le plan",
+      "colonnes": [
+       "Partie",
+       "La question à poser"
+      ],
+      "lignes": [
+       [
+        "Forces et besoins",
+        "Le portrait ressemble-t-il à mon enfant ?"
+       ],
+       [
+        "Objectifs",
+        "Comment saura-t-on qu’il a réussi ?"
+       ],
+       [
+        "Moyens",
+        "Qu’est-ce qui change en classe ?"
+       ],
+       [
+        "Responsables",
+        "Qui fait quoi ?"
+       ],
+       [
+        "Échéancier",
+        "Quand fait-on le point ?"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Un garçon perd ses mots en écrivant. Son plan prévoit un outil informatique pour les travaux longs. L’orthopédagogue le forme, et l’enseignant note les progrès. Le point est prévu en février.",
+    "confondre": [
+     [
+      "Signer et participer",
+      "La signature des parents n’est pas obligatoire. Mais ils ont le droit de participer, et l’école doit chercher leur aide."
+     ],
+     [
+      "Adapter et modifier",
+      "Adapter aide l’élève à faire les mêmes apprentissages que les autres. Modifier baisse les attentes. Au secondaire, l’élève n’obtient alors pas les unités de la matière. Cela peut nuire au diplôme."
+     ],
+     [
+      "Dire en classe et écrire au plan",
+      "Une mesure d’adaptation doit être inscrite au plan pour s’appliquer."
+     ],
+     [
+      "Désaccord et impasse",
+      "Si le plan ne convient pas, on peut demander une autre rencontre, puis porter plainte."
+     ]
+    ],
+    "mots": [
+     [
+      "EHDAA",
+      "Élève handicapé ou en difficulté d’adaptation ou d’apprentissage."
+     ],
+     [
+      "Mesure d’adaptation",
+      "Un moyen qui permet à l’élève de faire les mêmes apprentissages que les autres et de les montrer."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "ophq-parcours"
+    "ophq-parcours",
+    "plainte-ecole"
    ]
   },
   {
@@ -1173,10 +2017,69 @@
     "Ces services aident l’élève à chercher des solutions aux difficultés qu’il rencontre.",
     "Pour un avis tout de suite, Info-Social 811 répond jour et nuit."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Vos notes : les changements vus, depuis quand, et à quel moment de la journée.",
+    "delai": null,
+    "contact": "L’enseignant ou la direction. Pour un avis tout de suite : 811, option 2.",
+    "cout": "Gratuit à l’école publique. L’appel au 811 est gratuit aussi."
+   },
+   "complet": {
+    "etapes": [
+     "Parler à l’enfant. Lui demander ce qui aiderait.",
+     "Écrire à l’enseignant ou à la direction et décrire les faits.",
+     "Demander quel professionnel est présent, et quel est le délai.",
+     "En attendant, appeler Info-Social 811, option 2, pour des conseils.",
+     "Si on craint pour sa vie : 1 866 APPELLE (277-3553). En danger immédiat : 911."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Trois portes",
+      "colonnes": [
+       "Besoin",
+       "Où aller"
+      ],
+      "lignes": [
+       [
+        "Une difficulté liée à l’école",
+        "La direction ou un professionnel de l’école"
+       ],
+       [
+        "Un avis rapide, jour et nuit",
+        "Info-Social : 811, option 2"
+       ],
+       [
+        "Des idées suicidaires",
+        "1 866 APPELLE (277-3553), ou 911 en cas de danger immédiat"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Un garçon a mal au ventre chaque dimanche soir. Sa mère écrit à l’enseignante. Une psychoéducatrice le rencontre et observe la récréation. Le problème vient d’un conflit avec deux amis.",
+    "confondre": [
+     [
+      "Psychologie et psychoéducation",
+      "La psychologie évalue les difficultés d’apprentissage, de motivation ou de comportement. La psychoéducation accompagne surtout l’adaptation et les habiletés sociales."
+     ],
+     [
+      "Aide à l’école et suivi en santé mentale",
+      "L’école aide surtout l’élève dans son parcours. Info-Social peut diriger vers un autre service si le besoin est plus large."
+     ]
+    ],
+    "mots": [
+     [
+      "Psychoéducation",
+      "L’aide aux élèves qui ont des difficultés d’adaptation ou de comportement."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "complementaires",
-    "info-social"
+    "info-social",
+    "ophq-parcours",
+    "gratuite-scolaire",
+    "prevenir-suicide"
    ]
   },
   {
@@ -1201,10 +2104,65 @@
     "contact": "Un adulte de l’école. Pour en parler à quelqu’un : 811, option 2.",
     "cout": null
    },
-   "verifie": "2026-12-26",
+   "complet": {
+    "etapes": [
+     "Écouter sans interrompre et sans blâmer. Noter les mots de l’enfant.",
+     "Avertir l’école et demander ce qui sera fait. Demander aussi à être tenu au courant.",
+     "Rappeler après quelques jours, si l’école n’a pas donné de nouvelles.",
+     "Éviter toute vengeance. Elle peut mettre l’enfant en danger.",
+     "Si le suivi ne convient pas, écrire au responsable des plaintes du centre de services scolaire. Il a 15 jours ouvrables pour répondre."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Selon le rôle de l’enfant",
+      "colonnes": [
+       "Situation",
+       "Ce qui aide"
+      ],
+      "lignes": [
+       [
+        "Il subit l’intimidation",
+        "Le croire, le rassurer et avertir l’école avec lui."
+       ],
+       [
+        "Il est témoin",
+        "Ne pas encourager, refuser de partager une image blessante et prévenir un adulte."
+       ],
+       [
+        "Il intimide",
+        "Rester calme, expliquer la gravité et demander l’aide de l’école."
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une fille de 12 ans reçoit des messages blessants d’élèves de sa classe. Son père garde des copies d’écran avec les dates. Il écrit à la direction, qui applique le plan de lutte. Il rappelle la semaine suivante.",
+    "confondre": [
+     [
+      "Règles de l’école et loi",
+      "L’école peut donner une sanction. Certains gestes, comme les menaces ou le harcèlement, peuvent aussi être des crimes."
+     ],
+     [
+      "Plainte et signalement",
+      "L’élève ou ses parents peuvent porter plainte. Toute personne peut signaler un geste d’intimidation, même un témoin."
+     ],
+     [
+      "Violence à caractère sexuel",
+      "On peut s’adresser directement au Protecteur national de l’élève, sans passer par l’école."
+     ]
+    ],
+    "mots": [
+     [
+      "Plan de lutte contre l’intimidation",
+      "Le document obligatoire de chaque école : comment signaler, comment protéger, quelles sanctions."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "intimidation-ecole",
-    "plainte-ecole"
+    "plainte-ecole",
+    "prevenir-suicide"
    ]
   },
   {
@@ -1290,9 +2248,97 @@
     "À temps complet, à temps partiel ou en ligne.",
     "Une aide financière est possible pour les personnes immigrantes, sous certaines conditions."
    ],
-   "verifie": "2026-12-26",
+   "reperes": {
+    "preuves": "Une preuve de statut d’immigration ou votre numéro de référence individuel. Pour l’aide financière : le numéro d’assurance sociale.",
+    "delai": "Première demande à temps partiel : le cours commence en général dans les 70 jours ouvrables. L’aide financière se demande au plus tard 60 jours après le début de la session.",
+    "contact": "Ministère de l’Immigration et de l’Intégration : 1 877 864-9191, ou 514 864-9191 à Montréal.",
+    "cout": "Les cours sont gratuits."
+   },
+   "complet": {
+    "etapes": [
+     "Choisir le rythme qui va avec son travail et sa famille.",
+     "Créer un compte sur la plateforme Apprendre le français.",
+     "Choisir un lieu et un horaire, puis envoyer la demande. On peut la commencer et la finir plus tard.",
+     "Cocher la demande d’aide financière dans le même formulaire.",
+     "En attendant, un cours en ligne est possible à partir du niveau intermédiaire."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Quel cours choisir ?",
+      "colonnes": [
+       "Cours",
+       "Heures par semaine",
+       "Niveaux"
+      ],
+      "lignes": [
+       [
+        "Temps complet",
+        "25 à 30, le jour",
+        "Débutant et intermédiaire"
+       ],
+       [
+        "Temps partiel",
+        "6 à 20, jour, soir ou fin de semaine",
+        "Débutant et intermédiaire"
+       ],
+       [
+        "En ligne",
+        "À votre rythme",
+        "Intermédiaire et avancé"
+       ],
+       [
+        "Par domaine d’emploi",
+        "6 en général, à distance",
+        "Selon le domaine"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "L’aide financière",
+      "sous": "Personnes immigrantes, sous conditions",
+      "colonnes": [
+       "Cours",
+       "Montant possible"
+      ],
+      "lignes": [
+       [
+        "Temps complet",
+        "230 $ par semaine, et jusqu’à 25 $ par jour et par enfant pour la garde"
+       ],
+       [
+        "Temps partiel",
+        "9 $ par enfant à faire garder, pour un cours de 3 heures ou plus"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Une infirmière arrivée en mars travaille le jour. Elle choisit un cours de soir, six heures par semaine. Son fils se fait garder pendant ce temps. Elle demande l’aide pour la garde dans le même formulaire.",
+    "confondre": [
+     [
+      "Aide pour participer et aide pour la garde",
+      "Les 230 $ par semaine visent les cours à temps complet. À temps partiel, l’aide vise seulement la garde."
+     ],
+     [
+      "Demande d’asile et cours",
+      "L’aide financière exclut les personnes dont la demande d’asile est encore à l’étude. Les cours, eux, sont offerts dès 16 ans aux personnes qui habitent au Québec."
+     ]
+    ],
+    "mots": [
+     [
+      "Francisation",
+      "L’apprentissage du français par des personnes qui parlent une autre langue."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "francais"
+    "francais",
+    "francais-demande",
+    "francais-aide-partiel",
+    "francais-aide-complet",
+    "formation-adultes"
    ]
   },
   {
@@ -1631,10 +2677,77 @@
     "contact": "Le Protecteur national de l’élève : 1 833 420-5233. L’équipe peut aider à formuler la plainte.",
     "cout": null
    },
-   "verifie": "2026-12-26",
+   "complet": {
+    "etapes": [
+     "Parler à la personne concernée ou à son supérieur, de préférence par écrit. Attendre au plus 10 jours ouvrables.",
+     "Écrire au responsable du traitement des plaintes. Il répond par écrit dans les 15 jours ouvrables.",
+     "Sans réponse satisfaisante, joindre le Protecteur : 1 833 420-5233, par téléphone ou par texto.",
+     "Raconter les faits dans l’ordre, avec les dates. Dire ce que vous demandez.",
+     "Lire les conclusions, puis la réponse de l’école."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Les délais",
+      "colonnes": [
+       "Étape",
+       "Délai maximal"
+      ],
+      "lignes": [
+       [
+        "1. La personne concernée ou son supérieur",
+        "10 jours ouvrables"
+       ],
+       [
+        "2. Le responsable des plaintes",
+        "15 jours ouvrables"
+       ],
+       [
+        "3. Le protecteur régional",
+        "20 jours ouvrables"
+       ],
+       [
+        "Décision du Protecteur national de revoir ou non le dossier",
+        "5 jours ouvrables, puis 10 s’il le revoit"
+       ],
+       [
+        "La réponse de l’école aux recommandations",
+        "10 jours ouvrables"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Un élève n’a plus d’aide en orthophonie depuis l’automne. Sa mère écrit à la direction, puis au responsable des plaintes. Elle n’est pas satisfaite. Le protecteur régional examine le dossier et fait une recommandation.",
+    "confondre": [
+     [
+      "Recommandation et ordre",
+      "Le protecteur recommande. L’école peut refuser, mais elle doit expliquer pourquoi."
+     ],
+     [
+      "Protecteur de l’élève et Protecteur du citoyen",
+      "Le premier traite des services scolaires. Le second traite surtout des ministères et du réseau de la santé."
+     ],
+     [
+      "École publique et école privée",
+      "Les deux sont visées. L’enseignement à la maison aussi."
+     ]
+    ],
+    "mots": [
+     [
+      "Ombudsman",
+      "Une personne indépendante qui examine les plaintes contre une institution."
+     ],
+     [
+      "Représailles",
+      "Une punition ou une menace contre une personne qui a porté plainte. Elles sont interdites."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "protecteur-eleve",
-    "plainte-ecole"
+    "plainte-ecole",
+    "protecteur"
    ]
   },
   {
@@ -1736,9 +2849,67 @@
     "En 2026-2027, elle reçoit environ 15 % des dépenses des portefeuilles du gouvernement.",
     "L’enseignement supérieur a son propre portefeuille."
    ],
-   "verifie": "2026-12-26",
+   "complet": {
+    "etapes": [
+     "Le gouvernement décide du budget de l’éducation.",
+     "Le ministère de l’Éducation fixe des règles pour partager l’argent.",
+     "Chaque centre de services scolaire reçoit des subventions. Il perçoit aussi la taxe scolaire.",
+     "Le centre répartit l’argent entre ses écoles.",
+     "Dans chaque école, le conseil d’établissement adopte le budget annuel."
+    ],
+    "schemas": [
+     {
+      "type": "barres",
+      "titre": "Les plus gros portefeuilles du Québec",
+      "sous": "Dépenses prévues en 2026-2027, en milliards de dollars, sans les intérêts de la dette",
+      "lignes": [
+       {
+        "nom": "Santé et Services sociaux",
+        "valeur": 68.7,
+        "affiche": "68,7 G$"
+       },
+       {
+        "nom": "Éducation",
+        "valeur": 24.1,
+        "affiche": "24,1 G$"
+       },
+       {
+        "nom": "Enseignement supérieur",
+        "valeur": 11.7,
+        "affiche": "11,7 G$"
+       },
+       {
+        "nom": "Tous les autres réunis",
+        "valeur": 56.6,
+        "affiche": "56,6 G$"
+       }
+      ]
+     }
+    ],
+    "exemple": "Une école veut plus de livres. La direction présente le budget au conseil d’établissement. Les parents demandent quelle part peut aller à la bibliothèque et ce qui est déjà réservé à d’autres dépenses.",
+    "confondre": [
+     [
+      "Éducation et Enseignement supérieur",
+      "Le premier paie surtout le préscolaire, le primaire et le secondaire. Il couvre aussi le loisir et le sport. Le second paie les cégeps, les universités et l’aide aux études."
+     ],
+     [
+      "Fonctionnement et investissement",
+      "Le fonctionnement paie les salaires, les fournitures et l’entretien. L’investissement paie les bâtiments et les gros achats."
+     ]
+    ],
+    "mots": [
+     [
+      "Règles budgétaires",
+      "Le document du Ministère qui dit comment l’argent est partagé entre les écoles."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "budget-depenses"
+    "budget-depenses",
+    "finances-scolaires",
+    "taxe-scolaire",
+    "conseil-pouvoirs"
    ]
   },
   {

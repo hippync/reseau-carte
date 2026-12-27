@@ -1108,5 +1108,137 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/infrastructures-scolaires/investissements-infrastructures",
   "relue": true
+ },
+ "garde-etapes": {
+  "titre": "Étapes du processus d’admission en service de garde",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/garderies-et-services-de-garde/portail-inscription/parents/connaitre-etapes-processus-admission",
+  "relue": true
+ },
+ "garde-delais": {
+  "titre": "Délais à respecter quand une place est offerte",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/garderies-et-services-de-garde/portail-inscription/parents/delais-respecter-referencement",
+  "relue": true
+ },
+ "garde-refus": {
+  "titre": "Motifs de refus d’une place en garderie",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/garderies-et-services-de-garde/portail-inscription/parents/motifs-refus",
+  "relue": true
+ },
+ "garde-rang": {
+  "titre": "Indicateur de rang sur la liste d’attente",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/garderies-et-services-de-garde/portail-inscription/parents/indicateur-rang",
+  "relue": true
+ },
+ "garde-regles": {
+  "titre": "Règles budgétaires des garderies subventionnées 2026-2027 (PDF)",
+  "organisme": "Ministère de la Famille et de la Jeunesse",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/famille/publications-adm/Service_de_garde/finance/FS-RB-GS-2026-2027.pdf",
+  "relue": true
+ },
+ "maternelle-4": {
+  "titre": "Maternelle 4 ans",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/maternelle",
+  "relue": true
+ },
+ "maternelle-regles": {
+  "titre": "Maternelle 4 ans à temps plein : règles 2026-2027 (PDF)",
+  "organisme": "Ministère de l’Éducation nationale",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/prescolaire/Maternelle-4-ans-OLCM.pdf",
+  "relue": true
+ },
+ "derogation": {
+  "titre": "Dérogation et admissibilité exceptionnelle à l’école",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/inscription-scolaire/derogation-admissibilite-exceptionnelle",
+  "relue": true
+ },
+ "garde-scolaire": {
+  "titre": "Services de garde en milieu scolaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/services-garde-milieu-scolaire/a-propos",
+  "relue": true
+ },
+ "formation-pro-etudier": {
+  "titre": "Étudier en formation professionnelle",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/formation-professionnelle-education-adultes/la-formation-professionnelle/etudier-formation-professionnelle",
+  "relue": true
+ },
+ "alternance": {
+  "titre": "Alternance travail-études",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/formation-professionnelle-education-adultes/la-formation-professionnelle/alternance-travail-etudes",
+  "relue": true
+ },
+ "universite-admission": {
+  "titre": "Admission à l’université",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/universite/etudier/admission",
+  "relue": true
+ },
+ "pret-conditions": {
+  "titre": "Prêts et bourses : conditions d’admissibilité",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/prets-bourses-temps-plein/conditions-admissibilite",
+  "relue": true
+ },
+ "pret-demande": {
+  "titre": "Remplir une demande de prêts et bourses",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/prets-bourses-temps-plein/demarches/demande-prets-bourses",
+  "relue": true
+ },
+ "pret-calcul": {
+  "titre": "Comment l’aide aux études est calculée",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/prets-bourses-temps-plein/calcul/calcul-aide-financiere",
+  "relue": true
+ },
+ "pret-contribution": {
+  "titre": "Contribution des parents, du répondant ou du conjoint",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/prets-bourses-temps-plein/calcul/contribution",
+  "relue": true
+ },
+ "remise-dette": {
+  "titre": "Remise de la dette d’études",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/remboursement/remise-dette",
+  "relue": true
+ },
+ "remboursement-differe": {
+  "titre": "Remboursement différé d’un prêt étudiant",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/remboursement/remboursement-differe",
+  "relue": true
+ },
+ "francais-demande": {
+  "titre": "Demande d’admission aux cours de français à temps partiel",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/apprendre-le-francais/cours-temps-partiel/personnes-immigrantes/inscription",
+  "relue": true
+ },
+ "francais-aide-partiel": {
+  "titre": "Aide financière : cours de français à temps partiel",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/apprendre-le-francais/cours-temps-partiel/personnes-immigrantes/aide-financiere",
+  "relue": true
+ },
+ "francais-aide-complet": {
+  "titre": "Aide financière : cours de français à temps complet",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/apprendre-le-francais/cours-temps-complet/immigrant/aide-financiere",
+  "relue": true
+ },
+ "prevenir-suicide": {
+  "titre": "Reconnaître les signes de détresse et prévenir le suicide",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/sante/sante-mentale/s-informer-sur-sante-mentale-et-troubles-mentaux/reconnaitre-signes-detresse-et-prevenir-suicide",
+  "relue": true
  }
 };
