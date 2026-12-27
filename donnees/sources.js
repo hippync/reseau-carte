@@ -850,5 +850,107 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/accompagnement-soutien-eleves/programme-tutorat",
   "relue": true
+ },
+ "developpement-enfant": {
+  "titre": "Développement global de l’enfant",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/developpement-des-enfants/developpement-global-enfant",
+  "relue": true
+ },
+ "agir-tot": {
+  "titre": "Programme Agir tôt",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/developpement-des-enfants/outils-ressources-developpement-enfants/programme-agir-tot-depister-tot-pour-mieux-repondre-aux-besoins-des-enfants",
+  "relue": true
+ },
+ "jeu-enfant": {
+  "titre": "Importance du jeu pour l’enfant",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/developpement-des-enfants/importance-jeu-developpement-enfant",
+  "relue": true
+ },
+ "types-garde": {
+  "titre": "Types de services de garde",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/garderies-et-services-de-garde/types-services-garde",
+  "relue": true
+ },
+ "programme-garde": {
+  "titre": "Programme éducatif en service de garde",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/garderies-et-services-de-garde/programme-educatif",
+  "relue": true
+ },
+ "garde-comparer": {
+  "titre": "Comparer le tarif d’un service subventionné et non subventionné en 2026",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/garderies-et-services-de-garde/tarifs/tarif-service-garde-subventionne",
+  "relue": true
+ },
+ "cegep": {
+  "titre": "Étudier au cégep",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/cegeps-colleges-prives/etudier/a-propos",
+  "relue": true
+ },
+ "cegep-admission": {
+  "titre": "Admission au cégep",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/cegeps-colleges-prives/etudier/admission",
+  "relue": true
+ },
+ "cegep-programme": {
+  "titre": "Choisir un programme au cégep",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/cegeps-colleges-prives/etudier/choisir-programme",
+  "relue": true
+ },
+ "cegep-cout": {
+  "titre": "Coût des études au cégep",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/cegeps-colleges-prives/etudier/cout",
+  "relue": true
+ },
+ "epreuve-francais": {
+  "titre": "Épreuve uniforme de français",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/cegeps-colleges-prives/epreuve-langue/francais",
+  "relue": true
+ },
+ "aec": {
+  "titre": "Attestation d’études collégiales (AEC)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/cegeps-colleges-prives/diplomes/attestation-etudes-collegiales",
+  "relue": true
+ },
+ "rac-collegial": {
+  "titre": "Reconnaissance des acquis au collégial",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/cegeps-colleges-prives/etudier/reconnaissance-acquis-collegial",
+  "relue": true
+ },
+ "rac": {
+  "titre": "Faire reconnaître ses acquis et ses compétences",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/formation-professionnelle-education-adultes/reconnaissance-acquis-competences",
+  "relue": true
+ },
+ "droits-universite": {
+  "titre": "Règles budgétaires des universités 2026-2027 (PDF)",
+  "organisme": "Ministère de l’Enseignement supérieur",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/Universites/Services-administratifs-universites/Regles-budgetaires-universites-calcul-subventions-2026-2027-juin2026.pdf",
+  "relue": true
+ },
+ "pret-partiel": {
+  "titre": "Prêts pour les études à temps partiel",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/pret-temps-partiel/programme",
+  "relue": true
+ },
+ "pret-partiel-conditions": {
+  "titre": "Prêts à temps partiel : conditions",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/pret-temps-partiel/conditions-admissibilite",
+  "relue": true
  }
 };

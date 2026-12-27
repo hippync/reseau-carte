@@ -214,7 +214,90 @@
    "x": 530,
    "y": 150,
    "cote": "h",
-   "motsCles": "bébé tout-petit"
+   "motsCles": "bébé tout-petit retard langage parler marcher Agir tôt dépistage orthophoniste 18 mois",
+   "question": "Le développement de mon enfant m’inquiète. À qui parler ?",
+   "definition": "À votre CLSC. Il donne accès au programme Agir tôt, pour les enfants de moins de 7 ans et leur famille. Le programme est gratuit et volontaire.",
+   "points": [
+    "Chaque enfant se développe à son rythme. Le langage, le mouvement ou les émotions n’avancent pas toujours à la même vitesse.",
+    "Au vaccin de 18 mois, l’infirmière peut aussi faire le point sur son développement, avec votre accord.",
+    "Le jeu est la principale façon d’apprendre à cet âge. Aucun jouet coûteux n’est nécessaire."
+   ],
+   "reperes": {
+    "preuves": "Vos observations : ce que l’enfant fait, ce qui a changé, depuis quand.",
+    "delai": "Dès que vous avez une inquiétude. Le dépistage est possible de la naissance à l’entrée à l’école.",
+    "contact": "Votre CLSC. Pour une question sur l’audition d’un bébé : un médecin.",
+    "cout": "Les services d’Agir tôt sont gratuits."
+   },
+   "complet": {
+    "etapes": [
+     "Observer l’enfant dans quatre domaines : le corps et le mouvement, les émotions et les relations, la pensée, le langage.",
+     "Noter ce qui vous inquiète et en parler au service de garde, qui le voit aussi chaque jour.",
+     "Appeler votre CLSC. Une personne vous écoute et vous dirige vers le bon service.",
+     "Au besoin, remplir des questionnaires de dépistage en ligne, puis en discuter.",
+     "Recevoir du soutien à la maison, au service de garde ou pour préparer l’entrée à la maternelle."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "La communication, de 0 à 24 mois",
+      "sous": "Quelques repères, pas un diagnostic",
+      "colonnes": [
+       "Âge",
+       "Ce qu’on peut observer"
+      ],
+      "lignes": [
+       [
+        "0 à 3 mois",
+        "Sursaute à un bruit fort. Se calme avec une voix connue."
+       ],
+       [
+        "3 à 6 mois",
+        "Tourne la tête vers une voix connue."
+       ],
+       [
+        "6 à 12 mois",
+        "Réagit à son nom. Commence à babiller."
+       ],
+       [
+        "12 à 18 mois",
+        "Dit de plus en plus de mots. Comprend une consigne simple."
+       ],
+       [
+        "18 à 24 mois",
+        "Dit environ 20 mots à 18 mois et 100 mots à 24 mois."
+       ]
+      ]
+     }
+    ],
+    "exemple": "À 20 mois, un enfant dit seulement quelques mots. Ses parents notent ce qu’il comprend et ce qu’il montre du doigt. Ils appellent leur CLSC sans attendre le prochain rendez-vous.",
+    "confondre": [
+     [
+      "Dépistage et diagnostic",
+      "Le dépistage aide à comprendre les besoins de l’enfant et à choisir un service. Il ne donne pas le nom d’un trouble."
+     ],
+     [
+      "Agir tôt et service de garde",
+      "Agir tôt est offert par le réseau de la santé. Pas besoin d’avoir une place en garderie pour y avoir droit."
+     ]
+    ],
+    "mots": [
+     [
+      "Agir tôt",
+      "Un programme gratuit qui repère les difficultés d’un enfant de moins de 7 ans et le dirige vers de l’aide."
+     ],
+     [
+      "Dépistage",
+      "Des questions qui aident à repérer un besoin. Ce n’est pas un diagnostic."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "developpement-enfant",
+    "agir-tot",
+    "jeu-enfant",
+    "programme-garde"
+   ]
   },
   {
    "id": "cpe-et-garderies",
@@ -223,7 +306,93 @@
    "x": 350,
    "y": 150,
    "cote": "b",
-   "motsCles": "garderie service de garde milieu familial"
+   "motsCles": "garderie service de garde milieu familial subventionnée privée permis éducatrice bureau coordonnateur illégal",
+   "question": "CPE, garderie ou milieu familial : quelle différence ?",
+   "definition": "Le lieu, la gestion et le prix. Un CPE est géré en majorité par des parents. Une garderie est le plus souvent une entreprise. Le milieu familial se trouve dans une résidence privée.",
+   "points": [
+    "Les places en CPE sont au tarif réduit. Certaines garderies et la plupart des milieux familiaux offrent aussi ce tarif.",
+    "Un CPE ou une garderie doit avoir un permis. Un service en milieu familial doit être reconnu, sauf dans quelques cas, comme la garde de deux enfants.",
+    "Un service non subventionné fixe son prix. Un crédit d’impôt du Québec peut en rembourser une partie."
+   ],
+   "reperes": {
+    "preuves": "L’entente de services de garde et les reçus.",
+    "delai": null,
+    "contact": "Pour une question, ou pour signaler un service sans permis : ministère de la Famille, 1 855 336-8568.",
+    "cout": "Le tarif réduit est le même partout. Sans subvention, chaque service fixe le sien."
+   },
+   "complet": {
+    "etapes": [
+     "Choisir le milieu qui convient : un grand groupe dans une installation, ou un petit groupe dans une maison.",
+     "Vérifier le permis ou la reconnaissance avant de signer.",
+     "Comparer le coût réel, après les crédits d’impôt. Dans un exemple du gouvernement pour 2026, une place à 45 $ par jour revient à 8,92 $ pour un couple qui gagne 100 000 $ à deux.",
+     "Demander à voir le programme éducatif. Le service doit le montrer sans frais.",
+     "Lire le portrait du développement de l’enfant, remis au plus tard le 15 juin et le 15 décembre."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Les trois milieux",
+      "colonnes": [
+       "Service",
+       "Nombre d’enfants",
+       "Qui gère",
+       "Tarif réduit"
+      ],
+      "lignes": [
+       [
+        "CPE",
+        "100 au maximum par installation",
+        "Un conseil formé d’au moins deux tiers de parents",
+        "Oui"
+       ],
+       [
+        "Garderie",
+        "100 au maximum par installation",
+        "Le propriétaire, avec un comité de parents consulté",
+        "Seulement si elle est subventionnée"
+       ],
+       [
+        "Milieu familial",
+        "6 au maximum, ou 9 avec une personne assistante",
+        "La personne responsable, chez elle",
+        "Le plus souvent"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Un père visite une garderie non subventionnée et un milieu familial subventionné. La première affiche un prix plus haut. Avant de l’écarter, il calcule son crédit d’impôt et compare le coût réel.",
+    "confondre": [
+     [
+      "Garderie subventionnée et non subventionnée",
+      "Les deux ont un permis et sont inspectées. Seule la première offre le tarif réduit."
+     ],
+     [
+      "Permis et reconnaissance",
+      "Le Ministère donne un permis aux CPE et aux garderies. Un bureau coordonnateur reconnaît les services en milieu familial."
+     ]
+    ],
+    "mots": [
+     [
+      "CPE",
+      "Centre de la petite enfance. Son conseil d’administration est formé d’au moins deux tiers de parents."
+     ],
+     [
+      "Bureau coordonnateur",
+      "L’organisme qui reconnaît et surveille les services de garde en milieu familial."
+     ],
+     [
+      "Service subventionné",
+      "Un service de garde payé en partie par l’État, où les parents paient le tarif réduit."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "types-garde",
+    "garde-tarifs",
+    "garde-comparer",
+    "programme-garde"
+   ]
   },
   {
    "id": "trouver-une-place",
@@ -588,7 +757,7 @@
     "mots": [
      [
       "Unité",
-      "Ce que donne une matière réussie en 4e ou en 5e secondaire. On additionne les unités jusqu’au diplôme."
+      "Ce que donne un cours ou une matière réussis. On additionne les unités jusqu’au diplôme. À l’université, on dit aussi « crédit »."
      ],
      [
       "Langue d’enseignement",
@@ -640,7 +809,64 @@
    "x": 1090,
    "y": 195,
    "cote": "d",
-   "motsCles": "collégial DEC"
+   "motsCles": "collégial DEC AEC technique préuniversitaire admission SRAM SRACQ cote R tremplin 1er mars",
+   "question": "Que faut-il pour entrer au cégep ?",
+   "definition": "En général, un diplôme d’études secondaires. Un diplôme d’études professionnelles peut aussi suffire, avec certaines matières réussies. Des programmes demandent des cours de plus.",
+   "points": [
+    "Le programme préuniversitaire dure 2 ans et mène à l’université.",
+    "Le programme technique dure 3 ans et mène à un métier. Il peut aussi ouvrir l’université.",
+    "À temps plein, un cégep public ne demande pas de frais de scolarité aux résidents du Québec.",
+    "On ne sait pas quoi choisir ? Le Tremplin DEC permet de commencer sans programme."
+   ],
+   "reperes": {
+    "preuves": "Le relevé des apprentissages et les confirmations de la demande.",
+    "delai": "Demande à faire avant le 1er mars pour l’automne, et avant le 1er novembre pour l’hiver.",
+    "contact": "Le service d’admission de sa région : SRAM, SRACQ ou SRASL. Trois établissements anglophones, dont Dawson, reçoivent les demandes directement.",
+    "cout": "La demande coûte au plus 30 $. D’autres frais s’ajoutent chaque session."
+   },
+   "complet": {
+    "etapes": [
+     "Vérifier les cours exigés par le programme choisi, dès la 4e secondaire si possible.",
+     "Faire sa demande avant la date limite, auprès du bon service d’admission.",
+     "S’il manque six unités ou moins pour le diplôme du secondaire, demander une admission sous condition.",
+     "Suivre les cours du programme et les cours communs : littérature, philosophie, langue seconde, éducation physique.",
+     "Réussir l’épreuve uniforme de français, obligatoire pour obtenir le DEC."
+    ],
+    "exemple": "Une élève hésite entre soins infirmiers et sciences humaines. Elle fait sa demande en février, au Tremplin DEC. Pendant sa première session, elle suit des cours communs et rencontre une conseillère d’orientation.",
+    "confondre": [
+     [
+      "DEC et AEC",
+      "Le DEC prend 2 ou 3 ans et comprend des cours généraux. L’AEC est une formation technique plus courte, surtout pour les adultes."
+     ],
+     [
+      "Cégep et collège privé",
+      "Le cégep est public. Un collège privé peut demander des frais de scolarité."
+     ]
+    ],
+    "mots": [
+     [
+      "DEC",
+      "Diplôme d’études collégiales. Il est préuniversitaire ou technique."
+     ],
+     [
+      "AEC",
+      "Attestation d’études collégiales : une formation technique courte, qui prépare à un emploi."
+     ],
+     [
+      "Cote R",
+      "Une mesure des résultats au cégep. Les universités s’en servent pour comparer les demandes d’admission."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "cegep",
+    "cegep-admission",
+    "cegep-programme",
+    "cegep-cout",
+    "epreuve-francais",
+    "resultats-secondaire"
+   ]
   },
   {
    "id": "universite",
@@ -668,7 +894,108 @@
    "x": 1340,
    "y": 90,
    "cote": "b",
-   "motsCles": "droits de scolarité coût"
+   "motsCles": "droits de scolarité coût prix université cégep crédit unité session frais afférents gratuit",
+   "question": "Combien coûte une année d’études ?",
+   "definition": "À l’université, 3 117,60 $ de droits de scolarité pour deux sessions à temps plein, en 2026-2027. Au cégep public, zéro à temps plein. D’autres frais s’ajoutent dans les deux cas.",
+   "points": [
+    "Ces montants visent les résidents du Québec. Les autres étudiants paient un montant de plus.",
+    "L’université facture par unité : 103,92 $ à l’automne 2026 et à l’hiver 2027.",
+    "Au cégep, des frais peuvent s’appliquer à temps partiel. Les collèges privés fixent leurs propres frais."
+   ],
+   "reperes": {
+    "preuves": "Les factures et la preuve de résidence au Québec.",
+    "delai": null,
+    "contact": "Le registraire de l’établissement. Il a la liste exacte des frais.",
+    "cout": "Prévoir aussi les livres, le matériel, le logement et le transport."
+   },
+   "complet": {
+    "etapes": [
+     "Compter ses unités. À l’université, un cours en vaut souvent trois.",
+     "Multiplier par le tarif de l’année, puis ajouter les frais de l’établissement.",
+     "Prouver qu’on est résident du Québec, si l’établissement le demande.",
+     "Vérifier son droit aux prêts et bourses, ou au prêt à temps partiel."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Une année à l’université",
+      "sous": "Résident du Québec, automne 2026 et hiver 2027",
+      "lignes": [
+       [
+        "103,92 $",
+        "Le tarif d’une unité"
+       ],
+       [
+        "× 30",
+        "Les unités d’une année à temps plein"
+       ],
+       [
+        "3 117,60 $",
+        "Les droits de scolarité, avant les autres frais"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Les autres frais au cégep",
+      "colonnes": [
+       "Frais",
+       "Maximum"
+      ],
+      "lignes": [
+       [
+        "Demande d’admission",
+        "30 $ par demande"
+       ],
+       [
+        "Inscription",
+        "20 $ par session"
+       ],
+       [
+        "Services liés à l’enseignement",
+        "25 $ par session"
+       ],
+       [
+        "Vie étudiante et autres services",
+        "Aucun maximum"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Un étudiant s’inscrit à quatre cours de trois unités à l’automne 2026. Il paie 12 fois 103,92 $, soit 1 247,04 $ de droits de scolarité. Sa facture est plus élevée, car l’université ajoute ses propres frais.",
+    "confondre": [
+     [
+      "Droits de scolarité et autres frais",
+      "Les droits paient les cours. Les autres frais couvrent l’inscription, la technologie ou les services aux étudiants. Ils changent d’une université à l’autre."
+     ],
+     [
+      "Un ancien tarif encore en ligne",
+      "Une page du gouvernement affiche toujours 87,43 $ par crédit. C’est le tarif de 2020-2021."
+     ]
+    ],
+    "mots": [
+     [
+      "Droits de scolarité",
+      "Le prix des cours, fixé par le gouvernement pour les universités."
+     ],
+     [
+      "Frais institutionnels obligatoires",
+      "Les autres frais qu’une université impose à tous, comme l’inscription ou la technologie."
+     ],
+     [
+      "Résident du Québec",
+      "Un statut défini par des règles précises. Il donne droit au tarif de base."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "droits-universite",
+    "cegep-cout",
+    "universite",
+    "prets-bourses",
+    "pret-partiel"
+   ]
   },
   {
    "id": "prets-et-bourses",
@@ -697,7 +1024,95 @@
    "x": 1560,
    "y": 380,
    "cote": "b",
-   "motsCles": "éducation des adultes"
+   "motsCles": "éducation des adultes retour aux études raccrocher RAC reconnaissance des acquis cours du soir temps partiel AEC perfectionnement",
+   "question": "Comment reprendre des études à l’âge adulte ?",
+   "definition": "En partant de son but : finir le secondaire, apprendre un métier ou se perfectionner. Des cours existent à temps partiel, le soir et à distance. Ce qu’on sait déjà peut compter.",
+   "points": [
+    "Finir le secondaire : un centre d’éducation des adultes. Les cours prévus sont gratuits pour les résidents du Québec.",
+    "Apprendre un métier : la formation professionnelle, ou une formation courte au cégep (AEC).",
+    "La reconnaissance des acquis évalue l’expérience de travail et de vie. Elle peut raccourcir les études.",
+    "Pour choisir, les SARCA aident dès 16 ans, même si on n’est pas inscrit à un cours."
+   ],
+   "reperes": {
+    "preuves": "Les anciens relevés, les diplômes et les preuves d’expérience de travail.",
+    "delai": "En formation générale des adultes, on peut s’inscrire en tout temps pendant l’année scolaire.",
+    "contact": "Le centre de services scolaire de sa région, ou le service de formation continue d’un cégep.",
+    "cout": "Il varie selon la formation. Un prêt existe pour les études à temps partiel, sous certaines conditions."
+   },
+   "complet": {
+    "etapes": [
+     "Dire son but : un diplôme, un emploi, une promotion, ou mieux lire et écrire.",
+     "Rencontrer les SARCA ou un conseiller pour analyser son dossier.",
+     "Demander une reconnaissance des acquis avant de s’inscrire à tous les cours.",
+     "Choisir un horaire réaliste : jour, soir, temps partiel, à distance.",
+     "Vérifier l’aide financière. Le prêt à temps partiel vise la formation professionnelle, le cégep et l’université."
+    ],
+    "schemas": [
+     {
+      "type": "chemins",
+      "titre": "Quel chemin pour quel but ?",
+      "depart": [
+       "Point de départ",
+       "Mon but et ce que je sais déjà"
+      ],
+      "voies": [
+       [
+        "Finir le secondaire",
+        "Formation générale des adultes"
+       ],
+       [
+        "Apprendre un métier",
+        "Formation professionnelle (DEP, ASP, AEP)"
+       ],
+       [
+        "Une technique, plus vite",
+        "AEC au cégep"
+       ],
+       [
+        "Se spécialiser",
+        "Certificat ou microprogramme à l’université"
+       ]
+      ],
+      "arrivee": [
+       "Arrivée",
+       "Un diplôme ou une attestation"
+      ]
+     }
+    ],
+    "exemple": "Un cuisinier travaille depuis douze ans sans diplôme. Il demande une reconnaissance des acquis. L’évaluation confirme une grande partie de ses compétences. Il suit seulement la formation qui lui manque, le soir.",
+    "confondre": [
+     [
+      "Formation créditée et non créditée",
+      "La première compte pour un diplôme ou une attestation. La seconde sert à apprendre, sans mener à un DEC ou à une AEC."
+     ],
+     [
+      "Prêt à temps partiel et prêts et bourses",
+      "Le prêt à temps partiel se rembourse au complet. À l’université, il vise de 6 à 11 unités par session."
+     ]
+    ],
+    "mots": [
+     [
+      "Reconnaissance des acquis et des compétences",
+      "Une évaluation officielle de ce qu’on a appris au travail ou dans la vie."
+     ],
+     [
+      "Microprogramme",
+      "Un programme universitaire court, qui donne une attestation."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "formation-adultes",
+    "retour-formation",
+    "rac",
+    "rac-collegial",
+    "sarca",
+    "aec",
+    "gratuite-regles",
+    "pret-partiel",
+    "pret-partiel-conditions"
+   ]
   },
   {
    "id": "soutien-a-l-eleve",
@@ -1111,7 +1526,8 @@
   ],
   [
    "maternelle-4-ans",
-   "soutien-a-l-eleve"
+   "soutien-a-l-eleve",
+   "Dès la maternelle, l’école publique offre gratuitement des services comme l’orthophonie."
   ],
   [
    "decrochage",
@@ -1143,6 +1559,56 @@
    "decrochage",
    "soutien-a-l-eleve",
    "Ces services peuvent aider avant que le jeune parte."
+  ],
+  [
+   "developpement-de-l-enfant",
+   "cpe-et-garderies",
+   "Le service de garde suit le développement de l’enfant. Il en remet un portrait aux parents deux fois par année."
+  ],
+  [
+   "cpe-et-garderies",
+   "trouver-une-place",
+   "Une fois le type de service choisi, la demande se fait sur le Portail d’inscription."
+  ],
+  [
+   "cpe-et-garderies",
+   "contribution-parentale",
+   "Ce tarif réduit s’applique seulement aux places subventionnées."
+  ],
+  [
+   "cegep",
+   "universite",
+   "Un diplôme d’études collégiales est en général demandé pour entrer à l’université."
+  ],
+  [
+   "cegep",
+   "frais-de-scolarite",
+   "Au cégep public, les études à temps plein sont sans frais de scolarité pour les résidents du Québec."
+  ],
+  [
+   "universite",
+   "frais-de-scolarite",
+   "L’université facture les cours par unité."
+  ],
+  [
+   "frais-de-scolarite",
+   "prets-et-bourses",
+   "Cette aide sert à payer les études quand les moyens manquent."
+  ],
+  [
+   "formation-continue",
+   "diplome-d-etudes-secondaires",
+   "Un adulte peut obtenir ce diplôme dans un centre d’éducation des adultes."
+  ],
+  [
+   "formation-continue",
+   "formation-professionnelle",
+   "Un adulte peut y apprendre un métier et y faire reconnaître son expérience."
+  ],
+  [
+   "formation-continue",
+   "cegep",
+   "Le cégep offre aux adultes des formations techniques courtes, les AEC."
   ]
  ]
 };

@@ -355,5 +355,13 @@
   "sources": [
    "regles-copropriete"
   ]
+ },
+ {
+  "de": "S:clsc",
+  "vers": "E:developpement-de-l-enfant",
+  "texte": "Pour une inquiétude sur le développement d’un enfant de moins de 7 ans, le CLSC donne accès au programme Agir tôt.",
+  "sources": [
+   "agir-tot"
+  ]
  }
 ];
