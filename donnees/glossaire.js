@@ -16,7 +16,7 @@
  {
   "terme": "PIB",
   "definition": "Produit intérieur brut : la valeur de ce qu’un territoire produit en un an.",
-  "exemple": "La dette nette du Québec est prévue à 37,9 % du PIB au 31 mars 2027.",
+  "exemple": "La dette du Québec est prévue à 37,8 % du PIB au 31 mars 2027.",
   "station": "F:dette-publique"
  },
  {

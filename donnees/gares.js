@@ -2,9 +2,9 @@
  {
   "de": "F:depenses-publiques",
   "vers": "S:financement",
-  "texte": "La santé est le plus gros portefeuille de dépenses du gouvernement du Québec : environ 43 % en 2026-2027.",
+  "texte": "La santé est la plus grosse dépense du gouvernement du Québec : environ 40 % du total en 2026-2027.",
   "sources": [
-   "budget-depenses"
+   "quebec-point-2026"
   ]
  },
  {

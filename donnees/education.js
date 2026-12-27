@@ -5028,27 +5028,27 @@
      {
       "type": "barres",
       "titre": "Les plus gros portefeuilles du Québec",
-      "sous": "Dépenses prévues en 2026-2027, en milliards de dollars, sans les intérêts de la dette",
+      "sous": "Dépenses prévues en 2026-2027, en milliards de dollars, sans les intérêts de la dette (décembre 2026)",
       "lignes": [
        {
-        "nom": "Santé et Services sociaux",
-        "valeur": 68.7,
-        "affiche": "68,7 G$"
+        "nom": "Santé",
+        "valeur": 69.4,
+        "affiche": "69,4 G$"
        },
        {
         "nom": "Éducation",
-        "valeur": 24.1,
-        "affiche": "24,1 G$"
+        "valeur": 23.6,
+        "affiche": "23,6 G$"
        },
        {
         "nom": "Enseignement supérieur",
-        "valeur": 11.7,
-        "affiche": "11,7 G$"
+        "valeur": 14.6,
+        "affiche": "14,6 G$"
        },
        {
         "nom": "Tous les autres réunis",
-        "valeur": 56.6,
-        "affiche": "56,6 G$"
+        "valeur": 53.3,
+        "affiche": "53,3 G$"
        }
       ]
      }
@@ -5073,6 +5073,7 @@
    },
    "verifie": "2026-12-27",
    "sources": [
+    "quebec-point-2026",
     "budget-depenses",
     "finances-scolaires",
     "taxe-scolaire",

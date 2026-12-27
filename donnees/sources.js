@@ -3298,5 +3298,431 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/mesures-protection-securite/demander-ordonnance-protection-civile",
   "relue": true
+ },
+ "assurance-fonctionnement": {
+  "titre": "Comment fonctionne l’assurance",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/assurance/determiner-besoins-assurance.html",
+  "relue": true
+ },
+ "assurance-invalidite": {
+  "titre": "Assurance invalidité",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/assurance/invalidite.html",
+  "relue": true
+ },
+ "assurance-vie": {
+  "titre": "Assurance vie",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/assurance/vie.html",
+  "relue": true
+ },
+ "saaq-police": {
+  "titre": "La police d’assurance de tous les Québécois (PDF)",
+  "organisme": "Société de l’assurance automobile du Québec",
+  "url": "https://saaq.gouv.qc.ca/blob/saaq/documents/publications/police-assurance-automobile-tous-quebec.pdf",
+  "relue": true
+ },
+ "rrq-calcul": {
+  "titre": "Calcul de votre rente de retraite",
+  "organisme": "Retraite Québec",
+  "url": "https://www.retraitequebec.gouv.qc.ca/fr/citoyens/retraite-et-planification/demandez-rente-retraite/rente-retraite-regime-rentes-quebec/calcul-rente-retraite",
+  "relue": true
+ },
+ "rrq-age": {
+  "titre": "Quand l’âge fait toute la différence",
+  "organisme": "Retraite Québec",
+  "url": "https://www.retraitequebec.gouv.qc.ca/fr/on-vous-explique/quand-age-fait-toute-difference",
+  "relue": true
+ },
+ "rrq-rendement": {
+  "titre": "Rendement 2024 du Régime de rentes du Québec",
+  "organisme": "Retraite Québec",
+  "url": "https://www.retraitequebec.gouv.qc.ca/fr/communiques-de-presse/2025/rendement-2024-regime-base-regime-rentes-quebec",
+  "relue": true
+ },
+ "sv-quand": {
+  "titre": "Quand commencer à recevoir votre pension de la Sécurité de la vieillesse",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/pensionspubliques/securite-vieillesse/quand-debut.html",
+  "relue": true
+ },
+ "placement-glossaire": {
+  "titre": "Glossaire du placement",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/glossaire/",
+  "relue": true
+ },
+ "placement-actions": {
+  "titre": "Comment acheter et vendre des actions",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/actions/comment-acheter-et-vendre-des-actions/",
+  "relue": true
+ },
+ "placement-evaluer": {
+  "titre": "Comment évaluer les entreprises lors de l’achat d’actions",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/actions/comment-evaluer-les-entreprises-lors-de-lachat-dactions/",
+  "relue": true
+ },
+ "placement-fnb": {
+  "titre": "Quels sont les différents types de fonds négociés en bourse (FNB) ?",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/fnb/quels-sont-les-differents-types-de-fonds-negocies-en-bourse-fnb/",
+  "relue": true
+ },
+ "placement-diversification": {
+  "titre": "Ce que la diversification signifie pour vos placements",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/comprehension-du-risque/diversification-2/",
+  "relue": true
+ },
+ "placement-reequilibrage": {
+  "titre": "Les avantages du rééquilibrage",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/votre-strategie-dinvestissement/les-avantages-du-reequilibre/",
+  "relue": true
+ },
+ "placement-risque": {
+  "titre": "Pourquoi le risque est-il important en matière d’investissement ?",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/comprehension-du-risque/pourquoi-le-risque-est-il-important-en-matiere-dinvestissement/",
+  "relue": true
+ },
+ "placement-volatilite": {
+  "titre": "L’incidence de la volatilité sur vos placements",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/comprehension-du-risque/lincidence-de-la-volatilite-sur-vos-placements/",
+  "relue": true
+ },
+ "placement-frais": {
+  "titre": "Frais associés aux fonds communs de placement",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/fonds-communs-de-placement-et-fonds-distincts/frais-associes-aux-fonds-communs-de-placement/",
+  "relue": true
+ },
+ "placement-obligations": {
+  "titre": "Fonctionnement des obligations",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/obligations/fonctionnement-des-obligations/",
+  "relue": true
+ },
+ "placement-prix-obligations": {
+  "titre": "Facteurs influant sur les prix des obligations",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/obligations/facteurs-influant-sur-les-prix-des-obligations-et-maniere-de-les-surveiller/",
+  "relue": true
+ },
+ "placement-pertes": {
+  "titre": "Comment la peur de perdre peut influer sur vos décisions financières",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/science-du-comportement-et-investissement/comment-la-peur-de-perdre-peut-influer-sur-vos-decisions-financieres/",
+  "relue": true
+ },
+ "placement-ancrage": {
+  "titre": "L’impact puissant de l’ancrage sur vos décisions",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/science-du-comportement-et-investissement/limpact-puissant-de-lancrage-sur-vos-decisions/",
+  "relue": true
+ },
+ "placement-robots": {
+  "titre": "Notions de base sur les robots-conseils",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/travailler-avec-un-conseiller/notions-de-base-sur-les-robots-conseils/",
+  "relue": true
+ },
+ "placement-crypto": {
+  "titre": "Que sont les cryptoactifs ?",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/cryptoactifs/que-sont-les-cryptoactifs/",
+  "relue": true
+ },
+ "placement-esg": {
+  "titre": "Qu’est-ce que l’investissement dans les enjeux ESG ?",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/linvestissement-dans-les-enjeux-esg/quest-ce-que-linvestissement-dans-les-enjeux-esg/",
+  "relue": true
+ },
+ "placement-ecoblanchiment": {
+  "titre": "Qu’est-ce que l’écoblanchiment en matière d’enjeux ESG ?",
+  "organisme": "Gérez mieux votre argent (Commission des valeurs mobilières de l’Ontario)",
+  "url": "https://www.gerezmieuxvotreargent.ca/chemin-dapprentissage/linvestissement-dans-les-enjeux-esg/quest-ce-que-lecoblanchiment-en-matiere-denjeux-esg/",
+  "relue": true
+ },
+ "mx-glossaire": {
+  "titre": "Glossaire des dérivés",
+  "organisme": "Bourse de Montréal",
+  "url": "https://www.m-x.ca/fr/options-education/glossary",
+  "relue": true
+ },
+ "reglement-t1": {
+  "titre": "Avis sur le passage au règlement en un jour (PDF)",
+  "organisme": "Autorité des marchés financiers",
+  "url": "https://lautorite.qc.ca/fileadmin/lautorite/reglementation/valeurs-mobilieres/24-101/2023-12-14/2023dec14-24-101-avis-publication-fr.pdf",
+  "relue": false
+ },
+ "amf-depots": {
+  "titre": "Protection des dépôts (dépliant, PDF)",
+  "organisme": "Autorité des marchés financiers",
+  "url": "https://lautorite.qc.ca/fileadmin/lautorite/grand_public/publications/consommateurs/assurance-depots/depliant-assurance-depots-fr.pdf",
+  "relue": false
+ },
+ "amf-fraude": {
+  "titre": "Cinq étapes pour éviter la fraude (page en anglais)",
+  "organisme": "Autorité des marchés financiers",
+  "url": "https://lautorite.qc.ca/en/general-public/financial-fraud/5-steps-to-avoid-fraud",
+  "relue": false
+ },
+ "ocri-propos": {
+  "titre": "À propos de l’OCRI",
+  "organisme": "Organisme canadien de réglementation des investissements",
+  "url": "https://www.ocri.ca/propos-de-locri",
+  "relue": false
+ },
+ "ocri-ordres": {
+  "titre": "Orientation sur certains types d’ordres",
+  "organisme": "Organisme canadien de réglementation des investissements",
+  "url": "https://www.ocri.ca/salle-de-presse/publications/orientation-relative-lutilisation-de-certains-types-dordres",
+  "relue": false
+ },
+ "sadc-protege": {
+  "titre": "Ce qui est protégé",
+  "organisme": "Société d’assurance-dépôts du Canada",
+  "url": "https://www.sadc.ca/deposants/ce-qui-est-protege/",
+  "relue": true
+ },
+ "bsif-propos": {
+  "titre": "À propos du BSIF",
+  "organisme": "Bureau du surintendant des institutions financières",
+  "url": "https://www.osfi-bsif.gc.ca/fr/propos-du-bsif",
+  "relue": true
+ },
+ "bsif-var": {
+  "titre": "Normes de fonds propres 2026, chapitre 9 : risque de marché (PDF)",
+  "organisme": "Bureau du surintendant des institutions financières",
+  "url": "https://www.osfi-bsif.gc.ca/sites/default/files/documents/2026-car-nfp-chap9-fr.pdf",
+  "relue": true
+ },
+ "bc-taux-explique": {
+  "titre": "Le taux directeur expliqué",
+  "organisme": "Banque du Canada",
+  "url": "https://www.banqueducanada.ca/2025/06/taux-directeur-explique/",
+  "relue": true
+ },
+ "bc-decision-dec-2026": {
+  "titre": "Décision du 9 décembre 2026 sur le taux directeur",
+  "organisme": "Banque du Canada",
+  "url": "https://www.banqueducanada.ca/2026/12/fad-communique-2026-12-09/",
+  "relue": true
+ },
+ "bc-cadre": {
+  "titre": "Cadre de politique monétaire 2027-2031",
+  "organisme": "Banque du Canada",
+  "url": "https://www.banqueducanada.ca/grandes-fonctions/politique-monetaire/renouvellement-cadre-conduite-politique-monetaire/cadre-de-politique-monetaire-2027-2031-declaration-du-conseil-de-direction/",
+  "relue": true
+ },
+ "bc-assouplissement": {
+  "titre": "L’assouplissement quantitatif expliqué",
+  "organisme": "Banque du Canada",
+  "url": "https://www.banqueducanada.ca/2025/02/assouplissement-quantitatif-explique/",
+  "relue": true
+ },
+ "bc-politiques": {
+  "titre": "L’interaction entre les politiques monétaire et budgétaire (discours de 2002)",
+  "organisme": "Banque du Canada",
+  "url": "https://www.banqueducanada.ca/2002/04/interaction-entre-politiques-monetaire-budgetaire/",
+  "relue": true
+ },
+ "bdc-van": {
+  "titre": "La valeur actuelle nette",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/valeur-actuelle-nette",
+  "relue": true
+ },
+ "bdc-tri": {
+  "titre": "Le taux de rendement interne",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/taux-rendement-interne",
+  "relue": true
+ },
+ "bdc-cmpc": {
+  "titre": "Le coût moyen pondéré du capital",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/cout-moyen-pondere-du-capital",
+  "relue": true
+ },
+ "bdc-levier": {
+  "titre": "L’effet de levier",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/effet-de-levier",
+  "relue": true
+ },
+ "bdc-capital-risque": {
+  "titre": "Le capital de risque",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/capital-de-risque",
+  "relue": true
+ },
+ "bdc-roulement": {
+  "titre": "En quoi consiste le fonds de roulement ?",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/fonds-de-roulement",
+  "relue": true
+ },
+ "bdc-fournisseurs": {
+  "titre": "Les comptes fournisseurs",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/comptes-fournisseurs",
+  "relue": true
+ },
+ "bdc-stocks": {
+  "titre": "Que sont les stocks ?",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/stocks",
+  "relue": true
+ },
+ "bdc-dividendes": {
+  "titre": "Les dividendes",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/dividendes",
+  "relue": true
+ },
+ "bdc-distribution": {
+  "titre": "Le ratio de distribution",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/ratio-de-distribution",
+  "relue": true
+ },
+ "bdc-valeur": {
+  "titre": "Qu’est-ce que la valeur de l’entreprise ?",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/valeur-entreprise",
+  "relue": true
+ },
+ "bdc-acheter": {
+  "titre": "Comment déterminer la valeur d’une entreprise à acheter",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/demarrer-acheter-entreprise/acheter-entreprise/comment-determiner-valeur-entreprise-vous-souhaitez-acquerir",
+  "relue": true
+ },
+ "bdc-pape": {
+  "titre": "Le premier appel public à l’épargne",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/premier-appel-public-a-l-epargne",
+  "relue": true
+ },
+ "bdc-emprunt": {
+  "titre": "L’acquisition par emprunt",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/acquisition-par-emprunt",
+  "relue": true
+ },
+ "bdc-flux": {
+  "titre": "Le flux de trésorerie",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/flux-de-tresorerie",
+  "relue": true
+ },
+ "bdc-change": {
+  "titre": "La couverture du risque de change",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/couverture-du-risque-de-change",
+  "relue": true
+ },
+ "bdc-gouvernance": {
+  "titre": "La gouvernance d’entreprise",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/gouvernance-d-entreprise",
+  "relue": true
+ },
+ "bdc-decouvert": {
+  "titre": "La vente à découvert",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/vente-a-decouvert",
+  "relue": true
+ },
+ "bdc-preferentiel": {
+  "titre": "Le taux d’intérêt préférentiel",
+  "organisme": "Banque de développement du Canada",
+  "url": "https://www.bdc.ca/fr/articles-outils/boite-outils-entrepreneur/gabarits-documents-guides-affaires/glossaire/taux-d-interet-preferentiel",
+  "relue": true
+ },
+ "impot-societes": {
+  "titre": "Taux d’impôt des sociétés",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/societes/taux-impot-societes.html",
+  "relue": true
+ },
+ "impot-societes-quebec": {
+  "titre": "Bulletin d’information 2026-3 (PDF)",
+  "organisme": "Ministère des Finances du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-3.pdf",
+  "relue": true
+ },
+ "taxes-calcul": {
+  "titre": "Calcul des taxes (TPS et TVQ)",
+  "organisme": "Revenu Québec",
+  "url": "https://www.revenuquebec.ca/fr/entreprises/taxes/tpstvh-et-tvq/perception-de-la-tps-et-de-la-tvq/calcul-des-taxes/",
+  "relue": false
+ },
+ "quebec-point-2026": {
+  "titre": "Le point sur la situation économique et financière du Québec, décembre 2026 (PDF)",
+  "organisme": "Ministère des Finances du Québec",
+  "url": "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_lepointDec2026.pdf",
+  "relue": true
+ },
+ "montreal-budget-2027": {
+  "titre": "Budget 2027 de Montréal",
+  "organisme": "Ville de Montréal",
+  "url": "https://montreal.ca/articles/budget-2027-et-pdi-2027-2036-de-montreal-122187",
+  "relue": true
+ },
+ "montreal-budget-comprendre": {
+  "titre": "Comprendre la préparation et l’adoption du budget municipal",
+  "organisme": "Ville de Montréal",
+  "url": "https://montreal.ca/articles/comprendre-la-preparation-et-ladoption-du-budget-municipal-24696",
+  "relue": true
+ },
+ "perequation": {
+  "titre": "Programme de péréquation",
+  "organisme": "Ministère des Finances du Canada",
+  "url": "https://www.canada.ca/fr/ministere-finances/programmes/transferts-federaux/perequation.html",
+  "relue": true
+ },
+ "transferts-federaux": {
+  "titre": "Principaux transferts fédéraux",
+  "organisme": "Ministère des Finances du Canada",
+  "url": "https://www.canada.ca/fr/ministere-finances/programmes/transferts-federaux/principaux-transferts-federaux.html",
+  "relue": true
+ },
+ "balance-paiements": {
+  "titre": "Balance des paiements internationaux",
+  "organisme": "Statistique Canada",
+  "url": "https://www150.statcan.gc.ca/n1/pub/13-607-x/2016001/45-fra.htm",
+  "relue": false
+ },
+ "parite-achat": {
+  "titre": "Parités de pouvoir d’achat entre les États-Unis et le Canada",
+  "organisme": "Statistique Canada",
+  "url": "https://www150.statcan.gc.ca/n1/pub/13-604-m/13-604-m2019002-fra.htm",
+  "relue": false
+ },
+ "bancaire-ouvert": {
+  "titre": "Les services bancaires axés sur les consommateurs",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/activites-bancaires/systeme-bancaire-ouvert.html",
+  "relue": true
+ },
+ "issb-montreal": {
+  "titre": "Le bureau de l’ISSB à Montréal",
+  "organisme": "Ministère des Finances du Canada",
+  "url": "https://www.canada.ca/fr/ministere-finances/nouvelles/2022/06/la-vice-premiere-ministre-inaugure-le-nouveau-bureau-de-montreal-du-conseil-des-normes-internationales-dinformation-sur-la-durabilite.html",
+  "relue": true
+ },
+ "obligations-vertes": {
+  "titre": "Plan d’action de développement durable 2023-2028 (PDF)",
+  "organisme": "Ministère des Finances du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Plans/MINFR_PADD-MFQ_23-28.pdf",
+  "relue": true
  }
 };

@@ -22,7 +22,7 @@ Cinq cartes, comme des plans de métro. Chaque station répond à une question, 
 | <img src="docs/images/signe-logement.png" width="26" align="top" alt="">&nbsp;**[Logement](https://hippync.github.io/reseau-carte/#logement)** | Louer, acheter, se défendre, trouver de l’aide. | 35 |
 | <img src="docs/images/signe-droits.png" width="26" align="top" alt="">&nbsp;**[Droits](https://hippync.github.io/reseau-carte/#droits)** | Travail, dettes, famille, respect, justice. | 26 |
 
-Les **170 sujets** sont écrits, et 138 montrent leurs sources, avec la date de vérification. Il reste à en ajouter à 32 sujets de Finance, surtout sur les marchés et les entreprises.
+Les **170 sujets** sont écrits et montrent leurs sources, avec la date de vérification. Quand une page officielle n’a pas pu être ouverte pour la relire, la fiche le dit.
 
 ## Comment ça marche
 
