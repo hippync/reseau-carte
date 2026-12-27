@@ -2320,5 +2320,59 @@
   "organisme": "Éducaloi",
   "url": "https://educaloi.qc.ca/capsules/services-juridiques-gratuits-faible-cout-pour-personnes-accusees",
   "relue": true
+ },
+ "protecteur-ministeres": {
+  "titre": "Porter plainte à l’égard d’un ministère ou d’un organisme public",
+  "organisme": "Protecteur du citoyen",
+  "url": "https://protecteurducitoyen.qc.ca/fr/porter-plainte/qui-peut-porter-plainte",
+  "relue": true
+ },
+ "protecteur-traitement": {
+  "titre": "Le traitement de votre plainte",
+  "organisme": "Protecteur du citoyen",
+  "url": "https://protecteurducitoyen.qc.ca/fr/porter-plainte/le-traitement-de-votre-plainte",
+  "relue": true
+ },
+ "cai-demande": {
+  "titre": "Accès aux documents des organismes publics",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/acces-documents-organismes-publics/citoyens-acces-documents-publics/comment-acceder-documents-organismes-publics",
+  "relue": true
+ },
+ "cai-revision": {
+  "titre": "Vos recours devant la Commission (documents publics)",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/acces-documents-organismes-publics/citoyens-acces-documents-publics/comment-avoir-recours-tribunal-administratif",
+  "relue": true
+ },
+ "cai-mediation": {
+  "titre": "Médiation à la Commission d’accès à l’information",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/acces-documents-organismes-publics/service-mediation-confidentiel",
+  "relue": true
+ },
+ "cai-organismes": {
+  "titre": "Organismes publics et documents visés par la Loi",
+  "organisme": "Commission d’accès à l’information",
+  "url": "https://www.cai.gouv.qc.ca/acces-documents-organismes-publics/citoyens-acces-documents-publics/organismes-publics-documents_assujettis-loi-acces",
+  "relue": true
+ },
+ "dpj-signalement": {
+  "titre": "Comment faire un signalement au DPJ",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/protection-de-la-jeunesse/faire-un-signalement-au-dpj",
+  "relue": true
+ },
+ "dpj-role": {
+  "titre": "Directeur de la protection de la jeunesse (DPJ)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/enfance/protection-de-la-jeunesse/directeur-de-la-protection-de-la-jeunesse-dpj",
+  "relue": true
+ },
+ "ordres-poursuites": {
+  "titre": "Poursuites devant les tribunaux contre un professionnel",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/emploi/informer-metier-profession/ordres-professionnels/porter-plainte-contre-membre-ordre/poursuites",
+  "relue": true
  }
 };

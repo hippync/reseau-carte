@@ -423,7 +423,7 @@
    "question": "À partir de quand est-ce du harcèlement ?",
    "definition": "Ce sont des paroles ou des gestes blessants et non désirés, en général répétés. Ils portent atteinte à la dignité et rendent le milieu de travail néfaste. Un seul geste grave peut suffire.",
    "points": [
-    "En danger ? Appeler le 911. Info-aide violence sexuelle répond jour et nuit, gratuitement : 1 888 933-9007.",
+    "En danger ? Appeler le 911. Info-aide violence sexuelle répond jour et nuit, gratuitement : 1 888 933-9007.",
     "L’employeur doit prévenir le harcèlement et le faire cesser dès qu’il le sait. C’est vrai aussi en télétravail, et même si l’auteur est un client.",
     "Dire « c’était une blague » n’est pas une excuse : l’intention ne compte pas. Et se taire ne veut pas dire qu’on était d’accord."
    ],
@@ -1335,7 +1335,7 @@
    "reperes": {
     "preuves": "L’original du mandat, l’évaluation d’un médecin et celle d’un travailleur social.",
     "delai": "L’approbation du tribunal peut prendre plusieurs mois.",
-    "contact": "Le Curateur public : 1 844 532-8728.",
+    "contact": "Le Curateur public : 1 844 532-8728.",
     "cout": "Le formulaire du Curateur public est gratuit. Un notaire, un avocat et la démarche au tribunal sont payants."
    },
    "complet": {
@@ -1450,7 +1450,7 @@
    "question": "On se sépare : comment décider pour les enfants ?",
    "definition": "Les parents peuvent s’entendre entre eux, avec l’aide d’un médiateur si besoin. S’ils n’y arrivent pas, un juge décide selon l’intérêt de l’enfant.",
    "points": [
-    "En danger ? Appeler le 911. SOS violence conjugale répond jour et nuit, gratuitement : 1 800 363-9010.",
+    "En danger ? Appeler le 911. SOS violence conjugale répond jour et nuit, gratuitement : 1 800 363-9010.",
     "Aucun modèle de garde n’est favorisé. Pour les grandes décisions, comme l’école ou la santé, les deux parents doivent se consulter.",
     "Les deux parents paient pour les besoins de l’enfant, mariés ou non. La pension ne s’arrête pas toute seule à 18 ans.",
     "Des heures de médiation sont gratuites pour tous les couples qui se séparent, avec ou sans enfant."
@@ -1593,7 +1593,7 @@
    "reperes": {
     "preuves": "L’annonce, les messages, les dates et les noms des témoins.",
     "delai": "Au plus tard 3 ans après les faits, ou 6 mois si une police ou une municipalité est en cause. Après 2 ans, la plainte peut être refusée.",
-    "contact": "La Commission des droits de la personne : 1 800 361-6477.",
+    "contact": "La Commission des droits de la personne : 1 800 361-6477.",
     "cout": "Gratuit. Un avocat n’est pas obligatoire."
    },
    "complet": {
@@ -2995,119 +2995,500 @@
    "id": "protecteur-du-citoyen",
    "nom": "Protecteur du citoyen",
    "ligne": 5,
-   "motsCles": "ombudsman plainte ministère service public retard Revenu Québec CHSLD",
+   "motsCles": "ombudsman plainte ministère service public retard Revenu Québec CHSLD RAMQ SAAQ CNESST signalement hôpital CLSC",
    "pourquoi": "Quand un service public répond mal, une instance indépendante peut enquêter.",
    "question": "Et si le ministère ne répond pas ?",
    "definition": "Un ombudsman impartial et indépendant qui enquête sur les services publics du Québec et recommande des corrections.",
+   "x": 1540,
+   "y": 130,
+   "cote": "b",
    "points": [
-    "Il ne s’occupe ni du fédéral, ni des municipalités, ni des entreprises privées.",
-    "En santé, il intervient en deuxième recours, après le commissaire aux plaintes."
+    "Il ne s’occupe ni du fédéral, ni des municipalités, ni des écoles, ni des entreprises privées.",
+    "En santé, on passe d’abord par le commissaire aux plaintes. Le Protecteur vient en deuxième.",
+    "Pas besoin d’être citoyen canadien pour lui demander de l’aide."
    ],
    "reperes": {
     "preuves": "Le numéro de dossier, les lettres et les dates d’appel.",
     "delai": "En général, un an pour un ministère ou un organisme. En santé, deux ans après la réponse du commissaire.",
-    "contact": "Le Protecteur du citoyen : 1 800 463-5070.",
+    "contact": "Le Protecteur du citoyen : 1 800 463-5070.",
     "cout": "Gratuit et confidentiel."
    },
+   "complet": {
+    "etapes": [
+     "Rassembler ses papiers : numéro de dossier, lettres, dates d’appel.",
+     "En santé, écrire d’abord au commissaire aux plaintes. Après 45 jours sans réponse, ou si la réponse ne convient pas, aller au Protecteur.",
+     "Appeler le 1 800 463-5070 ou remplir le formulaire en ligne. Un proche peut le faire pour nous, avec notre accord.",
+     "Recevoir une première réponse, en 2 jours ouvrables.",
+     "Lire les conclusions. Le Protecteur les explique, que la plainte soit fondée ou non."
+    ],
+    "schemas": [
+     {
+      "type": "colonnes",
+      "titre": "Peut-il m’aider ?",
+      "colonnes": [
+       {
+        "titre": "Oui",
+        "lignes": [
+         [
+          "Un ministère du Québec",
+          "Par exemple, celui de la Famille"
+         ],
+         [
+          "Un organisme public",
+          "Revenu Québec, RAMQ, SAAQ, CNESST"
+         ],
+         [
+          "La santé",
+          "Hôpital, CLSC, CHSLD : après le commissaire"
+         ]
+        ]
+       },
+       {
+        "titre": "Non",
+        "lignes": [
+         [
+          "Le fédéral",
+          "Par exemple, l’assurance-emploi"
+         ],
+         [
+          "Une ville",
+          "Les municipalités sont exclues"
+         ],
+         [
+          "Une école, un cégep, une université",
+          "L’école a sa propre démarche"
+         ],
+         [
+          "Hydro-Québec, un commerce",
+          "Les entreprises sont exclues"
+         ],
+         [
+          "Un jugement",
+          "Il ne peut pas changer une décision d’un tribunal"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Combien de temps ?",
+      "colonnes": [
+       "L’étape",
+       "Le délai"
+      ],
+      "lignes": [
+       [
+        "Première réponse",
+        "2 jours ouvrables"
+       ],
+       [
+        "Plainte sur un ministère ou un organisme",
+        "10 jours ouvrables, en moyenne"
+       ],
+       [
+        "Plainte en santé",
+        "60 jours ouvrables, en moyenne"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Karim attend une réponse d’un organisme public depuis cinq mois. Il a appelé trois fois et noté les dates. Il téléphone au Protecteur du citoyen. Une personne vérifie son dossier et parle à l’organisme. Une erreur avait bloqué la demande. L’organisme la corrige et répond à Karim.",
+    "confondre": [
+     [
+      "Plainte et signalement",
+      "On porte plainte pour soi ou pour un proche. On fait un signalement comme témoin. En santé, un signalement va directement au Protecteur, et on peut taire son nom."
+     ],
+     [
+      "Recommander et obliger",
+      "Le Protecteur ne peut pas forcer un service public à agir. Mais ses recommandations sont suivies dans plus de 97 % des cas."
+     ],
+     [
+      "Protecteur du citoyen et avocat",
+      "Le Protecteur ne prend pas parti pour nous. Il est indépendant et vérifie les deux versions."
+     ]
+    ],
+    "mots": [
+     [
+      "Ombudsman",
+      "Une personne indépendante qui examine les plaintes contre une institution."
+     ],
+     [
+      "Recommandation",
+      "Un changement que l’on conseille fortement, sans pouvoir l’imposer."
+     ],
+     [
+      "Jour ouvrable",
+      "Un jour de semaine. Le samedi, le dimanche et les jours fériés ne comptent pas."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "protecteur",
     "protecteur-faq",
-    "protecteur-sante"
-   ],
-   "verifie": "2026-12-26",
-   "x": 1540,
-   "y": 130,
-   "cote": "b"
+    "protecteur-sante",
+    "protecteur-ministeres",
+    "protecteur-traitement"
+   ]
   },
   {
    "id": "acces-information",
    "nom": "Accès à l’information",
    "ligne": 5,
-   "motsCles": "document public demande ministère CAI dossier personnel rectification",
+   "motsCles": "document public demande ministère ville municipalité CAI dossier personnel rectification refus caviardé contrat",
    "pourquoi": "Ce qui se décide au loin laisse des documents, et on peut les demander.",
    "question": "Puis-je voir un document du gouvernement ?",
-   "definition": "Oui, en général. Toute personne peut demander un document d’un organisme public, ou les renseignements que l’organisme détient sur elle, et les faire corriger.",
+   "definition": "Oui, en général. Toute personne peut demander un document à un organisme public. Elle peut aussi demander les renseignements que l’organisme détient sur elle, et les faire corriger.",
+   "x": 1330,
+   "y": 300,
+   "cote": "d",
    "points": [
-    "Une demande de document peut être orale ou écrite. Pour ses propres renseignements, elle doit être écrite.",
+    "Mieux vaut écrire. Après une demande faite à l’oral, on ne peut pas contester un refus.",
+    "Les ministères, les villes, les écoles et les hôpitaux sont visés. Il y a près de 3 000 organismes.",
     "En cas de refus ou de silence, on peut demander une révision à la Commission d’accès à l’information."
    ],
    "reperes": {
-    "preuves": "Une copie de la demande et sa date d’envoi.",
+    "preuves": "Une copie de la demande, sa date d’envoi et la réponse reçue.",
     "delai": "L’organisme a 20 jours pour répondre, plus 10 au besoin. Pour demander une révision : 30 jours.",
     "contact": "Le responsable de l’accès de l’organisme.",
-    "cout": "Consulter est généralement gratuit. Des copies peuvent être facturées."
+    "cout": "La demande est gratuite, en principe. Des copies peuvent être facturées, mais on doit d’abord dire un prix approximatif."
    },
+   "complet": {
+    "etapes": [
+     "Chercher sur le site de l’organisme. Le document y est peut-être déjà.",
+     "Trouver le responsable de l’accès. La Commission publie la liste sur son site.",
+     "Lui écrire. Nommer le document, ou le décrire assez pour qu’on le trouve.",
+     "Noter la date. L’organisme doit répondre en 20 jours, ou avertir qu’il en prend 10 de plus.",
+     "En cas de refus ou de silence, demander une révision dans les 30 jours."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Que demander, et comment ?",
+      "colonnes": [
+       "Je veux",
+       "La demande"
+      ],
+      "lignes": [
+       [
+        "Un document public",
+        "Par écrit, de préférence"
+       ],
+       [
+        "Mes propres renseignements",
+        "Par écrit, avec de quoi m’identifier"
+       ],
+       [
+        "Corriger une erreur dans mon dossier",
+        "Par écrit, avec la correction voulue"
+       ],
+       [
+        "Le dossier d’une personne décédée",
+        "Par écrit, avec une preuve de mon lien, par exemple comme liquidateur"
+       ]
+      ]
+     },
+     {
+      "type": "etapes",
+      "titre": "Après un refus",
+      "etapes": [
+       [
+        "Je demande une révision",
+        "Avec le formulaire de la Commission, dans les 30 jours."
+       ],
+       [
+        "On m’offre une médiation",
+        "Elle est libre et confidentielle. Elle se fait surtout par téléphone."
+       ],
+       [
+        "Sans entente, un juge administratif décide",
+        "Il peut ordonner à l’organisme de donner le document, en tout ou en partie."
+       ]
+      ]
+     }
+    ],
+    "exemple": "Léa veut lire le contrat de déneigement de sa ville. Elle écrit au responsable de l’accès, qui reçoit sa lettre le 3 mars. La ville a jusqu’au 23 mars pour répondre. Le 20 mars, Léa reçoit le contrat. Quelques lignes sont cachées, avec une explication.",
+    "confondre": [
+     [
+      "Document et renseignement",
+      "On peut demander un document qui existe, sur papier ou à l’ordinateur. On ne peut pas exiger qu’on nous raconte une réunion."
+     ],
+     [
+      "Refus et silence",
+      "Après le délai, le silence compte comme un refus. On peut alors demander une révision."
+     ],
+     [
+      "Mon dossier et celui d’un autre",
+      "On a accès à ses propres renseignements. En général, on n’a pas accès à ceux des autres."
+     ],
+     [
+      "Organisme public et entreprise",
+      "Une entreprise doit aussi montrer les renseignements qu’elle a sur nous. Elle a 30 jours pour répondre."
+     ]
+    ],
+    "mots": [
+     [
+      "Organisme public",
+      "Un service qui relève de l’État, d’une ville, d’une école ou du réseau de la santé."
+     ],
+     [
+      "Responsable de l’accès",
+      "La personne qui reçoit les demandes de documents dans un organisme."
+     ],
+     [
+      "Caviarder",
+      "Cacher des mots dans un document avant de le donner."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "acces-information"
-   ],
-   "verifie": "2026-12-26",
-   "x": 1330,
-   "y": 300,
-   "cote": "d"
+    "acces-information",
+    "cai-demande",
+    "cai-revision",
+    "cai-mediation",
+    "cai-organismes",
+    "cai-droits"
+   ]
   },
   {
    "id": "plainte-ecole",
    "nom": "Plainte à l’école",
    "ligne": 5,
-   "motsCles": "protecteur de l’élève intimidation centre de services scolaire direction parent",
+   "motsCles": "protecteur de l’élève intimidation violence centre de services scolaire direction parent école privée représailles",
    "pourquoi": "La première étape se passe à l’école, avec la personne concernée ou son supérieur.",
    "question": "À qui dire que ça ne va pas ?",
    "definition": "Un élève ou son parent peut porter plainte sur les services reçus, ou qui auraient dû l’être. La démarche a trois étapes, au public comme au privé.",
+   "x": 1330,
+   "y": 480,
+   "cote": "d",
    "points": [
-    "1. La personne concernée ou son supérieur : réponse en 10 jours ouvrables.",
-    "2. Le responsable du traitement des plaintes : 15 jours ouvrables.",
-    "3. Le protecteur régional de l’élève : 20 jours ouvrables pour examiner la plainte.",
-    "Pour une violence à caractère sexuel, on peut s’adresser directement au protecteur régional."
+    "Violence à caractère sexuel : on peut aller tout de suite au Protecteur national de l’élève, au 1 833 420-5233. C’est traité en urgence.",
+    "Pour le reste, on commence à l’école, avec la personne concernée ou son supérieur.",
+    "Les représailles contre une personne qui porte plainte sont interdites."
    ],
    "reperes": {
     "preuves": "Une plainte écrite, de préférence, et des notes sur les dates et les réponses.",
-    "delai": "Si la réponse ne vient pas à temps, on peut passer à l’étape suivante.",
-    "contact": "Le Protecteur national de l’élève, par téléphone ou texto : 1 833 420-5233.",
+    "delai": "Première étape : 10 jours ouvrables. Deuxième : 15 jours ouvrables. Sans réponse à temps, on peut passer à l’étape suivante.",
+    "contact": "Le Protecteur national de l’élève, par téléphone ou texto : 1 833 420-5233.",
     "cout": null
    },
+   "complet": {
+    "etapes": [
+     "Écrire ce qui s’est passé : les faits, les dates, les personnes, et ce qu’on demande.",
+     "Envoyer la plainte à la personne concernée ou à son supérieur.",
+     "Compter 10 jours ouvrables. Garder la réponse, ou noter qu’il n’y en a pas.",
+     "Écrire au responsable du traitement des plaintes. Son nom est sur le site du centre de services scolaire ou de l’école privée.",
+     "Si ça ne règle rien, joindre le Protecteur national de l’élève. Son équipe peut aider à formuler la plainte."
+    ],
+    "schemas": [
+     {
+      "type": "etapes",
+      "titre": "Les trois étapes",
+      "etapes": [
+       [
+        "La personne concernée ou son supérieur",
+        "Réponse en 10 jours ouvrables."
+       ],
+       [
+        "Le responsable des plaintes",
+        "Réponse écrite en 15 jours ouvrables."
+       ],
+       [
+        "Le protecteur régional de l’élève",
+        "Il a 20 jours ouvrables pour enquêter et conclure."
+       ]
+      ],
+      "note": "Après les conclusions, l’école a 10 jours ouvrables pour dire ce qu’elle va faire."
+     },
+     {
+      "type": "tableau",
+      "titre": "Par où commencer ?",
+      "colonnes": [
+       "La situation",
+       "Où aller d’abord"
+      ],
+      "lignes": [
+       [
+        "Un service qui manque ou qui va mal",
+        "La personne concernée ou son supérieur"
+       ],
+       [
+        "De l’intimidation ou de la violence",
+        "Le responsable du plan de lutte de l’école. Toute personne peut signaler"
+       ],
+       [
+        "Une violence à caractère sexuel",
+        "Directement au Protecteur national de l’élève. Toute personne peut signaler"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Le fils de Nadia devait avoir de l’aide en lecture chaque semaine. Rien n’a commencé. Nadia écrit à la direction le 1er octobre. Trois semaines plus tard, elle n’a pas de réponse, et les 10 jours ouvrables sont passés. Elle écrit au responsable des plaintes. Il lui répond par écrit, et l’aide commence.",
+    "confondre": [
+     [
+      "Protecteur de l’élève et Protecteur du citoyen",
+      "Le premier s’occupe des services scolaires. Le second ne traite pas les plaintes sur une école."
+     ],
+     [
+      "Plainte et signalement",
+      "La plainte vient de l’élève ou de son parent. Un signalement peut venir de toute personne, pour une violence ou de l’intimidation."
+     ],
+     [
+      "Recommander et obliger",
+      "Le protecteur recommande. L’école peut refuser, mais elle doit dire pourquoi."
+     ]
+    ],
+    "mots": [
+     [
+      "Protecteur régional de l’élève",
+      "La personne qui examine les plaintes scolaires dans une région."
+     ],
+     [
+      "Plan de lutte",
+      "Le document où l’école dit comment elle combat l’intimidation et la violence."
+     ],
+     [
+      "Facilitation",
+      "Une rencontre pour s’entendre, si tout le monde accepte par écrit."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "plainte-ecole"
-   ],
-   "verifie": "2026-12-26",
-   "x": 1330,
-   "y": 480,
-   "cote": "d"
+   ]
   },
   {
    "id": "plainte-garderie",
    "nom": "Plainte sur une garderie",
    "ligne": 5,
-   "motsCles": "CPE service de garde éducatrice expulsion sécurité ministère de la Famille",
+   "motsCles": "CPE service de garde éducatrice expulsion sécurité ministère de la Famille milieu familial liste d’attente DPJ danger",
    "pourquoi": "On en parle d’abord avec le service de garde lui-même.",
    "question": "Que faire si quelque chose m’inquiète ?",
-   "definition": "Toute personne peut porter plainte au ministère de la Famille et de la Jeunesse, par exemple pour la santé et la sécurité, une expulsion ou la gestion d’une liste d’attente.",
+   "definition": "Toute personne peut porter plainte au ministère de la Famille et de la Jeunesse. Par exemple, pour la sécurité, une expulsion ou la gestion d’une liste d’attente.",
+   "x": 1330,
+   "y": 620,
+   "cote": "d",
    "points": [
-    "En milieu familial, on s’adresse au bureau coordonnateur.",
-    "Le Ministère peut intervenir par téléphone, inspecter ou enquêter.",
+    "Un enfant est en danger ? Le 911, ou un signalement au DPJ, jour et nuit.",
+    "Sinon, parler d’abord au service de garde peut suffire. Si l’inquiétude reste, on écrit au Ministère.",
     "Le Ministère s’engage à garder confidentielle l’identité de la personne qui se plaint."
    ],
    "reperes": {
     "preuves": "Les dates, les faits et les échanges avec le service de garde.",
     "delai": "Le Ministère fait un suivi en 45 jours ouvrables au maximum. Une révision se demande dans les 30 jours ouvrables.",
-    "contact": "Le ministère de la Famille et de la Jeunesse : 1 855 336-8568.",
+    "contact": "Le ministère de la Famille et de la Jeunesse : 1 855 336-8568.",
     "cout": null
    },
+   "complet": {
+    "etapes": [
+     "Noter les faits : ce qu’on a vu ou entendu, avec les dates.",
+     "Parler au service de garde et demander ce qui va changer.",
+     "Si ça ne suffit pas, porter plainte par téléphone, en ligne ou par la poste. Le Ministère peut aider à formuler la plainte.",
+     "Attendre le suivi, en 45 jours ouvrables au maximum.",
+     "Si la réponse ne convient pas, demander une révision par courriel, dans les 30 jours ouvrables. Ensuite, on peut aller au Protecteur du citoyen."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Qui reçoit ma plainte ?",
+      "colonnes": [
+       "La plainte porte sur",
+       "À qui parler"
+      ],
+      "lignes": [
+       [
+        "Un CPE ou une garderie",
+        "1 855 336-8568, au Ministère"
+       ],
+       [
+        "Une garde en milieu familial",
+        "Le bureau coordonnateur du territoire"
+       ],
+       [
+        "Une garde qui semble illégale",
+        "1 855 336-8568, au Ministère"
+       ],
+       [
+        "Une décision du Ministère",
+        "Le Ministère, puis le Protecteur du citoyen"
+       ],
+       [
+        "Un enfant maltraité ou négligé",
+        "Le DPJ de la région, jour et nuit"
+       ]
+      ]
+     },
+     {
+      "type": "etapes",
+      "titre": "Ce que fait le Ministère",
+      "etapes": [
+       [
+        "Il classe la plainte",
+        "Urgente, prioritaire ou normale."
+       ],
+       [
+        "Il agit",
+        "Par un appel, une visite d’inspection ou une enquête."
+       ],
+       [
+        "Il fait un suivi",
+        "Par téléphone ou par écrit."
+       ]
+      ],
+      "note": "Dans un cas grave, les personnes visées peuvent être suspendues pendant l’enquête."
+     }
+    ],
+    "exemple": "Hugo remarque que la barrière de la cour reste souvent ouverte à la garderie de sa fille. Il en parle à la direction, qui promet de la réparer. Deux semaines plus tard, rien n’a changé. Il appelle le Ministère et donne les dates. Une inspectrice visite la garderie. Hugo reçoit ensuite un suivi par téléphone.",
+    "confondre": [
+     [
+      "Plainte et signalement au DPJ",
+      "La plainte vise un service de garde. Le signalement vise un enfant dont la sécurité ou le développement est en danger."
+     ],
+     [
+      "Plainte et commentaire",
+      "Après une plainte, on reçoit un suivi. Après un commentaire, non."
+     ],
+     [
+      "Bureau coordonnateur et Ministère",
+      "Le bureau coordonnateur traite les plaintes sur la garde en milieu familial. Le Ministère traite les plaintes sur les CPE et les garderies."
+     ]
+    ],
+    "mots": [
+     [
+      "Bureau coordonnateur",
+      "L’organisme qui surveille les services de garde en milieu familial."
+     ],
+     [
+      "CPE",
+      "Centre de la petite enfance. Des parents forment la majorité de son conseil."
+     ],
+     [
+      "DPJ",
+      "Directeur de la protection de la jeunesse. Il protège les enfants de moins de 18 ans en difficulté ou en danger."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "plainte-garde"
-   ],
-   "verifie": "2026-12-26",
-   "x": 1330,
-   "y": 620,
-   "cote": "d"
+    "plainte-garde",
+    "dpj-signalement",
+    "dpj-role"
+   ]
   },
   {
    "id": "plainte-pharmacien",
    "nom": "Problème avec un pharmacien",
    "ligne": 5,
-   "motsCles": "ordre des pharmaciens syndic enquête erreur refus servir plainte",
+   "motsCles": "ordre des pharmaciens syndic enquête erreur médicament refus servir plainte hôpital argent remboursement",
    "pourquoi": "Le premier geste peut être d’en parler au comptoir.",
    "question": "Qui surveille les pharmaciens ?",
    "definition": "L’Ordre des pharmaciens protège le public. On peut lui faire un signalement, même anonyme, ou une demande d’enquête, avec suivi.",
+   "x": 1540,
+   "y": 740,
+   "cote": "b",
    "points": [
     "Un pharmacien peut refuser de servir une personne pour un motif juste, mais jamais pour un motif de discrimination.",
     "Il doit alors s’assurer que la personne pourra être servie ailleurs.",
@@ -3116,18 +3497,127 @@
    "reperes": {
     "preuves": "L’étiquette du médicament, le reçu, les dates et les échanges.",
     "delai": "Une enquête dure en moyenne 12 mois. Pour contester la décision du syndic : 30 jours.",
-    "contact": "L’Ordre des pharmaciens du Québec : 1 800 363-0324.",
+    "contact": "L’Ordre des pharmaciens du Québec : 1 800 363-0324.",
     "cout": null
    },
+   "complet": {
+    "etapes": [
+     "Garder l’étiquette et le reçu. Noter la date et ce qui s’est passé.",
+     "Parler au pharmacien. Souvent, ça règle le problème.",
+     "Dans le doute, appeler l’Ordre : 1 800 363-0324. Il peut guider.",
+     "Choisir : un signalement ou une demande d’enquête. Les deux se font avec le même formulaire en ligne.",
+     "Si on n’est pas d’accord avec la décision, demander une révision dans les 30 jours."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Signalement ou enquête ?",
+      "colonnes": [
+       "",
+       "Un signalement",
+       "Une demande d’enquête"
+      ],
+      "lignes": [
+       [
+        "Donner mon nom",
+        "Pas obligatoire",
+        "Obligatoire"
+       ],
+       [
+        "Recevoir des nouvelles",
+        "Non",
+        "Oui"
+       ],
+       [
+        "Ce que fait le syndic",
+        "Il décide s’il doit agir",
+        "Il ouvre une enquête si la demande est recevable"
+       ]
+      ]
+     },
+     {
+      "type": "etapes",
+      "titre": "Le temps d’une enquête",
+      "etapes": [
+       [
+        "Quelques jours",
+        "Une première réponse."
+       ],
+       [
+        "90 jours",
+        "Un suivi, après l’ouverture du dossier."
+       ],
+       [
+        "Tous les 60 jours",
+        "D’autres nouvelles, jusqu’à la fin."
+       ],
+       [
+        "12 mois, en moyenne",
+        "La décision."
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "D’autres chemins",
+      "colonnes": [
+       "Je veux",
+       "Où aller"
+      ],
+      "lignes": [
+       [
+        "De l’argent, 15 000 $ ou moins",
+        "Les petites créances"
+       ],
+       [
+        "Me plaindre d’un pharmacien d’hôpital",
+        "Le commissaire aux plaintes de l’établissement"
+       ],
+       [
+        "Signaler un faux pharmacien",
+        "L’Ordre des pharmaciens"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Simone rentre de la pharmacie et voit que la dose sur l’étiquette n’est pas la bonne. Elle appelle tout de suite. Le pharmacien corrige l’erreur. Un mois plus tard, la même erreur revient. Simone demande une enquête à l’Ordre et joint une photo des deux étiquettes.",
+    "confondre": [
+     [
+      "Signalement anonyme et demande d’enquête",
+      "Avec un signalement, on peut taire son nom, mais on ne reçoit pas de nouvelles. Pour une enquête, il faut se nommer."
+     ],
+     [
+      "Demande d’enquête et plainte",
+      "On demande une enquête au syndic. C’est lui qui décide s’il porte plainte. On peut aussi porter plainte soi-même, mais on pourrait payer des frais si elle est abusive ou mal fondée."
+     ],
+     [
+      "Sanction et compensation",
+      "L’Ordre peut punir un pharmacien. Il ne donne pas d’argent à la personne qui se plaint."
+     ]
+    ],
+    "mots": [
+     [
+      "Syndic",
+      "La personne qui enquête sur les membres d’un ordre professionnel."
+     ],
+     [
+      "Ordre professionnel",
+      "Un organisme qui surveille une profession pour protéger le public."
+     ],
+     [
+      "Conseil de discipline",
+      "Le groupe qui juge un professionnel et peut lui donner une sanction."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "opq-plainte",
     "opq-droits",
-    "recours-ordres"
-   ],
-   "verifie": "2026-12-26",
-   "x": 1540,
-   "y": 740,
-   "cote": "b"
+    "recours-ordres",
+    "ordres-poursuites",
+    "protecteur-sante"
+   ]
   }
  ],
  "liens": [
@@ -3174,7 +3664,7 @@
   [
    "violences-campus",
    "plainte-ecole",
-   "À l’école, une violence à caractère sexuel permet d’aller directement au protecteur régional.",
+   "À l’école, pour une violence à caractère sexuel, on peut aller directement au Protecteur national de l’élève.",
    1
   ],
   [
@@ -3322,6 +3812,21 @@
    "aide-juridique",
    "petites-creances",
    "Avec une attestation d’aide juridique, on ne paie pas les frais des petites créances."
+  ],
+  [
+   "plainte-garderie",
+   "protecteur-du-citoyen",
+   "Si la révision du Ministère ne convient pas, on peut s’adresser au Protecteur du citoyen."
+  ],
+  [
+   "plainte-pharmacien",
+   "petites-creances",
+   "L’Ordre ne donne pas d’argent. Pour réclamer 15 000 $ ou moins, on va aux petites créances."
+  ],
+  [
+   "maltraitance",
+   "protecteur-du-citoyen",
+   "Un témoin inquiet pour une personne en CHSLD peut faire un signalement directement au Protecteur du citoyen."
   ]
  ]
 };

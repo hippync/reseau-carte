@@ -444,5 +444,21 @@
   "sources": [
    "aide-juridique-services"
   ]
+ },
+ {
+  "de": "D:protecteur-du-citoyen",
+  "vers": "S:droits",
+  "texte": "En santé, on écrit d’abord au commissaire aux plaintes. Après 45 jours sans réponse, on peut aller au Protecteur du citoyen.",
+  "sources": [
+   "protecteur-sante"
+  ]
+ },
+ {
+  "de": "D:plainte-ecole",
+  "vers": "E:intimidation",
+  "texte": "Toute personne peut signaler de l’intimidation à l’école. Si le suivi ne convient pas, on peut porter plainte.",
+  "sources": [
+   "plainte-ecole"
+  ]
  }
 ];
