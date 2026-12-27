@@ -2075,7 +2075,7 @@
        ],
        [
         "La personne ne peut plus décider seule",
-        "Curateur public : 1 844 532-8278"
+        "Curateur public : 1 844 532-8728"
        ]
       ]
      },
@@ -2166,10 +2166,13 @@
    "id": "repondre-a-un-avis",
    "nom": "Répondre à un avis",
    "ligne": 4,
-   "motsCles": "hausse de loyer augmentation refuser reprise éviction propriétaire TAL silence un mois",
+   "motsCles": "hausse de loyer augmentation refuser reprise éviction propriétaire TAL silence un mois petites créances poursuite 20 jours jugement par défaut lettre",
    "pourquoi": "L’avis du propriétaire arrive chez vous, et le temps commence à compter ce jour-là.",
    "question": "Et si je ne réponds pas ?",
-   "definition": "Ça dépend de l’avis. Pour une hausse de loyer, le silence vaut une acceptation. Pour une reprise de logement, il vaut un refus.",
+   "definition": "Ça dépend de l’avis. Pour une hausse de loyer, le silence vaut une acceptation. Pour une reprise de logement, il vaut un refus. Pour une poursuite, le silence peut faire perdre.",
+   "x": 210,
+   "y": 480,
+   "cote": "h",
    "points": [
     "En général, on peut refuser une hausse et garder son logement.",
     "Exceptions : certaines coopératives, et les immeubles construits ou transformés depuis cinq ans ou moins, si le bail l’indique. Refuser oblige alors à partir.",
@@ -2177,27 +2180,121 @@
    ],
    "reperes": {
     "preuves": "L’avis reçu, la date de réception et une copie de votre réponse écrite.",
-    "delai": "Un mois après avoir reçu l’avis.",
-    "contact": "Le Tribunal administratif du logement : 1 800 683-2245.",
-    "cout": null
+    "delai": "Un mois pour un avis du propriétaire. 20 jours pour une demande aux petites créances.",
+    "contact": "Pour un logement, le Tribunal administratif du logement : 1 800 683-2245. Sinon, un centre Info Justice.",
+    "cout": "Répondre au propriétaire ne coûte rien, sauf l’envoi. Contester aux petites créances : 121 $, 223 $ ou 241 $ en 2026."
    },
+   "complet": {
+    "etapes": [
+     "Noter tout de suite la date où on a reçu l’avis.",
+     "Chercher qui l’envoie, ce qu’il demande et le délai pour répondre.",
+     "En cas de doute, appeler le Tribunal administratif du logement ou un centre Info Justice.",
+     "Répondre par écrit, avant la fin du délai.",
+     "Garder une copie et une preuve de l’envoi."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Si je ne réponds pas",
+      "colonnes": [
+       "L’avis",
+       "Mon délai",
+       "Mon silence veut dire"
+      ],
+      "lignes": [
+       [
+        "Hausse de loyer ou autre changement au bail",
+        "1 mois",
+        "J’accepte"
+       ],
+       [
+        "Reprise du logement",
+        "1 mois",
+        "Je refuse"
+       ],
+       [
+        "Éviction",
+        "1 mois",
+        "Je refuse"
+       ],
+       [
+        "Demande aux petites créances",
+        "20 jours",
+        "Un jugement peut être rendu contre moi"
+       ]
+      ],
+      "note": "Une simple lettre qui demande « Restez-vous l’an prochain ? » n’est pas un avis. On n’est pas obligé d’y répondre."
+     },
+     {
+      "type": "etapes",
+      "titre": "Après mon refus d’une hausse",
+      "etapes": [
+       [
+        "Je refuse par écrit",
+        "Dans le mois qui suit l’avis. Je garde mon logement."
+       ],
+       [
+        "Le propriétaire a un mois",
+        "Il peut demander au Tribunal de fixer le loyer."
+       ],
+       [
+        "S’il ne fait rien",
+        "Le bail continue au même prix."
+       ],
+       [
+        "S’il va au Tribunal",
+        "Le Tribunal décide du loyer. Il peut être plus haut que le prix proposé."
+       ]
+      ]
+     }
+    ],
+    "exemple": "Le 15 janvier, Inès reçoit un avis : son loyer va augmenter de 90 $. Elle a jusqu’au 15 février pour répondre. Le 2 février, elle écrit : « Je refuse la hausse et je renouvelle mon bail. » Elle garde une copie et la preuve d’envoi. Elle peut rester dans son logement.",
+    "confondre": [
+     [
+      "Refuser la hausse et partir",
+      "En général, on peut dire non à la hausse et rester. Partir est un autre choix, et il faut l’écrire aussi."
+     ],
+     [
+      "Reprise et éviction",
+      "Une reprise sert à loger le propriétaire ou un proche. Une éviction sert à diviser, à agrandir ou à changer l’usage du logement. Les évictions sont interdites jusqu’au 6 juin 2029, sauf exceptions."
+     ],
+     [
+      "Avis et jugement",
+      "Un avis demande une réponse. Un jugement est déjà une décision. Après un jugement rendu sans vous, vous avez 30 jours pour demander de l’annuler, si vous aviez un motif valable."
+     ]
+    ],
+    "mots": [
+     [
+      "Reconduction du bail",
+      "Le renouvellement automatique du bail."
+     ],
+     [
+      "Jugement par défaut",
+      "Une décision rendue quand la personne poursuivie n’a pas répondu ou ne s’est pas présentée."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "tal-avis",
-    "tal-reprise"
-   ],
-   "verifie": "2026-12-26",
-   "x": 210,
-   "y": 480,
-   "cote": "h"
+    "tal-reprise",
+    "tal-eviction",
+    "creances-reponse",
+    "creances-defaut",
+    "creances-retractation"
+   ]
   },
   {
    "id": "vice-cache",
    "nom": "Vice caché",
    "ligne": 4,
-   "motsCles": "défaut achat maison vendeur fondation infiltration poursuite avis",
+   "motsCles": "défaut achat maison condo vendeur fondation infiltration moisissure poursuite avis garantie légale inspection",
    "pourquoi": "Le défaut se découvre une fois qu’on habite la maison.",
    "question": "Que faire si je découvre un défaut après l’achat ?",
    "definition": "Un acheteur peut poursuivre le vendeur pour un vice caché. Il doit d’abord l’aviser par écrit, dans un délai raisonnable après la découverte, pour lui permettre de corriger le problème.",
+   "x": 390,
+   "y": 480,
+   "cote": "h",
    "points": [
     "Il n’est pas recommandé de faire les travaux soi-même avant, sauf urgence.",
     "Le délai peut commencer à la découverte, ou quand on soupçonne la gravité d’un problème graduel.",
@@ -2205,18 +2302,128 @@
    ],
    "reperes": {
     "preuves": "L’avis écrit au vendeur, des photos datées et le rapport d’inspection.",
-    "delai": "3 ans pour déposer une demande aux petites créances.",
+    "delai": "Avertir le vendeur le plus vite possible. Puis 3 ans après la découverte pour poursuivre.",
     "contact": "Un centre Info Justice ou un conseiller juridique.",
-    "cout": null
+    "cout": "Aux petites créances, de 121 $ à 241 $ en 2026. Les frais d’un expert ou d’un avocat s’ajoutent."
    },
+   "complet": {
+    "etapes": [
+     "Prendre des photos et noter la date de la découverte.",
+     "Écrire au vendeur sans attendre. Décrire le défaut et l’inviter à venir voir.",
+     "Ne pas réparer tout de suite, sauf urgence. Le vendeur doit pouvoir constater le problème et le corriger.",
+     "Essayer de s’entendre, avec un médiateur au besoin. Mettre l’entente par écrit.",
+     "Sans entente, poursuivre. Pour 15 000 $ ou moins, on va aux petites créances. Pour plus, mieux vaut consulter un avocat."
+    ],
+    "schemas": [
+     {
+      "type": "colonnes",
+      "titre": "Est-ce un vice caché ?",
+      "colonnes": [
+       {
+        "titre": "Il faut tout ça",
+        "lignes": [
+         [
+          "Grave",
+          "On aurait payé moins cher si on l’avait su"
+         ],
+         [
+          "Caché",
+          "Un examen simple et attentif ne le montrait pas"
+         ],
+         [
+          "Inconnu",
+          "L’acheteur ne le savait pas"
+         ],
+         [
+          "Déjà là",
+          "Le défaut existait au moment de l’achat"
+         ]
+        ]
+       },
+       {
+        "titre": "Souvent sans recours",
+        "lignes": [
+         [
+          "Un défaut visible",
+          "On pouvait le voir en visitant"
+         ],
+         [
+          "Un achat « à ses risques et périls »",
+          "Le contrat enlève la garantie"
+         ],
+         [
+          "Une vente ordonnée par un tribunal",
+          "La garantie ne s’applique pas"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Ce qu’on peut demander",
+      "colonnes": [
+       "La demande",
+       "Résultat"
+      ],
+      "lignes": [
+       [
+        "Le prix des travaux",
+        "Le vendeur rembourse les réparations."
+       ],
+       [
+        "Une baisse du prix",
+        "Le vendeur rend une partie du prix payé."
+       ],
+       [
+        "L’annulation de la vente",
+        "On rend la maison et on reprend son argent."
+       ],
+       [
+        "Une somme en plus",
+        "Dans certains cas, pour les dommages subis."
+       ]
+      ]
+     }
+    ],
+    "exemple": "Trois mois après l’achat, Olivier découvre de l’eau derrière un mur fini. Rien ne le montrait à la visite. Il prend des photos et écrit au vendeur le jour même. Le vendeur vient voir, mais refuse de payer. Les travaux coûtent 9 000 $. Olivier peut aller aux petites créances.",
+    "confondre": [
+     [
+      "Caché et apparent",
+      "Un défaut est apparent si un acheteur prudent pouvait le voir. Le vendeur n’en est généralement pas responsable."
+     ],
+     [
+      "Le vendeur ne savait pas",
+      "Il est responsable quand même. S’il savait et n’a rien dit, c’est plus grave pour lui."
+     ],
+     [
+      "Particulier et professionnel",
+      "Un particulier peut vendre sans garantie si c’est écrit au contrat. Un vendeur professionnel n’a pas le droit de le faire."
+     ],
+     [
+      "3 ans et la date d’achat",
+      "Les 3 ans commencent à la découverte du défaut, pas à l’achat."
+     ]
+    ],
+    "mots": [
+     [
+      "Vice caché",
+      "Un défaut grave qui existait à l’achat et qu’on ne pouvait pas voir."
+     ],
+     [
+      "Garantie légale",
+      "Une protection donnée par la loi, sans avoir à la demander."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "creances-delai",
-    "mise-en-demeure"
-   ],
-   "verifie": "2026-12-26",
-   "x": 390,
-   "y": 480,
-   "cote": "h"
+    "mise-en-demeure",
+    "vice-cache-immeuble",
+    "vice-cache-etapes",
+    "creances-somme"
+   ]
   },
   {
    "id": "petites-creances",
@@ -2226,41 +2433,179 @@
    "pourquoi": "Des travaux ou un achat pour la maison peuvent mal tourner.",
    "question": "Comment réclamer une somme sans avocat ?",
    "definition": "Une division de la Cour du Québec entend les litiges de 15 000 $ ou moins, sans compter les intérêts.",
+   "x": 580,
+   "y": 480,
+   "cote": "b",
    "points": [
     "Souvent, la première étape est une mise en demeure : une lettre que l’on peut écrire soi-même.",
-    "Des heures gratuites avec un médiateur sont offertes pour régler à l’amiable.",
-    "Le jugement est sans appel."
+    "Pour 5 000 $ ou moins, la médiation est obligatoire si l’autre personne conteste. Elle aide à s’entendre sans procès.",
+    "Le jugement est final : on ne peut pas faire appel."
    ],
    "reperes": {
     "preuves": "Le contrat, les factures, les photos et la copie de la mise en demeure.",
     "delai": "Il varie selon la réclamation. Passé ce délai, le recours est perdu. Pour des dommages matériels causés par une municipalité : en général 6 mois, après un avis envoyé dans les 15 jours.",
     "contact": "Un centre Info Justice, qui offre des séances d’information gratuites.",
-    "cout": "Des frais judiciaires, indexés chaque 1er janvier."
+    "cout": "De 121 $ à 241 $ pour une personne, en 2026. Les prix changent chaque 1er janvier. Gratuit avec l’aide sociale ou une attestation d’aide juridique."
    },
+   "complet": {
+    "etapes": [
+     "Envoyer une mise en demeure. En général, on laisse 10 jours à l’autre personne pour agir.",
+     "Remplir la demande et payer les frais au palais de justice ou en ligne.",
+     "Attendre la réponse. La personne poursuivie a 20 jours.",
+     "Aller en médiation, si elle est obligatoire ou si les deux personnes la veulent.",
+     "Sans entente, un arbitre ou un juge décide. Déposer ses preuves au moins 30 jours avant l’audience."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Les frais pour une personne, en 2026",
+      "colonnes": [
+       "Je réclame",
+       "Je paie"
+      ],
+      "lignes": [
+       [
+        "5 000 $ ou moins",
+        "121 $"
+       ],
+       [
+        "De 5 000,01 $ à 10 000 $",
+        "223 $"
+       ],
+       [
+        "De 10 000,01 $ à 15 000 $",
+        "241 $"
+       ]
+      ],
+      "note": "La personne poursuivie paie les mêmes frais si elle conteste. Une entreprise paie plus cher. Ces prix changent chaque 1er janvier."
+     },
+     {
+      "type": "colonnes",
+      "titre": "Est-ce le bon endroit ?",
+      "colonnes": [
+       {
+        "titre": "Oui",
+        "lignes": [
+         [
+          "Une dette",
+          "Un prêt ou une facture non payés"
+         ],
+         [
+          "Des dommages",
+          "Un bien brisé, des travaux mal faits"
+         ],
+         [
+          "Un contrat à annuler",
+          "Écrit ou verbal"
+         ]
+        ]
+       },
+       {
+        "titre": "Non",
+        "lignes": [
+         [
+          "Un bail de logement",
+          "Tribunal administratif du logement"
+         ],
+         [
+          "Une pension alimentaire",
+          "Cour supérieure"
+         ],
+         [
+          "Une atteinte à la réputation",
+          "La diffamation est exclue"
+         ],
+         [
+          "Plus de 15 000 $",
+          "Sauf si on accepte de réclamer moins"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "type": "etapes",
+      "titre": "Après le jugement",
+      "etapes": [
+       [
+        "Payer",
+        "La personne condamnée a 30 jours. Si elle n’avait pas contesté, elle a 10 jours."
+       ],
+       [
+        "Si elle ne paie pas",
+        "On peut faire saisir son salaire ou certains biens. Il faut souvent un huissier."
+       ],
+       [
+        "La limite",
+        "Un jugement est bon pendant 10 ans."
+       ]
+      ]
+     }
+    ],
+    "exemple": "Julien a payé 3 800 $ pour une terrasse. Elle penche, et l’entrepreneur ne répond plus. Julien envoie une mise en demeure avec un délai de 10 jours. Rien ne bouge. Il dépose une demande et paie 121 $. L’entrepreneur conteste. En médiation, ils s’entendent : l’entrepreneur rembourse 2 500 $.",
+    "confondre": [
+     [
+      "Médiateur, arbitre et juge",
+      "Le médiateur aide à s’entendre, mais ne décide pas. L’arbitre et le juge décident. On peut refuser l’arbitrage et demander un juge."
+     ],
+     [
+      "Demandeur et défendeur",
+      "Le demandeur réclame. Le défendeur est la personne poursuivie. S’il ne répond pas dans les 20 jours, il peut perdre sans être entendu."
+     ],
+     [
+      "Gagner et être payé",
+      "Le tribunal ne verse pas l’argent. Si la personne ne paie pas, c’est à nous de faire les démarches."
+     ]
+    ],
+    "mots": [
+     [
+      "Créance",
+      "Une somme d’argent que quelqu’un nous doit."
+     ],
+     [
+      "Arbitrage",
+      "Une façon de régler un conflit : une personne neutre écoute, puis décide à la place d’un juge."
+     ],
+     [
+      "Défendeur",
+      "La personne qui est poursuivie."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "creances",
     "creances-delai",
     "mise-en-demeure",
     "creances-mediation",
     "creances-seances",
-    "creances-cout"
-   ],
-   "verifie": "2026-12-26",
-   "x": 580,
-   "y": 480,
-   "cote": "b"
+    "creances-cout",
+    "creances-admissibles",
+    "creances-somme",
+    "creances-tarif",
+    "creances-mediation-detail",
+    "creances-arbitrage",
+    "creances-reponse",
+    "creances-preparation",
+    "creances-paiement",
+    "creances-execution"
+   ]
   },
   {
    "id": "information-juridique",
    "nom": "Information juridique gratuite",
    "ligne": 4,
-   "motsCles": "centre Info Justice centre de justice de proximité juriste avocat notaire conseil",
+   "motsCles": "centre Info Justice centre de justice de proximité juriste avocat notaire conseil arrestation gratuit téléphone question de droit",
    "pourquoi": "Des juristes sont embauchés pour desservir des organismes communautaires, partout au Québec.",
    "question": "Où poser une question de droit sans payer ?",
    "definition": "Les centres Info Justice, auparavant centres de justice de proximité, offrent un premier soutien juridique gratuit et confidentiel, quel que soit le revenu.",
+   "x": 770,
+   "y": 480,
+   "cote": "b",
    "points": [
-    "Toutes les régions du Québec sont desservies.",
-    "En juillet 2026, Québec a annoncé l’embauche de 19 juristes pour soutenir des organismes communautaires. Demandez si celui de votre coin est desservi."
+    "Il y a un centre dans toutes les régions du Québec. Le site info-justice.ca aide à trouver le sien.",
+    "En cas d’arrestation, on peut parler gratuitement à un avocat, jour et nuit : 1 800 842-2213.",
+    "Depuis juillet 2026, Québec paie 19 juristes pour aider des organismes communautaires. Demandez si celui de votre coin est desservi."
    ],
    "reperes": {
     "preuves": "Les documents liés à votre question : contrat, lettre, avis.",
@@ -2268,50 +2613,383 @@
     "contact": "Le centre Info Justice de votre région.",
     "cout": "Gratuit."
    },
+   "complet": {
+    "etapes": [
+     "Écrire sa question en une ou deux phrases.",
+     "Rassembler les papiers : contrat, lettre, avis. Noter les dates importantes.",
+     "Trouver son centre sur info-justice.ca. Les heures changent d’un centre à l’autre.",
+     "Demander : « Quels sont mes choix ? Quel est mon délai ? Qui peut m’aider ensuite ? »"
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "À qui poser ma question ?",
+      "colonnes": [
+       "Ma question",
+       "À qui parler"
+      ],
+      "lignes": [
+       [
+        "Je ne sais pas par où commencer",
+        "Un centre Info Justice"
+       ],
+       [
+        "Mon logement",
+        "Tribunal administratif du logement : 1 800 683-2245"
+       ],
+       [
+        "Une arrestation",
+        "Un avocat de garde, jour et nuit : 1 800 842-2213"
+       ],
+       [
+        "Je suis accusé, sans aide juridique",
+        "Info-Droit criminel, du Barreau : 1 888 954-9447"
+       ],
+       [
+        "Une violence sexuelle ou conjugale",
+        "Rebâtir : 1 833 732-2847"
+       ]
+      ],
+      "note": "Info-Droit criminel répond du lundi au vendredi, de 9 à 17 heures."
+     }
+    ],
+    "exemple": "Rosa reçoit une lettre d’un avocat qui lui réclame 2 000 $. Elle ne comprend pas tout et a peur. Elle apporte la lettre à son centre Info Justice. Une juriste lui explique ce que la lettre veut dire et quels sont ses choix. Rosa ne paie rien pour cette rencontre.",
+    "confondre": [
+     [
+      "Info Justice et aide juridique",
+      "Info Justice explique, à tout le monde, sans regarder le revenu. L’aide juridique donne un avocat aux personnes admissibles."
+     ],
+     [
+      "Info Justice et centre de justice de proximité",
+      "C’est la même chose. Le nom a changé."
+     ]
+    ],
+    "mots": [
+     [
+      "Juriste",
+      "Une personne formée en droit. Par exemple, un avocat ou un notaire."
+     ],
+     [
+      "Info Justice",
+      "Un réseau de centres qui donnent de l’information juridique gratuite."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
     "juristes-communautaires",
     "justice-proximite",
-    "creances-seances"
-   ],
-   "verifie": "2026-12-26",
-   "x": 770,
-   "y": 480,
-   "cote": "b"
+    "creances-seances",
+    "services-gratuits",
+    "violence-conjugale-aide",
+    "creances-mediation-detail"
+   ]
   },
   {
    "id": "aide-juridique",
    "nom": "Aide juridique",
    "ligne": 4,
-   "motsCles": "avocat gratuit admissibilité revenu cour",
+   "motsCles": "avocat gratuit admissibilité revenu cour seuil barème contribution bureau révision refus divorce arrestation",
    "pourquoi": "On y cherche un coup de main près de chez soi.",
    "question": "Puis-je avoir un avocat si je n’en ai pas les moyens ?",
-   "definition": "L’aide juridique est offerte à toute personne admissible qui en fait la demande, gratuitement ou avec une contribution.",
-   "points": [
-    "Le bureau d’aide juridique le plus près de chez vous évalue l’admissibilité.",
-    "Ce n’est pas la même chose que l’information juridique, offerte à tous."
-   ],
-   "reperes": {
-    "preuves": null,
-    "delai": null,
-    "contact": "Le bureau d’aide juridique le plus près de chez vous.",
-    "cout": "Gratuit ou avec une contribution, selon l’admissibilité."
-   },
-   "sources": [
-    "guide-aines"
-   ],
-   "verifie": "2026-12-26",
+   "definition": "Oui, si votre revenu et vos biens sont sous une certaine limite. L’aide juridique donne alors les services d’un avocat, gratuitement ou avec une contribution.",
    "x": 960,
    "y": 480,
-   "cote": "h"
+   "cote": "h",
+   "points": [
+    "Une personne seule a droit au service gratuit si elle gagne 30 212 $ ou moins par année.",
+    "C’est gratuit avant 18 ans, et pour les personnes qui reçoivent l’aide sociale.",
+    "Au-dessus de la limite, on peut parfois payer une contribution de 100 $ à 800 $. Ce prix couvre tout le dossier."
+   ],
+   "reperes": {
+    "preuves": "Les papiers sur vos revenus, vos biens et vos économies.",
+    "delai": "Après un refus : 30 jours pour demander une révision.",
+    "contact": "Le bureau d’aide juridique le plus près de chez vous.",
+    "cout": "Gratuit, ou une contribution de 100 $ à 800 $."
+   },
+   "complet": {
+    "etapes": [
+     "Appeler le bureau d’aide juridique le plus près et prendre rendez-vous.",
+     "Expliquer sa situation, son revenu, ses biens et ses économies.",
+     "Recevoir la décision. Le bureau dit si c’est gratuit ou s’il y a une contribution.",
+     "Si c’est accepté, rencontrer l’avocat et lui donner les papiers.",
+     "Si c’est refusé, demander une révision dans les 30 jours."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Le revenu maximal par année",
+      "colonnes": [
+       "Ma famille",
+       "Gratuit",
+       "Avec contribution"
+      ],
+      "lignes": [
+       [
+        "Une personne seule",
+        "30 212 $",
+        "42 205 $"
+       ],
+       [
+        "1 adulte et 1 enfant",
+        "36 968 $",
+        "51 624 $"
+       ],
+       [
+        "1 adulte et 2 enfants ou plus",
+        "39 464 $",
+        "55 110 $"
+       ],
+       [
+        "Un couple sans enfant",
+        "42 049 $",
+        "58 732 $"
+       ],
+       [
+        "Un couple et 1 enfant",
+        "47 048 $",
+        "65 711 $"
+       ],
+       [
+        "Un couple et 2 enfants ou plus",
+        "49 546 $",
+        "69 202 $"
+       ]
+      ],
+      "note": "Montants depuis le 31 mai 2026. Les biens et les économies comptent aussi. La limite est plus haute dans certaines régions éloignées."
+     },
+     {
+      "type": "colonnes",
+      "titre": "Pour quoi faire ?",
+      "colonnes": [
+       {
+        "titre": "Si on est admissible",
+        "lignes": [
+         [
+          "La famille",
+          "Séparation, divorce, protection de la jeunesse"
+         ],
+         [
+          "Le logement",
+          "Tribunal administratif du logement"
+         ],
+         [
+          "Une décision contestée",
+          "Aide sociale, CNESST, assurance-emploi"
+         ],
+         [
+          "L’immigration",
+          "Certaines démarches"
+         ],
+         [
+          "Une accusation criminelle",
+          "Selon la gravité"
+         ]
+        ]
+       },
+       {
+        "titre": "Pour tout le monde",
+        "lignes": [
+         [
+          "Une arrestation",
+          "Parler à un avocat : 1 800 842-2213"
+         ],
+         [
+          "Une violence sexuelle ou conjugale",
+          "Rebâtir : 1 833 732-2847"
+         ],
+         [
+          "Changer une pension pour enfants",
+          "Un service simplifié existe"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "exemple": "Fatou vit seule avec son fils et gagne 34 000 $ par année. Elle veut divorcer. Dans ce cas, le revenu de son mari ne compte pas. Pour un adulte et un enfant, la limite gratuite est de 36 968 $. Fatou n’a pas d’économies ni de maison. Elle peut avoir un avocat gratuitement.",
+    "confondre": [
+     [
+      "Aide juridique et information juridique",
+      "L’information est offerte à tous. Pour l’aide juridique, il faut être admissible."
+     ],
+     [
+      "Revenu et biens",
+      "On peut avoir un petit revenu et être refusé, si on a une maison ou beaucoup d’économies."
+     ],
+     [
+      "Gratuit et avec contribution",
+      "Avec une contribution, on connaît le prix maximal dès le début. On peut demander à payer en plusieurs fois."
+     ]
+    ],
+    "mots": [
+     [
+      "Contribution",
+      "La somme fixe que certaines personnes paient pour avoir l’aide juridique."
+     ],
+     [
+      "Révision",
+      "Une nouvelle étude d’une décision, par d’autres personnes."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "guide-aines",
+    "aide-juridique-seuils",
+    "aide-juridique-services",
+    "aide-juridique-cout",
+    "aide-juridique-refus",
+    "creances-tarif"
+   ]
   },
   {
    "id": "victimes-d-un-crime",
    "nom": "Victimes d’un crime",
    "ligne": 4,
-   "motsCles": "IVAC indemnisation police agression CAVAC",
+   "motsCles": "IVAC indemnisation police agression CAVAC violence conjugale sexuelle témoin plainte menace voie de fait SOS",
    "x": 1145,
    "y": 480,
-   "cote": "h"
+   "cote": "h",
+   "pourquoi": "L’aide existe même si on ne va pas à la police.",
+   "question": "J’ai été victime d’un crime : qui peut m’aider ?",
+   "definition": "Une personne victime a droit à de l’aide, à du respect et à de l’information. C’est vrai aussi pour ses proches et pour les témoins.",
+   "points": [
+    "En danger maintenant : 911. Pour de l’aide gratuite et confidentielle, le CAVAC : 1 866 532-2822.",
+    "On peut recevoir de l’aide même sans porter plainte à la police.",
+    "L’IVAC peut payer certains frais, même si l’agresseur n’est pas trouvé ou condamné."
+   ],
+   "reperes": {
+    "preuves": "Le numéro du dossier de police, les reçus et les papiers du médecin.",
+    "delai": "IVAC : en général, 3 ans après avoir compris les conséquences du crime. Aucune limite pour la violence conjugale, sexuelle ou vécue dans l’enfance.",
+    "contact": "Le CAVAC : 1 866 532-2822. L’IVAC : 1 800 561-4822.",
+    "cout": "Les services du CAVAC sont gratuits."
+   },
+   "complet": {
+    "etapes": [
+     "En danger, appeler le 911.",
+     "Appeler le CAVAC, ou une ligne d’aide du tableau. On peut le faire sans avoir pris de décision.",
+     "Décider si on veut porter plainte à la police. Un proche peut venir, mais il attend dehors pendant la déclaration.",
+     "Garder le numéro du dossier donné par la police. Il sert à suivre l’enquête.",
+     "Faire une demande à l’IVAC si on a été blessé, dans son corps ou dans sa tête. Le CAVAC peut aider à remplir le formulaire."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Qui peut m’aider ?",
+      "colonnes": [
+       "La situation",
+       "À qui parler"
+      ],
+      "lignes": [
+       [
+        "Un danger",
+        "911"
+       ],
+       [
+        "Tous les crimes, toutes les victimes",
+        "CAVAC : 1 866 532-2822"
+       ],
+       [
+        "Violence conjugale",
+        "1 800 363-9010, jour et nuit : SOS violence conjugale"
+       ],
+       [
+        "Violence sexuelle",
+        "Info-aide, jour et nuit : 1 888 933-9007"
+       ],
+       [
+        "Un conseil d’avocat, après une violence sexuelle ou conjugale",
+        "Rebâtir, 4 heures gratuites : 1 833 732-2847"
+       ]
+      ]
+     },
+     {
+      "type": "colonnes",
+      "titre": "L’aide de l’IVAC",
+      "colonnes": [
+       {
+        "titre": "Peut être couvert",
+        "lignes": [
+         [
+          "Une perte de revenu",
+          "Si on ne peut plus travailler"
+         ],
+         [
+          "Des soins",
+          "Médicaments, psychothérapie"
+         ],
+         [
+          "Certains frais",
+          "Par exemple, un déménagement"
+         ],
+         [
+          "Les proches et les témoins",
+          "Eux aussi peuvent faire une demande"
+         ]
+        ]
+       },
+       {
+        "titre": "Pas couvert",
+        "lignes": [
+         [
+          "Un bien volé",
+          "L’IVAC vise les crimes contre une personne"
+         ],
+         [
+          "Une fraude",
+          "Mais on peut la dénoncer à la police"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "exemple": "Marc se fait frapper dans la rue par un inconnu. La police ne trouve pas l’agresseur. Marc dort mal et ne peut plus travailler. Il appelle le CAVAC, qui l’écoute et l’aide à remplir la demande à l’IVAC. Il peut faire cette demande même si personne n’est arrêté.",
+    "confondre": [
+     [
+      "CAVAC et IVAC",
+      "Le CAVAC écoute et accompagne. L’IVAC étudie la demande et peut verser de l’argent."
+     ],
+     [
+      "Plainte à la police et demande à l’IVAC",
+      "Ce sont deux démarches. On peut faire l’une sans l’autre."
+     ],
+     [
+      "Aucune limite et accusation",
+      "On peut dénoncer un crime à la police en tout temps. Mais pour certains crimes, le procureur a seulement 12 mois pour accuser quelqu’un. Mieux vaut parler tôt."
+     ],
+     [
+      "Un crime au travail",
+      "Il faut avertir son employeur et s’adresser à la CNESST."
+     ]
+    ],
+    "mots": [
+     [
+      "CAVAC",
+      "Un centre d’aide aux victimes d’actes criminels. Il y en a dans toutes les régions."
+     ],
+     [
+      "IVAC",
+      "Le régime du Québec qui indemnise les victimes de crimes contre la personne."
+     ],
+     [
+      "Procureur",
+      "L’avocat de l’État. Il décide si une personne est accusée."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "victimes-aides",
+    "victimes-plainte",
+    "victimes-police",
+    "victimes-ressources",
+    "victimes-droits",
+    "ivac-explique",
+    "aide-agression",
+    "violence-conjugale-aide"
+   ]
   },
   {
    "id": "protecteur-du-citoyen",
@@ -2619,6 +3297,31 @@
    "maltraitance",
    "discrimination",
    "Traiter une personne moins bien à cause de son âge peut être de la discrimination."
+  ],
+  [
+   "victimes-d-un-crime",
+   "vie-privee",
+   "Le partage d’une image intime sans accord est un crime. La victime peut demander l’aide de l’IVAC."
+  ],
+  [
+   "victimes-d-un-crime",
+   "vol-d-identite",
+   "L’IVAC ne couvre pas la fraude. Mais on peut la dénoncer à la police."
+  ],
+  [
+   "victimes-d-un-crime",
+   "aide-juridique",
+   "Rebâtir offre 4 heures de conseils gratuits après une violence sexuelle ou conjugale, sans regarder le revenu."
+  ],
+  [
+   "repondre-a-un-avis",
+   "petites-creances",
+   "Une personne poursuivie aux petites créances a 20 jours pour répondre."
+  ],
+  [
+   "aide-juridique",
+   "petites-creances",
+   "Avec une attestation d’aide juridique, on ne paie pas les frais des petites créances."
   ]
  ]
 };

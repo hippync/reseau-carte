@@ -419,5 +419,30 @@
   "sources": [
    "tal-renseignements"
   ]
+ },
+ {
+  "de": "D:victimes-d-un-crime",
+  "vers": "S:sante-mentale",
+  "texte": "Le CAVAC offre une aide gratuite, et l’IVAC peut payer une psychothérapie après un crime.",
+  "sources": [
+   "victimes-ressources",
+   "ivac-explique"
+  ]
+ },
+ {
+  "de": "D:petites-creances",
+  "vers": "L:renover-et-adapter",
+  "texte": "Des travaux mal faits ? On peut réclamer 15 000 $ ou moins aux petites créances, sans avocat.",
+  "sources": [
+   "creances-somme"
+  ]
+ },
+ {
+  "de": "D:aide-juridique",
+  "vers": "L:tribunal-du-logement",
+  "texte": "Une personne admissible à l’aide juridique peut avoir un avocat au Tribunal administratif du logement.",
+  "sources": [
+   "aide-juridique-services"
+  ]
  }
 ];

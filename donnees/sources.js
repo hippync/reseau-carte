@@ -2176,5 +2176,149 @@
   "organisme": "Éducaloi",
   "url": "https://educaloi.qc.ca/capsules/quand-pouvez-vous-proteger-vos-renseignements-personnels/",
   "relue": true
+ },
+ "victimes-aides": {
+  "titre": "Aides financières et congés pour les personnes victimes d’un crime",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/aide-financiere-personnes-victimes",
+  "relue": true
+ },
+ "victimes-plainte": {
+  "titre": "Décider de porter plainte à la police",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/decision-porter-plainte",
+  "relue": true
+ },
+ "victimes-police": {
+  "titre": "Comment porter plainte à la police",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/participation-processus-judiciaire-criminel/comment-porter-plainte-police",
+  "relue": true
+ },
+ "victimes-ressources": {
+  "titre": "Services d’aide et d’information pour les victimes",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/ressources",
+  "relue": true
+ },
+ "victimes-droits": {
+  "titre": "Droits d’une personne victime d’une infraction criminelle",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/droits",
+  "relue": true
+ },
+ "ivac-explique": {
+  "titre": "Le programme d’indemnisation des victimes (IVAC)",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-programme-dindemnisation-des-victimes-dactes-criminels-ivac/",
+  "relue": true
+ },
+ "creances-admissibles": {
+  "titre": "Petites créances : demandes admises et non admises",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/poursuivre/demandes-types/admissibilite",
+  "relue": true
+ },
+ "creances-somme": {
+  "titre": "Petites créances : somme maximale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/poursuivre/somme-maximale",
+  "relue": true
+ },
+ "creances-tarif": {
+  "titre": "Petites créances : tarif des frais judiciaires",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/systeme-judiciaire/tarif-frais-judiciaires/petites-creances",
+  "relue": true
+ },
+ "creances-mediation-detail": {
+  "titre": "Médiation aux petites créances",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/mediation-arbitrage-petites-creances/mediation-petites-creances",
+  "relue": true
+ },
+ "creances-arbitrage": {
+  "titre": "Arbitrage aux petites créances",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/mediation-arbitrage-petites-creances/arbitrage",
+  "relue": true
+ },
+ "creances-reponse": {
+  "titre": "Petites créances : faire connaître sa décision",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/se-defendre/decision",
+  "relue": true
+ },
+ "creances-preparation": {
+  "titre": "Petites créances : se préparer à l’audience",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/processus-judiciaire/preparation",
+  "relue": true
+ },
+ "creances-defaut": {
+  "titre": "Petites créances : jugement par défaut",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/jugement/jugement-defaut",
+  "relue": true
+ },
+ "creances-retractation": {
+  "titre": "Petites créances : rétractation de jugement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/jugement/retractation-jugement",
+  "relue": true
+ },
+ "creances-paiement": {
+  "titre": "Petites créances : payer après le jugement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/jugement/execution-volontaire-jugement",
+  "relue": true
+ },
+ "creances-execution": {
+  "titre": "Petites créances : exécution forcée du jugement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/petites-creances/jugement/execution-forcee",
+  "relue": true
+ },
+ "vice-cache-immeuble": {
+  "titre": "Le vice caché dans un immeuble",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-vice-cache-dans-un-immeuble/",
+  "relue": true
+ },
+ "vice-cache-etapes": {
+  "titre": "Étapes à suivre en cas de vice caché",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/etapes-a-suivre-en-cas-de-vice-cache-dans-un-immeuble/",
+  "relue": true
+ },
+ "aide-juridique-seuils": {
+  "titre": "Aide juridique : les seuils depuis le 31 mai 2026",
+  "organisme": "Commission des services juridiques",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/lacces-a-la-justice-favorise-par-lindexation-des-seuils-de-ladmissibilite-a-laide-juridique-1-70803",
+  "relue": true
+ },
+ "aide-juridique-services": {
+  "titre": "L’aide juridique : les services offerts",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/laide-juridique/",
+  "relue": true
+ },
+ "aide-juridique-cout": {
+  "titre": "Aide juridique : gratuit ou payant ?",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/aide-juridique-gratuit-ou-payant/",
+  "relue": true
+ },
+ "aide-juridique-refus": {
+  "titre": "Contester un refus d’aide juridique",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/contester-refus-aide-juridique/",
+  "relue": true
+ },
+ "services-gratuits": {
+  "titre": "Services juridiques gratuits ou à faible coût",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/services-juridiques-gratuits-faible-cout-pour-personnes-accusees",
+  "relue": true
  }
 };
