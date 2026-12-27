@@ -66,7 +66,7 @@ function cadre(v) {
   if (v.sujet) { const s = N[v.sujet]; return boite([v.sujet, ...voisins(v.sujet).filter(k => Math.hypot(N[k].x-s.x, N[k].y-s.y) < 330)], 260, 190); }
   return v.route == null ? MONDE : boite(sujets(v.champ).filter(s => s.ligne === v.route).map(s => s.k), 170, 90);
 }
-/* Au téléphone, ce qu'il faut voir d'abord : le début de la ligne. */
-const debut = v => boite(sujets(v.champ).filter(s => s.ligne === (v.route ?? 0)).map(s => s.k).slice(0, v.route == null ? 99 : 3), 0, 0);
+/* Au téléphone, ce qu'il faut voir d'abord : le début de la ligne, avec son panneau. */
+const debut = v => { const i = v.route ?? 0, b = boite(sujets(v.champ).filter(s => s.ligne === i).map(s => s.k).slice(0, v.route == null ? 99 : 3), 0, 0), y = parCouche[v.champ].lignes[i].borne[1]; if (v.route == null) { b[1] = Math.min(b[1], y); b[3] = Math.max(b[3], y); } return b; };
 return { dessiner, etiquettes, poser, cadre, debut, points, MONDE, SOL };
 })();

@@ -150,8 +150,8 @@
    ],
    "encre": "#A34E55",
    "borne": [
-    485,
-    964
+    620,
+    950
    ],
    "question": "D’où vient l’argent des gouvernements et où va-t-il ?",
    "resume": "Les finances publiques décrivent comment l’État perçoit de l’argent, le dépense, le redistribue et emprunte. À Montréal, vous contribuez à trois paliers en même temps : fédéral, provincial et municipal."
