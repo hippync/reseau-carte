@@ -1,5 +1,6 @@
 /* « Tout lire » : la suite d'une fiche, dans le même panneau, pour toutes les cartes.
-   Les sections s'affichent dans l'ordre des clés de la fiche. Une clé absente n'affiche rien. */
+   Les sections s'affichent dans l'ordre des clés de la fiche. Une clé absente n'affiche rien.
+   Une station majeure a des chapitres à la place du bouton : on ouvre seulement celui dont on a besoin. */
 const Schemas = (() => {
 const { esc, liste } = UI;
 const duo = ([t, d]) => `<li><b>${esc(t)}</b><span>${esc(d)}</span></li>`, bout = ([t, d]) => `<p class="bout"><b>${esc(t)}</b><span>${esc(d)}</span></p>`;
@@ -29,8 +30,21 @@ const SECTIONS = {
   confondre: l => `<h3>À ne pas confondre</h3>${paires(l)}`,
   mots: l => `<div class="mots"><h3>Mots à connaître</h3>${paires(l)}</div>`
 };
+/* Un chapitre : ce que c'est, les avantages, quoi faire, les pièges, puis un exemple chiffré. Ses parties s'affichent dans cet ordre.
+   Avec `dabord: true`, les schémas et les paires passent avant les conseils : on comprend d'abord, on agit ensuite. */
+const PARTIES = {
+  texte: l => l.map(t => `<p>${esc(t)}</p>`).join(''),
+  avantages: l => `<h4>Les avantages</h4><ul class="points">${l.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`,
+  faire: l => `<h4>Quoi faire</h4><ol>${l.map(duo).join('')}</ol>`,
+  pieges: l => `<div class="exemple"><h4>Les pièges</h4>${paires(l)}</div>`,
+  schemas: l => l.map(figure).join(''),
+  paires,
+  liens: l => liste(l)
+};
+const DABORD = [...new Set(['texte', 'schemas', 'paires', ...Object.keys(PARTIES)])];
+const chapitre = c => `<details class="chapitre"><summary><h3>${esc(c.titre)}</h3><span>${esc(c.sous)}</span></summary><div>${(c.dabord ? DABORD : Object.keys(PARTIES)).map(k => c[k] ? PARTIES[k](c[k]) : '').join('')}</div></details>`;
 /* Les autres liens expliqués, à l'intérieur d'une même carte. */
 const voisins = s => s.avec.length ? `<details class="voisins"><summary>À lire aussi (${s.avec.length})</summary>${liste(s.avec)}</details>` : '';
-const toutLire = s => s.complet ? `<details class="complet ${s.c}"><summary><span class="ferme">Tout lire</span><span class="ouvert">Réduire</span></summary><div>${Object.entries(s.complet).map(([k, v]) => SECTIONS[k](v)).join('')}${voisins(s)}</div></details>` : '';
+const toutLire = s => s.complet?.chapitres ? `<div class="complet ${s.c}">${[...s.complet.chapitres, { titre: 'Mots à connaître', sous: 'Les mots importants, en clair', paires: s.complet.mots }].map(chapitre).join('')}${voisins(s)}</div>` : s.complet ? `<details class="complet ${s.c}"><summary><span class="ferme">Tout lire</span><span class="ouvert">Réduire</span></summary><div>${Object.entries(s.complet).map(([k, v]) => SECTIONS[k](v)).join('')}${voisins(s)}</div></details>` : '';
 return { toutLire };
 })();

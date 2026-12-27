@@ -319,90 +319,517 @@
    "x": 160,
    "y": 420,
    "cote": "g",
-   "motsCles": "augmentation refuser tribunal pourcentage 3,1 % calcul avis propriétaire",
-   "question": "Combien peut-on m’augmenter ?",
-   "definition": "Le propriétaire est libre de demander la hausse qu’il juge juste et raisonnable. Le locataire peut la refuser. S’ils ne s’entendent pas, le propriétaire peut demander au Tribunal de fixer le loyer.",
+   "motsCles": "augmentation, refuser, tribunal, pourcentage, 3,1 %, calcul, avis, propriétaire, négocier, travaux, taxes, lettre de refus, fixation de loyer",
+   "question": "Combien peut-on m’augmenter ?",
+   "definition": "Le propriétaire peut demander la hausse qu’il juge raisonnable. Vous pouvez la refuser. S’il insiste, le Tribunal administratif du logement fixe le loyer.",
    "points": [
-    "La hausse s’annonce par un avis écrit. Pour un bail de 12 mois ou plus, il est donné entre 3 et 6 mois avant la fin du bail.",
-    "En général, on peut refuser et garder son logement. Il y a des exceptions, comme certaines coopératives et certains immeubles de cinq ans ou moins.",
-    "Pour calculer un loyer de 2026, le pourcentage de base du Tribunal est de 3,1 % si l’avis a été donné à compter du 1er janvier 2026. Des hausses de taxes ou de gros travaux peuvent s’ajouter. Le Tribunal publie le nouveau pourcentage chaque année, en janvier.",
-    "Le Tribunal offre un outil de calcul en ligne pour aider les deux parties à s’entendre."
+    "Notez la date où vous recevez l’avis. Vous avez un mois pour répondre.",
+    "Faites le calcul avec l’outil gratuit du Tribunal.",
+    "Répondez par écrit. Le silence veut dire oui.",
+    "En général, vous pouvez refuser la hausse et garder votre logement."
    ],
    "reperes": {
     "preuves": "L’avis, la date où vous l’avez reçu et une copie de votre réponse écrite.",
     "delai": "Un mois après avoir reçu l’avis pour refuser. Sans réponse, la hausse est considérée comme acceptée.",
-    "contact": "Le Tribunal administratif du logement : 1 800 683-2245.",
-    "cout": null
+    "contact": "Le Tribunal administratif du logement : 1 800 683‑2245.",
+    "cout": "Refuser ne coûte rien. Si le Tribunal fixe le loyer, c’est le propriétaire qui paie d’abord les frais."
    },
    "complet": {
-    "etapes": [
-     "Noter la date où l’avis est reçu. Il doit être écrit, et indiquer la hausse et le délai d’un mois pour la refuser.",
-     "Faire le calcul avec l’outil du Tribunal. Demander au propriétaire les chiffres utiles : taxes, assurances et gros travaux.",
-     "Répondre par écrit dans le mois. Trois choix : accepter, refuser et rester, ou partir à la fin du bail.",
-     "Après un refus, le propriétaire a un mois pour s’adresser au Tribunal. S’il ne le fait pas, le bail se renouvelle au même loyer.",
-     "En attendant la décision, continuer de payer le loyer actuel. Les deux parties peuvent encore s’entendre, même devant le Tribunal."
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "tableau",
-      "titre": "Quand l’avis doit-il arriver ?",
-      "colonnes": [
-       "Le bail",
-       "L’avis du propriétaire"
+      "titre": "Le chemin d’une hausse",
+      "sous": "De l’avis à la décision",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Qui fait quoi, et quand",
+        "etapes": [
+         [
+          "Le propriétaire envoie un avis écrit",
+          "Pour un bail de 12 mois, entre 3 et 6 mois avant la fin."
+         ],
+         [
+          "Vous répondez",
+          "Dans le mois."
+         ],
+         [
+          "Vous négociez, si vous le voulez",
+          "À tout moment, même devant le Tribunal."
+         ],
+         [
+          "Le propriétaire s’adresse au Tribunal",
+          "Il a un mois après votre refus."
+         ],
+         [
+          "Le Tribunal fixe le loyer",
+          "S’il n’est pas saisi à temps, le bail continue au même loyer."
+         ]
+        ]
+       }
       ],
-      "lignes": [
+      "avantages": [
+       "En général, la hausse arrive au renouvellement du bail, pas pendant le bail.",
+       "Refuser une hausse est un droit. En général, cela ne met pas fin au bail."
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "L’avis reçu",
+      "sous": "Est-il valable ?",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Quand l’avis doit-il arriver ?",
+        "colonnes": [
+         "Le bail",
+         "L’avis"
+        ],
+        "lignes": [
+         [
+          "Bail de 12 mois ou plus",
+          "Entre 3 et 6 mois avant la fin"
+         ],
+         [
+          "Bail de moins de 12 mois",
+          "Entre 1 et 2 mois avant la fin"
+         ],
+         [
+          "Bail sans date de fin",
+          "Entre 1 et 2 mois avant le changement"
+         ],
+         [
+          "Bail d’une chambre",
+          "Entre 10 et 20 jours avant la fin ou le changement"
+         ]
+        ]
+       }
+      ],
+      "paires": [
        [
-        "12 mois ou plus",
-        "Entre 3 et 6 mois avant la fin"
+        "Il est écrit, daté et signé",
+        "Une phrase dite dans le corridor ne compte pas."
        ],
        [
-        "Moins de 12 mois",
-        "Entre 1 et 2 mois avant la fin"
+        "Il indique la hausse",
+        "Le nouveau loyer, le montant de la hausse ou le pourcentage."
        ],
        [
-        "Sans date de fin",
-        "Entre 1 et 2 mois avant le changement"
+        "Il donne votre délai",
+        "Un mois pour refuser."
        ],
        [
-        "Une chambre",
-        "Entre 10 et 20 jours avant la fin ou le changement"
+        "Il contient le texte obligatoire",
+        "Il explique vos trois réponses possibles."
+       ]
+      ],
+      "faire": [
+       [
+        "Écrire la date de réception sur l’avis",
+        "Gardez aussi l’enveloppe ou le courriel."
+       ],
+       [
+        "Vérifier avec le Tribunal si quelque chose manque",
+        "1 800 683‑2245."
+       ]
+      ],
+      "pieges": [
+       [
+        "Ignorer un avis mal fait",
+        "Répondez quand même dans le mois, pour vous protéger."
        ]
       ]
      },
      {
-      "type": "calcul",
-      "titre": "Le Tribunal a tranché : combien payer ?",
-      "sous": "Un exemple du Tribunal, pour un bail renouvelé le 1er juillet",
-      "lignes": [
+      "titre": "Vos trois réponses",
+      "sous": "Choisir, puis écrire",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Ce que chaque réponse entraîne",
+        "colonnes": [
+         "Votre réponse",
+         "Ce qui se passe"
+        ],
+        "lignes": [
+         [
+          "J’accepte",
+          "Le bail continue avec la hausse."
+         ],
+         [
+          "Je refuse et je reste",
+          "Le bail continue. Le propriétaire a un mois pour aller au Tribunal."
+         ],
+         [
+          "Je pars",
+          "Vous quittez à la fin du bail."
+         ],
+         [
+          "Aucune réponse",
+          "La hausse est considérée comme acceptée."
+         ]
+        ]
+       }
+      ],
+      "faire": [
        [
-        "800 $",
-        "Loyer payé en attendant"
+        "Écrire votre réponse",
+        "« Bonjour. J’ai reçu votre avis le 15 janvier. Je refuse la hausse proposée et je renouvelle mon bail. Nous pouvons en discuter. »"
        ],
        [
-        "820 $",
-        "Loyer fixé par la décision du 8 septembre"
+        "Ou prendre le modèle du Tribunal",
+        "Il est gratuit sur son site."
        ],
        [
-        "4 × 20 $",
-        "Différence pour juillet, août, septembre et octobre"
+        "Garder une preuve de l’envoi et de la réception",
+        "Courrier recommandé, ou remise en main propre avec signature."
+       ]
+      ],
+      "pieges": [
+       [
+        "Refuser en paroles seulement",
+        "Sans écrit, vous ne pourrez pas le prouver."
        ],
        [
-        "80 $",
-        "À payer le 9 octobre, en une fois"
+        "Attendre la dernière semaine",
+        "Avis reçu le 15 janvier ? La réponse doit partir avant le 15 février."
+       ]
+      ]
+     },
+     {
+      "titre": "Faire le calcul",
+      "sous": "Le pourcentage de base du Tribunal",
+      "dabord": true,
+      "texte": [
+       "Le Tribunal part d’un pourcentage qui suit la moyenne de l’inflation au Québec sur trois ans. Il est de 3,1 % pour un loyer qui change entre le 2 avril 2026 et le 1er avril 2027, si l’avis a été donné à compter du 1er janvier 2026."
+      ],
+      "schemas": [
+       {
+        "type": "calcul",
+        "titre": "L’exemple de Karim",
+        "lignes": [
+         [
+          "1 000 $",
+          "Son loyer"
+         ],
+         [
+          "× 3,1 %",
+          "Le pourcentage de base"
+         ],
+         [
+          "31 $",
+          "De plus par mois"
+         ]
+        ],
+        "sous": "Un exemple inventé, sans travaux ni forte hausse de taxes",
+        "note": "Le propriétaire demandait 60 $. Karim refuse par écrit et propose 31 $."
+       }
+      ],
+      "avantages": [
+       "L’outil de calcul est gratuit, pour les locataires comme pour les propriétaires."
+      ],
+      "faire": [
+       [
+        "Attendre le bon pourcentage",
+        "Votre bail se renouvelle le 1er juillet 2027 ? Le Tribunal publie le nouveau pourcentage en janvier."
+       ],
+       [
+        "Utiliser un ordinateur",
+        "L’outil s’affiche parfois mal sur un téléphone."
+       ],
+       [
+        "Prendre la bonne version de l’outil",
+        "Elle dépend de la date de l’avis."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire que ce pourcentage est un plafond",
+        "C’est un point de départ. Des taxes, des assurances ou de gros travaux peuvent s’ajouter."
+       ],
+       [
+        "Payer pour un « calcul officiel »",
+        "L’outil du Tribunal suffit."
+       ]
+      ]
+     },
+     {
+      "titre": "Taxes, assurances et travaux",
+      "sous": "Ce qui peut s’ajouter",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Ce qui compte dans le calcul",
+        "colonnes": [
+         "La dépense",
+         "Comment elle compte"
+        ],
+        "lignes": [
+         [
+          "Taxes municipales et scolaires",
+          "Si elles augmentent plus que le pourcentage de base"
+         ],
+         [
+          "Assurances de l’immeuble",
+          "Si elles augmentent plus que le pourcentage de base"
+         ],
+         [
+          "Gros travaux",
+          "À 5 % de leur coût, pour les logements qui en profitent"
+         ],
+         [
+          "Entretien ordinaire",
+          "Pas de calcul à part"
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Demander les chiffres et les factures",
+        "Le propriétaire doit pouvoir les montrer au Tribunal."
+       ],
+       [
+        "Demander s’il a reçu une subvention",
+        "Elle est prise en compte dans le calcul."
+       ],
+       [
+        "Vérifier que vous profitez des travaux",
+        "La nouvelle cuisine du voisin ne devrait pas faire monter votre loyer."
+       ]
+      ],
+      "pieges": [
+       [
+        "Payer deux fois les mêmes travaux",
+        "Une dépense ne compte qu’une seule fois dans le calcul."
+       ],
+       [
+        "Accepter une hausse pour des travaux à venir",
+        "Le calcul porte sur des dépenses déjà faites."
+       ]
+      ],
+      "liens": [
+       [
+        "L:reparations",
+        "Vos droits pendant de gros travaux."
+       ]
+      ]
+     },
+     {
+      "titre": "Négocier",
+      "sous": "Souvent la solution la plus simple",
+      "avantages": [
+       "Une entente évite les frais, l’attente et l’audience.",
+       "Vous pouvez négocier jusqu’à la dernière minute, même devant le Tribunal."
+      ],
+      "faire": [
+       [
+        "Montrer votre calcul",
+        "Proposez un montant précis, avec la page de l’outil."
+       ],
+       [
+        "Rappeler les réparations en attente",
+        "Le Tribunal peut tenir compte d’un manque de services dans la dernière année."
+       ],
+       [
+        "Demander quelque chose en échange",
+        "Par exemple une réparation, écrite avec une date."
+       ],
+       [
+        "Écrire l’entente",
+        "Signée par les deux, avec le nouveau loyer."
+       ]
+      ],
+      "pieges": [
+       [
+        "Négocier sans avoir refusé par écrit",
+        "Le mois continue de courir pendant les discussions."
+       ],
+       [
+        "Accepter parce qu’on a peur de perdre son logement",
+        "En général, un refus ne permet pas de vous mettre dehors."
+       ]
+      ]
+     },
+     {
+      "titre": "Quand refuser veut dire partir",
+      "sous": "Les deux grandes exceptions",
+      "texte": [
+       "Dans deux cas, on ne peut pas refuser et rester. Si vous refusez la hausse, vous devez quitter le logement à la fin du bail."
+      ],
+      "paires": [
+       [
+        "Une coopérative d’habitation",
+        "Si vous en êtes membre et que la section F du bail le dit."
+       ],
+       [
+        "Un immeuble de cinq ans ou moins",
+        "Si la section F du bail le dit. Le changement d’usage de l’immeuble compte aussi."
+       ]
+      ],
+      "faire": [
+       [
+        "Relire la section F de votre bail",
+        "Rien n’est coché ? Appelez le Tribunal avant de décider."
+       ],
+       [
+        "Chercher le loyer maximal",
+        "Pour un immeuble neuf et un bail conclu après le 20 février 2024, il doit être écrit dans le bail."
+       ]
+      ],
+      "pieges": [
+       [
+        "Refuser sans avoir vérifié",
+        "Vous pourriez perdre votre logement."
+       ]
+      ],
+      "liens": [
+       [
+        "L:cooperatives",
+        "Comment fonctionne une coopérative."
+       ],
+       [
+        "L:hlm",
+        "En HLM, le loyer suit votre revenu."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Si le Tribunal fixe le loyer",
+      "sous": "Ce qui vous attend",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Après votre refus",
+        "etapes": [
+         [
+          "La demande",
+          "Le propriétaire la dépose dans le mois."
+         ],
+         [
+          "Ses chiffres",
+          "Il vous envoie un formulaire avec ses revenus et ses dépenses, dans les 90 jours. Sinon, le dossier est fermé."
+         ],
+         [
+          "L’audience",
+          "Vous recevez un avis. Le propriétaire montre ses factures."
+         ],
+         [
+          "La décision",
+          "Elle arrive par écrit."
+         ]
+        ]
+       },
+       {
+        "type": "calcul",
+        "titre": "La différence à payer",
+        "lignes": [
+         [
+          "800 $",
+          "Loyer payé en attendant"
+         ],
+         [
+          "820 $",
+          "Loyer fixé par la décision du 8 septembre"
+         ],
+         [
+          "4 × 20 $",
+          "Juillet, août, septembre et octobre"
+         ],
+         [
+          "80 $",
+          "À payer le 9 octobre, en une fois"
+         ]
+        ],
+        "sous": "Un exemple du Tribunal, pour un bail renouvelé le 1er juillet"
+       }
+      ],
+      "faire": [
+       [
+        "Continuer de payer le loyer actuel",
+        "Mettez la différence de côté chaque mois."
+       ],
+       [
+        "Lire le formulaire et les factures",
+        "Notez ce qui vous semble faux ou en double."
+       ],
+       [
+        "Demander une révision en cas d’erreur",
+        "Vous avez un mois après la décision."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire que le Tribunal donne toujours moins",
+        "Il fait son propre calcul. Le loyer peut dépasser la hausse demandée au départ."
+       ],
+       [
+        "Refuser les chiffres du propriétaire sans les regarder",
+        "Si le Tribunal accorde au moins la hausse demandée, il peut vous faire payer les frais."
+       ]
+      ],
+      "liens": [
+       [
+        "L:tribunal-du-logement",
+        "Se préparer à une audience."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Perdre un service",
+      "sous": "Stationnement, chauffage, rangement",
+      "texte": [
+       "Le propriétaire peut aussi vouloir changer autre chose au renouvellement : retirer le stationnement, la cour ou le chauffage compris. Les règles sont les mêmes que pour une hausse."
+      ],
+      "faire": [
+       [
+        "Lire l’avis en entier",
+        "Un changement se cache parfois sous la hausse."
+       ],
+       [
+        "Répondre à tout",
+        "« Je refuse la hausse et le retrait du stationnement. »"
+       ]
+      ],
+      "pieges": [
+       [
+        "Laisser un service disparaître pendant le bail",
+        "Le propriétaire ne peut pas changer les conditions du bail avant la fin. Écrivez-lui, puis appelez le Tribunal."
+       ]
+      ]
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "Avant la fin du mois",
+      "paires": [
+       [
+        "Le Tribunal administratif du logement",
+        "1 800 683‑2245. L’outil de calcul et les modèles de réponse sont sur son site."
+       ],
+       [
+        "Un comité logement",
+        "Regroupement des comités logement : 1 866 521‑7114."
+       ],
+       [
+        "Vous venez de signer un nouveau bail ?",
+        "Le recours est différent, et le délai est de 10 jours. Voyez la fiche Bail."
+       ]
+      ],
+      "liens": [
+       [
+        "L:bail",
+        "Contester un loyer plus haut qu’avant."
+       ],
+       [
+        "L:allocation-logement",
+        "Une aide pour payer un loyer trop lourd."
        ]
       ]
      }
-    ],
-    "exemple": "En janvier 2026, Karim paie 1 000 $ et reçoit un avis de hausse de 60 $. Avec le pourcentage de base de 3,1 %, l’outil arrive à 31 $. Il n’y a pas eu de gros travaux et les taxes ont peu bougé. Karim refuse par écrit et propose 31 $. Le propriétaire accepte.",
-    "confondre": [
-     [
-      "Refuser et payer moins à coup sûr",
-      "Le Tribunal fait son propre calcul. Le loyer fixé peut dépasser la hausse demandée au départ."
-     ],
-     [
-      "Le silence, selon l’avis",
-      "Pour une hausse, ne pas répondre veut dire oui. Pour une reprise de logement, ne pas répondre veut dire non."
-     ]
     ],
     "mots": [
      [
@@ -416,6 +843,14 @@
      [
       "Dépenses d’immobilisation",
       "De gros travaux, comme un toit ou des fenêtres. Seuls les locataires qui en profitent en paient une part."
+     ],
+     [
+      "Reconduction",
+      "Le renouvellement du bail."
+     ],
+     [
+      "Révision du loyer",
+      "Demander au Tribunal de corriger une erreur dans une décision sur le loyer."
      ]
     ]
    },
@@ -424,7 +859,10 @@
     "tal-hausse",
     "tal-avis",
     "tal-pourcentages",
-    "tal-reprise"
+    "tal-reprise",
+    "tal-outil",
+    "tal-formulaire-rn",
+    "tal-modifications"
    ]
   },
   {
@@ -516,73 +954,641 @@
    "x": 330,
    "y": 680,
    "cote": "h",
-   "motsCles": "loyer locataire propriétaire dépôt appartement louer TAL",
-   "question": "Que dois-je savoir avant de signer ?",
-   "definition": "Le contrat qui fixe les engagements du propriétaire et du locataire. Le formulaire du Tribunal administratif du logement est obligatoire.",
+   "motsCles": "loyer, locataire, propriétaire, dépôt, appartement, louer, TAL, briser son bail, cession, céder, sous-louer, renouvellement, quitter, section G, retard, reçu, Écrit obligatoire",
+   "question": "Que dois-je savoir avant de signer ?",
+   "definition": "Le bail est le contrat entre le propriétaire et le locataire. Le formulaire du Tribunal administratif du logement est obligatoire.",
    "points": [
-    "Le propriétaire ne peut exiger d’avance que le premier paiement de loyer, et aucun dépôt de garantie.",
-    "À la fin, le bail se renouvelle en général automatiquement.",
-    "Céder son bail libère le locataire. Sous-louer, non : il reste responsable."
+    "Lisez tout le bail et le règlement de l’immeuble avant de signer.",
+    "Regardez la section G : elle donne le loyer le plus bas des 12 derniers mois.",
+    "Ne payez que le premier mois. On ne peut pas exiger de dépôt.",
+    "Le bail se renouvelle tout seul. Pour partir, il faut avertir par écrit, à temps."
    ],
    "reperes": {
-    "preuves": "Le bail signé, l’avis sur le loyer payé avant vous et les preuves de paiement. Le Tribunal conseille de garder ces preuves 3 ans.",
-    "delai": "Pour contester un loyer plus haut que celui de l’avis : 10 jours après la signature. Si l’avis n’a pas été remis : deux mois après le début du bail.",
-    "contact": "Le Tribunal administratif du logement : 1 800 683-2245.",
+    "preuves": "Le bail signé, l’avis sur l’ancien loyer et les preuves de paiement. Gardez ces preuves 3 ans.",
+    "delai": "Pour contester un loyer plus haut qu’avant : 10 jours après la signature. Pour quitter un bail de 12 mois : 3 à 6 mois avant la fin.",
+    "contact": "Le Tribunal administratif du logement : 1 800 683‑2245.",
     "cout": "À la signature, un mois de loyer au maximum."
    },
    "complet": {
-    "etapes": [
-     "Demander le formulaire obligatoire. Si l’entente est verbale, le propriétaire doit remettre un document appelé « Écrit obligatoire » dans les 10 jours.",
-     "Lire la section G. Elle indique le loyer le plus bas payé dans les 12 mois avant le début du bail.",
-     "Lire la section F. Dans une coopérative ou un immeuble de cinq ans ou moins, elle peut limiter le droit de faire fixer le loyer par le Tribunal.",
-     "Payer le premier mois, rien de plus. Le propriétaire ne peut exiger ni dépôt de garantie, ni dépôt pour les clés, ni chèques postdatés.",
-     "S’entendre par écrit sur le jour, le lieu et la façon de payer. Demander un reçu.",
-     "Pour partir avant la fin, chercher une entente écrite avec le propriétaire. Sinon, céder son bail ou sous-louer."
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "tableau",
-      "titre": "Céder son bail ou sous-louer ?",
-      "sous": "Dans les deux cas, on avise le propriétaire par écrit",
-      "colonnes": [
-       "La question",
-       "Céder",
-       "Sous-louer"
+      "titre": "Trois sortes de bail",
+      "sous": "Écrit, à distance ou verbal",
+      "paires": [
+       [
+        "Le bail écrit",
+        "Le formulaire obligatoire du Tribunal, sur papier ou en ligne. Le propriétaire vous en remet une copie dans les 10 jours."
+       ],
+       [
+        "Le bail à distance",
+        "Il peut se signer par courriel. Il a la même valeur. Gardez les messages."
+       ],
+       [
+        "Le bail verbal",
+        "Il est valide. Le propriétaire doit vous remettre un « Écrit obligatoire » dans les 10 jours."
+       ]
       ],
-      "lignes": [
+      "avantages": [
+       "Un bail écrit évite les disputes : chacun relit ce qui a été promis.",
+       "Un bail verbal vous donne aussi des droits. Vous n’êtes pas sans protection."
+      ],
+      "pieges": [
        [
-        "Peut-on revenir ?",
-        "Non",
-        "Oui"
+        "Signer un formulaire maison",
+        "Demandez le formulaire du Tribunal. Il contient des sections qui vous protègent."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Lire le bail",
+      "sous": "Section par section, avant de signer",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Quoi vérifier",
+        "etapes": [
+         [
+          "L’adresse et les noms",
+          "C’est bien le logement visité, et le vrai nom du propriétaire."
+         ],
+         [
+          "Le loyer et ce qu’il comprend",
+          "Chauffage, électricité, électroménagers, stationnement et rangement."
+         ],
+         [
+          "Les dates",
+          "Le début et la fin du bail."
+         ],
+         [
+          "Les réparations promises",
+          "Écrites, avec une date."
+         ],
+         [
+          "Le règlement de l’immeuble",
+          "Il fait partie du bail. On doit vous le remettre avant de signer."
+         ],
+         [
+          "La section F",
+          "Elle peut limiter votre droit de contester une hausse."
+         ],
+         [
+          "La section G",
+          "Elle dit combien le logement coûtait avant vous."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Prendre votre temps",
+        "Emportez une copie et lisez-la à la maison, si possible."
        ],
        [
-        "Qui répond du loyer ?",
-        "La personne qui reprend le bail",
-        "Le locataire de départ"
+        "Demander un bail en français",
+        "Le bail est en français, sauf si vous vous entendez pour une autre langue."
+       ]
+      ],
+      "pieges": [
+       [
+        "Signer avec des cases vides",
+        "Remplissez-les ou rayez-les avant."
        ],
        [
-        "Quel prix demander ?",
-        "Rien : la cession est gratuite",
-        "Pas plus que son propre loyer, sauf pour des services ou des meubles"
+        "Ne pas lire les règles sur les animaux",
+        "Le propriétaire peut les interdire, dans le bail ou dans le règlement."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Ce qu’on peut vous faire payer",
+      "sous": "Et ce qu’on ne peut pas exiger",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "colonnes",
+        "titre": "Le jour de la signature",
+        "colonnes": [
+         {
+          "titre": "On peut demander",
+          "lignes": [
+           [
+            "Le premier mois",
+            "Même si le bail commence plus tard."
+           ]
+          ]
+         },
+         {
+          "titre": "On ne peut pas exiger",
+          "lignes": [
+           [
+            "Un dépôt de garantie",
+            "Même pour les clés ou les meubles."
+           ],
+           [
+            "Deux mois d’avance",
+            "Un mois au plus, à chaque paiement."
+           ],
+           [
+            "Des chèques postdatés",
+            "Vous pouvez dire oui, mais personne ne peut vous y obliger."
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Répondre calmement",
+        "« La loi permet le premier mois seulement. »"
        ],
        [
-        "Le propriétaire ne répond pas en 15 jours ?",
-        "Il est considéré comme d’accord",
-        "Il est considéré comme d’accord"
+        "Demander un reçu",
+        "Surtout si vous payez en argent comptant."
+       ]
+      ],
+      "pieges": [
+       [
+        "Offrir un dépôt pour avoir le logement",
+        "Le Tribunal a déjà jugé valable un dépôt offert librement. N’offrez rien de plus que le premier mois."
+       ]
+      ]
+     },
+     {
+      "titre": "Le loyer d’avant",
+      "sous": "La section G et votre droit de contester",
+      "dabord": true,
+      "texte": [
+       "Le propriétaire doit vous dire le loyer le plus bas payé dans les 12 mois avant votre bail. Si vous payez plus, vous pouvez demander au Tribunal de fixer le loyer."
+      ],
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Combien de temps pour agir ?",
+        "colonnes": [
+         "La situation",
+         "Votre délai"
+        ],
+        "lignes": [
+         [
+          "L’avis est rempli et votre loyer est plus haut",
+          "10 jours après la signature"
+         ],
+         [
+          "On ne vous a pas donné l’avis",
+          "2 mois après le début du bail"
+         ],
+         [
+          "L’avis contient un mensonge",
+          "2 mois après l’avoir appris"
+         ]
+        ]
+       },
+       {
+        "type": "calcul",
+        "titre": "L’exemple de Lina",
+        "lignes": [
+         [
+          "1 150 $",
+          "Son loyer"
+         ],
+         [
+          "− 900 $",
+          "Le loyer le plus bas d’avant, en section G"
+         ],
+         [
+          "250 $",
+          "De plus par mois"
+         ]
+        ],
+        "sous": "Un exemple inventé",
+        "note": "Lina a 10 jours pour s’adresser au Tribunal. Le résultat dépend du calcul du Tribunal."
+       }
+      ],
+      "faire": [
+       [
+        "Regarder la section G avant de signer",
+        "Si elle est vide, demandez pourquoi, par écrit."
+       ],
+       [
+        "Parler à l’ancien locataire ou aux voisins",
+        "Ils savent parfois combien le logement coûtait."
+       ]
+      ],
+      "pieges": [
+       [
+        "Dépasser les 10 jours",
+        "C’est très court. Appelez le Tribunal dès la signature."
+       ],
+       [
+        "Oublier les exceptions",
+        "L’avis n’est pas exigé pour une coopérative, un logement à loyer modique ou un immeuble de cinq ans ou moins."
+       ]
+      ]
+     },
+     {
+      "titre": "Les clauses qui ne valent rien",
+      "sous": "Même si vous avez signé",
+      "dabord": true,
+      "texte": [
+       "Une clause contraire à la loi est sans effet. Peu importe qu’elle soit dans le bail, dans une annexe ou dans le règlement de l’immeuble."
+      ],
+      "paires": [
+       [
+        "« Le propriétaire n’est responsable de rien »",
+        "Sans effet. Il garde ses responsabilités."
+       ],
+       [
+        "« Interdit de céder ou de sous-louer »",
+        "Sans effet dans un bail ordinaire. Il y a des exceptions, comme les logements à loyer modique."
+       ],
+       [
+        "« Un mois impayé, et tout le reste est dû »",
+        "Sans effet."
+       ],
+       [
+        "« Dépôt obligatoire »",
+        "Sans effet. Vous n’avez pas à respecter cette clause."
+       ]
+      ],
+      "faire": [
+       [
+        "Vérifier avant de partir ou de payer",
+        "Appelez le Tribunal : 1 800 683‑2245."
+       ]
+      ]
+     },
+     {
+      "titre": "Le jour où on emménage",
+      "sous": "Dix minutes qui évitent bien des disputes",
+      "avantages": [
+       "Le propriétaire doit remettre un logement propre, en bon état et habitable à la date prévue."
+      ],
+      "faire": [
+       [
+        "Tout photographier",
+        "Chaque pièce, les murs, les planchers et les appareils. Une vidéo marche aussi."
+       ],
+       [
+        "Faire une liste des bris",
+        "Datez-la et envoyez-en une copie au propriétaire."
+       ],
+       [
+        "Ouvrir le compte d’électricité",
+        "Si l’électricité n’est pas comprise."
+       ],
+       [
+        "Assurer vos biens",
+        "L’assurance du propriétaire ne couvre pas vos meubles, en général."
+       ]
+      ],
+      "pieges": [
+       [
+        "Réparer soi-même les dégâts d’avant",
+        "Signalez-les d’abord. Ils ne sont pas à votre charge."
+       ]
+      ],
+      "liens": [
+       [
+        "L:demenager",
+        "Les changements d’adresse et le contrat du déménageur."
+       ],
+       [
+        "L:assurance-habitation",
+        "Choisir son assurance."
+       ]
+      ]
+     },
+     {
+      "titre": "Payer son loyer",
+      "sous": "Et quoi faire en cas de retard",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Loyer impayé : ce que le propriétaire peut faire",
+        "colonnes": [
+         "Quand",
+         "Il peut"
+        ],
+        "lignes": [
+         [
+          "Dès le lendemain",
+          "Demander au Tribunal le loyer dû, les intérêts et les frais"
+         ],
+         [
+          "Après trois semaines",
+          "Demander aussi la fin du bail et l’expulsion"
+         ],
+         [
+          "Des retards fréquents",
+          "Demander la fin du bail, s’il prouve un tort sérieux"
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "S’entendre par écrit",
+        "Sur le jour, l’heure, le lieu et la façon de payer."
+       ],
+       [
+        "Garder chaque preuve 3 ans",
+        "Reçu, relevé bancaire ou virement. C’est à vous de prouver que vous avez payé."
+       ],
+       [
+        "Parler avant la date",
+        "Proposez un jour de paiement précis, par écrit."
+       ],
+       [
+        "Payer avant la décision du Tribunal",
+        "Si vous payez le loyer, les intérêts et les frais avant, le bail n’est pas annulé pour ce retard."
+       ]
+      ],
+      "pieges": [
+       [
+        "Arrêter de payer pour protester",
+        "Vous risquez de perdre le logement. Il y a d’autres recours."
+       ],
+       [
+        "Payer la mauvaise personne",
+        "Si l’immeuble est vendu, demandez une preuve écrite avant de changer."
+       ]
+      ],
+      "liens": [
+       [
+        "F:perte-de-revenu",
+        "Quand un revenu s’arrête."
+       ],
+       [
+        "L:reparations",
+        "Faire réparer sans cesser de payer."
+       ]
+      ]
+     },
+     {
+      "titre": "Le renouvellement",
+      "sous": "Le bail continue tout seul",
+      "dabord": true,
+      "texte": [
+       "À la fin, le bail recommence aux mêmes conditions, pour 12 mois au plus. Personne n’a rien à signer. Pour partir, il faut un avis écrit."
+      ],
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Quand avertir que l’on part",
+        "colonnes": [
+         "Le bail",
+         "Votre avis"
+        ],
+        "lignes": [
+         [
+          "Bail de 12 mois ou plus",
+          "Entre 3 et 6 mois avant la fin"
+         ],
+         [
+          "Bail de moins de 12 mois",
+          "Entre 1 et 2 mois avant la fin"
+         ],
+         [
+          "Bail sans date de fin",
+          "Entre 1 et 2 mois avant le départ"
+         ],
+         [
+          "Bail d’une chambre",
+          "Entre 10 et 20 jours avant la fin"
+         ]
+        ],
+        "note": "Vous avez reçu un avis de hausse ou de changement ? Vous avez alors un mois pour répondre, à partir du jour où vous l’avez reçu."
+       }
+      ],
+      "avantages": [
+       "Vous avez le droit de rester aussi longtemps que vous respectez le bail."
+      ],
+      "faire": [
+       [
+        "Noter la date dans votre calendrier",
+        "Pour un bail qui finit le 30 juin, avertissez entre le début de janvier et la fin de mars."
+       ],
+       [
+        "Garder la preuve de réception",
+        "Courrier recommandé, ou une copie signée par le propriétaire."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire que le bail finit tout seul",
+        "Sans avis, vous devez encore le loyer après la date de fin."
+       ],
+       [
+        "Répondre à « Voulez-vous rester ? »",
+        "Cette simple question n’est pas un avis. Vous n’avez pas à y répondre."
+       ]
+      ],
+      "liens": [
+       [
+        "L:hausse-de-loyer",
+        "Répondre à un avis de hausse."
+       ]
+      ]
+     },
+     {
+      "titre": "Partir avant la fin",
+      "sous": "Ce que la loi permet",
+      "texte": [
+       "Un avis de trois mois ne suffit pas. Acheter une maison, se séparer ou changer de travail ne permet pas d’imposer la fin du bail."
+      ],
+      "paires": [
+       [
+        "Un logement à loyer modique",
+        "On vous en attribue un."
+       ],
+       [
+        "Un handicap",
+        "Vous ne pouvez plus occuper le logement."
+       ],
+       [
+        "Une personne âgée",
+        "Elle est admise pour de bon dans un CHSLD ou une résidence avec des soins."
+       ],
+       [
+        "La violence",
+        "La violence conjugale ou sexuelle, ou la violence envers un enfant, menace votre sécurité ou celle de l’enfant."
+       ]
+      ],
+      "faire": [
+       [
+        "Joindre l’attestation demandée",
+        "Dans ces quatre cas, le bail finit deux mois après l’avis, s’il est de 12 mois ou plus. Un mois après, sinon."
+       ],
+       [
+        "Dans les autres cas, proposer une entente",
+        "Demandez-la par écrit et signée par les deux."
+       ],
+       [
+        "Sinon, céder ou sous-louer",
+        "Voyez le chapitre suivant."
+       ]
+      ],
+      "pieges": [
+       [
+        "Partir en laissant les clés",
+        "Vous pouvez devoir le loyer jusqu’à ce que le logement soit reloué."
+       ]
+      ],
+      "liens": [
+       [
+        "D:victimes-d-un-crime",
+        "De l’aide en cas de violence."
+       ],
+       [
+        "D:separation",
+        "Le bail quand un couple se sépare."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Céder ou sous-louer",
+      "sous": "Partir pour de bon, ou revenir",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Quelle est la différence ?",
+        "colonnes": [
+         "La question",
+         "Céder",
+         "Sous-louer"
+        ],
+        "lignes": [
+         [
+          "Peut-on revenir ?",
+          "Non",
+          "Oui"
+         ],
+         [
+          "Qui répond du loyer ?",
+          "La personne qui reprend le bail",
+          "Vous"
+         ],
+         [
+          "Quel prix demander ?",
+          "Rien : c’est gratuit",
+          "Votre loyer au plus, sauf services et meubles"
+         ],
+         [
+          "Si le propriétaire refuse sans raison sérieuse ?",
+          "Le bail prend fin à la date prévue",
+          "Le Tribunal peut autoriser la sous-location"
+         ]
+        ]
+       },
+       {
+        "type": "etapes",
+        "titre": "Comment faire",
+        "etapes": [
+         [
+          "Trouver quelqu’un de fiable",
+          "Vérifiez vous-même qu’il peut payer."
+         ],
+         [
+          "Signer une entente conditionnelle",
+          "Le Tribunal offre des modèles gratuits."
+         ],
+         [
+          "Avertir le propriétaire par écrit",
+          "Donnez le nom et l’adresse de la personne, et la date."
+         ],
+         [
+          "Attendre 15 jours",
+          "Sans réponse, il est considéré comme d’accord."
+         ]
+        ]
+       }
+      ],
+      "pieges": [
+       [
+        "Demander de l’argent pour céder son bail",
+        "C’est interdit. Vous risquez une amende."
+       ],
+       [
+        "Oublier que la sous-location ne vous libère pas",
+        "Si la personne ne paie pas, c’est vous qui devez le loyer."
+       ],
+       [
+        "Sous-louer plus de 12 mois",
+        "Le propriétaire peut alors vouloir mettre fin au bail."
+       ]
+      ]
+     },
+     {
+      "titre": "On vous demande de partir",
+      "sous": "Vous pouvez dire non",
+      "texte": [
+       "Un bail est un contrat. Vous êtes libre d’accepter ou de refuser d’y mettre fin, même si on vous offre de l’argent."
+      ],
+      "avantages": [
+       "Si l’immeuble est vendu, votre bail reste le même.",
+       "Le harcèlement pour vous faire partir est interdit. Le Tribunal peut le punir."
+      ],
+      "faire": [
+       [
+        "Demander que tout soit écrit",
+        "Ne signez rien à la porte."
+       ],
+       [
+        "Mettre fin à la visite",
+        "« Merci, mais non merci. Je reste ici. » C’est le titre d’un aide-mémoire du Tribunal."
+       ],
+       [
+        "Noter les visites et les appels",
+        "Date, heure et ce qui a été dit."
+       ]
+      ],
+      "pieges": [
+       [
+        "Signer une « entente » sans conseil",
+        "Parlez d’abord à un comité logement ou au Tribunal."
+       ]
+      ],
+      "liens": [
+       [
+        "L:reprise-et-eviction",
+        "Quand le propriétaire veut reprendre le logement."
+       ]
+      ]
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "Avant de signer ou en cas de doute",
+      "paires": [
+       [
+        "Le Tribunal administratif du logement",
+        "1 800 683‑2245. À Montréal, Laval et Longueuil : 514 873‑2245. Du lundi au vendredi, de 8 h 30 à 12 h et de 13 h à 16 h 30."
+       ],
+       [
+        "Un comité logement",
+        "Regroupement des comités logement : 1 866 521‑7114."
+       ],
+       [
+        "Les modèles d’avis",
+        "Le site du Tribunal en offre pour partir, céder, sous-louer et répondre."
+       ]
+      ],
+      "liens": [
+       [
+        "L:tribunal-du-logement",
+        "Faire une demande au Tribunal."
+       ],
+       [
+        "L:comites-logement",
+        "Trouver le comité de sa région."
        ]
       ]
      }
-    ],
-    "exemple": "Lina signe un bail à 1 150 $ par mois. La section G indique que le loyer le plus bas de la dernière année était de 900 $. Lina a 10 jours après la signature pour demander au Tribunal de fixer le loyer.",
-    "confondre": [
-     [
-      "« Briser » son bail",
-      "Un avis de trois mois ne suffit pas. Acheter une maison, se séparer ou changer d’emploi ne permet pas d’imposer la fin du bail. La loi prévoit quatre situations, comme l’attribution d’un HLM ou la violence conjugale."
-     ],
-     [
-      "Fin du bail et départ",
-      "Le bail se renouvelle tout seul. Pour partir, il faut prévenir le propriétaire dans les délais."
-     ]
     ],
     "mots": [
      [
@@ -596,6 +1602,18 @@
      [
       "Cession de bail",
       "Donner son bail à une autre personne, qui prend sa place pour de bon."
+     ],
+     [
+      "Résiliation",
+      "La fin du bail avant la date prévue."
+     ],
+     [
+      "Écrit obligatoire",
+      "Le document à remettre au locataire quand le bail est verbal."
+     ],
+     [
+      "Clause",
+      "Une phrase du bail qui fixe une règle."
      ]
     ]
    },
@@ -607,7 +1625,14 @@
     "tal-formulaire-bail",
     "tal-nouveau-locataire",
     "tal-cession",
-    "tal-avis"
+    "tal-avis",
+    "educaloi-bail",
+    "educaloi-obligations",
+    "tal-bail-distance",
+    "tal-non-merci",
+    "tal-resiliation-hlm",
+    "tal-resiliation-violence",
+    "droits-locataires"
    ]
   },
   {
@@ -617,81 +1642,592 @@
    "x": 460,
    "y": 680,
    "cote": "h",
-   "motsCles": "appartement loyer louer trouver",
-   "question": "Qui peut m’aider à chercher ?",
-   "definition": "Le Service d’aide à la recherche de logement est gratuit. On le trouve auprès de certains offices d’habitation.",
+   "motsCles": "appartement, loyer, louer, trouver, annonce, visite, fausse annonce, fraude, arnaque, refus, discrimination, enquête de crédit, SARL, 3 1/2, 4 1/2",
+   "question": "Comment trouver un logement ?",
+   "definition": "En fixant son budget, en visitant avant de payer, et en demandant de l’aide. Le Service d’aide à la recherche de logement est gratuit.",
    "points": [
-    "Il est ouvert à tous, peu importe le revenu. Il aide à chercher un logement privé ou subventionné.",
-    "Le 211 peut donner la liste des organismes de votre région qui aident à chercher.",
-    "Le propriétaire peut vérifier votre identité et vos habitudes de paiement. Il ne peut pas exiger votre salaire ni le nom de votre employeur."
+    "Fixez votre budget avant de regarder les annonces.",
+    "Visitez toujours le logement avant de payer quoi que ce soit.",
+    "Montrez une pièce d’identité si on la demande, mais refusez la copie ou la photo.",
+    "Vous ne trouvez rien ? Appelez le service d’aide. Il est ouvert à tous, peu importe le revenu."
    ],
    "reperes": {
-    "preuves": "Une lettre d’un ancien propriétaire, ou la preuve de paiements réguliers, comme un compte d’électricité.",
-    "delai": null,
-    "contact": "Le service d’aide de votre office d’habitation. Si c’est urgent et que vous l’avez déjà appelé : la Société d’habitation du Québec au 1 800 463-4315.",
-    "cout": "Le service est gratuit."
+    "preuves": "L’annonce, les messages échangés et de quoi montrer que vous payez bien : une lettre, des factures payées.",
+    "delai": "Commencez tôt. Pour quitter un bail de 12 mois, il faut avertir le propriétaire 3 à 6 mois avant la fin.",
+    "contact": "Le service d’aide de votre office d’habitation. Si c’est urgent et que vous l’avez déjà appelé : la Société d’habitation du Québec au 1 800 463‑4315.",
+    "cout": "Le service d’aide est gratuit. À la signature du bail, on paie au plus le premier mois."
    },
    "complet": {
-    "etapes": [
-     "Définir ses besoins : nombre de chambres, quartier, transport. Calculer un budget avec l’électricité, le chauffage et l’assurance.",
-     "Créer des alertes sur les sites d’annonces. En parler autour de soi et repérer les affiches « à louer ».",
-     "Appeler le service d’aide à la recherche. S’il n’y en a pas dans sa municipalité et qu’on risque de se retrouver sans logement, appeler l’office d’habitation de sa région.",
-     "Préparer de quoi montrer qu’on paie bien : une lettre, un compte payé régulièrement ou une attestation de sa banque.",
-     "Montrer une pièce d’identité si on la demande, sans la laisser copier ni photographier."
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "colonnes",
-      "titre": "Ce que le propriétaire peut demander",
-      "sous": "Avant la signature du bail",
-      "colonnes": [
+      "titre": "Fixer son budget",
+      "sous": "Le loyer n’est pas le seul coût",
+      "schemas": [
        {
-        "titre": "Il peut",
+        "type": "calcul",
+        "titre": "Le vrai coût d’un logement",
         "lignes": [
          [
-          "Voir une pièce d’identité",
-          "Pour vérifier votre nom et votre adresse."
+          "950 $",
+          "Le loyer affiché"
          ],
          [
-          "Joindre vos anciens propriétaires",
-          "Pour vos habitudes de paiement, avec votre accord."
+          "+ 90 $",
+          "Électricité et chauffage, non compris"
          ],
          [
-          "Faire une enquête de crédit",
-          "Avec votre accord. Nom, adresse et date de naissance suffisent en général."
+          "+ 25 $",
+          "Assurance habitation"
+         ],
+         [
+          "1 065 $",
+          "Par mois"
          ]
-        ]
-       },
+        ],
+        "sous": "Un exemple inventé"
+       }
+      ],
+      "faire": [
+       [
+        "Décider du maximum avant de visiter",
+        "Comptez l’électricité, le chauffage et l’assurance."
+       ],
+       [
+        "Demander ce qui est compris",
+        "Chauffage, électricité, eau chaude, électroménagers, buanderie et stationnement."
+       ],
+       [
+        "Compter le transport",
+        "Un loyer plus bas, mais loin du travail, peut coûter plus cher au bout du mois."
+       ]
+      ],
+      "pieges": [
+       [
+        "Comparer deux loyers sans regarder ce qu’ils comprennent",
+        "Un logement chauffé à 1 000 $ peut coûter moins cher qu’un logement non chauffé à 950 $."
+       ]
+      ],
+      "liens": [
+       [
+        "F:budget",
+        "Faire son budget pas à pas."
+       ],
+       [
+        "L:assurance-habitation",
+        "Ce que couvre l’assurance du locataire."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Lire une annonce",
+      "sous": "Les mots qu’on voit au Québec",
+      "dabord": true,
+      "paires": [
+       [
+        "3 ½, 4 ½, 5 ½",
+        "Le chiffre compte les pièces. Le « ½ » est la salle de bain. Un 3 ½ a donc un salon, une chambre, une cuisine et une salle de bain."
+       ],
+       [
+        "Semi-meublé",
+        "La cuisinière et le réfrigérateur sont fournis."
+       ],
+       [
+        "Chauffé",
+        "Le chauffage est compris dans le loyer."
+       ],
+       [
+        "Non chauffé",
+        "Vous payez le chauffage en plus. Il faut souvent ouvrir un compte d’électricité à votre nom."
+       ]
+      ],
+      "faire": [
+       [
+        "Noter vos questions avant d’appeler",
+        "Demandez la date d’entrée, ce qui est compris et les règles sur les animaux."
+       ],
+       [
+        "Garder une copie de l’annonce",
+        "Elle montre ce qui a été promis."
+       ]
+      ]
+     },
+     {
+      "titre": "Où chercher",
+      "sous": "Plusieurs pistes en même temps",
+      "faire": [
+       [
+        "Créer des alertes en ligne",
+        "Plusieurs sites d’annonces vous préviennent quand un logement correspond à vos critères."
+       ],
+       [
+        "En parler autour de vous",
+        "Famille, amis, collègues : le bouche-à-oreille fonctionne bien."
+       ],
+       [
+        "Marcher dans le quartier",
+        "Repérez les affiches « à louer »."
+       ],
+       [
+        "Appeler le 211",
+        "Demandez la liste des organismes de votre région qui aident à chercher un logement."
+       ],
+       [
+        "Écrire votre message d’avance",
+        "Dites qui vous êtes, la date voulue et quand vous pouvez visiter."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre la fin du bail pour commencer",
+        "Pour quitter un bail de 12 mois, il faut avertir le propriétaire 3 à 6 mois avant la fin."
+       ]
+      ],
+      "liens": [
+       [
+        "L:bail",
+        "Quitter son logement sans devoir un loyer de trop."
+       ],
+       [
+        "L:colocation",
+        "Louer à plusieurs."
+       ]
+      ]
+     },
+     {
+      "titre": "Le service d’aide à la recherche",
+      "sous": "Une aide gratuite, souvent peu connue",
+      "texte": [
+       "Des offices d’habitation offrent un Service d’aide à la recherche de logement, appelé SARL. Il y a plus de quarante points de service au Québec."
+      ],
+      "avantages": [
+       "Il est gratuit et ouvert à tous, peu importe le revenu.",
+       "Il aide pour un logement privé comme pour un logement subventionné.",
+       "Il connaît les programmes et les organismes de votre région."
+      ],
+      "faire": [
+       [
+        "Trouver le service le plus proche",
+        "La liste est sur le site du gouvernement du Québec."
+       ],
+       [
+        "Pas de service dans votre municipalité ?",
+        "Si vous risquez de vous retrouver sans logement, appelez l’office d’habitation de votre région."
+       ],
+       [
+        "Dire votre situation en entier",
+        "Date de départ, nombre de personnes, budget et besoins particuliers."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire qu’il fournit un logement",
+        "Il informe, il accompagne et il oriente. La recherche reste la vôtre."
+       ]
+      ],
+      "liens": [
+       [
+        "L:hlm",
+        "Demander un logement à loyer modique."
+       ]
+      ]
+     },
+     {
+      "titre": "Repérer une fausse annonce",
+      "sous": "Avant d’envoyer de l’argent",
+      "dabord": true,
+      "schemas": [
        {
-        "titre": "Il ne peut pas exiger",
+        "type": "colonnes",
+        "titre": "Vrai logement ou fraude ?",
+        "colonnes": [
+         {
+          "titre": "Les signes d’alerte",
+          "lignes": [
+           [
+            "Le loyer est très bas",
+            "Bien plus bas que des logements semblables."
+           ],
+           [
+            "On veut un dépôt tout de suite",
+            "Avant la visite ou avant le bail."
+           ],
+           [
+            "Le propriétaire est à l’étranger",
+            "Il demande d’envoyer l’argent au loin."
+           ],
+           [
+            "On vous presse",
+            "« D’autres personnes sont intéressées. »"
+           ],
+           [
+            "Les photos sont bizarres",
+            "Seulement l’extérieur, ou une autre adresse."
+           ]
+          ]
+         },
+         {
+          "titre": "Les bons réflexes",
+          "lignes": [
+           [
+            "Aller sur place",
+            "Visitez avec le propriétaire ou son représentant."
+           ],
+           [
+            "Chercher les photos en ligne",
+            "Elles viennent peut-être d’ailleurs."
+           ],
+           [
+            "Lire le bail avant de payer",
+            "Il doit indiquer l’adresse que vous avez visitée."
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Vous avez déjà payé ?",
+        "Appelez votre banque et la police. Gardez l’annonce, les messages et la preuve du paiement."
+       ],
+       [
+        "Signaler la fraude",
+        "Centre antifraude du Canada : 1 888 495‑8501."
+       ]
+      ],
+      "pieges": [
+       [
+        "Donner ses renseignements bancaires pour « réserver »",
+        "Un propriétaire n’en a pas besoin pour étudier votre demande."
+       ]
+      ],
+      "liens": [
+       [
+        "D:vol-d-identite",
+        "Si vous avez donné vos renseignements personnels."
+       ]
+      ]
+     },
+     {
+      "titre": "La visite",
+      "sous": "Quoi regarder, quoi demander",
+      "faire": [
+       [
+        "Venir avec quelqu’un, si possible",
+        "Deux personnes voient plus de choses."
+       ],
+       [
+        "Voir toutes les pièces",
+        "Et aussi les espaces communs de l’immeuble."
+       ],
+       [
+        "Chercher l’eau et les bestioles",
+        "Regardez sous les éviers, autour des fenêtres et dans les coins : taches, odeurs, moisissures."
+       ],
+       [
+        "Essayer",
+        "Les robinets, les fenêtres, les serrures et le chauffage."
+       ],
+       [
+        "Demander le règlement de l’immeuble",
+        "Animaux, bruit, fumée, buanderie."
+       ],
+       [
+        "Écouter le quartier",
+        "Revenez à une autre heure si vous le pouvez."
+       ]
+      ],
+      "pieges": [
+       [
+        "Se fier à une promesse dite à voix haute",
+        "Les réparations promises doivent être écrites dans le bail, avec une date."
+       ],
+       [
+        "Signer le jour même sous la pression",
+        "Lisez d’abord le bail au complet."
+       ]
+      ]
+     },
+     {
+      "titre": "Ce qu’on peut vous demander",
+      "sous": "Votre vie privée est protégée",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "colonnes",
+        "titre": "Ce que le propriétaire peut demander",
+        "colonnes": [
+         {
+          "titre": "Il peut",
+          "lignes": [
+           [
+            "Voir une pièce d’identité",
+            "Pour vérifier votre nom et votre adresse."
+           ],
+           [
+            "Joindre vos anciens propriétaires",
+            "Pour vos habitudes de paiement, avec votre accord."
+           ],
+           [
+            "Faire une enquête de crédit",
+            "Avec votre accord. Nom, adresse et date de naissance suffisent en général."
+           ]
+          ]
+         },
+         {
+          "titre": "Il ne peut pas exiger",
+          "lignes": [
+           [
+            "Une copie de vos cartes",
+            "Ni les numéros du permis de conduire ou de l’assurance maladie."
+           ],
+           [
+            "Votre emploi ou votre salaire",
+            "Ni les coordonnées de votre employeur."
+           ],
+           [
+            "Vos coordonnées bancaires",
+            "Ni un spécimen de chèque."
+           ]
+          ]
+         }
+        ],
+        "sous": "Avant la signature du bail"
+       }
+      ],
+      "faire": [
+       [
+        "Montrer, sans donner",
+        "Tenez votre carte pendant qu’on la regarde."
+       ],
+       [
+        "Porter plainte si on insiste",
+        "Commission d’accès à l’information : 1 888 528‑7741."
+       ]
+      ],
+      "pieges": [
+       [
+        "Remplir tout le formulaire sans réfléchir",
+        "Laissez vide ce qui n’est pas nécessaire, comme le numéro d’assurance sociale."
+       ]
+      ],
+      "liens": [
+       [
+        "D:vie-privee",
+        "Protéger ses renseignements personnels."
+       ]
+      ]
+     },
+     {
+      "titre": "Montrer qu’on paie bien",
+      "sous": "Même sans dossier de crédit",
+      "texte": [
+       "Le propriétaire a le droit de vérifier que vous pouvez payer. Vous avez plusieurs façons de le montrer."
+      ],
+      "paires": [
+       [
+        "Une lettre d’un ancien propriétaire",
+        "Elle dit que vous avez payé et pris soin du logement."
+       ],
+       [
+        "Des factures payées",
+        "Électricité, téléphone ou Internet, sur plusieurs mois."
+       ],
+       [
+        "Une attestation de votre banque",
+        "Elle parle de votre crédit sans donner vos numéros."
+       ],
+       [
+        "Votre dossier de crédit",
+        "Vous pouvez le demander et le remettre vous-même."
+       ],
+       [
+        "Un proche qui se porte garant",
+        "Il s’engage à payer si vous ne payez pas."
+       ]
+      ],
+      "faire": [
+       [
+        "Préparer ces papiers avant les visites",
+        "Vous répondez plus vite que les autres."
+       ],
+       [
+        "Vous arrivez au Québec ou vous louez pour la première fois ?",
+        "On ne peut pas vous refuser pour cette seule raison. Proposez une autre preuve."
+       ]
+      ],
+      "pieges": [
+       [
+        "Faire signer un garant à la légère",
+        "Expliquez-lui qu’il devra peut-être payer à votre place."
+       ]
+      ],
+      "liens": [
+       [
+        "F:credit",
+        "Comprendre et bâtir son dossier de crédit."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "On vous a refusé",
+      "sous": "Refus permis ou discrimination ?",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "La raison du refus",
+        "colonnes": [
+         "La raison",
+         "Permis ?"
+        ],
         "lignes": [
          [
-          "Une copie de vos cartes",
-          "Ni les numéros du permis de conduire ou de l’assurance maladie."
+          "Vous n’avez pas montré que vous pouvez payer",
+          "Oui"
          ],
          [
-          "Votre emploi ou votre salaire",
-          "Ni les coordonnées de votre employeur."
+          "Vous voulez fumer dans le logement",
+          "Oui, en général"
          ],
          [
-          "Vos coordonnées bancaires",
-          "Ni un spécimen de chèque."
+          "Vous avez un animal",
+          "Oui, sauf un animal qui aide à surmonter un handicap"
+         ],
+         [
+          "Vous avez des enfants",
+          "Non"
+         ],
+         [
+          "Vous recevez l’aide sociale",
+          "Non"
+         ],
+         [
+          "Votre origine, votre couleur ou votre langue",
+          "Non"
+         ],
+         [
+          "Votre âge ou votre handicap",
+          "Non"
+         ],
+         [
+          "Vous n’avez jamais été locataire",
+          "Non"
          ]
         ]
        }
+      ],
+      "avantages": [
+       "La plainte est gratuite et confidentielle.",
+       "Elle est ouverte à tous, aussi aux personnes qui ne sont pas citoyennes. Elle n’a pas d’effet sur le dossier d’immigration.",
+       "Si l’enquête prouve la discrimination, une compensation est possible."
+      ],
+      "faire": [
+       [
+        "Tout noter",
+        "Date, heure, nom et mots exacts."
+       ],
+       [
+        "Garder l’annonce et les messages",
+        "Faites des captures d’écran."
+       ],
+       [
+        "Appeler la Commission des droits de la personne",
+        "1 800 361‑6477."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre d’avoir trouvé un autre logement",
+        "Notez les faits tout de suite. On oublie vite."
+       ]
+      ],
+      "liens": [
+       [
+        "D:discrimination",
+        "Porter plainte, étape par étape."
+       ]
+      ]
+     },
+     {
+      "titre": "Bientôt sans logement",
+      "sous": "Quoi faire, dans l’ordre",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Si la date approche",
+        "etapes": [
+         [
+          "Appeler le service d’aide à la recherche",
+          "Ou l’office d’habitation de votre région."
+         ],
+         [
+          "Remplir le formulaire d’urgence du gouvernement",
+          "Il est pour les personnes qui risquent de se retrouver sans logement. Ou appelez la Société d’habitation du Québec : 1 800 463‑4315."
+         ],
+         [
+          "Appeler votre municipalité",
+          "Certaines paient une partie du déménagement, de l’entreposage et d’un hébergement temporaire."
+         ],
+         [
+          "Appeler le 211",
+          "Pour un toit ce soir, de la nourriture ou un organisme près de chez vous."
+         ]
+        ]
+       }
+      ],
+      "pieges": [
+       [
+        "Refuser un logement offert sans demander l’effet",
+        "Avec l’aide d’urgence de la municipalité, un refus peut arrêter l’aide. On peut aussi vous demander de rembourser."
+       ]
+      ],
+      "liens": [
+       [
+        "L:itinerance",
+        "Les ressources pour trouver un toit."
+       ],
+       [
+        "L:allocation-logement",
+        "Une aide de 170 $ par mois au maximum pour payer le loyer."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "Les bons numéros",
+      "paires": [
+       [
+        "Trouver un logement",
+        "Le service d’aide de votre office d’habitation, ou le 211."
+       ],
+       [
+        "Une question sur le bail",
+        "Tribunal administratif du logement : 1 800 683‑2245."
+       ],
+       [
+        "Vos droits de locataire",
+        "Regroupement des comités logement : 1 866 521‑7114."
+       ],
+       [
+        "Un refus injuste",
+        "Commission des droits de la personne : 1 800 361‑6477."
+       ],
+       [
+        "Une fausse annonce",
+        "Centre antifraude du Canada : 1 888 495‑8501."
+       ]
+      ],
+      "liens": [
+       [
+        "L:bail",
+        "La suite : lire et signer le bail."
+       ]
       ]
      }
-    ],
-    "exemple": "Sofia vient d’arriver au Québec et n’a pas de dossier de crédit ici. Un propriétaire veut photocopier son passeport. Elle le lui montre, mais refuse la copie. Elle propose plutôt une lettre de son ancien propriétaire.",
-    "confondre": [
-     [
-      "Choisir et discriminer",
-      "Un propriétaire peut vérifier si vous payez bien. Il ne peut pas vous refuser à cause de votre origine, de vos enfants ou de l’aide sociale."
-     ],
-     [
-      "Aide à la recherche et logement subventionné",
-      "Le service informe et oriente. Pour un loyer lié au revenu, il faut faire une demande de logement subventionné."
-     ]
     ],
     "mots": [
      [
@@ -699,8 +2235,16 @@
       "Service d’aide à la recherche de logement. Il est offert par des offices d’habitation."
      ],
      [
+      "Office d’habitation",
+      "L’organisme public qui gère les logements à loyer modique d’un territoire."
+     ],
+     [
       "Enquête de crédit",
       "Une vérification de votre façon de payer vos dettes, auprès d’un bureau de crédit."
+     ],
+     [
+      "Garant ou caution",
+      "Une personne qui promet de payer à votre place si vous ne payez pas."
      ],
      [
       "Spécimen de chèque",
@@ -714,7 +2258,14 @@
     "recherche-logement",
     "tal-renseignements",
     "cdpdj-logement",
-    "cdpdj-annonces"
+    "cdpdj-annonces",
+    "logement-aide-memoire",
+    "fraude-logement",
+    "cdpdj-faq-logement",
+    "educaloi-avant-bail",
+    "aide-loyer-urgence",
+    "aide-recherche-logement",
+    "droits-locataires"
    ]
   },
   {
@@ -1391,38 +2942,671 @@
    "x": 250,
    "y": 420,
    "cote": "d",
-   "motsCles": "TAL régie du logement juge audience conciliation demande litige propriétaire locataire recours frais",
-   "question": "À qui s’adresser quand on ne s’entend plus ?",
-   "definition": "Au Tribunal administratif du logement. Il tranche les litiges entre propriétaires et locataires. On dépose une demande, puis les deux parties peuvent être entendues.",
+   "motsCles": "TAL, régie du logement, juge, audience, conciliation, demande, litige, propriétaire, locataire, recours, frais, preuve, témoin, bruit, appel, rétractation, expulsion",
+   "question": "À qui s’adresser quand on ne s’entend plus ?",
+   "definition": "Au Tribunal administratif du logement. Il tranche les conflits entre propriétaires et locataires. Avant, on l’appelait la Régie du logement.",
    "points": [
-    "La conciliation est gratuite et volontaire : on cherche un accord avec l’aide d’un conciliateur. Il faut d’abord avoir déposé une demande.",
-    "Un risque pour la santé ou la sécurité rend la demande urgente. Il faut l’écrire clairement dans le formulaire.",
-    "Les dossiers et les audiences sont publics, sauf si un juge en décide autrement."
+    "Essayez d’abord de régler par écrit, avec un délai clair.",
+    "Rassemblez vos preuves : bail, messages, photos, factures.",
+    "Déposez la demande et expliquez tout danger pour la santé ou la sécurité.",
+    "Allez à l’audience. Le Tribunal peut décider sans vous."
    ],
    "reperes": {
-    "preuves": "Le bail, les avis, les photos, les messages et la preuve d’envoi de la demande.",
-    "delai": "45 jours après le dépôt pour prouver au Tribunal que la demande a été envoyée à l’autre partie, et pour remettre la liste des pièces.",
-    "contact": "Le Tribunal administratif du logement : 1 800 683-2245.",
-    "cout": "94 $ pour la plupart des demandes, depuis le 1er novembre 2026. Pour fixer ou réduire un loyer : 60 $, 72 $ ou 94 $ selon le loyer. Aucuns frais avec l’aide financière de dernier recours."
+    "preuves": "Le bail, les avis, les photos, les messages et la preuve que l’autre partie a reçu la demande.",
+    "delai": "45 jours après le dépôt pour remettre au Tribunal la preuve d’envoi et la liste des pièces.",
+    "contact": "Le Tribunal administratif du logement : 1 800 683‑2245.",
+    "cout": "94 $ pour la plupart des demandes, depuis le 1er novembre 2026. Aucuns frais avec l’aide financière de dernier recours."
    },
    "complet": {
-    "etapes": [
-     "Remplir le formulaire du Tribunal, en ligne, au bureau ou par la poste. Bien décrire les raisons : la demande est classée selon ce qui y est écrit.",
-     "Envoyer une copie à l’autre partie d’une façon qui laisse une preuve : courrier recommandé, messagerie ou huissier.",
-     "Remettre au Tribunal la preuve d’envoi et la liste des pièces dans les 45 jours. Pour une fixation de loyer, la liste des pièces n’est pas demandée.",
-     "Essayer la conciliation, si les deux parties le veulent. Un accord évite l’audience.",
-     "Préparer ses preuves et se présenter. Le Tribunal peut décider même si une personne est absente. Il faut donc lui signaler tout changement d’adresse."
-    ],
-    "exemple": "En janvier, le chauffage de Noor ne marche plus, malgré plusieurs messages au propriétaire. Noor garde les messages, dépose une demande et explique le risque pour la santé de son bébé. La demande est classée urgente. Noor envoie une copie par courrier recommandé et garde le reçu.",
-    "confondre": [
-     [
-      "Comité logement",
-      "Il informe et défend les locataires. Il ne rend pas de décision."
-     ],
-     [
-      "Conciliation",
-      "La solution vient des deux parties. À l’audience, c’est le Tribunal qui décide."
-     ]
+    "chapitres": [
+     {
+      "titre": "Ce qu’il fait, ce qu’il ne fait pas",
+      "sous": "Avant de l’appeler",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "colonnes",
+        "titre": "Le rôle du Tribunal",
+        "colonnes": [
+         {
+          "titre": "Il peut",
+          "lignes": [
+           [
+            "Expliquer les règles",
+            "Au téléphone, en ligne ou sur rendez-vous."
+           ],
+           [
+            "Aider à remplir une demande",
+            "Dans tous ses bureaux."
+           ],
+           [
+            "Offrir la conciliation",
+            "Pour chercher un accord."
+           ],
+           [
+            "Rendre une décision",
+            "Les deux parties doivent la respecter."
+           ]
+          ]
+         },
+         {
+          "titre": "Il ne peut pas",
+          "lignes": [
+           [
+            "Vous conseiller",
+            "Il reste neutre."
+           ],
+           [
+            "Écrire votre mise en demeure",
+            "C’est à vous de le faire."
+           ],
+           [
+            "Agir sans demande",
+            "Un appel n’ouvre pas de dossier."
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Préparer vos questions",
+        "Ayez le bail et les dates sous les yeux."
+       ],
+       [
+        "Pour un conseil sur votre cas",
+        "Voyez un comité logement ou une clinique juridique."
+       ]
+      ],
+      "liens": [
+       [
+        "D:information-juridique",
+        "Des services gratuits pour poser ses questions."
+       ],
+       [
+        "L:comites-logement",
+        "Un organisme qui défend les locataires."
+       ]
+      ]
+     },
+     {
+      "titre": "Quels problèmes ?",
+      "sous": "Ce qu’on peut lui demander",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Quelques exemples",
+        "colonnes": [
+         "Le problème",
+         "Ce qu’on peut demander"
+        ],
+        "lignes": [
+         [
+          "Le propriétaire ne répare pas",
+          "Des travaux, une baisse de loyer ou une somme"
+         ],
+         [
+          "Le voisin fait trop de bruit",
+          "Une baisse de loyer, une somme ou la fin du bail"
+         ],
+         [
+          "Le nouveau loyer est plus haut que celui d’avant",
+          "Fixer le loyer, dans les 10 jours"
+         ],
+         [
+          "Le propriétaire veut reprendre le logement",
+          "Rien : vous pouvez refuser, et c’est à lui d’aller au Tribunal"
+         ],
+         [
+          "On vous harcèle pour partir",
+          "Une somme, pour vous et pour punir"
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Bruit : tenir un carnet",
+        "Notez les dates, les heures et la source. Écrivez au propriétaire, puis envoyez-lui une mise en demeure."
+       ]
+      ],
+      "pieges": [
+       [
+        "Frapper à la mauvaise porte",
+        "Un refus à cause de votre origine ou de vos enfants va à la Commission des droits de la personne."
+       ]
+      ],
+      "liens": [
+       [
+        "L:reparations",
+        "Quand rien n’est réparé."
+       ],
+       [
+        "L:bail",
+        "Contester le loyer d’un nouveau bail."
+       ],
+       [
+        "D:discrimination",
+        "Porter plainte pour discrimination."
+       ]
+      ]
+     },
+     {
+      "titre": "Avant de déposer",
+      "sous": "Ce qui peut tout régler",
+      "faire": [
+       [
+        "Parler, puis écrire",
+        "Dites le problème, ce que vous voulez et pour quand."
+       ],
+       [
+        "Envoyer une mise en demeure",
+        "Dans certains cas, elle est exigée avant d’aller au Tribunal."
+       ],
+       [
+        "Proposer une entente écrite",
+        "Signée par les deux."
+       ],
+       [
+        "Appeler un comité logement",
+        "Regroupement des comités logement : 1 866 521‑7114."
+       ]
+      ],
+      "pieges": [
+       [
+        "Laisser passer un délai court",
+        "Certains recours ont 10 jours ou un mois. Appelez le Tribunal dès le début."
+       ]
+      ],
+      "liens": [
+       [
+        "L:reparations",
+        "Écrire une mise en demeure, étape par étape."
+       ]
+      ]
+     },
+     {
+      "titre": "Déposer la demande",
+      "sous": "Étape par étape",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Du formulaire à la convocation",
+        "etapes": [
+         [
+          "Remplir le formulaire",
+          "En ligne, au bureau ou par la poste."
+         ],
+         [
+          "Expliquer les raisons",
+          "La demande est classée selon ce qui y est écrit."
+         ],
+         [
+          "Payer les frais",
+          "Ou montrer que vous recevez l’aide de dernier recours."
+         ],
+         [
+          "Envoyer une copie à l’autre partie",
+          "Avec les pièces ou leur liste."
+         ],
+         [
+          "Remettre la preuve au Tribunal",
+          "Dans les 45 jours, avec la liste des pièces."
+         ],
+         [
+          "Attendre l’avis d’audition",
+          "Il donne la date, l’heure et le lieu."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Écrire tout danger pour la santé ou la sécurité",
+        "La demande passe alors dans les causes urgentes."
+       ],
+       [
+        "Demander tout ce que vous voulez",
+        "Le Tribunal décide seulement de ce qui est écrit."
+       ],
+       [
+        "La situation s’aggrave ?",
+        "Corrigez votre demande avec un « amendement ». C’est sans frais."
+       ]
+      ],
+      "pieges": [
+       [
+        "Déposer après 16 h 30 le dernier jour",
+        "La demande compte alors pour le jour ouvrable suivant."
+       ],
+       [
+        "Oublier que le dossier est public",
+        "Vous pouvez demander qu’il reste confidentiel. Il faut une bonne raison."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Combien ça coûte",
+      "sous": "Et ce qu’on peut récupérer",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Les frais depuis le 1er novembre 2026",
+        "colonnes": [
+         "La demande",
+         "Frais"
+        ],
+        "lignes": [
+         [
+          "La plupart des demandes",
+          "94 $"
+         ],
+         [
+          "Fixer ou réduire un loyer de 350 $ ou moins",
+          "60 $"
+         ],
+         [
+          "Un loyer de plus de 350 $, jusqu’à 600 $",
+          "72 $"
+         ],
+         [
+          "Un loyer de plus de 600 $",
+          "94 $"
+         ],
+         [
+          "Vous recevez l’aide de dernier recours",
+          "0 $"
+         ]
+        ]
+       },
+       {
+        "type": "calcul",
+        "titre": "Un exemple avec courrier recommandé",
+        "lignes": [
+         [
+          "94,00 $",
+          "Les frais du Tribunal"
+         ],
+         [
+          "+ 13,15 $",
+          "Le remboursement maximal pour l’envoi"
+         ],
+         [
+          "107,15 $",
+          "Ce que l’autre partie peut devoir vous rembourser"
+         ]
+        ],
+        "note": "Seulement si vous le demandez, avec vos factures, et si le Tribunal l’accorde."
+       }
+      ],
+      "avantages": [
+       "La conciliation est gratuite.",
+       "On peut venir sans avocat."
+      ],
+      "pieges": [
+       [
+        "Oublier de demander le remboursement",
+        "Écrivez-le dans la demande et apportez les reçus."
+       ]
+      ]
+     },
+     {
+      "titre": "Avertir l’autre partie",
+      "sous": "L’étape qui bloque bien des dossiers",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Comment prouver la réception ?",
+        "colonnes": [
+         "L’envoi",
+         "La bonne preuve"
+        ],
+        "lignes": [
+         [
+          "En main propre",
+          "Un reçu daté et signé"
+         ],
+         [
+          "Courrier recommandé",
+          "La confirmation de livraison, avec l’image de la signature"
+         ],
+         [
+          "Huissier",
+          "Le rapport de l’huissier"
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Envoyer la copie dès le dépôt",
+        "Gardez tout dans une même enveloppe."
+       ],
+       [
+        "On refuse votre lettre ?",
+        "Essayez par huissier. Le Tribunal peut aussi autoriser un autre moyen."
+       ]
+      ],
+      "pieges": [
+       [
+        "Garder seulement le reçu de la poste",
+        "Il prouve l’envoi, pas la réception."
+       ],
+       [
+        "Dépasser les 45 jours",
+        "Le Tribunal peut refuser de fixer une audience."
+       ]
+      ]
+     },
+     {
+      "titre": "La conciliation",
+      "sous": "Trouver un accord, sans juge",
+      "texte": [
+       "Une personne neutre aide les deux parties à s’entendre. Cela se fait au bureau, par téléphone ou par vidéo. Il faut d’abord avoir déposé une demande."
+      ],
+      "avantages": [
+       "C’est gratuit, volontaire et confidentiel.",
+       "Votre tour pour l’audience n’est pas retardé.",
+       "Vous pouvez arrêter à tout moment."
+      ],
+      "faire": [
+       [
+        "La demander",
+        "Montréal, Laval et Longueuil : 514 864‑9242. Ailleurs : 1 866 330‑5467."
+       ],
+       [
+        "Savoir votre minimum",
+        "Décidez avant ce que vous pouvez accepter."
+       ],
+       [
+        "Faire approuver l’accord par le Tribunal",
+        "Il a alors la même force qu’une décision, mais il devient public."
+       ]
+      ],
+      "pieges": [
+       [
+        "Signer un accord trop vague",
+        "Écrivez les montants, les travaux et les dates."
+       ]
+      ]
+     },
+     {
+      "titre": "Combien de temps",
+      "sous": "L’ordre de passage",
+      "dabord": true,
+      "texte": [
+       "Le Tribunal ne promet pas de date. L’attente dépend du genre de demande, de la durée prévue et de la région."
+      ],
+      "paires": [
+       [
+        "Les causes urgentes",
+        "Un danger pour la santé ou la sécurité, une expulsion ou une reprise de logement."
+       ],
+       [
+        "Les causes prioritaires",
+        "La fin du bail pour une autre raison que le loyer impayé."
+       ],
+       [
+        "Les causes générales",
+        "Les demandes d’argent ou de baisse de loyer, sans risque de perdre le logement."
+       ],
+       [
+        "Après l’audience",
+        "La décision est rendue dans les trois mois, sauf prolongation."
+       ]
+      ],
+      "faire": [
+       [
+        "Suivre votre dossier en ligne",
+        "Sur le site du Tribunal."
+       ],
+       [
+        "Garder votre adresse à jour",
+        "Avertissez le Tribunal et l’autre partie de tout déménagement."
+       ]
+      ],
+      "pieges": [
+       [
+        "Déménager sans avertir",
+        "L’audience peut avoir lieu sans vous. Et vous ne pourrez pas dire que l’avis est allé à l’ancienne adresse."
+       ]
+      ]
+     },
+     {
+      "titre": "Préparer ses preuves",
+      "sous": "Raconter ne suffit pas",
+      "faire": [
+       [
+        "Relire la demande",
+        "Pour chaque phrase, cherchez une preuve."
+       ],
+       [
+        "Classer et numéroter",
+        "« Pièce 1 : le bail. Pièce 2 : la lettre du 3 février. »"
+       ],
+       [
+        "Faire trois copies",
+        "Une pour vous, une pour le juge, une pour l’autre partie."
+       ],
+       [
+        "Imprimer les courriels et les photos",
+        "Ou apporter l’appareil qui les contient."
+       ],
+       [
+        "Prévoir un témoin",
+        "Une personne qui a vu ou entendu elle-même."
+       ]
+      ],
+      "paires": [
+       [
+        "Un témoin qui hésite",
+        "Une citation à comparaître l’oblige à venir. Elle est remise par huissier au moins 3 jours avant, à vos frais."
+       ],
+       [
+        "Un inspecteur",
+        "Il doit en général venir présenter son rapport. Demandez au Tribunal avant l’audience."
+       ]
+      ],
+      "pieges": [
+       [
+        "Apporter une lettre signée par les voisins",
+        "En général, ils doivent être présents. Une pétition ne suffit pas."
+       ],
+       [
+        "Attendre la veille",
+        "Dès que l’avis d’audition arrive, préparez tout."
+       ]
+      ]
+     },
+     {
+      "titre": "Le jour de l’audience",
+      "sous": "Comment ça se passe",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Dans la salle",
+        "etapes": [
+         [
+          "Signaler votre arrivée",
+          "À la personne qui accueille."
+         ],
+         [
+          "Promettre de dire la vérité",
+          "L’audience est enregistrée par le Tribunal."
+         ],
+         [
+          "La personne qui demande parle d’abord",
+          "Elle montre ses preuves."
+         ],
+         [
+          "L’autre partie répond",
+          "Avec ses preuves à elle."
+         ],
+         [
+          "Chacun résume",
+          "En quelques phrases."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Arriver d’avance",
+        "Avec tous vos documents."
+       ],
+       [
+        "Parler au juge, pas à l’autre partie",
+        "Restez calme et tenez-vous-en aux faits."
+       ],
+       [
+        "Demander de l’aide",
+        "Une personne de confiance peut vous accompagner gratuitement. Une autre peut vous représenter, avec un mandat écrit et signé."
+       ],
+       [
+        "Audience par vidéo",
+        "Envoyez vos preuves au plus tard 10 jours avant."
+       ]
+      ],
+      "pieges": [
+       [
+        "Ne pas venir",
+        "Votre demande peut être rejetée, ou la décision peut aller contre vous."
+       ],
+       [
+        "Enregistrer avec son téléphone",
+        "C’est interdit sans autorisation."
+       ],
+       [
+        "Compter sur un avocat pour une petite somme",
+        "Il ne peut pas vous représenter si la demande vise seulement 15 000 $ ou moins."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Une demande contre vous",
+      "sous": "Quoi faire si c’est vous qu’on appelle",
+      "texte": [
+       "Vous n’avez pas de réponse écrite à déposer. Mais vous devez préparer vos preuves et vous présenter."
+      ],
+      "faire": [
+       [
+        "Lire ce qu’on vous reproche",
+        "Notez ce qui est vrai, faux ou incomplet."
+       ],
+       [
+        "Loyer en retard : payer avant la décision",
+        "Le loyer, les intérêts et les frais. Le bail n’est alors pas annulé pour ce retard."
+       ],
+       [
+        "Proposer une entente ou une conciliation",
+        "Même tard dans le dossier."
+       ],
+       [
+        "Demander un report si vous ne pouvez pas venir",
+        "Avec l’accord écrit de l’autre partie, ou en expliquant votre raison au Tribunal."
+       ]
+      ],
+      "pieges": [
+       [
+        "Ignorer la lettre",
+        "Le Tribunal peut mettre fin au bail en votre absence."
+       ]
+      ],
+      "liens": [
+       [
+        "F:perte-de-revenu",
+        "Quand un revenu s’arrête."
+       ],
+       [
+        "D:repondre-a-un-avis",
+        "Lire la lettre et respecter les délais."
+       ]
+      ]
+     },
+     {
+      "titre": "Après la décision",
+      "sous": "L’appliquer ou la contester",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Vos délais pour contester",
+        "colonnes": [
+         "La situation",
+         "Le recours",
+         "Délai"
+        ],
+        "lignes": [
+         [
+          "Vous n’avez pas pu venir, pour une bonne raison",
+          "Rétractation, au Tribunal",
+          "10 jours"
+         ],
+         [
+          "Une erreur dans un loyer fixé",
+          "Révision, au Tribunal",
+          "1 mois"
+         ],
+         [
+          "Une question importante de droit",
+          "Permission d’appeler, à la Cour du Québec",
+          "30 jours"
+         ]
+        ],
+        "note": "L’appel est impossible dans certains cas, comme un loyer fixé ou une demande d’argent de 15 000 $ ou moins."
+       }
+      ],
+      "paires": [
+       [
+        "Quand la décision s’applique",
+        "Souvent 30 jours après en avoir pris connaissance. Le Tribunal peut fixer un autre délai."
+       ],
+       [
+        "Une expulsion",
+        "L’huissier donne un avis d’au moins 5 jours. Il n’y a pas d’expulsion du 24 décembre au 2 janvier, ni les jours fériés."
+       ],
+       [
+        "Une somme non payée",
+        "Un huissier peut saisir une partie du salaire ou un compte. La décision vaut dix ans."
+       ]
+      ],
+      "pieges": [
+       [
+        "Demander un appel pour gagner du temps",
+        "L’appel n’arrête pas la décision. Et un abus peut coûter cher."
+       ]
+      ],
+      "liens": [
+       [
+        "D:aide-juridique",
+        "Un avocat gratuit ou à faible coût."
+       ]
+      ]
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "Les bons numéros",
+      "paires": [
+       [
+        "Le Tribunal administratif du logement",
+        "1 800 683‑2245. À Montréal, Laval et Longueuil : 514 873‑2245. Du lundi au vendredi, de 8 h 30 à 12 h et de 13 h à 16 h 30."
+       ],
+       [
+        "Un comité logement",
+        "Regroupement des comités logement : 1 866 521‑7114."
+       ],
+       [
+        "La conciliation",
+        "514 864‑9242, ou 1 866 330‑5467 en région."
+       ]
+      ]
+     }
     ],
     "mots": [
      [
@@ -1430,22 +3614,44 @@
       "L’envoi officiel de la demande à l’autre partie, avec une preuve."
      ],
      [
-      "Pièces",
+      "Pièces du dossier",
       "Les documents et les photos qui appuient ce qu’on dit."
      ],
      [
       "Audience",
       "Le moment où le Tribunal entend les parties."
+     ],
+     [
+      "Conciliation",
+      "Une rencontre pour trouver un accord. À l’audience, c’est le Tribunal qui décide."
+     ],
+     [
+      "Rétractation",
+      "Demander d’annuler une décision rendue en votre absence, pour une bonne raison."
+     ],
+     [
+      "Mandat de représentation",
+      "Un papier signé qui permet à quelqu’un de vous représenter."
      ]
     ]
    },
-   "verifie": "2026-12-26",
+   "verifie": "2026-12-27",
    "sources": [
     "tal-depot",
     "tal-frais",
     "tal-preparation",
     "tal-conciliation",
-    "tal-role"
+    "tal-role",
+    "tal-notification",
+    "tal-seance",
+    "tal-audience",
+    "tal-visioconference",
+    "tal-delai-decision",
+    "tal-contestation",
+    "tal-execution",
+    "tal-joindre",
+    "tal-bruit",
+    "educaloi-audience"
    ]
   },
   {
@@ -1455,121 +3661,603 @@
    "x": 290,
    "y": 300,
    "cote": "d",
-   "motsCles": "propriétaire fuite dégât travaux",
-   "question": "Qui doit réparer ?",
-   "definition": "Le propriétaire fait toutes les réparations nécessaires, sauf celles qui reviennent au locataire.",
+   "motsCles": "propriétaire, fuite, dégât, travaux, chauffage, froid, moisissure, coquerelles, punaises, mise en demeure, serrure, visite, entrer, urgence, peinture",
+   "question": "Qui doit réparer ?",
+   "definition": "Le propriétaire fait toutes les réparations nécessaires, sauf les petites, qui reviennent au locataire. Il doit garder le logement habitable.",
    "points": [
-    "S’il néglige une réparation urgente et nécessaire, comme une fuite grave, le locataire peut la faire faire à certaines conditions.",
-    "Le locataire prévient le propriétaire dès qu’il voit un bris important, urgent ou non. Il fait les petites réparations, comme changer une ampoule.",
-    "En hiver, on reconnaît en général qu’il doit faire au moins 21 °C environ dans un logement."
+    "Avertissez le propriétaire dès que vous voyez le bris. Prenez des photos.",
+    "Rien ne bouge ? Écrivez, puis envoyez une mise en demeure.",
+    "C’est urgent et personne ne répond ? Vous pouvez faire réparer, à certaines conditions.",
+    "Continuez de payer votre loyer."
    ],
    "reperes": {
     "preuves": "Les dates et les heures des appels, les messages, les photos et toutes les factures.",
-    "delai": "Prévenir le plus vite possible. Dans une mise en demeure, 10 jours pour régler le problème est considéré comme raisonnable.",
-    "contact": "Le propriétaire d’abord. Sans résultat, le Tribunal administratif du logement : 1 800 683-2245.",
+    "delai": "Avertir le plus vite possible. Dans une mise en demeure, 10 jours est un délai jugé raisonnable.",
+    "contact": "Le propriétaire d’abord. Sans résultat, le Tribunal administratif du logement : 1 800 683‑2245.",
     "cout": "Pour une réparation urgente, le propriétaire rembourse les dépenses raisonnables."
    },
    "complet": {
-    "etapes": [
-     "Prévenir le propriétaire tout de suite. Noter la date et l’heure, et prendre des photos.",
-     "Si rien ne bouge, écrire. Dire le problème, depuis quand il dure, ce qu’on demande et pour quand.",
-     "Envoyer ensuite une mise en demeure, avec une preuve de réception. Souvent, elle suffit à faire réagir.",
-     "Si c’est urgent et que le propriétaire ne fait rien ou ne répond pas, appeler une personne qualifiée. On s’en tient à l’essentiel, au coût le plus bas possible.",
-     "Remettre les factures au propriétaire. S’il refuse de rembourser, on peut retenir ce montant sur le loyer à venir.",
-     "Si ce n’est pas urgent, demander au Tribunal d’ordonner les travaux ou de baisser le loyer."
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "colonnes",
-      "titre": "Jusqu’où aller soi-même ?",
-      "sous": "Seulement si le propriétaire ne fait rien ou reste introuvable",
-      "colonnes": [
+      "titre": "Qui répare quoi",
+      "sous": "Vous ou le propriétaire",
+      "schemas": [
        {
-        "titre": "Urgent et nécessaire",
+        "type": "tableau",
+        "titre": "Le partage habituel",
+        "colonnes": [
+         "Le problème",
+         "Qui s’en occupe"
+        ],
         "lignes": [
          [
-          "Une fuite grave",
-          "Du toit ou de la tuyauterie."
+          "Toit, tuyaux, égout, électricité",
+          "Le propriétaire"
          ],
          [
-          "Une panne de chauffage",
-          "En hiver."
+          "Chauffage compris dans le loyer",
+          "Le propriétaire"
          ],
          [
-          "Un égout bloqué",
-          "Ou un défaut électrique."
+          "Serrure d’entrée brisée",
+          "Le propriétaire"
          ],
          [
-          "Une serrure brisée",
-          "Sur une porte d’accès au logement."
-         ]
-        ]
-       },
-       {
-        "titre": "Trop loin",
-        "lignes": [
-         [
-          "Refaire tout le toit",
-          "On répare seulement là où l’eau entre."
+          "Usure normale",
+          "Le propriétaire"
          ],
          [
-          "Changer toute la tuyauterie",
-          "On arrête la fuite."
+          "Ampoule à changer",
+          "Le locataire"
          ],
          [
-          "Remplacer le chauffage central",
-          "On le remet en marche."
+          "Petits trous et retouches de peinture",
+          "Le locataire, en général"
          ]
         ]
        }
+      ],
+      "faire": [
+       [
+        "Garder le logement propre",
+        "C’est votre part."
+       ],
+       [
+        "Signaler les problèmes, même petits",
+        "Si vous attendez trop, vous pouvez devoir payer une partie des dégâts."
+       ]
+      ],
+      "pieges": [
+       [
+        "Faire de gros changements sans permission",
+        "Abattre un mur, par exemple. Il faut remettre le logement comme avant à la fin."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Avertir le propriétaire",
+      "sous": "Le premier pas",
+      "texte": [
+       "Un message à copier et à adapter :",
+       "« Bonjour. Depuis le 3 février, l’eau coule sous l’évier de la cuisine. Voici deux photos. Pouvez-vous faire réparer d’ici vendredi ? Je suis à la maison après 17 h. »"
+      ],
+      "faire": [
+       [
+        "Appeler, puis écrire",
+        "L’appel va vite. L’écrit laisse une preuve."
+       ],
+       [
+        "Dire quatre choses",
+        "Le problème, la date où il a commencé, ce que vous demandez et pour quand."
+       ],
+       [
+        "Prendre des photos chaque semaine",
+        "Elles montrent si le problème s’aggrave."
+       ],
+       [
+        "Tenir un carnet",
+        "Date, heure, personne à qui vous avez parlé et réponse reçue."
+       ]
+      ],
+      "pieges": [
+       [
+        "Avertir seulement le concierge en passant",
+        "Écrivez aussi au propriétaire ou à son bureau."
+       ]
       ]
      },
      {
-      "type": "tableau",
-      "titre": "Quand le propriétaire veut entrer",
-      "colonnes": [
-       "La raison",
-       "Avis au locataire"
+      "titre": "La mise en demeure",
+      "sous": "La lettre qui fait souvent bouger",
+      "texte": [
+       "C’est une lettre officielle. Elle demande de régler un problème dans un délai précis. Vous pouvez l’écrire vous-même. Elle ne vous oblige pas à aller au Tribunal."
       ],
-      "lignes": [
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Quoi écrire",
+        "etapes": [
+         [
+          "En haut",
+          "Le lieu, la date, le nom et l’adresse du propriétaire, et la façon dont vous envoyez la lettre."
+         ],
+         [
+          "Le titre",
+          "« Mise en demeure » et « Sous toutes réserves »."
+         ],
+         [
+          "Le problème",
+          "Les faits et les dates, en quelques lignes."
+         ],
+         [
+          "Votre demande",
+          "Ce que vous voulez, et le délai. Dix jours est jugé raisonnable."
+         ],
+         [
+          "La suite",
+          "Vous irez au Tribunal si rien n’est fait."
+         ],
+         [
+          "À la fin",
+          "Vos coordonnées et votre signature."
+         ]
+        ]
+       }
+      ],
+      "faire": [
        [
-        "Une fuite importante ou un autre danger",
-        "Aucun"
+        "Rester bref et poli",
+        "Une page et demie au plus."
        ],
        [
-        "Une vérification ou des travaux simples",
-        "24 heures"
+        "L’envoyer avec une preuve de réception",
+        "Courrier recommandé, huissier, courriel avec accusé de réception, ou en main propre avec signature."
        ],
        [
-        "De gros travaux, sans départ ou avec un départ d’une semaine au plus",
-        "10 jours"
+        "Garder une copie",
+        "De la lettre et de la preuve."
+       ]
+      ],
+      "pieges": [
+       [
+        "Oublier le délai",
+        "Sans délai, il est plus difficile de montrer que le propriétaire a trop attendu."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "C’est urgent",
+      "sous": "Faire réparer soi-même",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "colonnes",
+        "titre": "Jusqu’où aller ?",
+        "colonnes": [
+         {
+          "titre": "Urgent et nécessaire",
+          "lignes": [
+           [
+            "Une fuite grave",
+            "Du toit ou de la tuyauterie."
+           ],
+           [
+            "Une panne de chauffage",
+            "En hiver."
+           ],
+           [
+            "Un égout bloqué",
+            "Ou un défaut électrique."
+           ],
+           [
+            "Une serrure brisée",
+            "Sur une porte d’accès au logement."
+           ]
+          ]
+         },
+         {
+          "titre": "Trop loin",
+          "lignes": [
+           [
+            "Refaire tout le toit",
+            "On répare seulement là où l’eau entre."
+           ],
+           [
+            "Changer toute la tuyauterie",
+            "On arrête la fuite."
+           ],
+           [
+            "Remplacer le chauffage central",
+            "On le remet en marche."
+           ]
+          ]
+         }
+        ],
+        "sous": "Seulement si le propriétaire ne fait rien ou reste introuvable"
+       },
+       {
+        "type": "etapes",
+        "titre": "Dans l’ordre",
+        "etapes": [
+         [
+          "Tout faire pour joindre le propriétaire",
+          "Notez chaque appel et gardez vos messages."
+         ],
+         [
+          "Appeler une personne qualifiée",
+          "Un plombier, un électricien, un technicien."
+         ],
+         [
+          "S’en tenir à l’essentiel",
+          "Au coût le plus bas possible."
+         ],
+         [
+          "Garder les factures et les pièces remplacées",
+          "Vous en aurez besoin pour être remboursé."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Danger immédiat : appeler le 911",
+        "Feu, odeur de gaz ou étincelles : sortez d’abord."
+       ]
+      ],
+      "pieges": [
+       [
+        "Réparer sans avoir averti",
+        "Vous pourriez payer la facture vous-même."
        ],
        [
-        "De gros travaux, avec un départ de plus d’une semaine",
-        "3 mois"
+        "Profiter de l’occasion pour améliorer",
+        "Le propriétaire rembourse le nécessaire, pas le confort en plus."
+       ]
+      ]
+     },
+     {
+      "titre": "Se faire rembourser",
+      "sous": "La seule somme qu’on peut retenir",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "calcul",
+        "titre": "L’exemple de Léa",
+        "lignes": [
+         [
+          "950 $",
+          "Son loyer"
+         ],
+         [
+          "− 240 $",
+          "Le technicien venu un samedi de février"
+         ],
+         [
+          "710 $",
+          "Le loyer du mois suivant"
+         ]
+        ],
+        "sous": "Un exemple inventé",
+        "note": "Le propriétaire ne répondait pas, et il a refusé de rembourser. Léa peut donc retenir 240 $."
+       }
+      ],
+      "faire": [
+       [
+        "Demander d’abord le remboursement par écrit",
+        "Joignez les factures."
+       ],
+       [
+        "Si le propriétaire refuse, retenir la somme sur le loyer",
+        "La loi le permet, sans autorisation du Tribunal, pour une réparation urgente et nécessaire."
+       ],
+       [
+        "Expliquer le calcul par écrit",
+        "Avec une copie des factures."
+       ]
+      ],
+      "pieges": [
+       [
+        "Arrêter de payer tout le loyer",
+        "Après trois semaines de retard, le propriétaire peut demander la fin du bail."
+       ],
+       [
+        "Retenir de l’argent pour un problème qui n’est pas urgent",
+        "Il faut alors passer par le Tribunal."
+       ]
+      ]
+     },
+     {
+      "titre": "Il fait froid",
+      "sous": "Le chauffage en hiver",
+      "texte": [
+       "La loi ne donne ni date ni température précise. On reconnaît en général qu’il doit faire au moins 21 °C environ dans un logement, l’hiver."
+      ],
+      "faire": [
+       [
+        "Noter la température",
+        "Dehors et dans chaque pièce, à la même heure, pendant quelques jours. Mesurez au centre de la pièce, à un mètre du sol."
+       ],
+       [
+        "Demander des chauffages d’appoint",
+        "Le propriétaire devrait en fournir si la réparation prend du temps."
+       ],
+       [
+        "Agir vite si c’est une panne",
+        "En hiver, un délai de 24 heures peut déjà être trop long."
+       ]
+      ],
+      "pieges": [
+       [
+        "Se chauffer avec un appareil fait pour l’extérieur",
+        "Un barbecue ou un réchaud de camping dans un logement peut tuer."
+       ],
+       [
+        "Croire à « on chauffe à partir du 15 octobre »",
+        "C’est la température dans le logement qui compte, pas la date."
+       ]
+      ]
+     },
+     {
+      "titre": "Moisissures et bestioles",
+      "sous": "Quand le logement devient malsain",
+      "texte": [
+       "Moisissures, coquerelles, punaises, souris : un logement peut devenir insalubre. Le propriétaire n’a pas le droit de louer un logement dangereux pour la santé ou la sécurité."
+      ],
+      "faire": [
+       [
+        "Avertir par écrit, avec photos",
+        "Tout de suite. Le problème s’étend vite."
+       ],
+       [
+        "Appeler le service d’inspection de votre municipalité",
+        "Le rapport est une très bonne preuve."
+       ],
+       [
+        "Joindre les preuves à votre demande au Tribunal",
+        "Si elles montrent clairement un logement impropre, l’audience a lieu dans les dix jours ouvrables."
+       ],
+       [
+        "Des symptômes ?",
+        "Appelez Info-Santé, 811."
+       ]
+      ],
+      "pieges": [
+       [
+        "Partir sans avertir",
+        "Vous devrez encore le loyer. Avertissez avant, ou dans les 10 jours après votre départ."
+       ]
+      ],
+      "liens": [
+       [
+        "L:salubrite",
+        "Moisissures, insectes et départ d’un logement dangereux."
+       ]
+      ]
+     },
+     {
+      "titre": "Quand le propriétaire veut entrer",
+      "sous": "Vos droits et les siens",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "L’avis à vous donner",
+        "colonnes": [
+         "La raison",
+         "Avis",
+         "Heures"
+        ],
+        "lignes": [
+         [
+          "Fuite ou autre urgence",
+          "Aucun",
+          "En tout temps"
+         ],
+         [
+          "Vérifier l’état du logement",
+          "24 heures",
+          "De 9 h à 21 h"
+         ],
+         [
+          "Faire des travaux simples",
+          "24 heures",
+          "De 7 h à 19 h"
+         ],
+         [
+          "Visite d’un acheteur",
+          "24 heures",
+          "De 9 h à 21 h"
+         ],
+         [
+          "Visite d’un nouveau locataire",
+          "À convenir, après votre avis de départ",
+          "De 9 h à 21 h"
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Demander que le propriétaire soit présent",
+        "Vous pouvez l’exiger pendant une visite."
+       ],
+       [
+        "Proposer un autre moment",
+        "Une entente règle presque tout."
+       ]
+      ],
+      "pieges": [
+       [
+        "Changer la serrure",
+        "C’est interdit sans l’accord de l’autre. Pour vous comme pour le propriétaire."
+       ],
+       [
+        "Refuser une réparation urgente",
+        "Vous devez la laisser faire."
+       ]
+      ]
+     },
+     {
+      "titre": "De gros travaux",
+      "sous": "Rénover pendant que vous habitez là",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "L’avis écrit du propriétaire",
+        "colonnes": [
+         "Votre départ",
+         "L’avis"
+        ],
+        "lignes": [
+         [
+          "Pas de départ, ou une semaine au plus",
+          "10 jours avant les travaux"
+         ],
+         [
+          "Un départ de plus d’une semaine",
+          "3 mois avant le départ"
+         ]
+        ],
+        "note": "L’avis dit quels travaux, quand ils commencent et combien de temps ils durent. S’il faut partir, il donne aussi la durée et la somme offerte pour vos dépenses."
+       }
+      ],
+      "avantages": [
+       "Vous avez le droit de revenir après les travaux, au même loyer jusqu’à la fin du bail.",
+       "Le propriétaire paie les dépenses raisonnables de votre départ temporaire : déménagement, entreposage, loyer en plus.",
+       "Le logement doit vous être remis propre."
+      ],
+      "faire": [
+       [
+        "Répondre dans les 10 jours si on vous demande de partir",
+        "Dites si vous acceptez ou non."
+       ],
+       [
+        "Contester des conditions abusives",
+        "Vous avez 10 jours pour vous adresser au Tribunal."
+       ],
+       [
+        "Garder toutes vos factures",
+        "Si la somme offerte ne suffit pas, le surplus raisonnable est remboursé."
+       ]
+      ],
+      "pieges": [
+       [
+        "Signer la fin du bail « pour les travaux »",
+        "Un départ pour travaux est temporaire."
+       ],
+       [
+        "Ne pas répondre",
+        "Cela compte comme un refus de partir. Le propriétaire peut alors aller au Tribunal."
+       ]
+      ],
+      "liens": [
+       [
+        "L:reprise-et-eviction",
+        "Si on veut vous faire partir pour de bon."
+       ]
+      ]
+     },
+     {
+      "titre": "Rien ne bouge",
+      "sous": "Ce que le Tribunal peut faire",
+      "paires": [
+       [
+        "Ordonner les travaux",
+        "Le propriétaire doit les faire. S’il refuse, il risque l’outrage au tribunal."
+       ],
+       [
+        "Baisser le loyer",
+        "Pour la période où le logement ne valait pas son prix."
+       ],
+       [
+        "Accorder une somme",
+        "Pour ce que vous avez perdu ou subi."
+       ],
+       [
+        "Mettre fin au bail",
+        "Si le problème est assez grave."
+       ],
+       [
+        "Permettre de déposer le loyer au Tribunal",
+        "Vous payez, mais le propriétaire ne reçoit pas l’argent tout de suite. Avertissez-le par écrit 10 jours avant de le demander."
+       ]
+      ],
+      "faire": [
+       [
+        "Expliquer le danger dans la demande",
+        "Un risque pour la santé ou la sécurité la rend urgente."
+       ],
+       [
+        "Joindre la mise en demeure et les photos",
+        "Avec le carnet de vos appels."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre la fin du bail",
+        "Plus le temps passe, plus les preuves se perdent."
+       ]
+      ],
+      "liens": [
+       [
+        "L:tribunal-du-logement",
+        "Déposer une demande, étape par étape."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "Selon le problème",
+      "paires": [
+       [
+        "Danger immédiat",
+        "911."
+       ],
+       [
+        "Vos droits",
+        "Tribunal administratif du logement : 1 800 683‑2245."
+       ],
+       [
+        "Logement malsain",
+        "Le service d’inspection de votre municipalité."
+       ],
+       [
+        "De l’aide pour écrire ou agir",
+        "Regroupement des comités logement : 1 866 521‑7114."
+       ]
+      ],
+      "liens": [
+       [
+        "L:comites-logement",
+        "Trouver le comité de sa région."
        ]
       ]
      }
     ],
-    "exemple": "Un samedi de février, le chauffage de Léa tombe en panne. Léa appelle trois fois le propriétaire et note les heures. Sans réponse, elle fait venir un technicien, qui remet le chauffage en marche pour 240 $. Le propriétaire refuse de rembourser. Léa retient 240 $ sur le loyer suivant et garde la facture.",
-    "confondre": [
-     [
-      "Retenir une dépense et cesser de payer",
-      "On peut retenir le montant d’une réparation urgente déjà payée. Mais ne plus payer son loyer pour protester peut mener à la fin du bail."
-     ],
-     [
-      "Réparation urgente et travaux majeurs",
-      "La première règle un problème. Les seconds améliorent le logement, comme refaire la cuisine. Ils ne permettent pas d’augmenter le loyer avant la fin du bail."
-     ]
-    ],
     "mots": [
      [
       "Mise en demeure",
-      "Une lettre officielle qui demande de régler un problème dans un délai précis. Elle ne force pas à aller au Tribunal."
+      "Une lettre officielle qui demande de régler un problème dans un délai précis."
      ],
      [
       "Travaux majeurs",
       "Des réparations ou des améliorations importantes, qui donnent plus de valeur au logement."
+     ],
+     [
+      "Impropre à l’habitation",
+      "Se dit d’un logement dangereux pour la santé ou la sécurité."
+     ],
+     [
+      "Diminution de loyer",
+      "Une baisse accordée par le Tribunal quand le logement n’offre pas ce qui est promis."
+     ],
+     [
+      "Dépôt de loyer",
+      "Payer son loyer au Tribunal plutôt qu’au propriétaire, avec une autorisation."
      ]
     ]
    },
@@ -1582,7 +4270,11 @@
     "tal-travaux",
     "tal-acces",
     "loyer",
-    "educaloi-locataires"
+    "educaloi-locataires",
+    "tal-insalubrite",
+    "tal-depot-loyer",
+    "educaloi-obligations",
+    "panne-monoxyde"
    ]
   },
   {

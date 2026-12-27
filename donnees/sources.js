@@ -2374,5 +2374,929 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/emploi/informer-metier-profession/ordres-professionnels/porter-plainte-contre-membre-ordre/poursuites",
   "relue": true
+ },
+ "carte-fonctionnement": {
+  "titre": "Comment fonctionne une carte de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/cartes-credit/fonctionne-carte-credit.html",
+  "relue": true
+ },
+ "carte-choisir": {
+  "titre": "Choisir une carte de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/cartes-credit/choisir-carte-credit.html",
+  "relue": true
+ },
+ "carte-regler": {
+  "titre": "Régler sa carte de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/cartes-credit/regler-carte-credit.html",
+  "relue": true
+ },
+ "opc-carte-conseils": {
+  "titre": "Avant de demander une carte ou une marge de crédit",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/carte-marge-credit/conseils",
+  "relue": true
+ },
+ "opc-carte-paiement": {
+  "titre": "Cartes et marges de crédit : paiement",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/carte-marge-credit/paiement",
+  "relue": true
+ },
+ "opc-carte-frais": {
+  "titre": "Cartes et marges de crédit : frais et taux",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/carte-marge-credit/frais-taux-credit",
+  "relue": true
+ },
+ "opc-carte-releve": {
+  "titre": "Relevé mensuel d’une carte ou d’une marge",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/carte-marge-credit/etat-compte",
+  "relue": true
+ },
+ "opc-carte-modification": {
+  "titre": "Carte ou marge : modification du contrat",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/carte-marge-credit/demande/modification",
+  "relue": true
+ },
+ "opc-plan-financement": {
+  "titre": "Plan de financement",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/plan-financement",
+  "relue": true
+ },
+ "marge-credit": {
+  "titre": "Prêts et marges de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/prets/prets-marges-credit.html",
+  "relue": true
+ },
+ "pret-personnel": {
+  "titre": "Prêts personnels",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/prets/prets-personnels.html",
+  "relue": true
+ },
+ "pret-auto-risques": {
+  "titre": "Financer une auto : les risques",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/prets/financer-auto/risques.html",
+  "relue": true
+ },
+ "pret-salaire": {
+  "titre": "Prêts sur salaire",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/prets/prets-sur-salaire.html",
+  "relue": true
+ },
+ "opc-pret-conseils": {
+  "titre": "Avant d’emprunter",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/pret-argent/conseils",
+  "relue": true
+ },
+ "opc-pret-remboursement": {
+  "titre": "Remboursement du prêt",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/pret-argent/remboursement",
+  "relue": true
+ },
+ "opc-pret-annulation": {
+  "titre": "Modifier ou annuler un contrat de prêt d’argent",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/pret-argent/contrat/modifier-annuler-contrat",
+  "relue": true
+ },
+ "opc-pret-courtier": {
+  "titre": "Courtiers en crédit",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/pret-argent/autre-sujet/courtier-en-credit",
+  "relue": true
+ },
+ "opc-cout-eleve": {
+  "titre": "Avant de conclure un contrat de crédit à coût élevé",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/credit-cout-eleve/conseils",
+  "relue": true
+ },
+ "opc-reglement-dettes": {
+  "titre": "Avant de traiter avec un commerçant de règlement de dettes",
+  "organisme": "Office de la protection du consommateur",
+  "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/credit-recouvrement-finance/reglement-dettes/conseils",
+  "relue": true
+ },
+ "cote-ameliorer": {
+  "titre": "Améliorer sa cote de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dossier-pointage-credit/ameliorer-cote-credit.html",
+  "relue": true
+ },
+ "dossier-commander": {
+  "titre": "Obtenir son dossier et sa cote de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dossier-pointage-credit/commander-dossier-credit.html",
+  "relue": true
+ },
+ "dossier-duree": {
+  "titre": "Renseignements au dossier de crédit",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dossier-pointage-credit/information-dossier-credit.html",
+  "relue": true
+ },
+ "dettes-rembourser": {
+  "titre": "Rembourser ses dettes",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dettes/rembourser-dettes.html",
+  "relue": true
+ },
+ "dettes-consolidation": {
+  "titre": "Consolidation de dettes",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dettes/consolidation-dettes.html",
+  "relue": true
+ },
+ "ae-reguliere": {
+  "titre": "Assurance-emploi régulière",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-reguliere.html",
+  "relue": true
+ },
+ "ae-admissible": {
+  "titre": "Assurance-emploi : êtes-vous admissible ?",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-reguliere/admissibilite.html",
+  "relue": true
+ },
+ "ae-montant": {
+  "titre": "Assurance-emploi : le montant",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-reguliere/montant-prestation.html",
+  "relue": true
+ },
+ "ae-demande": {
+  "titre": "Assurance-emploi : présenter une demande",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-reguliere/demande.html",
+  "relue": true
+ },
+ "ae-apres": {
+  "titre": "Assurance-emploi : après la demande",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-reguliere/apres-demande.html",
+  "relue": true
+ },
+ "ae-pendant": {
+  "titre": "Assurance-emploi : pendant les prestations",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-reguliere/pendant-que-vous-recevez.html",
+  "relue": true
+ },
+ "ae-mesures": {
+  "titre": "Assurance-emploi : mesures temporaires",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/mesures-temporaires-pour-conditions-economiques-majeures.html",
+  "relue": true
+ },
+ "ae-depart": {
+  "titre": "Assurance-emploi : départ volontaire",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/emploi-developpement-social/programmes/assurance-emploi/ae-liste/depart-volontaire.html",
+  "relue": true
+ },
+ "ae-inconduite": {
+  "titre": "Assurance-emploi : inconduite",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/emploi-developpement-social/programmes/assurance-emploi/ae-liste/perte-emploi-inconduite.html",
+  "relue": true
+ },
+ "ae-revision": {
+  "titre": "Assurance-emploi : faire réviser une décision",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-revision-decision.html",
+  "relue": true
+ },
+ "ae-maladie": {
+  "titre": "Assurance-emploi : prestations de maladie",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-maladie.html",
+  "relue": true
+ },
+ "ae-maladie-admissible": {
+  "titre": "Prestations de maladie : êtes-vous admissible ?",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-maladie/admissibilite.html",
+  "relue": true
+ },
+ "ae-coordonnees": {
+  "titre": "Assurance-emploi : nous joindre",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/emploi-developpement-social/ministere/coordonnees/assurance-emploi-individus.html",
+  "relue": true
+ },
+ "aide-sociale-demande": {
+  "titre": "Aide sociale : faire une demande",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere/demande-aide-financiere-dernier-recours",
+  "relue": true
+ },
+ "aide-sociale-montants": {
+  "titre": "Aide sociale : montants des prestations",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere/montants-dates-versements-prestations/montant-prestation-reguliere/montants-prestations-programme-aide-sociale",
+  "relue": true
+ },
+ "aide-sociale-calcul": {
+  "titre": "Aide sociale : calcul de la prestation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere/montants-dates-versements-prestations/calcul-prestation",
+  "relue": true
+ },
+ "aide-sociale-programme": {
+  "titre": "Programmes d’aide sociale et de solidarité sociale",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere/presentation-programmes-aide-financiere/programme-aide-sociale-programme-solidarite-sociale",
+  "relue": true
+ },
+ "aide-sociale-droits": {
+  "titre": "Aide sociale : droits, recours et obligations",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere/droits-recours-obligations",
+  "relue": true
+ },
+ "aide-sociale-revision": {
+  "titre": "Aide sociale : demander une révision",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere/consulter-modifier-informations-dossier/demande-revision-reexamen-administratif",
+  "relue": true
+ },
+ "aide-emploi-services": {
+  "titre": "Services d’aide à l’emploi",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/emploi/trouver-emploi-stage/programmes/integrer-emploi/services",
+  "relue": true
+ },
+ "aide-emploi-demande": {
+  "titre": "Demander des services d’aide à l’emploi",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/emploi/demande-information-services-aide-emploi",
+  "relue": true
+ },
+ "aide-alimentaire": {
+  "titre": "Où trouver de l’aide alimentaire",
+  "organisme": "Banques alimentaires du Québec",
+  "url": "https://banquesalimentaires.org/en/help/",
+  "relue": false
+ },
+ "budget-faire": {
+  "titre": "Faire un budget",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/faire-budget.html",
+  "relue": true
+ },
+ "budget-urgence": {
+  "titre": "Établir un fonds d’urgence",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/epargnes-investissements/etablir-fonds-durgence.html",
+  "relue": true
+ },
+ "budget-frais-modiques": {
+  "titre": "Comptes à frais modiques et sans frais",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/activites-bancaires/comptes-bancaires/frais-modiques-sans-frais.html",
+  "relue": true
+ },
+ "budget-dettes": {
+  "titre": "Limiter ses dettes",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/dettes/limiter-dettes.html",
+  "relue": true
+ },
+ "epargne-objectifs": {
+  "titre": "Objectifs d’épargne et d’investissement",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/epargnes-investissements/objectifs-epargne-investissement.html",
+  "relue": true
+ },
+ "assurance-depots": {
+  "titre": "Assurance-dépôts",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/activites-bancaires/assurance-depots.html",
+  "relue": true
+ },
+ "plafonds-regimes": {
+  "titre": "Plafonds du CELI et du REER",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/administrateurs-regimes-enregistres/fesp/plafonds-cd-reer-rpdb-celi-mgap.html",
+  "relue": true
+ },
+ "celi-excedent": {
+  "titre": "CELI : cotisations en trop",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/cotiser/en-trop.html",
+  "relue": true
+ },
+ "celi-retrait": {
+  "titre": "CELI : retirer de l’argent",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/retirer.html",
+  "relue": true
+ },
+ "celi-droits": {
+  "titre": "CELI : calculer ses droits",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/cotiser/calculer-droits.html",
+  "relue": true
+ },
+ "reer-dates": {
+  "titre": "REER : dates importantes",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/dates-importantes-reer-reei-reep.html",
+  "relue": true
+ },
+ "reer-excedent": {
+  "titre": "REER : cotisations en trop",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/cotiser-a-reer-a-rpac-a/consequences-cotisations-excedentaires-a-votre-reer-rpac.html",
+  "relue": true
+ },
+ "reer-retenue": {
+  "titre": "REER : impôt retenu au retrait",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/faire-retrait/taux-retenue.html",
+  "relue": true
+ },
+ "celiapp-ouvrir": {
+  "titre": "CELIAPP : ouvrir un compte",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/ouvrir-vos-celiapp.html",
+  "relue": true
+ },
+ "celiapp-cotiser": {
+  "titre": "CELIAPP : cotiser",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/cotiser-un-celiapp.html",
+  "relue": true
+ },
+ "celiapp-retrait": {
+  "titre": "CELIAPP : retirer de l’argent",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/retraits-transferts-vos-celiapp.html",
+  "relue": true
+ },
+ "reee-subvention": {
+  "titre": "REEE : subvention pour l’épargne-études",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/regime-enregistre-epargne-etudes-reee/programmes-canadiens-epargne-etudes-pcee/subvention-canadienne-epargne-etudes-scee.html",
+  "relue": true
+ },
+ "reee-bon": {
+  "titre": "REEE : Bon d’études canadien",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/regime-enregistre-epargne-etudes-reee/programmes-canadiens-epargne-etudes-pcee/etudes-canadien.html",
+  "relue": true
+ },
+ "reee-cotisations": {
+  "titre": "REEE : cotisations",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/regime-enregistre-epargne-etudes-reee/cotisations-a-reee.html",
+  "relue": true
+ },
+ "impots-tranches": {
+  "titre": "Taux et tranches d’imposition fédéraux",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/taux-imposition-tranches-revenu/annee-en-cours.html",
+  "relue": true
+ },
+ "impots-parametres-quebec": {
+  "titre": "Paramètres du régime d’imposition des particuliers, 2027 (PDF)",
+  "organisme": "Ministère des Finances du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTFR_RegimeImpot2027.pdf",
+  "relue": true
+ },
+ "impots-production": {
+  "titre": "Dates limites de production",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/dates-importantes-particuliers/dates-limites-production-declaration-revenus.html",
+  "relue": true
+ },
+ "impots-penalite": {
+  "titre": "Pénalité pour production tardive",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/interets-penalites/penalite-production-tardive.html",
+  "relue": true
+ },
+ "impots-conserver": {
+  "titre": "Combien de temps garder ses documents",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/combien-temps-devez-vous-conserver-vos-dossiers-impot-revenu.html",
+  "relue": true
+ },
+ "impots-prestations": {
+  "titre": "Prestations pour enfants et familles",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/services/impots/prestations-pour-enfants-et-familles.html",
+  "relue": true
+ },
+ "impots-indexation": {
+  "titre": "Montants des prestations et indexation",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/foire-questions-particuliers/rajustement-montants-fonction-indexation-impot-particuliers-prestations.html",
+  "relue": true
+ },
+ "impots-ace": {
+  "titre": "Allocation canadienne pour enfants : montants",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/allocation-canadienne-enfants/combien-recevoir.html",
+  "relue": true
+ },
+ "impots-ace-versements": {
+  "titre": "Allocation canadienne pour enfants : continuer à la recevoir",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/allocation-canadienne-enfants/recevoir-versements.html",
+  "relue": true
+ },
+ "impots-benevoles": {
+  "titre": "Comptoirs d’impôts gratuits",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/programme-communautaire-benevoles-matiere-impot/besoin-coup-main-remplir-votre-declaration-revenus.html",
+  "relue": true
+ },
+ "impots-entente": {
+  "titre": "Entente de paiement avec l’ARC",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/paiements/paiements-arc/entente-paiement.html",
+  "relue": true
+ },
+ "impots-opposition": {
+  "titre": "Présenter une opposition à l’ARC",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/services/a-propos-agence-revenu-canada-arc/plaintes-differends/presenter-opposition-appel-rpcae-ministre.html",
+  "relue": true
+ },
+ "impots-fraude": {
+  "titre": "Reconnaître une arnaque",
+  "organisme": "Agence du revenu du Canada",
+  "url": "https://www.canada.ca/fr/agence-revenu/organisation/arnaques-fraudes/reconnaitre-arnaque.html",
+  "relue": true
+ },
+ "educaloi-assurance-emploi": {
+  "titre": "L’assurance-emploi",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/lassurance-emploi/",
+  "relue": true
+ },
+ "educaloi-fin-emploi": {
+  "titre": "Fin d’emploi : comprendre les indemnités et le préavis",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/fin-emploi-comprendre-indemnites-preavis/",
+  "relue": true
+ },
+ "numeros-211-811-911": {
+  "titre": "Quand utiliser le 911, le 811 et le 211",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/securite-situations-urgence/urgence-9-1-1/quand-et-comment-utiliser-le-911-au-quebec",
+  "relue": true
+ },
+ "intimidation-definition": {
+  "titre": "À propos de l’intimidation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/intimidation/a-propos",
+  "relue": true
+ },
+ "cyberintimidation": {
+  "titre": "Cyberintimidation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/intimidation/cyberintimidation",
+  "relue": true
+ },
+ "intimidation-aide": {
+  "titre": "Ressources d’aide en cas d’intimidation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/intimidation/ressources/aide",
+  "relue": true
+ },
+ "pret-guide": {
+  "titre": "Une aide à votre portée : guide des prêts et bourses 2026-2027 (PDF)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/aide-financiere-aux-etudes/prets-bourses/annee-en-cours/aide-votre-portee.pdf",
+  "relue": true
+ },
+ "pret-rembourser": {
+  "titre": "Rembourser son prêt étudiant",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/remboursement/rembourser-pret",
+  "relue": true
+ },
+ "pret-recouvrement": {
+  "titre": "Service du recouvrement de l’aide financière aux études",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/remboursement/service-recouvrement",
+  "relue": true
+ },
+ "pret-trop-verse": {
+  "titre": "Aide versée en trop",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/remboursement/aide-versee-en-trop",
+  "relue": true
+ },
+ "bourses-parcours": {
+  "titre": "Bourses Parcours",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/bourses-parcours-mobilite-etudiante",
+  "relue": true
+ },
+ "bourses-perspective": {
+  "titre": "Bourses Perspective Québec",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/bourses-perspective",
+  "relue": true
+ },
+ "bourses-stagiaires": {
+  "titre": "Bourses de soutien pour les stagiaires",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/bourses-soutien-stagiaires",
+  "relue": true
+ },
+ "allocation-besoins": {
+  "titre": "Allocation pour besoins particuliers, adultes",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/aide-financiere-aux-etudes/allocation-besoins-particuliers-adultes",
+  "relue": true
+ },
+ "eleves-hdaa": {
+  "titre": "Élèves handicapés ou en difficulté",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/ressources-outils-reseau-scolaire/eleves-handicapes-difficultes-adaptation-apprentissage",
+  "relue": true
+ },
+ "tal-audience": {
+  "titre": "Déroulement d’une audience",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/audience/deroulement-d-une-audience",
+  "relue": true
+ },
+ "tal-visioconference": {
+  "titre": "Audience par visioconférence",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/audience/audience-par-visioconference",
+  "relue": true
+ },
+ "tal-contestation": {
+  "titre": "Contestation d’une décision",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/decision/contestation-d-une-decision",
+  "relue": true
+ },
+ "tal-execution": {
+  "titre": "Exécution d’une décision",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/decision/execution-d-une-decision",
+  "relue": true
+ },
+ "tal-delai-decision": {
+  "titre": "Délai pour rendre une décision",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/decision/delai-pour-rendre-une-decision",
+  "relue": true
+ },
+ "tal-notification": {
+  "titre": "Notification d’une demande à l’autre partie",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/depot-d-une-demande/notification-d-une-demande-a-l-autre-partie",
+  "relue": true
+ },
+ "tal-seance": {
+  "titre": "Déroulement de la conciliation",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/conciliation-entre-locateur-et-locataire/deroulement-de-la-conciliation",
+  "relue": true
+ },
+ "tal-joindre": {
+  "titre": "Nous joindre",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/nous-joindre",
+  "relue": true
+ },
+ "tal-depot-loyer": {
+  "titre": "Dépôt de loyer",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/etre-locataire/depot-de-loyer",
+  "relue": true
+ },
+ "tal-bruit": {
+  "titre": "Bruit",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/le-logement/bruit",
+  "relue": true
+ },
+ "tal-non-merci": {
+  "titre": "Aide-mémoire : Merci, mais non merci. Je reste ici.",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/actualites/detail?code=merci-non-merci",
+  "relue": true
+ },
+ "tal-bail-distance": {
+  "titre": "Conclure un bail sans se rencontrer",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/conclure-un-bail-sans-se-rencontrer",
+  "relue": true
+ },
+ "tal-resiliation-hlm": {
+  "titre": "Résiliation : attribution d’un logement à loyer modique",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/resiliation-d-un-bail/attribution-d-un-logement-a-loyer-modique",
+  "relue": true
+ },
+ "tal-resiliation-violence": {
+  "titre": "Résiliation : violence conjugale, sexuelle ou envers un enfant",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/resiliation-d-un-bail/violence-conjugale-violence-sexuelle-ou-violence-envers-un-enfant",
+  "relue": true
+ },
+ "tal-outil": {
+  "titre": "Outil de calcul 2026",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/calcul-pour-l-augmentation-de-loyer",
+  "relue": true
+ },
+ "tal-formulaire-rn": {
+  "titre": "Renseignements nécessaires à la fixation du loyer",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/reconduction-du-bail-et-fixation-de-loyer/renseignements-necessaires-a-la-fixation-du-loyer",
+  "relue": true
+ },
+ "tal-modifications": {
+  "titre": "Modifications réglementaires, décembre 2025 (PDF)",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/sites/all/themes/rdl/assets/img/Modifications-reglementaires.pdf",
+  "relue": true
+ },
+ "droits-locataires": {
+  "titre": "Droits et obligations des locateurs et des locataires",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/droits-et-obligations-des-locateurs-et-des-locataires",
+  "relue": true
+ },
+ "logement-aide-memoire": {
+  "titre": "Aide-mémoire pour la recherche d’un logement permanent (PDF)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/immigration/publications/fr/DOC_Aide_memoire_logement.pdf",
+  "relue": true
+ },
+ "cdpdj-faq-logement": {
+  "titre": "Foire aux questions : logement, locataires",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/foire-aux-questions/logement-locataires",
+  "relue": true
+ },
+ "fraude-logement": {
+  "titre": "Fraudes liées au logement : pas de place à l’erreur (2018)",
+  "organisme": "Bureau de la concurrence du Canada",
+  "url": "https://www.canada.ca/fr/bureau-concurrence/nouvelles/2018/08/fraudes-liees-au-logement-pas-de-place-a-lerreur.html",
+  "relue": true
+ },
+ "educaloi-avant-bail": {
+  "titre": "À savoir avant de signer un bail",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/a-savoir-avant-de-signer-un-bail/",
+  "relue": true
+ },
+ "educaloi-bail": {
+  "titre": "Le bail de logement",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-bail/",
+  "relue": true
+ },
+ "educaloi-obligations": {
+  "titre": "Les obligations du locataire",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/les-obligations-du-locataire/",
+  "relue": true
+ },
+ "educaloi-audience": {
+  "titre": "Se préparer pour une audience au Tribunal administratif du logement",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/se-preparer-pour-une-audience-au-tribunal-administratif-du-logement/",
+  "relue": true
+ },
+ "panne-monoxyde": {
+  "titre": "Que faire en cas de panne de courant ?",
+  "organisme": "Société d’habitation du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/espace-partenaires-informations-habitation/expertise-technique-habitation/fiches-dinformation-technique/que-faire-en-cas-de-panne-de-courant-partenaires-en-habitation",
+  "relue": true
+ },
+ "delais-civils": {
+  "titre": "Délais dans le cadre d’une poursuite civile",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/systeme-judiciaire/processus-judiciaire/proces-civil/delais",
+  "relue": true
+ },
+ "delai-poursuite": {
+  "titre": "Délai pour déposer une poursuite (prescription)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/systeme-judiciaire/processus-judiciaire/proces-civil/delai-deposer-poursuite-prescription",
+  "relue": true
+ },
+ "etapes-civil": {
+  "titre": "Étapes d’un procès civil",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/systeme-judiciaire/processus-judiciaire/proces-civil/etapes-proces-civil",
+  "relue": true
+ },
+ "agir-seul": {
+  "titre": "Agir seul devant la cour",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/systeme-judiciaire/processus-judiciaire/agir-seul-devant-cour",
+  "relue": true
+ },
+ "payer-amende": {
+  "titre": "Payer une amende",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/infractions-et-amendes/paiement-amende",
+  "relue": true
+ },
+ "mediation-prd": {
+  "titre": "Médiation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/modes-prevention-reglement-differends/mediation",
+  "relue": true
+ },
+ "educaloi-prescription": {
+  "titre": "La prescription",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/la-prescription/",
+  "relue": true
+ },
+ "educaloi-demeure-recue": {
+  "titre": "Vous avez reçu une lettre de mise en demeure : que faire ?",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/vous-avez-recu-une-lettre-de-mise-en-demeure-que-faire/",
+  "relue": true
+ },
+ "educaloi-avocat": {
+  "titre": "La représentation par avocat",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/la-representation-par-avocat/",
+  "relue": true
+ },
+ "educaloi-rdv-aide": {
+  "titre": "Préparer son rendez-vous à l’aide juridique",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/preparer-son-rendez-vous-a-laide-juridique/",
+  "relue": true
+ },
+ "educaloi-proposition": {
+  "titre": "La proposition de consommateur",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/la-proposition-de-consommateur/",
+  "relue": true
+ },
+ "educaloi-faillite": {
+  "titre": "La faillite personnelle",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/la-faillite-personnelle/",
+  "relue": true
+ },
+ "educaloi-uniforme": {
+  "titre": "L’uniforme, les repas, la pause-café et le repos",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/luniforme-les-repas-la-pause-cafe-et-le-repos-hebdomadaire/",
+  "relue": true
+ },
+ "educaloi-formation": {
+  "titre": "Être payé pour être formé",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/etre-paye-pour-etre-forme/",
+  "relue": true
+ },
+ "educaloi-feries": {
+  "titre": "Les jours fériés",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/les-conges-feries/",
+  "relue": true
+ },
+ "educaloi-vacances": {
+  "titre": "Les vacances annuelles",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/les-vacances-annuelles/",
+  "relue": true
+ },
+ "educaloi-erreurs-travail": {
+  "titre": "Erreurs au travail : qui doit payer ?",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/erreurs-au-travail-au-quebec-qui-doit-payer/",
+  "relue": true
+ },
+ "cnesst-plainte-salaire": {
+  "titre": "Plainte pour un salaire impayé (en anglais)",
+  "organisme": "CNESST",
+  "url": "https://www.cnesst.gouv.qc.ca/en/client-services/complaints-recourses/labour-standards-complaints/wage-complaint",
+  "relue": false
+ },
+ "cnesst-violence": {
+  "titre": "Absences : victimes de violence conjugale ou sexuelle (en anglais)",
+  "organisme": "CNESST",
+  "url": "https://www.cnesst.gouv.qc.ca/en/working-conditions/leave/specific-situations/victims-domestic-or-sexual-violence",
+  "relue": false
+ },
+ "cnesst-victimes": {
+  "titre": "Absences : victimes d’un acte criminel (en anglais)",
+  "organisme": "CNESST",
+  "url": "https://www.cnesst.gouv.qc.ca/en/working-conditions/leave/specific-situations/victims-crime",
+  "relue": false
+ },
+ "protection-salaries": {
+  "titre": "Programme de protection des salariés",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/emploi-developpement-social/services/protection-salaries/employe.html",
+  "relue": true
+ },
+ "plainte-federale": {
+  "titre": "Normes du travail fédérales : critères et délais des plaintes",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/emplois/milieu-travail/normes-travail-federales/criteres-admissibilite.html",
+  "relue": true
+ },
+ "emplois-federaux": {
+  "titre": "Milieux de travail sous réglementation fédérale",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/emplois/milieu-travail/milieux-reglementation-federale.html",
+  "relue": true
+ },
+ "travailleurs-vulnerables": {
+  "titre": "Permis ouvert pour les travailleurs vulnérables",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/travailler-canada/instructions-speciales/travailleurs-vulnerables/admissibilite.html",
+  "relue": true
+ },
+ "victimes-810": {
+  "titre": "Demander un « 810 » ou un « 810.03 »",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/violence-conjugale/810",
+  "relue": true
+ },
+ "victimes-temoigner": {
+  "titre": "Témoigner à la cour comme personne victime",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/temoigner-cour",
+  "relue": true
+ },
+ "victimes-detention": {
+  "titre": "Détention et mise en liberté de la personne accusée",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/participation-processus-judiciaire-criminel/detention-suspect-durant-procedures-judiciaires",
+  "relue": true
+ },
+ "victimes-declaration": {
+  "titre": "Déclaration de la victime",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/participation-processus-judiciaire-criminel/declaration-victime",
+  "relue": true
+ },
+ "victimes-remboursement": {
+  "titre": "Remboursement des dépenses liées aux rencontres avec le procureur",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/participation-processus-judiciaire-criminel/remboursement-depenses-rencontres-procureurs-victimes",
+  "relue": true
+ },
+ "victimes-centre-designe": {
+  "titre": "Examens à faire après une agression sexuelle",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/examens-medicaux-a-faire-apres-agression-sexuelle",
+  "relue": true
+ },
+ "victimes-securite": {
+  "titre": "Sécurité de la personne victime",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/mesures-protection-securite",
+  "relue": true
+ },
+ "victimes-mesures-temoignage": {
+  "titre": "Mesures d’aide au témoignage",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/temoigner-cour/mesures-aide-temoignage",
+  "relue": true
+ },
+ "victimes-adresse": {
+  "titre": "Demander la confidentialité de son adresse",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/mesures-protection-securite/demande-confidentialite-adresse",
+  "relue": true
+ },
+ "victimes-accusations": {
+  "titre": "Analyse du dossier et accusations",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/participation-processus-judiciaire-criminel/analyse-rapport-enquete-accusations",
+  "relue": true
+ },
+ "victimes-civil": {
+  "titre": "Demander une ordonnance de protection civile",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/mesures-protection-securite/demander-ordonnance-protection-civile",
+  "relue": true
  }
 };

@@ -401,101 +401,483 @@
    "x": 120,
    "y": 250,
    "cote": "d",
-   "motsCles": "garderie CPE place 0-5 liste d’attente inscription",
-   "question": "Où faire la demande ?",
-   "definition": "Les demandes de place passent par le Portail d’inscription aux services de garde, qui a remplacé La Place 0-5.",
+   "motsCles": "garderie, CPE, place 0-5, liste d’attente, inscription, milieu familial, tarif, visite, bébé, portail",
+   "question": "Comment trouver une place en garderie ?",
+   "definition": "En inscrivant l’enfant au Portail d’inscription aux services de garde. Ce site a remplacé La Place 0-5.",
    "points": [
-    "On y crée un dossier familial, avec un compte au Service d’authentification gouvernementale.",
-    "On inscrit l’enfant sur les listes d’attente des services de garde choisis."
+    "Inscrivez votre enfant dès sa naissance, sur autant de listes que vous voulez.",
+    "Indiquez la vraie date où vous aurez besoin de la place.",
+    "Gardez votre dossier à jour, surtout votre téléphone et votre courriel.",
+    "Un service vous appelle ? Répondez tout de suite. Le délai est de quelques jours."
    ],
    "reperes": {
     "preuves": "Le numéro de client de Retraite Québec, qui commence par CL. Il simplifie le dossier.",
-    "delai": "Confirmer l’identité de l’enfant dans les 90 jours suivant la création de son dossier. Répondre sans attendre quand un service de garde appelle.",
-    "contact": "Le centre d’aide du Portail : 1 855 336-8568.",
-    "cout": null
+    "delai": "Confirmer l’identité de l’enfant dans les 90 jours suivant la création de son dossier.",
+    "contact": "Le centre d’aide du Portail : 1 855 336‑8568.",
+    "cout": "Place subventionnée : 9,65 $ par jour en 2026. Le tarif change chaque 1er janvier."
    },
    "complet": {
-    "etapes": [
-     "Créer son compte gouvernemental, puis le dossier familial. L’enfant doit être né.",
-     "Choisir plusieurs services de garde. On peut s’inscrire sur autant de listes qu’on veut.",
-     "Indiquer la vraie date d’entrée voulue. Refuser une place offerte fait en général perdre son rang sur cette liste.",
-     "Quand un CPE ou une garderie subventionnée appelle, visiter les lieux et lire les rapports d’inspection.",
-     "Donner sa réponse dans le délai, puis lire l’entente de services avant de signer."
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "tableau",
-      "titre": "Répondre à une offre",
-      "sous": "Délais minimaux, en jours de semaine, sans les jours fériés",
-      "colonnes": [
-       "La place est libre",
-       "Visite facultative",
-       "Réponse après la visite"
+      "titre": "Les sortes de services",
+      "sous": "CPE, garderie ou milieu familial",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Quatre choix",
+        "colonnes": [
+         "Service",
+         "À quoi s’attendre",
+         "Prix"
+        ],
+        "lignes": [
+         [
+          "CPE",
+          "Jusqu’à 100 enfants par installation. Des parents forment la majorité du conseil.",
+          "Tarif réduit"
+         ],
+         [
+          "Garderie subventionnée",
+          "Jusqu’à 100 enfants. Gérée par un propriétaire.",
+          "Tarif réduit"
+         ],
+         [
+          "Garderie non subventionnée",
+          "Le même genre de service. Vous la contactez directement.",
+          "Elle fixe son prix"
+         ],
+         [
+          "Milieu familial",
+          "Six enfants au plus dans une maison, ou neuf avec une personne assistante.",
+          "Tarif réduit, le plus souvent"
+         ]
+        ]
+       }
       ],
-      "lignes": [
+      "faire": [
        [
-        "Dans plus de 15 jours",
-        "Proposée dans les 3 jours",
-        "2 jours"
+        "Vérifier le permis ou la reconnaissance",
+        "C’est la preuve que le service suit des règles de santé et de sécurité."
        ],
        [
-        "Dans 15 jours ou moins",
-        "Proposée dans les 2 jours",
-        "1 jour"
+        "Penser à vos horaires",
+        "Certains services gardent le soir, la nuit ou la fin de semaine. La carte du Portail l’indique."
+       ]
+      ],
+      "pieges": [
+       [
+        "Se fier au bouche-à-oreille seulement",
+        "Regardez aussi les rapports d’inspection des cinq dernières années, sur la carte du Portail."
+       ],
+       [
+        "Croire que tout service à la maison est reconnu",
+        "Demandez-le. Seuls quelques cas en sont dispensés, comme la garde de deux enfants."
+       ]
+      ],
+      "liens": [
+       [
+        "E:cpe-et-garderies",
+        "Comparer ces services plus en détail."
        ]
       ]
      },
      {
-      "type": "etapes",
-      "titre": "Qui passe en premier ?",
-      "sous": "CPE et garderies subventionnées. Dans chaque groupe, l’attente la plus longue passe avant.",
-      "etapes": [
+      "titre": "S’inscrire au Portail",
+      "sous": "Une démarche, étape par étape",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "De la naissance à la liste d’attente",
+        "etapes": [
+         [
+          "Créer un compte gouvernemental",
+          "La carte d’assurance maladie sert à prouver votre identité."
+         ],
+         [
+          "Créer le dossier familial",
+          "De préférence par le parent qui reçoit l’Allocation famille."
+         ],
+         [
+          "Ajouter l’enfant",
+          "Il doit être né."
+         ],
+         [
+          "Confirmer son identité",
+          "Dans les 90 jours. Sinon, le dossier est suspendu."
+         ],
+         [
+          "Choisir les services",
+          "Envoyez une demande à chacun."
+         ]
+        ]
+       }
+      ],
+      "avantages": [
+       "Un seul dossier sert pour tous les services de garde.",
+       "Donner accès à vos renseignements de Retraite Québec confirme l’identité de l’enfant. Si votre revenu est faible, cela peut aussi aider à obtenir une place."
+      ],
+      "faire": [
        [
-        "Famille du personnel, avec un enfant déjà admis",
-        "L’enfant habite à la même adresse que l’enfant admis."
+        "Noter votre numéro de client de Retraite Québec",
+        "Il commence par CL. Il est sur l’avis de l’Allocation famille, envoyé après la naissance d’un premier enfant et chaque année."
        ],
        [
-        "Famille du personnel",
-        "Un parent travaille au service de garde."
+        "Appeler si vous n’avez pas de carte d’assurance maladie",
+        "Services Québec vous guide : 1 877 644‑4545."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre la fin du congé parental",
+        "L’attente se compte à partir de la date d’entrée voulue. Si vous vous inscrivez plus tard, elle se compte à partir de l’inscription."
        ],
        [
-        "Fratrie",
-        "L’enfant habite avec un enfant déjà admis."
+        "Oublier un déménagement ou un nouveau numéro",
+        "Le service de garde ne pourra pas vous joindre."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Choisir ses listes",
+      "sous": "Où s’inscrire, et combien",
+      "texte": [
+       "Vous pouvez vous inscrire sur autant de listes que vous voulez. La carte du Portail montre les heures, les prix et les rapports d’inspection."
+      ],
+      "faire": [
+       [
+        "Regarder près de la maison et du travail",
+        "Pensez au trajet du matin et du soir."
        ],
        [
-        "Enfant sans place subventionnée",
-        "Il n’est admis dans aucun CPE ni garderie subventionnée."
+        "Garder seulement les services que vous accepteriez",
+        "Un refus vous fait en général perdre votre rang sur cette liste."
        ],
        [
-        "Les autres enfants",
-        "Par exemple, un enfant qui veut changer de garderie."
+        "Appeler les services qui choisissent eux-mêmes",
+        "C’est le cas des milieux familiaux et des garderies non subventionnées. L’enfant doit quand même être inscrit au Portail."
+       ]
+      ],
+      "pieges": [
+       [
+        "Mettre une date trop tôt pour gagner du temps",
+        "Si une place arrive avant que vous soyez prêts, la refuser retire l’enfant de la liste."
+       ],
+       [
+        "Miser sur un seul service",
+        "Vous dépendez alors d’une seule liste."
+       ]
+      ]
+     },
+     {
+      "titre": "Qui passe en premier",
+      "sous": "L’ordre dans la liste d’attente",
+      "texte": [
+       "Le Portail classe les enfants dans les CPE et les garderies subventionnées. Dans chaque groupe, l’attente la plus longue passe en premier."
+      ],
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Les cinq groupes",
+        "etapes": [
+         [
+          "Famille du personnel, avec un enfant déjà admis",
+          "L’enfant vit à la même adresse que l’enfant admis."
+         ],
+         [
+          "Famille du personnel",
+          "Un parent travaille au service de garde."
+         ],
+         [
+          "Frère, sœur ou même adresse",
+          "Il vit avec un enfant déjà admis."
+         ],
+         [
+          "Enfant sans place subventionnée",
+          "Il n’a de place dans aucun CPE ni garderie subventionnée."
+         ],
+         [
+          "Les autres enfants",
+          "Par exemple, un enfant qui veut changer de garderie."
+         ]
+        ]
+       }
+      ],
+      "paires": [
+       [
+        "Des places réservées",
+        "Un service peut réserver jusqu’à la moitié de ses places, par exemple aux enfants qui ont des besoins particuliers."
+       ],
+       [
+        "L’indicateur de rang",
+        "C’est une estimation, refaite le premier jour du mois. Le rang peut avancer ou reculer."
+       ],
+       [
+        "Les bons moments",
+        "Beaucoup de places se libèrent en janvier et en septembre."
+       ]
+      ],
+      "pieges": [
+       [
+        "Donner un renseignement inexact",
+        "Si l’erreur a fait passer votre enfant en premier, sa demande est suspendue."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Quand on vous appelle",
+      "sous": "Les délais pour répondre",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Combien de temps avez-vous ?",
+        "colonnes": [
+         "La place est libre",
+         "On vous propose une visite",
+         "Votre réponse"
+        ],
+        "lignes": [
+         [
+          "Dans plus de 15 jours",
+          "Dans les 3 jours",
+          "2 jours après la visite"
+         ],
+         [
+          "Dans 15 jours ou moins",
+          "Dans les 2 jours",
+          "1 jour après la visite"
+         ]
+        ],
+        "sous": "Les samedis, les dimanches et les jours fériés ne comptent pas.",
+        "note": "Ce sont des minimums. Si le service rend la visite obligatoire, il a un jour ou deux de plus pour la proposer. Il peut aussi vous donner plus de temps."
+       }
+      ],
+      "faire": [
+       [
+        "Rappeler le jour même",
+        "Même si vous hésitez. Demandez la date limite pour répondre."
+       ],
+       [
+        "Visiter avant de dire oui",
+        "Le délai de réponse commence le lendemain de la visite."
+       ],
+       [
+        "Mettre le dossier à jour après avoir accepté",
+        "Dites sur quelles listes vous voulez rester."
+       ]
+      ],
+      "pieges": [
+       [
+        "Laisser passer un premier appel",
+        "La demande est suspendue. Mettez vite votre dossier à jour pour revenir sur la liste."
+       ],
+       [
+        "Laisser passer un deuxième appel",
+        "L’enfant est retiré de la liste et l’attente recommence à zéro."
+       ],
+       [
+        "Refuser sans demander l’effet",
+        "En général, un refus retire l’enfant de cette liste. Il y a des exceptions pour les places partielles ou temporaires."
+       ]
+      ]
+     },
+     {
+      "titre": "La visite",
+      "sous": "Quoi regarder, quoi demander",
+      "faire": [
+       [
+        "L’ambiance",
+        "Les enfants ont-ils l’air bien ? Comment le personnel leur parle‑t‑il ?"
+       ],
+       [
+        "La journée type",
+        "Demandez les activités, les sorties, la sieste et le temps dehors."
+       ],
+       [
+        "Les repas",
+        "Regardez le menu. Parlez des allergies."
+       ],
+       [
+        "Le personnel",
+        "Demandez sa formation et qui remplace en cas d’absence."
+       ],
+       [
+        "À la maison d’une responsable",
+        "Demandez qui d’autre est présent pendant la journée."
+       ],
+       [
+        "Les besoins de votre enfant",
+        "Parlez-en avant de signer. Une aide financière existe pour l’accompagner."
+       ]
+      ],
+      "pieges": [
+       [
+        "Décider seulement selon la distance",
+        "Vous confiez votre enfant toute la journée. Prenez le temps de poser vos questions."
+       ]
+      ]
+     },
+     {
+      "titre": "Combien ça coûte",
+      "sous": "Tarif réduit ou plein tarif",
+      "schemas": [
+       {
+        "type": "calcul",
+        "titre": "Quatre semaines à temps plein",
+        "lignes": [
+         [
+          "9,65 $",
+          "Le tarif d’un jour en 2026"
+         ],
+         [
+          "× 20",
+          "Les jours de garde"
+         ],
+         [
+          "193,00 $",
+          "À payer"
+         ]
+        ],
+        "sous": "Place subventionnée, sans frais en plus",
+        "note": "Le ministère prévoit 9,95 $ à partir du 1er janvier 2027. Vérifiez le tarif en vigueur."
+       },
+       {
+        "type": "tableau",
+        "titre": "Subventionné ou non ?",
+        "colonnes": [
+         "Service",
+         "Prix affiché",
+         "Coût réel par jour"
+        ],
+        "lignes": [
+         [
+          "Subventionné",
+          "9,65 $",
+          "8,21 $"
+         ],
+         [
+          "Non subventionné",
+          "45 $",
+          "8,92 $"
+         ]
+        ],
+        "sous": "Exemple officiel de 2026 : un couple, 50 000 $ de revenu chacun. Le coût réel tient compte des aides aux familles."
+       }
+      ],
+      "avantages": [
+       "Le tarif réduit comprend jusqu’à 10 heures de garde de suite, un repas, des collations et le matériel des activités.",
+       "Sans subvention, un crédit d’impôt du Québec rembourse une partie. Vous pouvez demander des versements pendant l’année.",
+       "C’est gratuit pour plusieurs familles qui reçoivent l’aide sociale ou une aide semblable."
+      ],
+      "pieges": [
+       [
+        "Payer des frais en plus sans avoir signé",
+        "Ils demandent votre accord écrit : sorties, couches, repas ou heures en plus."
+       ],
+       [
+        "Écarter une garderie non subventionnée à cause du prix affiché",
+        "Faites d’abord le calcul avec l’outil du gouvernement."
+       ]
+      ],
+      "liens": [
+       [
+        "E:contribution-parentale",
+        "Le tarif réduit et les frais permis."
+       ],
+       [
+        "F:impots",
+        "Demander ses crédits d’impôt."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Avant de signer",
+      "sous": "L’entente de services de garde",
+      "texte": [
+       "L’entente dit ce que le service promet et ce que vous payez. Lisez-la à la maison, sans vous presser."
+      ],
+      "faire": [
+       [
+        "Vérifier les jours et les heures",
+        "Ils doivent correspondre à ce que vous avez demandé."
+       ],
+       [
+        "Repérer les frais en plus",
+        "Demandez le prix de chacun. Dans un CPE ou une garderie, refuser une sortie payante ne menace pas la place."
+       ],
+       [
+        "Demander les règles d’absence, de vacances et de départ",
+        "Posez la question avant de signer."
+       ],
+       [
+        "Garder une copie et vos reçus",
+        "Ils servent pour les impôts."
+       ]
+      ],
+      "pieges": [
+       [
+        "Signer une feuille en partie vide",
+        "Remplissez tout avant, ou rayez les espaces vides."
+       ]
+      ]
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "En cas de question ou de problème",
+      "paires": [
+       [
+        "Le centre d’aide du Portail",
+        "1 855 336‑8568. Lundi, mardi, mercredi et vendredi, de 8 h 30 à 16 h 30. Jeudi, de 10 h à 16 h 30."
+       ],
+       [
+        "Une place refusée par le service",
+        "Il doit vous expliquer pourquoi par écrit dans les 15 jours."
+       ],
+       [
+        "Une plainte",
+        "Le ministère de la Famille reçoit aussi les plaintes et les signalements de garde sans permis."
+       ]
+      ],
+      "liens": [
+       [
+        "D:plainte-garderie",
+        "Porter plainte contre un service de garde."
+       ],
+       [
+        "E:maternelle-4-ans",
+        "Une autre possibilité à 4 ans."
        ]
       ]
      }
     ],
-    "exemple": "Une mère inscrit son bébé dans six services de garde. En août, un CPE l’appelle pour une place en septembre. Elle visite le mardi. Le délai de réponse commence le mercredi. Elle accepte le jour même et met son dossier à jour.",
-    "confondre": [
-     [
-      "Demande suspendue et demande retirée",
-      "Suspendue, elle garde son ancienneté : il faut mettre le dossier à jour. Retirée, l’ancienneté sur cette liste est perdue."
-     ],
-     [
-      "Ordre et priorité",
-      "Un CPE ou une garderie subventionnée peut réserver jusqu’à la moitié de ses places, par exemple aux enfants d’un quartier ou aux enfants qui ont des besoins particuliers."
-     ],
-     [
-      "CPE et milieu familial",
-      "Le CPE reçoit le nom du prochain enfant par un système automatique. Le milieu familial et la garderie non subventionnée choisissent eux-mêmes. On peut donc les appeler directement."
-     ]
-    ],
     "mots": [
      [
+      "CPE",
+      "Centre de la petite enfance. Un service de garde subventionné, dirigé en majorité par des parents."
+     ],
+     [
+      "Place subventionnée",
+      "Une place payée en grande partie par le gouvernement. Le parent paie le tarif réduit."
+     ],
+     [
       "Enfant référé",
-      "L’enfant que le Portail désigne pour la prochaine place libre."
+      "L’enfant que le Portail désigne pour une place libre."
+     ],
+     [
+      "Demande suspendue",
+      "Elle est en pause. Mettez le dossier à jour pour la réactiver."
+     ],
+     [
+      "Demande retirée",
+      "L’enfant n’est plus sur cette liste et son attente est perdue."
      ],
      [
       "Indicateur de rang",
-      "Une estimation de la place de l’enfant sur une liste d’attente. Elle est refaite le premier jour du mois."
+      "Une estimation de la position de l’enfant, refaite chaque mois."
      ]
     ]
    },
@@ -505,7 +887,12 @@
     "garde-etapes",
     "garde-delais",
     "garde-refus",
-    "garde-rang"
+    "garde-rang",
+    "types-garde",
+    "garde-tarifs",
+    "garde-comparer",
+    "garde-regles",
+    "plainte-garde"
    ]
   },
   {
@@ -797,74 +1184,504 @@
    "x": 530,
    "y": 480,
    "cote": "h",
-   "motsCles": "école inscription vaccin enfant",
-   "question": "Que faut-il pour une première inscription ?",
-   "definition": "Une première inscription à l’école publique demande en général un certificat de naissance et une preuve de résidence.",
+   "motsCles": "école, inscription, vaccin, enfant, école de bassin, autobus, service de garde, bulletin, frais scolaires, facture, maternelle",
+   "question": "Comment inscrire mon enfant à l’école primaire ?",
+   "definition": "En trouvant l’école de son quartier, puis en s’y présentant avec les documents demandés. Le primaire dure six ans.",
    "points": [
-    "Les documents et la marche à suivre peuvent varier d’une école à l’autre.",
-    "Les personnes immigrantes peuvent se faire aider gratuitement par Accompagnement Québec."
+    "Cherchez votre centre de services scolaire. Il vous dit quelle est votre école.",
+    "Préparez le certificat de naissance et une preuve de résidence.",
+    "Demandez l’autobus et le service de garde en même temps.",
+    "Vous arrivez au Québec ? Accompagnement Québec peut vous aider gratuitement."
    ],
    "reperes": {
-    "preuves": "En général, le certificat de naissance et une preuve de résidence.",
-    "delai": "L’école est obligatoire dès le début de l’année scolaire des 6 ans.",
-    "contact": "L’école ou le centre de services scolaire. Accompagnement Québec aide les personnes immigrantes.",
-    "cout": "L’enseignement est gratuit à l’école publique. Certains services et du matériel peuvent être payants."
+    "preuves": "En général, le certificat de naissance et une preuve de résidence. L’école peut en demander d’autres.",
+    "delai": "L’école est obligatoire dès le début de l’année scolaire des 6 ans.",
+    "contact": "L’école, ou le centre de services scolaire.",
+    "cout": "Les cours sont gratuits à l’école publique. Certains services et du matériel peuvent être payants."
    },
    "complet": {
-    "etapes": [
-     "Trouver son école de bassin.",
-     "Appeler l’école pour connaître les documents et l’horaire d’inscription.",
-     "Se présenter à l’école, si c’est une première inscription.",
-     "Demander si l’enfant a droit à l’autobus, et inscrire l’enfant au service de garde au besoin.",
-     "Si l’enfant y est déjà, suivre la procédure de réinscription envoyée par l’école."
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "tableau",
-      "titre": "Gratuit ou payant ?",
-      "colonnes": [
-       "Service",
-       "À l’école publique"
+      "titre": "À quel âge commencer",
+      "sous": "De la maternelle à la 6e année",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Selon l’âge de l’enfant",
+        "colonnes": [
+         "Niveau",
+         "Âge",
+         "Obligatoire ?"
+        ],
+        "lignes": [
+         [
+          "Maternelle 4 ans",
+          "4 ans au 30 septembre",
+          "Non. Les places peuvent être limitées."
+         ],
+         [
+          "Maternelle 5 ans",
+          "5 ans au 30 septembre",
+          "Non"
+         ],
+         [
+          "1re année",
+          "6 ans",
+          "Oui"
+         ]
+        ]
+       }
       ],
-      "lignes": [
+      "faire": [
        [
-        "Les cours",
-        "Gratuit"
+        "Appeler l’école en janvier",
+        "L’inscription à la maternelle se fait en général entre janvier et mars, souvent sur rendez-vous."
        ],
        [
-        "L’autobus du matin et du soir",
-        "Gratuit pour les élèves qui y ont droit"
+        "Demander une dérogation dès l’automne d’avant",
+        "Elle permet, dans des cas exceptionnels, de commencer plus tôt ou plus tard."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre l’été",
+        "Les dates changent d’une région à l’autre. Vérifiez-les tôt."
        ],
        [
-        "L’autobus du midi",
-        "Peut être payant"
+        "Compter sur une dérogation",
+        "C’est une mesure exceptionnelle. L’évaluation demandée est à vos frais."
+       ]
+      ],
+      "liens": [
+       [
+        "E:maternelle-4-ans",
+        "Ce que la maternelle 4 ans offre."
        ],
        [
-        "Le service de garde",
-        "Payant"
+        "E:maternelle-5-ans",
+        "La dernière année avant le primaire."
+       ]
+      ]
+     },
+     {
+      "titre": "L’inscription, étape par étape",
+      "sous": "De la recherche au premier jour",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Une première inscription",
+        "etapes": [
+         [
+          "Trouver son centre de services scolaire",
+          "Il s’occupe des écoles publiques de votre territoire."
+         ],
+         [
+          "Connaître son école de bassin",
+          "C’est l’école liée à votre adresse."
+         ],
+         [
+          "Appeler l’école",
+          "Demandez les documents et l’horaire."
+         ],
+         [
+          "Se présenter à l’école",
+          "La première inscription se fait en personne."
+         ],
+         [
+          "Refaire l’inscription chaque année",
+          "L’école vous envoie la marche à suivre."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Signaler les besoins de votre enfant",
+        "Allergies, difficultés, plan d’intervention : dites-le dès le départ."
        ],
        [
-        "Cahiers et matériel personnel",
-        "Peut être payant"
+        "Donner deux personnes à joindre",
+        "L’école pourra les appeler si vous ne répondez pas."
+       ]
+      ],
+      "pieges": [
+       [
+        "Repousser l’inscription parce qu’il manque un papier",
+        "Appelez quand même. L’école vous dira quoi faire."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "L’enfant arrive en cours d’année",
+      "sous": "Déménagement ou arrivée au Québec",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Selon votre situation",
+        "colonnes": [
+         "Situation",
+         "Quoi faire"
+        ],
+        "lignes": [
+         [
+          "Vous arrivez au Québec",
+          "Appelez le centre de services scolaire. Demandez le soutien en français."
+         ],
+         [
+          "Vous déménagez, l’enfant garde son école",
+          "Donnez la nouvelle adresse au centre de services scolaire."
+         ],
+         [
+          "Vous déménagez et il change d’école",
+          "Vérifiez qu’il y a une place dans le nouveau secteur. Avertissez aussi l’ancien."
+         ],
+         [
+          "Vous déménagez pendant l’été",
+          "Inscrivez l’enfant dans le nouveau secteur."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Apporter les anciens bulletins",
+        "Ils aident l’école à choisir le bon groupe."
+       ],
+       [
+        "Demander de l’aide gratuite",
+        "Les personnes immigrantes peuvent s’inscrire à Accompagnement Québec."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre l’année suivante",
+        "Un enfant peut commencer pendant l’année."
+       ]
+      ]
+     },
+     {
+      "titre": "Choisir une autre école",
+      "sous": "Hors de votre quartier",
+      "texte": [
+       "Vous pouvez demander une autre école publique que la vôtre. Il faut remplir une entente de scolarisation."
+      ],
+      "avantages": [
+       "Votre enfant peut suivre un projet qui n’existe pas dans votre école.",
+       "Vous pouvez choisir une école plus proche de votre travail."
+      ],
+      "faire": [
+       [
+        "Demander s’il reste des places",
+        "Demandez aussi qui passe en premier."
+       ],
+       [
+        "Demander si l’autobus passe",
+        "Il n’est pas garanti hors de la zone de l’école."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire que la place est acquise",
+        "Elle peut être à redemander l’année suivante. Demandez la règle par écrit."
+       ]
+      ],
+      "liens": [
+       [
+        "E:choisir-son-ecole",
+        "Comment choisir."
+       ],
+       [
+        "E:ecole-publique-ou-privee",
+        "Comparer le public et le privé."
+       ]
+      ]
+     },
+     {
+      "titre": "Gratuit ou payant ?",
+      "sous": "Ce que l’école peut vous demander",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "À l’école publique",
+        "colonnes": [
+         "Service",
+         "Prix"
+        ],
+        "lignes": [
+         [
+          "Les cours et l’aide des professionnels",
+          "Gratuit"
+         ],
+         [
+          "Les frais d’administration",
+          "Gratuit"
+         ],
+         [
+          "L’autobus du matin et du soir",
+          "Gratuit pour les élèves qui y ont droit"
+         ],
+         [
+          "L’autobus du midi",
+          "Peut être payant"
+         ],
+         [
+          "Le service de garde et la surveillance du midi",
+          "Payant"
+         ],
+         [
+          "Les cahiers d’exercices et le matériel personnel",
+          "Peut être payant"
+         ],
+         [
+          "Certaines sorties",
+          "Payant, au coût réel au maximum"
+         ]
+        ]
+       }
+      ],
+      "avantages": [
+       "La facture doit être claire et détaillée.",
+       "L’école ne peut pas exiger une marque, sauf pour les cahiers d’exercices.",
+       "Un don ne peut pas être ajouté à la facture."
+      ],
+      "faire": [
+       [
+        "Lire chaque ligne",
+        "Demandez à quoi sert un montant que vous ne comprenez pas."
+       ],
+       [
+        "Dire que vous avez du mal à payer",
+        "L’école doit prévoir des moyens pour que chaque élève participe."
+       ]
+      ],
+      "pieges": [
+       [
+        "Garder l’enfant à la maison le jour d’une sortie",
+        "Parlez d’abord à la direction. Demandez quelle aide est prévue."
+       ],
+       [
+        "Payer les mouchoirs de la classe",
+        "L’école ne peut pas vous les demander."
+       ]
+      ],
+      "liens": [
+       [
+        "E:conseil-d-etablissement",
+        "Le groupe qui approuve ces frais."
+       ]
+      ]
+     },
+     {
+      "titre": "L’autobus et le service de garde",
+      "sous": "Avant et après la classe",
+      "texte": [
+       "Le centre de services scolaire décide qui a droit à l’autobus, selon l’adresse et l’école. Le service de garde accueille les élèves le matin, le midi et après la classe."
+      ],
+      "avantages": [
+       "L’autobus du matin et du soir est gratuit pour les élèves qui y ont droit.",
+       "Le service de garde peut aider pour les travaux scolaires.",
+       "Il peut aussi ouvrir pendant les journées pédagogiques et la relâche."
+      ],
+      "faire": [
+       [
+        "Demander une place libre dans l’autobus",
+        "Si vous n’y avez pas droit, on peut vous en vendre une s’il en reste."
+       ],
+       [
+        "S’inscrire tôt au service de garde",
+        "Demandez les prix, les heures et les frais de retard."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire que les congés sont compris",
+        "Demandez si le service ouvre ces jours-là, à quel prix, et comment s’inscrire."
+       ]
+      ]
+     },
+     {
+      "titre": "Comprendre le bulletin",
+      "sous": "Trois étapes, des notes par compétence",
+      "texte": [
+       "L’école remet un bulletin à la fin de chacune des trois étapes. Chaque compétence a son poids."
+      ],
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Ce que valent les notes",
+        "colonnes": [
+         "Compétence",
+         "1re à 4e année",
+         "5e et 6e année"
+        ],
+        "lignes": [
+         [
+          "Français : lire",
+          "50 %",
+          "40 %"
+         ],
+         [
+          "Français : écrire",
+          "30 %",
+          "40 %"
+         ],
+         [
+          "Français : communiquer oralement",
+          "20 %",
+          "20 %"
+         ]
+        ]
+       },
+       {
+        "type": "calcul",
+        "titre": "Une note de français en 3e année",
+        "lignes": [
+         [
+          "35",
+          "Lire : 70 % × 50"
+         ],
+         [
+          "24",
+          "Écrire : 80 % × 30"
+         ],
+         [
+          "15",
+          "Parler : 75 % × 20"
+         ],
+         [
+          "74 %",
+          "La note de français"
+         ]
+        ],
+        "sous": "Exemple inventé"
+       }
+      ],
+      "faire": [
+       [
+        "Lire chaque compétence",
+        "Une bonne moyenne peut cacher une difficulté en lecture."
+       ],
+       [
+        "Préparer deux questions pour la rencontre",
+        "Qu’est-ce qui va bien ? Qu’est-ce qu’on peut faire à la maison ?"
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre le prochain bulletin",
+        "Si une note vous inquiète, écrivez à l’enseignant tout de suite."
+       ]
+      ],
+      "liens": [
+       [
+        "E:bulletin-et-examens",
+        "Les examens du Ministère et les reprises."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Les absences",
+      "sous": "L’école est obligatoire",
+      "texte": [
+       "Un enfant doit aller à l’école jusqu’à la fin de l’année scolaire de ses 16 ans, ou jusqu’à son diplôme."
+      ],
+      "faire": [
+       [
+        "Prévenir l’école le jour même",
+        "Suivez le moyen indiqué par l’école."
+       ],
+       [
+        "Demander le travail manqué",
+        "Surtout si l’absence dure."
+       ],
+       [
+        "Dire pourquoi l’enfant ne veut plus y aller",
+        "La peur, la fatigue ou l’intimidation demandent de l’aide, pas une punition."
+       ]
+      ],
+      "pieges": [
+       [
+        "Ignorer les messages de l’école",
+        "Si les absences continuent, elle peut faire un signalement à la protection de la jeunesse. Elle doit d’abord vous avertir par écrit."
+       ]
+      ],
+      "liens": [
+       [
+        "E:intimidation",
+        "S’il a peur d’y aller."
+       ],
+       [
+        "E:decrochage",
+        "Garder le goût de l’école."
+       ]
+      ]
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "À qui poser la question",
+      "paires": [
+       [
+        "L’enseignant",
+        "Pour les apprentissages et la vie en classe."
+       ],
+       [
+        "La direction",
+        "Pour les services, les frais et un désaccord."
+       ],
+       [
+        "Le centre de services scolaire",
+        "Pour l’école de bassin, l’autobus et une plainte."
+       ],
+       [
+        "Accompagnement Québec",
+        "Aide gratuite pour les personnes immigrantes."
+       ],
+       [
+        "Le Protecteur national de l’élève",
+        "Après les deux premières étapes d’une plainte : 1 833 420‑5233."
+       ]
+      ],
+      "liens": [
+       [
+        "E:soutien-a-l-eleve",
+        "L’aide offerte à l’école."
+       ],
+       [
+        "D:plainte-ecole",
+        "Les étapes d’une plainte."
        ]
       ]
      }
     ],
-    "exemple": "Une famille arrive au Québec en novembre avec un garçon de 8 ans. Elle appelle le centre de services scolaire. Le garçon commence sans attendre l’année suivante. L’école regarde quel soutien en français lui convient.",
-    "confondre": [
-     [
-      "Primaire et préscolaire",
-      "Le primaire dure six ans, de la 1re à la 6e année. La maternelle vient avant et n’est pas obligatoire."
-     ],
-     [
-      "Service de garde scolaire et CPE",
-      "Le premier est à l’école, avant et après la classe. Le second accueille les petits, avant l’école."
-     ]
-    ],
     "mots": [
      [
-      "Service de garde en milieu scolaire",
-      "L’accueil des élèves à l’école, le matin, le midi et après la classe."
+      "Centre de services scolaire",
+      "L’organisme public qui gère les écoles d’un territoire. Du côté anglophone, c’est la commission scolaire."
+     ],
+     [
+      "École de bassin",
+      "L’école publique liée à votre adresse."
+     ],
+     [
+      "Entente de scolarisation",
+      "Le formulaire pour aller dans une autre école publique."
+     ],
+     [
+      "Dérogation",
+      "Une permission exceptionnelle de commencer plus tôt ou plus tard."
+     ],
+     [
+      "Compétence",
+      "Une partie d’une matière, avec sa propre note. Par exemple, lire."
+     ],
+     [
+      "Service de garde scolaire",
+      "L’accueil des élèves à l’école, avant et après la classe."
      ]
     ]
    },
@@ -876,7 +1693,13 @@
     "gratuite-scolaire",
     "frais-scolaires",
     "transport-scolaire",
-    "garde-scolaire"
+    "garde-scolaire",
+    "gratuite-regles",
+    "bulletin-primaire",
+    "derogation",
+    "trouver-ecole",
+    "maternelle-4",
+    "plainte-ecole"
    ]
   },
   {
@@ -1606,101 +2429,633 @@
    "x": 1470,
    "y": 90,
    "cote": "h",
-   "motsCles": "AFE aide financière aux études dette étudiante",
-   "question": "Faut-il tout rembourser ?",
-   "definition": "Une aide du gouvernement pour étudier à temps plein. Elle est d’abord versée en prêt, puis en bourse si le prêt ne suffit pas.",
+   "motsCles": "AFE, aide financière aux études, dette étudiante, bourse, cégep, université, formation professionnelle, code permanent, rembourser, intérêts, parents, autonome, simulateur",
+   "question": "Comment payer mes études avec les prêts et bourses ?",
+   "definition": "C’est une aide du gouvernement pour étudier à temps plein. Le prêt se rembourse après les études. La bourse, non.",
    "points": [
-    "Le prêt se rembourse après les études. La bourse, non.",
-    "Pendant les études à temps plein, le gouvernement paie les intérêts.",
-    "Le remboursement commence 6 mois après la fin des études à temps plein."
+    "Essayez le simulateur du gouvernement, même si vous pensez ne pas y avoir droit.",
+    "Faites votre demande dès mai, et refaites-la chaque année.",
+    "Envoyez les documents demandés dans les 45 jours.",
+    "Signalez vite un changement de revenu, de couple ou d’études."
    ],
    "reperes": {
     "preuves": "Le code permanent, le numéro d’assurance sociale et une estimation des revenus de l’année.",
-    "delai": "Demande possible dès mai, en général. Dernier délai : 30 jours après le dernier mois d’études de l’année. Il faut la refaire chaque année.",
-    "contact": "Aide financière aux études, dans votre dossier en ligne.",
-    "cout": "Le prêt se rembourse après les études. La bourse, non."
+    "delai": "Dernier délai : 30 jours après votre dernier mois d’études de l’année scolaire.",
+    "contact": "Aide financière aux études : 1 877 643‑3750, ou le bureau d’aide financière de votre école.",
+    "cout": "Vous remboursez le prêt et ses intérêts après les études. La bourse ne se rembourse pas."
    },
    "complet": {
-    "etapes": [
-     "Essayer le simulateur en ligne pour avoir une idée du montant.",
-     "Remplir la demande avant la rentrée. Envoyer les documents demandés dans les 45 jours.",
-     "Faire remplir la déclaration des parents ou du conjoint, si elle est demandée.",
-     "Signaler tout changement : revenus, couple, enfant.",
-     "À la fin des études, prendre une entente de remboursement avec son institution financière."
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "chemins",
-      "titre": "Prêt seulement, ou prêt et bourse ?",
-      "depart": [
-       "Mes besoins",
-       "Dépenses admises, moins les revenus pris en compte"
+      "titre": "Prêt ou bourse ?",
+      "sous": "Deux aides très différentes",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "La différence",
+        "colonnes": [
+         "Question",
+         "Le prêt",
+         "La bourse"
+        ],
+        "lignes": [
+         [
+          "À rembourser",
+          "Oui, après les études",
+          "Non"
+         ],
+         [
+          "Quand on la reçoit",
+          "En premier",
+          "Si le prêt ne couvre pas les besoins"
+         ],
+         [
+          "Intérêts pendant les études",
+          "Payés par le gouvernement",
+          "Aucun"
+         ]
+        ]
+       }
       ],
-      "voies": [
+      "avantages": [
+       "Rien à payer pendant les études à temps plein.",
+       "Le taux d’intérêt est parmi les plus avantageux sur le marché.",
+       "Une partie du prêt peut être effacée si vous finissez à temps."
+      ],
+      "pieges": [
        [
-        "Sous le maximum du prêt",
-        "Un prêt seulement"
+        "Penser que tout est gratuit",
+        "Au début, tout l’argent est versé comme un prêt. Le gouvernement rembourse ensuite la partie bourse à la banque, en général au printemps."
        ],
        [
-        "Au-dessus du maximum",
-        "Un prêt, puis une bourse"
+        "Prendre une carte ou une marge de crédit avant",
+        "Leur taux est souvent plus haut. Vérifiez d’abord les prêts et bourses."
        ]
       ],
-      "arrivee": [
-       "Après les études",
-       "Seul le prêt se rembourse"
+      "liens": [
+       [
+        "F:credit",
+        "Comprendre la carte et la marge de crédit."
+       ]
       ]
      },
      {
-      "type": "tableau",
-      "titre": "Après les études",
-      "colonnes": [
-       "Quand",
-       "Ce qui se passe"
+      "titre": "Qui y a droit",
+      "sous": "Les conditions de base",
+      "paires": [
+       [
+        "Votre statut",
+        "Être considéré comme résident du Québec."
+       ],
+       [
+        "Votre programme",
+        "Il doit être reconnu : formation professionnelle, cégep ou université."
+       ],
+       [
+        "Votre horaire",
+        "Étudier à temps plein, ou être reconnu comme tel."
+       ],
+       [
+        "Vos limites",
+        "Un nombre de mois et une dette maximale sont fixés selon les études."
+       ]
       ],
-      "lignes": [
+      "faire": [
        [
-        "Pendant 6 mois",
-        "Rien à payer, mais les intérêts courent."
+        "Vérifier son école et son programme",
+        "Certaines écoles donnent droit à un prêt, mais pas à une bourse."
        ],
        [
-        "Ensuite",
-        "Les paiements commencent."
+        "Parler de sa situation",
+        "Une personne handicapée, enceinte d’au moins 20 semaines ou avec un jeune enfant peut parfois être reconnue à temps plein avec moins de cours."
+       ]
+      ],
+      "pieges": [
+       [
+        "Baisser son nombre de cours sans vérifier",
+        "Vous pouvez perdre le statut à temps plein, et une partie de l’aide."
+       ]
+      ],
+      "liens": [
+       [
+        "E:formation-continue",
+        "Étudier à temps partiel, avec un prêt adapté."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Les revenus de vos parents comptent-ils ?",
+      "sous": "Souvent oui, pas toujours",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Selon votre situation",
+        "colonnes": [
+         "Situation",
+         "On regarde les revenus de…"
+        ],
+        "lignes": [
+         [
+          "Vous n’êtes dans aucun des cas suivants",
+          "Vos parents"
+         ],
+         [
+          "Vos parents sont séparés",
+          "Le parent chez qui vous habitez, ou habitiez en dernier"
+         ],
+         [
+          "Vous êtes marié, ou en couple avec un enfant",
+          "Votre conjoint ou conjointe"
+         ],
+         [
+          "Vous avez un enfant, ou vous êtes enceinte d’au moins 20 semaines",
+          "Vous seulement, si vous n’avez pas de conjoint à déclarer"
+         ],
+         [
+          "Vous avez travaillé 24 mois sans étudier à temps plein",
+          "Vous seulement"
+         ],
+         [
+          "Vous avez un baccalauréat du Québec",
+          "Vous seulement"
+         ]
+        ]
+       },
+       {
+        "type": "calcul",
+        "titre": "La part demandée aux parents",
+        "lignes": [
+         [
+          "90 000 $",
+          "Revenu qui compte, après les exemptions"
+         ],
+         [
+          "− 75 000 $",
+          "Aucune part sous ce montant"
+         ],
+         [
+          "15 000 $",
+          "Ce qui dépasse"
+         ],
+         [
+          "× 19 %",
+          "Le taux de cette tranche"
+         ],
+         [
+          "2 850 $",
+          "La part des parents pour l’année"
+         ]
+        ],
+        "sous": "Exemple inventé, avec les règles de 2026‑2027. Les parents vivent ensemble."
+       }
+      ],
+      "faire": [
+       [
+        "Faire remplir la déclaration des parents",
+        "Demandez-la tôt. Sans elle, le dossier attend."
        ],
        [
-        "En difficulté",
-        "On peut demander un remboursement différé, par période de 6 mois."
+        "Signaler une baisse de revenu",
+        "Si le revenu des parents baisse d’au moins 10 %, un formulaire permet d’en tenir compte."
+       ]
+      ],
+      "pieges": [
+       [
+        "Abandonner parce que les parents ne paient pas",
+        "Un calcul différent peut quand même donner un petit prêt. Demandez au bureau d’aide financière."
+       ]
+      ]
+     },
+     {
+      "titre": "Combien peut-on recevoir ?",
+      "sous": "Un exemple officiel",
+      "texte": [
+       "Le gouvernement additionne vos dépenses reconnues. Il enlève votre part et celle de vos parents ou de votre conjoint. Ce qui reste, ce sont vos besoins."
+      ],
+      "schemas": [
+       {
+        "type": "calcul",
+        "titre": "Une année à l’université",
+        "lignes": [
+         [
+          "11 850 $",
+          "Dépenses reconnues"
+         ],
+         [
+          "− 437 $",
+          "La part de l’étudiant"
+         ],
+         [
+          "11 413 $",
+          "Ses besoins"
+         ],
+         [
+          "− 3 144 $",
+          "Le prêt : 8 mois à 393 $"
+         ],
+         [
+          "8 269 $",
+          "La bourse"
+         ]
+        ],
+        "sous": "Gabriel, 8 mois d’études. Exemple du guide officiel 2026‑2027."
+       },
+       {
+        "type": "barres",
+        "titre": "Le prêt, par mois d’études",
+        "sous": "Établissement public, 2026‑2027",
+        "lignes": [
+         {
+          "nom": "Formation professionnelle",
+          "valeur": 259,
+          "affiche": "259 $"
+         },
+         {
+          "nom": "Cégep",
+          "valeur": 284,
+          "affiche": "284 $"
+         },
+         {
+          "nom": "Université, 1er cycle",
+          "valeur": 393,
+          "affiche": "393 $"
+         },
+         {
+          "nom": "Université, 2e et 3e cycles",
+          "valeur": 518,
+          "affiche": "518 $"
+         }
+        ]
+       }
+      ],
+      "paires": [
+       [
+        "Pour vivre, chez ses parents",
+        "663 $ par mois sont reconnus."
        ],
        [
-        "Dans les 3 ans",
-        "On peut demander une remise de 15 % du prêt, sous conditions."
+        "Pour vivre, hors de chez ses parents",
+        "1 416 $ par mois sont reconnus."
+       ],
+       [
+        "Votre salaire",
+        "Une partie de vos revenus de travail compte dans le calcul. Indiquez-les tous."
+       ]
+      ],
+      "pieges": [
+       [
+        "Compter sur le montant du simulateur",
+        "C’est une estimation. Attendez le calcul officiel avant de signer un bail."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Faire sa demande",
+      "sous": "De mai à la rentrée",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Les étapes",
+        "etapes": [
+         [
+          "En mai",
+          "La demande pour l’année suivante ouvre, en général."
+         ],
+         [
+          "Remplir en ligne",
+          "Code permanent, revenus, école et programme"
+         ],
+         [
+          "Envoyer les documents",
+          "Dans les 45 jours"
+         ],
+         [
+          "Recevoir le certificat de garantie",
+          "Il sert à ouvrir le compte de prêt à la banque. Vous le recevez une seule fois."
+         ],
+         [
+          "Recevoir l’argent",
+          "Dans votre compte, par mois ou par session"
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Faire sa demande avant l’été",
+        "L’argent a plus de chances d’arriver pour la rentrée."
+       ],
+       [
+        "Regarder son dossier en ligne chaque semaine",
+        "Un document manquant arrête l’analyse."
+       ],
+       [
+        "La refaire chaque année",
+        "Elle n’est pas renouvelée automatiquement."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre d’être accepté pour s’informer",
+        "Préparez déjà vos papiers et ceux de vos parents."
+       ],
+       [
+        "Payer quelqu’un pour remplir la demande",
+        "Le bureau d’aide financière de votre école peut vous répondre."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Pendant les études",
+      "sous": "Éviter de devoir rembourser",
+      "texte": [
+       "Le montant dépend de ce que vous avez déclaré. Si votre situation change, l’aide change aussi."
+      ],
+      "faire": [
+       [
+        "Déclarer un changement dans les 45 jours",
+        "Revenu, couple, enfant, adresse, abandon d’un cours."
+       ],
+       [
+        "Corriger ses revenus",
+        "Vous aviez donné une estimation. Mettez le vrai montant dès que vous le savez."
+       ],
+       [
+        "Séparer l’argent par mois",
+        "Un gros versement doit parfois durer toute la session."
+       ]
+      ],
+      "pieges": [
+       [
+        "Cacher un revenu",
+        "Il sera vérifié avec les impôts. Vous pourriez rembourser et perdre l’aide pendant deux ans."
+       ],
+       [
+        "Abandonner ses cours sans prévenir",
+        "L’aide baisse, et vous pourriez devoir de l’argent."
+       ]
+      ],
+      "liens": [
+       [
+        "F:budget",
+        "Faire un budget qui tient."
+       ]
+      ]
+     },
+     {
+      "titre": "Après les études",
+      "sous": "Les six premiers mois, puis les paiements",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Le calendrier",
+        "etapes": [
+         [
+          "Fin des études",
+          "Les intérêts sont maintenant à votre charge."
+         ],
+         [
+          "Pendant six mois",
+          "Rien n’est obligatoire. Vous pouvez payer les intérêts, ou les laisser s’ajouter au prêt."
+         ],
+         [
+          "Après six mois",
+          "La banque vous écrit. Les paiements commencent."
+         ]
+        ]
+       }
+      ],
+      "avantages": [
+       "Vous avez un crédit d’impôt pour les intérêts payés.",
+       "Si vous retournez étudier à temps plein, vous pouvez arrêter les paiements."
+      ],
+      "faire": [
+       [
+        "Donner sa nouvelle adresse à la banque",
+        "Pour ne pas manquer l’avis."
+       ],
+       [
+        "Demander le montant et la durée",
+        "Payer moins par mois veut dire payer plus longtemps, donc plus d’intérêts."
+       ],
+       [
+        "Comparer taux variable et taux fixe",
+        "Le taux variable est le taux préférentiel plus 0,50 %. Vous pouvez demander un taux fixe."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire que six mois sans paiement sont sans intérêts",
+        "Ils courent dès le mois qui suit la fin des études."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Effacer 15 % de sa dette",
+      "sous": "La remise de dette",
+      "texte": [
+       "Une partie du prêt peut être effacée. Elle vise la formation technique au cégep et l’université."
+      ],
+      "schemas": [
+       {
+        "type": "calcul",
+        "titre": "Ce que ça donne",
+        "lignes": [
+         [
+          "12 000 $",
+          "Le prêt à la fin des études"
+         ],
+         [
+          "× 15 %",
+          "La remise"
+         ],
+         [
+          "1 800 $",
+          "Effacés de la dette"
+         ]
+        ],
+        "sous": "Exemple inventé"
+       }
+      ],
+      "paires": [
+       [
+        "Avoir reçu une bourse",
+        "Chaque année où vous étudiiez dans ce programme."
+       ],
+       [
+        "Avoir fini à temps",
+        "Dans le délai prévu pour le programme. Demandez le vôtre."
+       ],
+       [
+        "Faire la demande",
+        "Dans les 3 ans après la fin du programme."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre qu’on vous l’offre",
+        "Ce n’est pas automatique. Il faut remplir la demande et joindre le relevé de notes final."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Je n’arrive pas à rembourser",
+      "sous": "Agir avant le premier retard",
+      "texte": [
+       "Le remboursement différé réduit ou arrête vos paiements pendant six mois. Le gouvernement paie alors les intérêts."
+      ],
+      "faire": [
+       [
+        "Demander le remboursement différé",
+        "Dès que vous savez que vous ne pourrez pas payer."
+       ],
+       [
+        "Le redemander après six mois",
+        "Si votre revenu est encore trop bas. Le maximum est de 60 mois."
+       ],
+       [
+        "Appeler la banque",
+        "Elle peut aussi vous proposer une solution."
+       ]
+      ],
+      "pieges": [
+       [
+        "Arrêter de payer sans rien dire",
+        "Le dossier passe au recouvrement. Vous perdez le remboursement différé."
+       ],
+       [
+        "Penser qu’on vous oubliera",
+        "Vos remboursements d’impôt du Québec et votre crédit pour solidarité peuvent servir à payer la dette."
+       ],
+       [
+        "Faire faillite sans demander conseil",
+        "Elle vous fait perdre le droit au remboursement différé. Demandez conseil avant."
+       ]
+      ],
+      "liens": [
+       [
+        "D:dettes-et-recouvrement",
+        "Faire face à une dette."
+       ]
+      ]
+     },
+     {
+      "titre": "D’autres sources d’argent",
+      "sous": "Des aides qui s’ajoutent parfois",
+      "paires": [
+       [
+        "Bourse Parcours",
+        "7 500 $ par an pour étudier dans certains cégeps à plus de 60 km de chez soi. Le nombre est limité."
+       ],
+       [
+        "Bourse Perspective Québec",
+        "Pour certains programmes, après chaque session réussie à temps plein."
+       ],
+       [
+        "Bourse pour stagiaires",
+        "Pour le dernier stage obligatoire, dans des métiers de l’éducation ou de la santé."
+       ],
+       [
+        "Prêt à temps partiel",
+        "Un prêt pour ceux qui étudient à temps partiel."
+       ],
+       [
+        "Besoins particuliers",
+        "Une allocation pour les adultes qui ont une déficience reconnue. L’école doit la recommander."
+       ],
+       [
+        "Bourses de l’école",
+        "Demandez la liste au bureau d’aide financière."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre la dernière minute",
+        "Chaque bourse a ses propres dates et ses conditions. Vérifiez-les avant de choisir un programme."
+       ]
+      ],
+      "liens": [
+       [
+        "E:cegep",
+        "Les études au cégep."
+       ],
+       [
+        "E:universite",
+        "Les études à l’université."
+       ],
+       [
+        "E:frais-de-scolarite",
+        "Le prix d’une année d’études."
+       ],
+       [
+        "F:epargne",
+        "Le REEE, pour préparer les études d’un enfant."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "Gratuitement",
+      "paires": [
+       [
+        "Le bureau d’aide financière de votre école",
+        "Il connaît votre programme et peut regarder le dossier avec vous."
+       ],
+       [
+        "Aide financière aux études",
+        "1 877 643‑3750. À Québec : 418 643‑3750. À Montréal : 514 864‑3557."
+       ],
+       [
+        "La ligne automatisée",
+        "1 888 345‑4505, jour et nuit."
+       ],
+       [
+        "Le simulateur de calcul",
+        "Sur Québec.ca, pour estimer l’aide ou le remboursement."
+       ],
+       [
+        "Une réponse que vous contestez",
+        "Remplissez le formulaire de demande de révision, dans votre dossier en ligne."
        ]
       ]
      }
     ],
-    "exemple": "Une étudiante au cégep vit chez son père. Ses parents sont séparés. Seuls les revenus de son père comptent. Ses besoins dépassent le maximum du prêt. Elle reçoit donc aussi une bourse.",
-    "confondre": [
-     [
-      "Pendant les études et après",
-      "À temps plein, le gouvernement paie les intérêts. Dès la fin des études, ils sont à la charge de l’étudiant, même pendant les six premiers mois."
-     ],
-     [
-      "Remise de dette et remboursement différé",
-      "La remise réduit la dette de 15 % quand on finit à temps et qu’on a reçu une bourse chaque année. Le report donne seulement du temps."
-     ]
-    ],
     "mots": [
      [
+      "Code permanent",
+      "Votre numéro d’élève : 4 lettres et 8 chiffres."
+     ],
+     [
+      "Certificat de garantie",
+      "Le papier qui permet à la banque de verser votre prêt."
+     ],
+     [
+      "Contribution",
+      "La part que vous, vos parents ou votre conjoint êtes censés payer."
+     ],
+     [
       "Étudiant autonome",
-      "Un étudiant dont l’aide est calculée sans les revenus des parents. Par exemple, une personne qui a un enfant."
+      "Un étudiant dont l’aide est calculée sans les revenus des parents."
      ],
      [
       "Remise de dette",
-      "Une réduction de 15 % du prêt étudiant, sous conditions."
+      "Une réduction de 15 % du prêt, sous conditions."
      ],
      [
       "Remboursement différé",
       "Une pause ou une baisse des paiements, quand le revenu est trop bas."
+     ],
+     [
+      "Recouvrement",
+      "Le service qui réclame une dette impayée."
      ]
     ]
    },
@@ -1712,7 +3067,16 @@
     "pret-calcul",
     "pret-contribution",
     "remise-dette",
-    "remboursement-differe"
+    "remboursement-differe",
+    "pret-guide",
+    "pret-rembourser",
+    "pret-recouvrement",
+    "pret-trop-verse",
+    "pret-partiel",
+    "bourses-parcours",
+    "bourses-perspective",
+    "bourses-stagiaires",
+    "allocation-besoins"
    ]
   },
   {
@@ -1819,82 +3183,439 @@
    "x": 530,
    "y": 570,
    "cote": "d",
-   "motsCles": "orthopédagogue orthophoniste TES difficulté apprentissage",
-   "question": "Quelle aide existe à l’école ?",
-   "definition": "Des services éducatifs complémentaires accompagnent l’élève tout au long de son parcours.",
+   "motsCles": "orthopédagogue, orthophoniste, TES, difficulté, apprentissage, dyslexie, TDAH, devoirs, tutorat, plan d’intervention, besoins particuliers, évaluation",
+   "question": "Mon enfant a de la difficulté : quelle aide existe à l’école ?",
+   "definition": "Des services éducatifs complémentaires. Des professionnels aident l’élève à apprendre, à communiquer et à se sentir bien à l’école.",
    "points": [
-    "Orthopédagogie, orthophonie, éducation spécialisée, psychoéducation, psychologie, orientation.",
-    "Les services de santé et les services sociaux en font aussi partie."
+    "Notez ce qui bloque, avec des exemples et des dates.",
+    "Parlez-en d’abord à l’enseignant, puis à la direction.",
+    "Demandez qui aide, combien de temps, et quand on en reparle.",
+    "Si la difficulté dure, demandez un plan d’intervention."
    ],
    "reperes": {
-    "preuves": "Des exemples précis de ce qui est difficile, les bulletins et les rapports déjà obtenus.",
-    "delai": null,
+    "preuves": "Des exemples précis, les bulletins et les rapports déjà obtenus.",
+    "delai": "Il n’y a pas de délai fixe. Demandez une date pour la suite.",
     "contact": "L’enseignant d’abord, puis la direction.",
-    "cout": "Les services de soutien à l’élève sont gratuits à l’école publique."
+    "cout": "Ces services sont gratuits à l’école publique."
    },
    "complet": {
-    "etapes": [
-     "Noter ce qui bloque : quand, dans quelle matière, depuis quand.",
-     "En parler à l’enseignant. Il voit l’enfant tous les jours.",
-     "Demander à la direction quel professionnel peut aider, et comment.",
-     "Demander ce qui sera fait, par qui, et quand on en reparle.",
-     "Si les difficultés durent, demander un plan d’intervention."
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "tableau",
-      "titre": "Qui fait quoi ?",
-      "colonnes": [
-       "Professionnel",
-       "Son aide"
+      "titre": "Qui fait quoi",
+      "sous": "Le bon professionnel pour le bon besoin",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Les professionnels de l’école",
+        "colonnes": [
+         "Professionnel",
+         "Son aide"
+        ],
+        "lignes": [
+         [
+          "Orthopédagogue",
+          "Lire, écrire, compter : les difficultés d’apprentissage"
+         ],
+         [
+          "Orthophoniste",
+          "Parler, comprendre, prononcer"
+         ],
+         [
+          "Psychoéducateur",
+          "S’adapter, gérer ses émotions et son comportement"
+         ],
+         [
+          "Psychologue",
+          "Comprendre une difficulté et l’évaluer"
+         ],
+         [
+          "Éducateur spécialisé, ou TES",
+          "Une aide au quotidien, en classe ou en crise"
+         ],
+         [
+          "Orientation",
+          "Choisir un parcours ou un métier"
+         ]
+        ]
+       }
       ],
-      "lignes": [
+      "avantages": [
+       "L’aide est gratuite à l’école publique.",
+       "L’enfant la reçoit là où il apprend."
+      ],
+      "pieges": [
        [
-        "Orthopédagogie",
-        "Les difficultés d’apprentissage, comme en lecture ou en maths"
+        "Croire que chaque école a tout le monde sur place",
+        "Les services et l’attente changent d’une école à l’autre. Demandez ce qui existe dans la vôtre."
+       ]
+      ],
+      "liens": [
+       [
+        "E:psychologue-scolaire",
+        "Voir un psychologue à l’école."
+       ]
+      ]
+     },
+     {
+      "titre": "Les signes à surveiller",
+      "sous": "Quand faut-il en parler ?",
+      "texte": [
+       "Un mauvais jour arrive à tout le monde. Un changement qui dure mérite une discussion."
+      ],
+      "paires": [
+       [
+        "Les devoirs finissent souvent en larmes",
+        "Notez la matière et le temps passé."
        ],
        [
-        "Orthophonie",
-        "Le langage et la communication"
+        "Il évite une activité",
+        "Par exemple, il refuse de lire à voix haute."
        ],
        [
-        "Psychoéducation",
-        "L’adaptation et le comportement"
+        "Il dit qu’il est nul",
+        "Une difficulté peut toucher la confiance."
        ],
        [
-        "Psychologie",
-        "L’évaluation : apprentissage, motivation, comportement, développement"
+        "Il a mal au ventre les jours d’école",
+        "Il peut être anxieux ou malade. Parlez-en aussi à un professionnel de la santé."
        ],
        [
-        "Éducation spécialisée",
-        "L’aide au quotidien, en classe ou en cas de crise"
+        "Les notes baissent soudainement",
+        "Cherchez ce qui a changé, à l’école comme à la maison."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre qu’il double son année",
+        "Plus tôt on en parle, plus tôt on peut agir."
+       ],
+       [
+        "Le comparer à sa sœur ou à son ami",
+        "Décrivez plutôt ce qu’il fait, et ce qui l’aide."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Demander de l’aide",
+      "sous": "La première rencontre",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Une démarche simple",
+        "etapes": [
+         [
+          "Noter",
+          "Quoi, quand, depuis quand"
+         ],
+         [
+          "Écrire à l’enseignant",
+          "Demandez une rencontre."
+         ],
+         [
+          "Voir la direction",
+          "Demandez quel professionnel peut aider."
+         ],
+         [
+          "Fixer la suite",
+          "Qui fait quoi, et quand on en reparle"
+         ],
+         [
+          "Vérifier",
+          "Qu’est-ce qui a changé ?"
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Arriver avec trois exemples",
+        "Un cahier ou une photo d’un devoir aide beaucoup."
+       ],
+       [
+        "Dire aussi ce qui va bien",
+        "Les forces de l’enfant servent à trouver des moyens."
+       ],
+       [
+        "Confirmer par courriel",
+        "Écrivez ce qui a été décidé après la rencontre."
+       ]
+      ],
+      "pieges": [
+       [
+        "Repartir avec « on va voir »",
+        "Demandez une date précise."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Un message prêt à copier",
+      "sous": "Pour écrire à l’enseignant",
+      "texte": [
+       "« Bonjour. Mon enfant a de la difficulté en lecture depuis le mois d’octobre. À la maison, il lit lentement et il saute des mots. »",
+       "« J’aimerais vous rencontrer pour en parler. Quelle aide existe à l’école ? Quand pourrions-nous nous voir ? Merci. »"
+      ],
+      "faire": [
+       [
+        "Changer la matière et les exemples",
+        "Restez sur les faits."
+       ],
+       [
+        "Garder une copie",
+        "Elle montre la date de votre demande."
+       ]
+      ]
+     },
+     {
+      "titre": "Les moyens possibles",
+      "sous": "De petits ajustements au soutien individuel",
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Trois niveaux d’adaptation",
+        "colonnes": [
+         "Moyen",
+         "Ce que ça change"
+        ],
+        "lignes": [
+         [
+          "Flexibilité",
+          "L’enseignant varie ses façons de faire pour tous les élèves."
+         ],
+         [
+          "Mesure d’adaptation",
+          "L’élève apprend la même chose, avec un moyen différent. Elle est écrite au plan d’intervention."
+         ],
+         [
+          "Attentes modifiées",
+          "On baisse ce qui est demandé à l’élève. C’est exceptionnel, et le bulletin l’indique."
+         ]
+        ]
+       }
+      ],
+      "paires": [
+       [
+        "Tutorat",
+        "Un soutien pour un besoin précis et passager. Ce n’est pas une simple aide aux devoirs."
+       ],
+       [
+        "Soutien en français",
+        "Pour les élèves qui apprennent la langue."
+       ],
+       [
+        "École à la maison ou à l’hôpital",
+        "Pour un élève qui ne peut pas aller en classe à cause de sa santé."
+       ]
+      ],
+      "pieges": [
+       [
+        "Accepter des attentes modifiées sans poser de questions",
+        "Au secondaire, l’élève n’obtient pas les unités de cette matière. Le diplôme peut être touché."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Le plan d’intervention",
+      "sous": "Quand la difficulté dure",
+      "texte": [
+       "C’est un document qui dit les forces, les besoins, les objectifs et les moyens. La direction en est responsable."
+      ],
+      "avantages": [
+       "Tout le monde sait qui fait quoi.",
+       "Vous avez le droit de participer et d’obtenir une copie.",
+       "On peut le revoir pendant l’année."
+      ],
+      "faire": [
+       [
+        "Demander la rencontre par écrit",
+        "À la direction de l’école."
+       ],
+       [
+        "Choisir peu d’objectifs",
+        "Précis et faciles à vérifier."
+       ],
+       [
+        "Écrire une date de suivi",
+        "Notez-la avant de partir."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire que rien ne se fait sans votre signature",
+        "L’école peut appliquer le plan même sans votre accord. Participez pour donner votre avis."
+       ],
+       [
+        "Attendre un diagnostic",
+        "L’école doit regarder les besoins de l’élève, avec ou sans diagnostic."
+       ]
+      ],
+      "liens": [
+       [
+        "E:plan-d-intervention",
+        "Comment préparer la rencontre."
+       ]
+      ]
+     },
+     {
+      "titre": "L’évaluation et le diagnostic",
+      "sous": "À l’école, au public ou au privé",
+      "texte": [
+       "Une évaluation aide à comprendre une difficulté. Elle n’est pas obligatoire pour recevoir de l’aide."
+      ],
+      "faire": [
+       [
+        "Demander à l’école ce qu’elle peut évaluer",
+        "Demandez aussi le temps d’attente."
+       ],
+       [
+        "Parler à un médecin ou au CLSC",
+        "Si la difficulté touche la santé, la vue ou l’audition."
+       ],
+       [
+        "Vérifier votre assurance",
+        "Au privé, elle peut rembourser une partie. Demandez le prix total avant."
+       ],
+       [
+        "Donner une copie du rapport",
+        "Vous choisissez ce que vous remettez à l’école. Discutez ensuite des moyens."
+       ]
+      ],
+      "pieges": [
+       [
+        "Payer au privé avant d’avoir parlé à l’école",
+        "Demandez d’abord si l’école peut aider, et ce qu’elle fera du rapport."
+       ]
+      ],
+      "liens": [
+       [
+        "S:clsc",
+        "Les services près de chez vous."
+       ]
+      ]
+     },
+     {
+      "titre": "À la maison",
+      "sous": "De petits gestes qui aident",
+      "faire": [
+       [
+        "Garder une routine courte",
+        "Même heure, même endroit, peu de distractions."
+       ],
+       [
+        "Lire ensemble un peu chaque jour",
+        "Laissez-le choisir le livre."
+       ],
+       [
+        "Dire ce qui a marché",
+        "Félicitez l’effort, pas seulement la note."
+       ],
+       [
+        "Arrêter quand rien ne va plus",
+        "Écrivez un mot à l’enseignant plutôt que de vous fâcher."
+       ]
+      ],
+      "pieges": [
+       [
+        "Faire le devoir à sa place",
+        "L’enseignant ne verra pas ce qui bloque."
+       ]
+      ]
+     },
+     {
+      "titre": "Les moments importants",
+      "sous": "Entrée à l’école, secondaire, cégep",
+      "texte": [
+       "Un changement d’école se prépare. Parlez de l’aide reçue avant la fin de l’année."
+      ],
+      "paires": [
+       [
+        "Avant la maternelle",
+        "Parlez des besoins de votre enfant dès l’inscription, en janvier ou en février."
+       ],
+       [
+        "De la 6e année au secondaire",
+        "Demandez comment le plan suivra votre enfant."
+       ],
+       [
+        "Du secondaire au cégep",
+        "Une personne handicapée ou en difficulté peut avoir du soutien au cégep. Demandez les services adaptés."
+       ]
+      ],
+      "liens": [
+       [
+        "E:secondaire",
+        "Ce qui change au secondaire."
+       ],
+       [
+        "E:cegep",
+        "Les études après le secondaire."
+       ]
+      ]
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "Si l’école ne répond pas",
+      "paires": [
+       [
+        "La direction, par écrit",
+        "Rappelez votre demande et sa date."
+       ],
+       [
+        "Le responsable des plaintes",
+        "Au centre de services scolaire. Il a 15 jours ouvrables pour répondre."
+       ],
+       [
+        "Le Protecteur national de l’élève",
+        "1 833 420‑5233. Il peut vous aider à écrire votre plainte."
+       ],
+       [
+        "L’Office des personnes handicapées du Québec",
+        "1 800 567‑1465. Il aide gratuitement les personnes handicapées et leur famille."
+       ],
+       [
+        "Info-Social 811, option 2",
+        "Pour parler de votre inquiétude, jour et nuit."
+       ]
+      ],
+      "liens": [
+       [
+        "E:protecteur-de-l-eleve",
+        "Le recours quand l’école n’a rien réglé."
+       ],
+       [
+        "D:plainte-ecole",
+        "Les étapes d’une plainte."
        ]
       ]
      }
     ],
-    "exemple": "Une fille de 2e année évite la lecture. Son enseignante l’a aussi remarqué. L’orthopédagogue la voit en petit groupe. Six semaines plus tard, ses parents et l’école regardent ce qui a changé.",
-    "confondre": [
-     [
-      "Services complémentaires et services particuliers",
-      "Les premiers s’adressent à tous les élèves. Les seconds visent des cas précis : apprendre le français, ou étudier à la maison ou à l’hôpital pour des raisons de santé."
-     ],
-     [
-      "Service prévu et service disponible",
-      "Les programmes sont prévus partout. Le type d’aide et l’attente peuvent changer d’une école à l’autre."
-     ]
-    ],
     "mots": [
      [
-      "Orthopédagogie",
-      "L’aide aux élèves qui ont des difficultés d’apprentissage."
+      "Services complémentaires",
+      "L’aide offerte en plus des cours, pour faire progresser l’élève."
      ],
      [
-      "Orthophonie",
-      "L’évaluation et le traitement des troubles du langage."
+      "Plan d’intervention",
+      "Le document qui dit les besoins, les objectifs et les moyens."
      ],
      [
-      "Éducation spécialisée",
-      "L’aide quotidienne aux élèves qui ont des difficultés d’adaptation. On dit souvent TES."
+      "Mesure d’adaptation",
+      "Un moyen différent pour apprendre la même chose."
+     ],
+     [
+      "Attentes modifiées",
+      "Des exigences réduites par rapport au programme."
+     ],
+     [
+      "Orthopédagogue",
+      "Aide les élèves qui ont de la difficulté à apprendre."
+     ],
+     [
+      "TES",
+      "Technicien ou technicienne en éducation spécialisée."
      ]
     ]
    },
@@ -1903,7 +3624,9 @@
     "complementaires",
     "ophq-parcours",
     "gratuite-scolaire",
-    "tutorat"
+    "tutorat",
+    "eleves-hdaa",
+    "plainte-ecole"
    ]
   },
   {
@@ -2089,72 +3812,511 @@
    "x": 880,
    "y": 780,
    "cote": "h",
-   "motsCles": "violence harcèlement cour récréation cyberintimidation victime témoin plan de lutte",
-   "question": "Que faire si mon enfant se fait intimider ?",
-   "definition": "En parler rapidement à un adulte de l’école : enseignant, professionnel ou direction. Chaque établissement doit avoir un plan de lutte contre l’intimidation et la violence, avec un moyen de signaler et du soutien pour les victimes.",
+   "motsCles": "violence, harcèlement, cour de récréation, cyberintimidation, victime, témoin, plan de lutte, menaces, téléphone, réseaux sociaux, photo intime, plainte, police",
+   "question": "Que faire si mon enfant se fait intimider ?",
+   "definition": "Écoutez-le, notez les faits et avertissez l’école sans attendre. Chaque école doit avoir un plan de lutte contre l’intimidation et la violence.",
    "points": [
-    "À la maison : écouter sans juger, noter ce qui est dit et chercher une solution ensemble.",
-    "Si le suivi de l’école ne convient pas : le centre de services scolaire ou la commission scolaire, puis le Protecteur national de l’élève.",
-    "Si sa sécurité est menacée, vous pouvez appeler la police, peu importe ce que fait l’école. En danger immédiat : 911.",
-    "S’il parle de suicide : 1 866 APPELLE (277-3553), jour et nuit."
+    "Écoutez sans juger et dites-lui que ce n’est pas sa faute.",
+    "Notez les faits et gardez des preuves, comme des captures d’écran.",
+    "Avertissez l’école et demandez ce qui sera fait, et quand.",
+    "Danger immédiat : 911. S’il parle de suicide : 1 866 APPELLE (277‑3553), jour et nuit."
    ],
    "reperes": {
-    "preuves": "Des notes : les dates, les mots de votre enfant et les réponses de l’école.",
-    "delai": null,
-    "contact": "Un adulte de l’école. Pour en parler à quelqu’un : 811, option 2.",
-    "cout": null
+    "preuves": "Les dates, les lieux, les mots exacts, les captures d’écran et les réponses de l’école.",
+    "delai": "L’école a 10 jours ouvrables pour répondre à une plainte. Pour la sécurité, n’attendez pas.",
+    "contact": "Un adulte de l’école. Pour en parler : 811, option 2.",
+    "cout": "L’appel au 811 est gratuit."
    },
    "complet": {
-    "etapes": [
-     "Écouter sans interrompre et sans blâmer. Noter les mots de l’enfant.",
-     "Avertir l’école et demander ce qui sera fait. Demander aussi à être tenu au courant.",
-     "Rappeler après quelques jours, si l’école n’a pas donné de nouvelles.",
-     "Éviter toute vengeance. Elle peut mettre l’enfant en danger.",
-     "Si le suivi ne convient pas, écrire au responsable des plaintes du centre de services scolaire. Il a 15 jours ouvrables pour répondre."
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "tableau",
-      "titre": "Selon le rôle de l’enfant",
-      "colonnes": [
-       "Situation",
-       "Ce qui aide"
+      "titre": "Reconnaître l’intimidation",
+      "sous": "Ce que c’est, et ce que ce n’est pas",
+      "dabord": true,
+      "texte": [
+       "L’intimidation blesse, humilie ou menace. En général, elle se répète et la personne visée a du mal à se défendre."
       ],
-      "lignes": [
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Quatre formes",
+        "colonnes": [
+         "Forme",
+         "Exemples"
+        ],
+        "lignes": [
+         [
+          "Physique",
+          "Bousculer, faire trébucher, forcer quelqu’un à donner ses affaires"
+         ],
+         [
+          "Verbale",
+          "Se moquer, insulter, viser l’origine ou l’orientation sexuelle"
+         ],
+         [
+          "Sociale",
+          "Répandre des rumeurs, exclure du groupe"
+         ],
+         [
+          "Matérielle",
+          "Briser ou voler des biens"
+         ]
+        ],
+        "note": "En ligne, on parle de cyberintimidation. Les gestes sont tout aussi graves."
+       }
+      ],
+      "pieges": [
        [
-        "Il subit l’intimidation",
-        "Le croire, le rassurer et avertir l’école avec lui."
+        "Dire que c’est juste une chicane",
+        "Dans l’intimidation, une personne ou un groupe domine l’autre."
        ],
        [
-        "Il est témoin",
-        "Ne pas encourager, refuser de partager une image blessante et prévenir un adulte."
+        "Croire que sans blessure, ce n’est pas grave",
+        "L’exclusion et les rumeurs font aussi beaucoup de mal."
+       ]
+      ]
+     },
+     {
+      "titre": "Les signes chez l’enfant",
+      "sous": "Il ne le dira pas toujours",
+      "texte": [
+       "Un seul signe ne prouve rien. Un changement soudain mérite une conversation calme."
+      ],
+      "paires": [
+       [
+        "À la maison",
+        "Il est triste, irritable, ou il s’isole plus qu’avant."
        ],
        [
-        "Il intimide",
-        "Rester calme, expliquer la gravité et demander l’aide de l’école."
+        "À l’école",
+        "Ses notes baissent. Il ne veut plus y aller."
+       ],
+       [
+        "Avec les autres",
+        "Il ne voit plus ses amis ou il a peur de certains lieux."
+       ],
+       [
+        "Son corps",
+        "Il se dit souvent malade, avec des maux de ventre ou de tête."
+       ],
+       [
+        "En ligne",
+        "Il cesse tout à coup d’utiliser Internet."
+       ]
+      ],
+      "pieges": [
+       [
+        "Laisser passer des paroles sur le suicide",
+        "Appelez tout de suite : 1 866 APPELLE (277‑3553), ou texto au 535353."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "La première conversation",
+      "sous": "Quoi dire, quoi éviter",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Des mots qui aident",
+        "colonnes": [
+         "Plutôt que…",
+         "Essayez…"
+        ],
+        "lignes": [
+         [
+          "« Ignore-les, ça va passer. »",
+          "« Je te crois. On va trouver une solution ensemble. »"
+         ],
+         [
+          "« Pourquoi tu ne t’es pas défendu ? »",
+          "« Ce n’est pas ta faute. »"
+         ],
+         [
+          "« Je vais appeler ses parents ! »",
+          "« Qu’est-ce qui t’aiderait demain matin ? »"
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Écouter sans l’interrompre",
+        "Restez calme. Il a besoin de vous sentir solide."
+       ],
+       [
+        "Noter ses mots",
+        "Qui, quoi, où, quand, et qui a vu."
+       ],
+       [
+        "Chercher ensemble un adulte de confiance",
+        "Il pourra lui parler à l’école."
+       ]
+      ],
+      "pieges": [
+       [
+        "Lui conseiller de se venger",
+        "Il peut se mettre en danger."
+       ],
+       [
+        "Promettre de ne rien dire",
+        "Dites plutôt que vous agirez avec lui, pas contre lui."
+       ]
+      ]
+     },
+     {
+      "titre": "Avertir l’école",
+      "sous": "Ce que vous pouvez demander",
+      "texte": [
+       "Le plan de lutte de l’école dit comment signaler, comment protéger l’élève et quelles sanctions sont possibles. La direction doit traiter rapidement votre signalement."
+      ],
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Les premiers jours",
+        "etapes": [
+         [
+          "Écrire à la direction",
+          "Les faits et vos preuves"
+         ],
+         [
+          "Demander les mesures",
+          "Pour protéger votre enfant, dès maintenant"
+         ],
+         [
+          "Demander un suivi",
+          "Une date et une personne à joindre"
+         ],
+         [
+          "Rappeler",
+          "Après quelques jours, si personne ne vous a parlé"
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Demander une personne de confiance",
+        "Vers qui il peut aller n’importe quand."
+       ],
+       [
+        "Parler des lieux à risque",
+        "La cour, l’autobus, le vestiaire, le chemin du retour."
+       ],
+       [
+        "Demander de l’aide pour lui",
+        "Un psychologue, un psychoéducateur ou un travailleur social de l’école."
+       ]
+      ],
+      "pieges": [
+       [
+        "Régler ça soi-même avec l’autre famille",
+        "Le conflit peut grossir. Passez par l’école."
+       ],
+       [
+        "Exiger de connaître la sanction de l’autre élève",
+        "L’école protège les renseignements de chacun. Demandez plutôt ce qui protège votre enfant."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Un message prêt à copier",
+      "sous": "Pour écrire à la direction",
+      "texte": [
+       "« Bonjour. Le 12 janvier, dans la cour, deux élèves ont insulté mon enfant et pris sa tuque. C’est la troisième fois ce mois-ci. »",
+       "« J’aimerais savoir ce que vous ferez pour le protéger, qui suivra le dossier, et quand nous pourrons en reparler. Voici mes notes et des captures d’écran. Merci. »"
+      ],
+      "faire": [
+       [
+        "Rester sur les faits",
+        "Les dates et les mots exacts valent mieux que la colère."
+       ],
+       [
+        "Garder une copie",
+        "Elle servira si vous devez porter plainte."
+       ]
+      ]
+     },
+     {
+      "titre": "Sur Internet et au téléphone",
+      "sous": "Garder les preuves, puis bloquer",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Dans cet ordre",
+        "etapes": [
+         [
+          "Ne pas répondre",
+          "Surtout pas sous la colère"
+         ],
+         [
+          "Faire des captures d’écran",
+          "Avec la date et le nom du compte"
+         ],
+         [
+          "Bloquer la personne",
+          "Sur chaque application"
+         ],
+         [
+          "Signaler",
+          "À la plateforme, puis à l’école"
+         ],
+         [
+          "Appeler la police",
+          "S’il y a des menaces ou du chantage"
+         ]
+        ]
+       }
+      ],
+      "paires": [
+       [
+        "Une photo intime circule, ou on menace de la partager",
+        "Un juge peut ordonner d’arrêter, en urgence. De 14 à 17 ans, un jeune peut le demander sans ses parents, et sans frais. Avant 14 ans, un parent le demande."
+       ],
+       [
+        "Une image truquée",
+        "Une fausse photo intime faite par ordinateur est aussi visée."
+       ]
+      ],
+      "pieges": [
+       [
+        "Tout effacer",
+        "Vous perdez vos preuves. Copiez d’abord."
+       ],
+       [
+        "Lui enlever son téléphone comme punition",
+        "Il pourrait ne plus vous en parler. Cherchez une solution avec lui."
+       ]
+      ],
+      "liens": [
+       [
+        "D:vie-privee",
+        "Protéger son image et ses renseignements."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Quand appeler la police",
+      "sous": "Certains gestes sont des crimes",
+      "texte": [
+       "Vous pouvez appeler la police si la sécurité de votre enfant est menacée, peu importe ce que fait l’école."
+      ],
+      "paires": [
+       [
+        "Danger maintenant",
+        "Le 911."
+       ],
+       [
+        "Menaces ou chantage",
+        "La police de votre ville."
+       ],
+       [
+        "Harcèlement qui fait craindre pour sa sécurité",
+        "La police, avec vos notes et vos captures d’écran."
+       ],
+       [
+        "Coups, vol ou agression sexuelle",
+        "La police. Un centre d’aide aux victimes peut vous accompagner : 1 866 532‑2822."
+       ]
+      ],
+      "liens": [
+       [
+        "D:victimes-d-un-crime",
+        "L’aide et les droits des victimes."
+       ]
+      ]
+     },
+     {
+      "titre": "Si l’école ne règle pas le problème",
+      "sous": "Les trois étapes d’une plainte",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "À qui s’adresser",
+        "colonnes": [
+         "Étape",
+         "Délai de réponse"
+        ],
+        "lignes": [
+         [
+          "1. L’école : la personne concernée ou son supérieur",
+          "10 jours ouvrables"
+         ],
+         [
+          "2. Le responsable des plaintes du centre de services scolaire",
+          "15 jours ouvrables"
+         ],
+         [
+          "3. Le Protecteur national de l’élève",
+          "20 jours ouvrables pour examiner la plainte"
+         ]
+        ],
+        "note": "Violence à caractère sexuel : allez directement au Protecteur. Le dossier est traité en urgence."
+       }
+      ],
+      "avantages": [
+       "Toute personne peut signaler, même un témoin.",
+       "La loi interdit les représailles contre ceux qui portent plainte.",
+       "L’équipe du Protecteur peut vous aider à écrire votre plainte : 1 833 420‑5233."
+      ],
+      "faire": [
+       [
+        "Écrire plutôt que téléphoner",
+        "La date de votre message aide à calculer les délais."
+       ],
+       [
+        "Passer à l’étape suivante sans attendre",
+        "Dès que le délai est dépassé, ou si la réponse ne règle rien."
+       ]
+      ],
+      "pieges": [
+       [
+        "Changer d’école avant d’avoir demandé de l’aide",
+        "C’est parfois la bonne solution, mais votre enfant a droit à la sécurité dans son école."
+       ]
+      ],
+      "liens": [
+       [
+        "E:protecteur-de-l-eleve",
+        "Comment il travaille."
+       ],
+       [
+        "D:plainte-ecole",
+        "Préparer sa plainte."
+       ]
+      ]
+     },
+     {
+      "titre": "Mon enfant est témoin",
+      "sous": "Il peut changer les choses",
+      "texte": [
+       "Celui qui intimide aime souvent avoir un public. Un témoin qui réagit peut aider à faire cesser les gestes."
+      ],
+      "faire": [
+       [
+        "Ne pas rire, ne pas partager",
+        "Un « J’aime » en ligne encourage aussi l’intimidation."
+       ],
+       [
+        "Aller vers la personne visée",
+        "Pendant ou après. Elle se sent moins seule."
+       ],
+       [
+        "Avertir un adulte",
+        "Ce n’est pas trahir. C’est aider."
+       ]
+      ],
+      "pieges": [
+       [
+        "Se mettre en danger",
+        "S’il a peur, il va chercher un adulte."
+       ]
+      ]
+     },
+     {
+      "titre": "Mon enfant intimide",
+      "sous": "Agir sans l’écraser",
+      "texte": [
+       "Un enfant qui intimide a besoin de limites claires, et aussi d’aide."
+      ],
+      "faire": [
+       [
+        "Rester calme et écouter",
+        "Demandez-lui ce qui s’est passé et ce qu’il ressentait."
+       ],
+       [
+        "Expliquer la gravité",
+        "Pour l’autre, et pour lui : suspension, plainte à la police."
+       ],
+       [
+        "Chercher ce qui se cache derrière",
+        "Colère, jalousie, peur d’être rejeté."
+       ],
+       [
+        "Demander de l’aide à l’école",
+        "Un professionnel peut l’aider à changer sa façon d’agir."
+       ]
+      ],
+      "pieges": [
+       [
+        "Nier avant d’avoir écouté",
+        "Prenez au sérieux ce que l’école vous dit."
+       ],
+       [
+        "L’humilier à son tour",
+        "Il apprend de votre exemple."
+       ]
+      ]
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "Pour l’enfant et pour vous",
+      "paires": [
+       [
+        "Tel-jeunes",
+        "1 800 263‑2266, tous les jours, de 8 h à minuit. Pour les jeunes."
+       ],
+       [
+        "Tel-jeunes parents",
+        "1 800 361‑5085, tous les jours, de 8 h à minuit. Gratuit."
+       ],
+       [
+        "Jeunesse, J’écoute",
+        "1 800 668‑6868, tous les jours."
+       ],
+       [
+        "Info-Social 811, option 2",
+        "Jour et nuit."
+       ],
+       [
+        "Interligne",
+        "1 888 505‑1010. Pour la diversité sexuelle et de genre."
+       ],
+       [
+        "Sport’Aide",
+        "1 833 211‑2433. Pour l’intimidation dans le sport."
+       ],
+       [
+        "1 866 APPELLE (277‑3553)",
+        "Prévention du suicide, jour et nuit. Texto : 535353."
+       ]
+      ],
+      "liens": [
+       [
+        "S:sante-mentale",
+        "Trouver du soutien."
        ]
       ]
      }
     ],
-    "exemple": "Une fille de 12 ans reçoit des messages blessants d’élèves de sa classe. Son père garde des copies d’écran avec les dates. Il écrit à la direction, qui applique le plan de lutte. Il rappelle la semaine suivante.",
-    "confondre": [
-     [
-      "Règles de l’école et loi",
-      "L’école peut donner une sanction. Certains gestes, comme les menaces ou le harcèlement, peuvent aussi être des crimes."
-     ],
-     [
-      "Plainte et signalement",
-      "L’élève ou ses parents peuvent porter plainte. Toute personne peut signaler un geste d’intimidation, même un témoin."
-     ],
-     [
-      "Violence à caractère sexuel",
-      "On peut s’adresser directement au Protecteur national de l’élève, sans passer par l’école."
-     ]
-    ],
     "mots": [
      [
-      "Plan de lutte contre l’intimidation",
-      "Le document obligatoire de chaque école : comment signaler, comment protéger, quelles sanctions."
+      "Intimidation",
+      "Des gestes ou des paroles qui se répètent et qui blessent quelqu’un qui a du mal à se défendre."
+     ],
+     [
+      "Cyberintimidation",
+      "L’intimidation par Internet, texto ou réseau social."
+     ],
+     [
+      "Plan de lutte",
+      "Le document obligatoire de chaque école : signaler, protéger, sanctionner."
+     ],
+     [
+      "Signalement",
+      "Avertir d’un geste. Tout le monde peut le faire."
+     ],
+     [
+      "Représailles",
+      "Une vengeance contre une personne qui a parlé. La loi l’interdit."
+     ],
+     [
+      "Protecteur national de l’élève",
+      "Un organisme indépendant de l’école, qui examine les plaintes."
      ]
     ]
    },
@@ -2162,7 +4324,12 @@
    "sources": [
     "intimidation-ecole",
     "plainte-ecole",
-    "prevenir-suicide"
+    "prevenir-suicide",
+    "intimidation-definition",
+    "cyberintimidation",
+    "intimidation-aide",
+    "images-intimes",
+    "protecteur-eleve"
    ]
   },
   {

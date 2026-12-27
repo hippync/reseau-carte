@@ -136,7 +136,10 @@
     ]
    ],
    "encre": "#6A3FB5",
-   "borne": [1380, 530],
+   "borne": [
+    1380,
+    530
+   ],
    "question": "Comment accompagner une personne au-delà d’une consultation ?",
    "resume": "Certains besoins durent des mois ou des années. Cette ligne suit l’accompagnement : santé mentale, domicile, réadaptation, hébergement, soutien social et fin de vie."
   },
@@ -295,8 +298,8 @@
    "cote": "g",
    "question": "À qui parler quand on ne sait pas où aller ?",
    "definition": "Une ligne téléphonique gratuite et confidentielle qui offre trois services différents selon l’option choisie.",
-   "motsCles": "Appeler, infirmière, téléphone, conseil, Info-Social, détresse, suicide, option 1, option 2, option 3",
-   "verifie": "2026-12-25",
+   "motsCles": "Appeler, infirmière, téléphone, conseil, Info-Santé, Info-Social, détresse, suicide, option 1, option 2, option 3, GAP, 211, 311, 511",
+   "verifie": "2026-12-27",
    "sources": [
     {
      "titre": "Info-Santé 811",
@@ -327,9 +330,39 @@
      "organisme": "Gouvernement du Québec",
      "url": "https://www.quebec.ca/sante/sante-mentale/trouver-aide-et-soutien-en-sante-mentale/trouver-ressource-aide-et-soutien-en-sante-mentale/ressources-aide-et-soutien-sante-mentale-par-besoin",
      "relue": true
+    },
+    {
+     "titre": "Trouver une ressource en santé",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource",
+     "relue": true
+    },
+    {
+     "titre": "Quand et comment utiliser le 911",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/securite-situations-urgence/urgence-9-1-1/quand-et-comment-utiliser-le-911-au-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Rendez-vous santé Québec",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource/medecin-de-famille-prendre-rendez-vous-en-ligne",
+     "relue": true
     }
    ],
-   "orientation": true
+   "orientation": true,
+   "points": [
+    "Option 1 : une question de santé. Une infirmière ou un infirmier répond.",
+    "Option 2 : une détresse, un conflit, une inquiétude pour un proche.",
+    "Option 3 : pas de médecin de famille, et besoin d’un rendez-vous.",
+    "Danger immédiat : raccrochez et composez le 911."
+   ],
+   "reperes": {
+    "preuves": "Votre numéro d’assurance maladie, si vous acceptez de le donner.",
+    "delai": "Options 1 et 2 : jour et nuit, toute l’année. Option 3 : de 8 h à 20 h en semaine, de 8 h à 16 h la fin de semaine et les jours fériés.",
+    "contact": "Le 811, avec un téléphone du Québec.",
+    "cout": "Gratuit et confidentiel."
+   }
   },
   {
    "id": "carte-soleil",
@@ -340,8 +373,8 @@
    "cote": "g",
    "question": "À quoi donne droit la carte soleil ?",
    "definition": "La preuve que vous êtes couvert par le régime public d’assurance maladie, administré par la RAMQ.",
-   "motsCles": "RAMQ, inscription, renouvellement, nouvel arrivant, délai de carence, NAM",
-   "verifie": "2026-12-25",
+   "motsCles": "RAMQ, inscription, renouvellement, nouvel arrivant, délai de carence, NAM, carte perdue, carte volée, carte expirée, remboursement, services couverts, voyage",
+   "verifie": "2026-12-27",
    "sources": [
     {
      "titre": "Assurance maladie : espace citoyens",
@@ -360,8 +393,68 @@
      "organisme": "Gouvernement du Québec",
      "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/regimes-dassurance/assurance-maladie-assurance-medicaments",
      "relue": true
+    },
+    {
+     "titre": "S’installer et s’intégrer au Québec",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/immigration/installer-integrer",
+     "relue": true
+    },
+    {
+     "titre": "Assurance maladie et absence du Québec",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/sejours-hors-du-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Rendez-vous santé Québec",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource/medecin-de-famille-prendre-rendez-vous-en-ligne",
+     "relue": true
+    },
+    {
+     "titre": "Renouveler sa carte (page en anglais)",
+     "organisme": "RAMQ",
+     "url": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/renew-card",
+     "relue": false
+    },
+    {
+     "titre": "Remplacer ou corriger sa carte (page en anglais)",
+     "organisme": "RAMQ",
+     "url": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/replace-correct-card",
+     "relue": false
+    },
+    {
+     "titre": "Tarifs de l’assurance médicaments, juillet 2026",
+     "organisme": "RAMQ, sur Québec.ca",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/ajustement-des-tarifs-pour-les-personnes-couvertes-par-le-regime-public-dassurance-medicaments-71515",
+     "relue": true
+    },
+    {
+     "titre": "Services couverts",
+     "organisme": "RAMQ",
+     "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/assurance-maladie/connaitre-services-couverts",
+     "relue": false
+    },
+    {
+     "titre": "Régime canadien de soins dentaires",
+     "organisme": "Gouvernement du Canada",
+     "url": "https://www.canada.ca/fr/services/prestations/dentaire/regime-soins-dentaires.html",
+     "relue": false
     }
-   ]
+   ],
+   "points": [
+    "Présentez-la à chaque visite : les services couverts ne vous coûtent rien.",
+    "Votre carte expire ? Un avis arrive environ trois mois avant. Répondez vite.",
+    "Vous arrivez au Québec ? Inscrivez-vous dès l’arrivée, et prévoyez une assurance privée.",
+    "Ne la prêtez jamais : chaque personne a la sienne."
+   ],
+   "reperes": {
+    "preuves": "La carte, l’avis de renouvellement et les reçus de soins payés.",
+    "delai": "Nouvel arrivant : une attente qui peut aller jusqu’à trois mois. Absence : être au Québec au moins 183 jours par année.",
+    "contact": "La RAMQ, au 1 800 561‑9749.",
+    "cout": "Les services couverts sont gratuits. Remplacer une carte perdue peut entraîner des frais."
+   }
   },
   {
    "id": "dossier",
@@ -573,12 +666,13 @@
    "question": "Que peut-on régler directement à la pharmacie ?",
    "definition": "Des spécialistes du médicament, accessibles près de chez vous, qui peuvent aussi évaluer et traiter certains problèmes.",
    "points": [
-    "Depuis le 9 décembre 2026, ils peuvent en faire plus : évaluer et traiter des problèmes courants, comme une infection urinaire, et ajuster ou ajouter un médicament pour une maladie déjà diagnostiquée, comme le diabète ou l’anxiété généralisée.",
-    "Ces services arrivent peu à peu, et pas partout en même temps. Avant de vous déplacer, consultez le site de votre pharmacie ou appelez.",
-    "La plupart sont gratuits, mais certains entraînent des frais. Le médicament prescrit se paie selon votre assurance."
+    "Infection urinaire, conjonctivite, feu sauvage : le pharmacien peut souvent évaluer et prescrire.",
+    "Plus de renouvellements ? Il peut prolonger l’ordonnance pour éviter un arrêt.",
+    "Appelez avant d’y aller : tous les services ne sont pas encore offerts partout.",
+    "N’arrêtez pas un médicament sans lui en parler."
    ],
-   "motsCles": "Pharmacie, ordonnance, prescrire, renouvellement, vaccin, infection urinaire, loi 67",
-   "verifie": "2026-12-26",
+   "motsCles": "Pharmacie, ordonnance, prescrire, renouvellement, vaccin, infection urinaire, conjonctivite, contraception, pilule du lendemain, loi 67, effet indésirable, médicament, générique",
+   "verifie": "2026-12-27",
    "sources": [
     {
      "titre": "Services des pharmaciens",
@@ -591,8 +685,32 @@
      "organisme": "Gouvernement du Québec",
      "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/systeme-quebecois-de-sante-et-de-services-sociaux/partenaires-sante-services-sociaux-quebec",
      "relue": true
+    },
+    {
+     "titre": "Le rôle du pharmacien",
+     "organisme": "Ordre des pharmaciens du Québec",
+     "url": "https://www.opq.org/protection-du-public/votre-pharmacien-et-vous/role-du-pharmacien/",
+     "relue": true
+    },
+    {
+     "titre": "Des services mieux adaptés aux besoins de la population",
+     "organisme": "Ordre des pharmaciens du Québec",
+     "url": "https://www.opq.org/presse/soins-et-services-pharm-encore-mieux-adaptes-aux-besoins-de-la-population/",
+     "relue": true
+    },
+    {
+     "titre": "Tarifs de l’assurance médicaments, juillet 2026",
+     "organisme": "RAMQ, sur Québec.ca",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/ajustement-des-tarifs-pour-les-personnes-couvertes-par-le-regime-public-dassurance-medicaments-71515",
+     "relue": true
     }
-   ]
+   ],
+   "reperes": {
+    "preuves": "La liste de tous vos médicaments, avec les vitamines et les produits naturels.",
+    "delai": "Appelez avant de manquer de pilules, pas le jour même.",
+    "contact": "Votre pharmacie. Si elle est fermée, le 811, option 1.",
+    "cout": "La plupart des services sont gratuits. Le médicament se paie selon votre assurance."
+   }
   },
   {
    "id": "clsc",
@@ -633,10 +751,10 @@
    "x": 1490,
    "y": 450,
    "cote": "b",
-   "question": "Pourquoi quelqu’un arrivé après vous passe-t-il avant ?",
+   "question": "Quand faut-il aller à l’urgence ?",
    "definition": "Le service de l’hôpital qui reçoit les situations graves, physiques ou mentales, qui ne peuvent pas attendre.",
-   "motsCles": "911, ambulance, crise, AVC, attente, civière, priorité, danger",
-   "verifie": "2026-12-25",
+   "motsCles": "911, ambulance, crise, AVC, attente, civière, priorité, danger, fièvre, enfant, hôpital, triage, coût de l’ambulance",
+   "verifie": "2026-12-27",
    "sources": [
     {
      "titre": "Quand consulter à l’urgence",
@@ -667,9 +785,39 @@
      "organisme": "Gouvernement du Québec",
      "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/services-prehospitaliers-urgence/priorite-appels-services-ambulanciers",
      "relue": true
+    },
+    {
+     "titre": "Fièvre chez l’enfant",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/problemes-de-sante/a-z/fievre-chez-enfant",
+     "relue": true
+    },
+    {
+     "titre": "Quand et comment utiliser le 911",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/securite-situations-urgence/urgence-9-1-1/quand-et-comment-utiliser-le-911-au-quebec",
+     "relue": true
+    },
+    {
+     "titre": "Reconnaître les signes de détresse et prévenir le suicide",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/sante-mentale/s-informer-sur-sante-mentale-et-troubles-mentaux/reconnaitre-signes-detresse-et-prevenir-suicide",
+     "relue": true
     }
    ],
-   "orientation": true
+   "orientation": true,
+   "points": [
+    "Une vie est en danger : composez le 911. N’attendez pas de voir si ça passe.",
+    "Douleur à la poitrine, difficulté à respirer, visage qui s’affaisse : c’est urgent.",
+    "Vous hésitez, sans danger immédiat ? Appelez le 811 avant de partir.",
+    "À l’urgence, le plus grave passe en premier, pas le premier arrivé."
+   ],
+   "reperes": {
+    "preuves": "La carte d’assurance maladie, la liste des médicaments et des allergies.",
+    "delai": "Aucun délai fixe : l’attente dépend de la gravité et change d’heure en heure.",
+    "contact": "Le 911 en cas de danger. Le 811 en cas de doute.",
+    "cout": "Ambulance : 125 $, plus 1,75 $ par kilomètre. Plusieurs personnes ne paient pas."
+   }
   },
   {
    "id": "specialistes",
@@ -840,8 +988,8 @@
    "cote": "h",
    "question": "Vers qui se tourner quand le moral ne va pas ?",
    "definition": "Les services pour prévenir, traiter et accompagner la détresse et les troubles mentaux, à tout âge.",
-   "motsCles": "Anxiété, dépression, psychologue, thérapie, crise, suicide, burnout, dépendance, stress",
-   "verifie": "2026-12-25",
+   "motsCles": "Anxiété, dépression, psychologue, thérapie, crise, suicide, burnout, dépendance, stress, déprime, Tel-jeunes, Aire ouverte, aider un proche, antidépresseur",
+   "verifie": "2026-12-27",
    "sources": [
     {
      "titre": "Étapes pour obtenir des soins en santé mentale",
@@ -866,9 +1014,45 @@
      "organisme": "Gouvernement du Québec",
      "url": "https://www.quebec.ca/sante/sante-mentale/trouver-aide-et-soutien-en-sante-mentale",
      "relue": true
+    },
+    {
+     "titre": "À propos des troubles mentaux",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/sante-mentale/s-informer-sur-sante-mentale-et-troubles-mentaux/mieux-comprendre-troubles-mentaux/a-propos-troubles-mentaux",
+     "relue": true
+    },
+    {
+     "titre": "Reconnaître les signes de détresse et prévenir le suicide",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/sante-mentale/s-informer-sur-sante-mentale-et-troubles-mentaux/reconnaitre-signes-detresse-et-prevenir-suicide",
+     "relue": true
+    },
+    {
+     "titre": "CLSC",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/systeme-et-services-de-sante/organisation-des-services/clsc",
+     "relue": true
+    },
+    {
+     "titre": "Aire ouverte",
+     "organisme": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/sante/trouver-une-ressource/aire-ouverte",
+     "relue": true
     }
    ],
-   "orientation": true
+   "orientation": true,
+   "points": [
+    "Vous pensez au suicide ? Quelqu’un répond jour et nuit, aussi par texto au 535353.",
+    "Ça ne va pas, sans danger immédiat ? Composez le 811, option 2, jour et nuit.",
+    "Vous pouvez aussi aller au CLSC, sans référence d’un médecin.",
+    "Demander de l’aide tôt donne de meilleures chances d’aller mieux."
+   ],
+   "reperes": {
+    "preuves": "Vos notes : depuis quand, ce qui change, vos médicaments.",
+    "delai": "N’attendez pas d’être incapable de faire vos activités habituelles.",
+    "contact": "Le 811, option 2, votre CLSC ou votre médecin.",
+    "cout": "Gratuit dans le réseau public. Au privé, la personne paie."
+   }
   },
   {
    "id": "domicile",

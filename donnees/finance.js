@@ -196,8 +196,30 @@
    "cote": "d",
    "question": "Où va votre argent chaque mois ?",
    "definition": "Le plan qui donne une destination à chaque dollar avant qu’il soit dépensé.",
-   "motsCles": "Paie, loyer, dépenses, valeur nette",
-   "origine": "Sources : ARC, Retraite Québec, CFFP (Université de Sherbrooke), EDSC. Exemples de calcul simplifiés. Décembre 2026."
+   "motsCles": "Paie, loyer, dépenses, fin de mois, arriver, manquer d’argent, compte bancaire, frais bancaires, couple, revenu irrégulier, valeur nette, ACEF",
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "points": [
+    "Notez toutes vos dépenses pendant un mois, même les petites.",
+    "Payez d’abord le toit, la nourriture, les médicaments et le transport pour travailler.",
+    "Mettez un peu de côté le jour de la paie, pas à la fin du mois.",
+    "Il manque de l’argent chaque mois ? Demandez de l’aide avant d’emprunter."
+   ],
+   "reperes": {
+    "preuves": "Les talons de paie, les factures et les relevés de compte des derniers mois.",
+    "delai": "Un ou deux mois pour bien voir ses dépenses. Ensuite, une vérification par mois.",
+    "contact": "Une ACEF, pour faire son budget avec quelqu’un.",
+    "cout": "Un compte à frais modiques coûte 4 $ par mois au maximum."
+   },
+   "sources": [
+    "budget-faire",
+    "budget-urgence",
+    "budget-frais-modiques",
+    "budget-dettes",
+    "opc-consultation-budgetaire",
+    "numeros-211-811-911",
+    "aide-alimentaire"
+   ],
+   "verifie": "2026-12-27"
   },
   {
    "id": "epargne",
@@ -208,8 +230,40 @@
    "cote": "g",
    "question": "Combien mettre de côté, et pour quand ?",
    "definition": "L’argent mis de côté, classé selon le moment où vous en aurez besoin.",
-   "motsCles": "Fonds d’urgence, CELI, REER, CELIAPP, REEE",
-   "origine": "Sources : ARC, Retraite Québec, CFFP (Université de Sherbrooke), EDSC. Exemples de calcul simplifiés. Décembre 2026."
+   "motsCles": "Fonds d’urgence, économies, mettre de côté, CELI, REER, CELIAPP, REEE, intérêt composé, assurance-dépôts, placement, compte épargne",
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "points": [
+    "Commencez par un fonds d’urgence, même avec 5 $ par semaine.",
+    "Une dette à taux élevé ? Remboursez-la avant de placer de l’argent.",
+    "Choisissez le compte selon le but : urgence, maison, études ou retraite.",
+    "Vérifiez vos droits de cotisation avant de déposer."
+   ],
+   "reperes": {
+    "preuves": "Les relevés de vos comptes et vos avis de cotisation.",
+    "delai": "REER : le 1er mars 2027 pour l’année 2026. CELI : de nouveaux droits le 1er janvier.",
+    "contact": "Votre institution financière, ou l’Agence du revenu du Canada pour vos droits.",
+    "cout": "Trop cotiser coûte 1 % par mois sur l’excédent."
+   },
+   "sources": [
+    "budget-urgence",
+    "epargne-objectifs",
+    "assurance-depots",
+    "plafonds-regimes",
+    "celi-excedent",
+    "celi-retrait",
+    "celi-droits",
+    "reer-dates",
+    "reer-excedent",
+    "reer-retenue",
+    "celiapp-ouvrir",
+    "celiapp-cotiser",
+    "celiapp-retrait",
+    "reee-subvention",
+    "reee-bon",
+    "reee-cotisations",
+    "opc-consultation-budgetaire"
+   ],
+   "verifie": "2026-12-27"
   },
   {
    "id": "credit",
@@ -220,8 +274,103 @@
    "cote": "g",
    "question": "Que coûte vraiment l’argent emprunté ?",
    "definition": "Utiliser aujourd’hui l’argent de demain, contre des intérêts.",
-   "motsCles": "Hypothèque, carte, marge, prêt étudiant, cote de crédit",
-   "origine": "Sources : ARC, Retraite Québec, CFFP (Université de Sherbrooke), EDSC. Exemples de calcul simplifiés. Décembre 2026."
+   "motsCles": "Hypothèque, carte de crédit, marge de crédit, prêt auto, prêt personnel, prêt sur salaire, prêt étudiant, cote de crédit, dossier de crédit, Equifax, TransUnion, intérêts, paiement minimum, avance d’argent, endettement",
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "points": [
+    "Le coût dépend de deux choses : le taux et la durée. Plus vous remboursez vite, moins vous payez.",
+    "Une carte : payez tout le relevé à temps, et les achats ne coûtent aucun intérêt.",
+    "Un prêt : avant de signer, regardez le total à rembourser, pas seulement le paiement par mois.",
+    "Un paiement va vous échapper ? Appelez le prêteur avant la date."
+   ],
+   "reperes": {
+    "preuves": "Le contrat, les relevés et les preuves de paiement.",
+    "delai": "Au moins 21 jours pour payer un relevé de carte sans intérêt. Une erreur sur le relevé : habituellement un mois pour écrire.",
+    "contact": "D’abord votre banque, votre caisse ou votre prêteur. Pour le budget et les dettes, une ACEF.",
+    "cout": "Aucun intérêt sur une carte payée au complet. Ailleurs, le taux, les frais et la durée font le prix."
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "carte-fonctionnement",
+    "carte-choisir",
+    "carte-regler",
+    "opc-carte-conseils",
+    "opc-carte-paiement",
+    "opc-carte-frais",
+    "opc-carte-releve",
+    "opc-carte-modification",
+    "opc-plan-financement",
+    "marge-credit",
+    "pret-personnel",
+    "pret-auto-risques",
+    "pret-salaire",
+    "opc-pret-conseils",
+    "opc-pret-remboursement",
+    "opc-pret-annulation",
+    "opc-pret-courtier",
+    "opc-cout-eleve",
+    "opc-reglement-dettes",
+    "cote-ameliorer",
+    "dossier-credit",
+    "dossier-commander",
+    "dossier-duree",
+    "dossier-credit-erreurs",
+    "dettes-rembourser",
+    "dettes-consolidation",
+    "opc-consultation-budgetaire"
+   ]
+  },
+  {
+   "id": "perte-de-revenu",
+   "nom": "Perte de revenu",
+   "ligne": 0,
+   "x": 420,
+   "y": 600,
+   "cote": "d",
+   "question": "Je n’ai plus de paie : que faire en premier ?",
+   "definition": "La paie s’arrête : mise à pied, congédiement, fin de contrat ou maladie. Des aides existent, mais on peut en perdre une partie si on attend.",
+   "motsCles": "Chômage, assurance-emploi, aide sociale, solidarité sociale, mise à pied, congédiement, licenciement, démission, perte d’emploi, relevé d’emploi, banque alimentaire, 211, recherche d’emploi, maladie, Services Québec",
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "points": [
+    "Demandez l’assurance-emploi tout de suite, même sans votre relevé d’emploi.",
+    "Pas admissible, ou trop peu pour vivre ? Demandez l’aide sociale à Services Québec.",
+    "Plus rien à manger ? Le 211 peut vous diriger vers une banque alimentaire.",
+    "Un paiement va vous échapper ? Appelez le prêteur avant la date."
+   ],
+   "reperes": {
+    "preuves": "Le relevé d’emploi, les talons de paie, la lettre de fin d’emploi et vos dates de travail.",
+    "delai": "Assurance-emploi : au plus tard 4 semaines après le dernier jour de travail. Contester une décision : 30 jours.",
+    "contact": "Assurance-emploi : 1 800 808‑6352. Aide sociale : 1 877 767‑8773. Aide alimentaire : 211.",
+    "cout": "Faire réviser une décision de l’assurance-emploi est gratuit."
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "ae-reguliere",
+    "ae-admissible",
+    "ae-montant",
+    "ae-demande",
+    "ae-apres",
+    "ae-pendant",
+    "ae-mesures",
+    "ae-depart",
+    "ae-inconduite",
+    "ae-revision",
+    "ae-maladie",
+    "ae-maladie-admissible",
+    "ae-coordonnees",
+    "educaloi-assurance-emploi",
+    "educaloi-fin-emploi",
+    "aide-sociale-demande",
+    "aide-sociale-montants",
+    "aide-sociale-calcul",
+    "aide-sociale-programme",
+    "aide-sociale-droits",
+    "aide-sociale-revision",
+    "aide-emploi-services",
+    "aide-emploi-demande",
+    "numeros-211-811-911",
+    "aide-alimentaire",
+    "opc-consultation-budgetaire"
+   ]
   },
   {
    "id": "protection",
@@ -244,8 +393,36 @@
    "cote": "g",
    "question": "Quelle part du prochain dollar gagné va à l’impôt ?",
    "definition": "Comprendre ce qui est imposé, et à quel moment.",
-   "motsCles": "Déductions, crédits, gains en capital",
-   "origine": "Sources : ARC, Retraite Québec, CFFP (Université de Sherbrooke), EDSC. Exemples de calcul simplifiés. Décembre 2026."
+   "motsCles": "Déclaration de revenus, rapport d’impôt, Revenu Québec, ARC, remboursement, crédit, solidarité, déductions, gains en capital, bénévoles, clinique d’impôt, avis de cotisation, retard, dette d’impôt",
+   "origine": "Exemples de calcul simplifiés et arrondis, faits pour cette fiche.",
+   "points": [
+    "Faites vos deux déclarations chaque année, même sans revenu.",
+    "En retard ou incapable de payer ? Envoyez-les quand même, à temps.",
+    "Revenu modeste et situation simple ? Des bénévoles peuvent vous aider.",
+    "Un message menaçant qui réclame des cartes-cadeaux est une fraude."
+   ],
+   "reperes": {
+    "preuves": "Vos feuillets, vos reçus et vos avis de cotisation, pendant 6 ans.",
+    "delai": "En général, le 30 avril pour envoyer sa déclaration fédérale et payer.",
+    "contact": "L’Agence du revenu du Canada pour le fédéral, Revenu Québec pour le Québec.",
+    "cout": "Retard au fédéral, si vous devez de l’impôt : 5 % de la somme, plus 1 % par mois."
+   },
+   "sources": [
+    "impots-tranches",
+    "impots-parametres-quebec",
+    "impots-production",
+    "impots-penalite",
+    "impots-conserver",
+    "impots-prestations",
+    "impots-indexation",
+    "impots-ace",
+    "impots-ace-versements",
+    "impots-benevoles",
+    "impots-entente",
+    "impots-opposition",
+    "impots-fraude"
+   ],
+   "verifie": "2026-12-27"
   },
   {
    "id": "retraite",
@@ -1008,6 +1185,26 @@
    "dette-publique",
    "finance-durable",
    "Les gouvernements émettent aussi des obligations vertes."
+  ],
+  [
+   "budget",
+   "perte-de-revenu",
+   "Quand la paie s’arrête, le budget garde seulement l’essentiel."
+  ],
+  [
+   "epargne",
+   "perte-de-revenu",
+   "Le fonds d’urgence paie les premières semaines, avant les aides."
+  ],
+  [
+   "perte-de-revenu",
+   "protection",
+   "Une assurance invalidité remplace une partie de la paie en cas de maladie."
+  ],
+  [
+   "perte-de-revenu",
+   "transferts",
+   "L’assurance-emploi et l’aide sociale sont des transferts de l’État aux ménages."
   ]
  ]
 };

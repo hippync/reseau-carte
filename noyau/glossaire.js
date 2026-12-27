@@ -12,14 +12,22 @@ const TOURNURES = RESEAU.tournures.map(([c, motif, mot]) => ({ c, motif, m: par.
   const l = [...TOURNURES.filter(t => t.c === C.id), ...(['F', 'S'].includes(C.id) ? [] : MOTS.filter(m => champs(m).includes(C.id)).map(m => ({ motif: m.mot.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')+'s?', m })))].filter(t => t.m).sort((a, b) => b.motif.length-a.motif.length);
   return [C.id, l.length ? { l: l.map(t => ({ re: new RegExp(`^(?:${t.motif})$`, 'iu'), m: t.m })), re: new RegExp(`(?<![\\p{L}\\p{N}-])(?:${l.map(t => t.motif).join('|')})(?![\\p{L}\\p{N}-])`, 'giu') } : null];
 }));
-/* Souligne la première apparition de chaque mot dans une fiche déjà affichée. */
+/* Garde sur la même ligne le mot souligné, son « l’ » et sa ponctuation. */
+function coller(l) {
+  l.forEach((b, i) => {
+    if (typeof b === 'string') return; const avant = l[i-1].match(/(?:\p{L}+’|[(«]\u00a0?)*$/u)[0], apres = l[i+1].match(/^\u00a0?[.,;:!?)»…]*/)[0]; if (!avant && !apres.trim()) return;
+    l[i-1] = l[i-1].slice(0, l[i-1].length-avant.length); l[i+1] = l[i+1].slice(apres.length); l[i] = Object.assign(document.createElement('span'), { className: 'colle' }); l[i].append(avant, b, apres);
+  });
+  return l;
+}
+/* Souligne la première apparition de chaque mot dans une fiche déjà affichée, et dans chaque chapitre : on peut n'en ouvrir qu'un. */
 function souligner(racine, c) {
-  const R = REGLES[c]; if (!R) return; const vus = new Set(), textes = [], w = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT, { acceptNode: t => t.parentElement.closest('a, button, summary, h2, h3, h4, dt, svg, figure, .alerte, .sources, .ligne-de, .question, .mots, .liste, .lecteur') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const R = REGLES[c]; if (!R) return; const parts = new Map(), textes = [], w = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT, { acceptNode: t => t.parentElement.closest('a, button, summary, h2, h3, h4, dt, svg, figure, .alerte, .sources, .ligne-de, .question, .mots, .liste, .lecteur') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
   while (w.nextNode()) textes.push(w.currentNode);
   for (const t of textes) {
-    const s = t.data; let fin = 0; const morceaux = [];
+    const s = t.data, part = t.parentElement.closest('.chapitre'), vus = parts.get(part) || new Set(); parts.set(part, vus); let fin = 0; const morceaux = [];
     for (const x of s.matchAll(R.re)) { const m = R.l.find(q => q.re.test(x[0]))?.m; if (!m || vus.has(m.id)) continue; vus.add(m.id); const b = Object.assign(document.createElement('button'), { type: 'button', className: 'mot', textContent: x[0] }); b.dataset.mot = m.id; b.setAttribute('aria-expanded', 'false'); morceaux.push(s.slice(fin, x.index), b); fin = x.index+x[0].length; }
-    if (morceaux.length) t.replaceWith(...morceaux, s.slice(fin));
+    if (morceaux.length) t.replaceWith(...coller([...morceaux, s.slice(fin)]));
   }
 }
 /* Ouvre ou ferme la définition, juste après le mot touché. */

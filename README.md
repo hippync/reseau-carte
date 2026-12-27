@@ -8,7 +8,7 @@ Projet indépendant, sans lien avec le gouvernement du Québec. Information édu
 
 1. **L'accueil** : un immeuble fermé, un étage par carte. Viser un étage l'ouvre : son plancher est la vraie carte, vue en biais. On entre, et ce même plancher se redresse pour devenir la carte. Le bouton « Immeuble », ou dézoomer jusqu'au bout, fait le chemin inverse. D'une carte à l'autre, on prend l'ascenseur : vers le bas ou vers le haut, dans l'ordre des étages.
 2. **La carte** : six lignes, une station par sujet. Un trait blanc bordé de noir est une correspondance : on change de ligne.
-3. **La fiche** : la réponse courte, puis « Tout lire » pour qui veut la suite.
+3. **La fiche** : la réponse courte, puis « Tout lire » pour qui veut la suite. Une station majeure montre des chapitres à la place : on ouvre celui dont on a besoin.
 
 La recherche mène partout. Avant d'ajouter une page, un bouton ou un réglage, se demander s'il tient dans ces trois gestes.
 
@@ -20,7 +20,6 @@ Sur l'accueil, les noms sont une liste ordinaire à côté du dessin, jamais pos
 
 - Chaque carte a une couleur, un nom et un pictogramme, les mêmes partout : façade, liste, menu.
 - « Affichage » : texte plus grand, contraste plus fort, sans animation. Le choix reste dans le navigateur.
-- « Écouter » lit la fiche et surligne le passage lu, avec la voix de l'appareil.
 - Le site reste clair même sur un appareil en mode sombre. Toute nouvelle fenêtre doit avoir sa couleur de fond.
 - Tout se fait au clavier : la carte suit la station choisie.
 
@@ -29,7 +28,7 @@ Sur l'accueil, les noms sont une liste ordinaire à côté du dessin, jamais pos
 Un mouvement dit d'où vient une chose ou ce qui vient de changer. Il n'est jamais un décor et ne fait jamais attendre.
 
 - Une station touchée émet une onde, la carte glisse vers elle, la fiche arrive et repart par le même côté.
-- Une fenêtre sort du coin de son bouton. Une case se coche d'un trait. « Écouter » devient « Arrêter ».
+- Une fenêtre sort du coin de son bouton. Une case se coche d'un trait.
 - Si l'appareil demande moins d'animations, tout déplacement devient un fondu. « Sans animation », dans « Affichage », retire aussi le fondu.
 - Pas de confettis, de secousses ni de reflets : on lit ici des sujets sérieux.
 
@@ -37,7 +36,7 @@ Un mouvement dit d'où vient une chose ou ce qui vient de changer. Il n'est jama
 
 | Carte | Fiches écrites |
 | --- | --- |
-| Finance | 36 sur 36 |
+| Finance | 37 sur 37 |
 | Santé | 36 sur 36 |
 | Logement | 35 sur 35 |
 | Éducation | 36 sur 36 |
@@ -69,6 +68,8 @@ Ensuite : `node outils/verifier.mjs`
 ## Écrire « Tout lire »
 
 Dans la fiche, ajouter `complet` : `etapes`, `exemple` (inventé, et présenté comme tel), `confondre` et `mots` (paires titre, texte). Pour Finance et Santé, la suite est dans `donnees/fiches-finance.js` et `donnees/fiches-sante.js`. `interface/schemas.js` liste les sections et les schémas possibles.
+
+Une station majeure a `chapitres` et `mots`, dans `complet` ou, pour Finance et Santé, dans le fichier de fiches. Un chapitre a un `titre`, un `sous` (une courte phrase), puis, au besoin : `texte`, `avantages`, `faire`, `pieges`, `schemas` (dont un exemple chiffré), `paires` et `liens` (vers d'autres fiches). Avec `dabord: true`, les schémas et les paires passent avant les conseils. Le premier modèle est `credit`, dans `donnees/fiches-finance.js`. Sur la carte, une station qui a des chapitres reçoit d'elle-même un plus gros point et un nom en gras : il y en a cinq par carte.
 
 ## Règles de contenu
 
