@@ -3088,5 +3088,215 @@
   "organisme": "Société d’habitation du Québec",
   "url": "https://www.quebec.ca/habitation-territoire/espace-partenaires-informations-habitation/expertise-technique-habitation/fiches-dinformation-technique/que-faire-en-cas-de-panne-de-courant-partenaires-en-habitation",
   "relue": true
+ },
+ "delais-civils": {
+  "titre": "Délais dans le cadre d’une poursuite civile",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/systeme-judiciaire/processus-judiciaire/proces-civil/delais",
+  "relue": true
+ },
+ "delai-poursuite": {
+  "titre": "Délai pour déposer une poursuite (prescription)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/systeme-judiciaire/processus-judiciaire/proces-civil/delai-deposer-poursuite-prescription",
+  "relue": true
+ },
+ "etapes-civil": {
+  "titre": "Étapes d’un procès civil",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/systeme-judiciaire/processus-judiciaire/proces-civil/etapes-proces-civil",
+  "relue": true
+ },
+ "agir-seul": {
+  "titre": "Agir seul devant la cour",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/systeme-judiciaire/processus-judiciaire/agir-seul-devant-cour",
+  "relue": true
+ },
+ "payer-amende": {
+  "titre": "Payer une amende",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/infractions-et-amendes/paiement-amende",
+  "relue": true
+ },
+ "mediation-prd": {
+  "titre": "Médiation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/modes-prevention-reglement-differends/mediation",
+  "relue": true
+ },
+ "educaloi-prescription": {
+  "titre": "La prescription",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/la-prescription/",
+  "relue": true
+ },
+ "educaloi-demeure-recue": {
+  "titre": "Vous avez reçu une lettre de mise en demeure : que faire ?",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/vous-avez-recu-une-lettre-de-mise-en-demeure-que-faire/",
+  "relue": true
+ },
+ "educaloi-avocat": {
+  "titre": "La représentation par avocat",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/la-representation-par-avocat/",
+  "relue": true
+ },
+ "educaloi-rdv-aide": {
+  "titre": "Préparer son rendez-vous à l’aide juridique",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/preparer-son-rendez-vous-a-laide-juridique/",
+  "relue": true
+ },
+ "educaloi-proposition": {
+  "titre": "La proposition de consommateur",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/la-proposition-de-consommateur/",
+  "relue": true
+ },
+ "educaloi-faillite": {
+  "titre": "La faillite personnelle",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/la-faillite-personnelle/",
+  "relue": true
+ },
+ "educaloi-uniforme": {
+  "titre": "L’uniforme, les repas, la pause-café et le repos",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/luniforme-les-repas-la-pause-cafe-et-le-repos-hebdomadaire/",
+  "relue": true
+ },
+ "educaloi-formation": {
+  "titre": "Être payé pour être formé",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/etre-paye-pour-etre-forme/",
+  "relue": true
+ },
+ "educaloi-feries": {
+  "titre": "Les jours fériés",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/les-conges-feries/",
+  "relue": true
+ },
+ "educaloi-vacances": {
+  "titre": "Les vacances annuelles",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/les-vacances-annuelles/",
+  "relue": true
+ },
+ "educaloi-erreurs-travail": {
+  "titre": "Erreurs au travail : qui doit payer ?",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/erreurs-au-travail-au-quebec-qui-doit-payer/",
+  "relue": true
+ },
+ "cnesst-plainte-salaire": {
+  "titre": "Plainte pour un salaire impayé (en anglais)",
+  "organisme": "CNESST",
+  "url": "https://www.cnesst.gouv.qc.ca/en/client-services/complaints-recourses/labour-standards-complaints/wage-complaint",
+  "relue": false
+ },
+ "cnesst-violence": {
+  "titre": "Absences : victimes de violence conjugale ou sexuelle (en anglais)",
+  "organisme": "CNESST",
+  "url": "https://www.cnesst.gouv.qc.ca/en/working-conditions/leave/specific-situations/victims-domestic-or-sexual-violence",
+  "relue": false
+ },
+ "cnesst-victimes": {
+  "titre": "Absences : victimes d’un acte criminel (en anglais)",
+  "organisme": "CNESST",
+  "url": "https://www.cnesst.gouv.qc.ca/en/working-conditions/leave/specific-situations/victims-crime",
+  "relue": false
+ },
+ "protection-salaries": {
+  "titre": "Programme de protection des salariés",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/emploi-developpement-social/services/protection-salaries/employe.html",
+  "relue": true
+ },
+ "plainte-federale": {
+  "titre": "Normes du travail fédérales : critères et délais des plaintes",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/emplois/milieu-travail/normes-travail-federales/criteres-admissibilite.html",
+  "relue": true
+ },
+ "emplois-federaux": {
+  "titre": "Milieux de travail sous réglementation fédérale",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/services/emplois/milieu-travail/milieux-reglementation-federale.html",
+  "relue": true
+ },
+ "travailleurs-vulnerables": {
+  "titre": "Permis ouvert pour les travailleurs vulnérables",
+  "organisme": "Gouvernement du Canada",
+  "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/travailler-canada/instructions-speciales/travailleurs-vulnerables/admissibilite.html",
+  "relue": true
+ },
+ "victimes-810": {
+  "titre": "Demander un « 810 » ou un « 810.03 »",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/violences/violence-conjugale/810",
+  "relue": true
+ },
+ "victimes-temoigner": {
+  "titre": "Témoigner à la cour comme personne victime",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/temoigner-cour",
+  "relue": true
+ },
+ "victimes-detention": {
+  "titre": "Détention et mise en liberté de la personne accusée",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/participation-processus-judiciaire-criminel/detention-suspect-durant-procedures-judiciaires",
+  "relue": true
+ },
+ "victimes-declaration": {
+  "titre": "Déclaration de la victime",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/participation-processus-judiciaire-criminel/declaration-victime",
+  "relue": true
+ },
+ "victimes-remboursement": {
+  "titre": "Remboursement des dépenses liées aux rencontres avec le procureur",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/participation-processus-judiciaire-criminel/remboursement-depenses-rencontres-procureurs-victimes",
+  "relue": true
+ },
+ "victimes-centre-designe": {
+  "titre": "Examens à faire après une agression sexuelle",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/examens-medicaux-a-faire-apres-agression-sexuelle",
+  "relue": true
+ },
+ "victimes-securite": {
+  "titre": "Sécurité de la personne victime",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/mesures-protection-securite",
+  "relue": true
+ },
+ "victimes-mesures-temoignage": {
+  "titre": "Mesures d’aide au témoignage",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/temoigner-cour/mesures-aide-temoignage",
+  "relue": true
+ },
+ "victimes-adresse": {
+  "titre": "Demander la confidentialité de son adresse",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/mesures-protection-securite/demande-confidentialite-adresse",
+  "relue": true
+ },
+ "victimes-accusations": {
+  "titre": "Analyse du dossier et accusations",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/participation-processus-judiciaire-criminel/analyse-rapport-enquete-accusations",
+  "relue": true
+ },
+ "victimes-civil": {
+  "titre": "Demander une ordonnance de protection civile",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/mesures-protection-securite/demander-ordonnance-protection-civile",
+  "relue": true
  }
 };

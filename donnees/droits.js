@@ -300,93 +300,687 @@
    "id": "salaire-impaye",
    "nom": "Salaire impayé",
    "ligne": 0,
-   "motsCles": "paye paie employeur patron normes du travail CNESST heures supplémentaires essai pourboire salaire minimum plainte réclamer",
+   "motsCles": "paye, paie, employeur, patron, boss, normes du travail, CNESST, heures supplémentaires, overtime, essai, formation, pourboire, salaire minimum, plainte, réclamer, vacances, 4 %, congédiement, préavis, férié, uniforme, faillite, permis fermé",
    "x": 870,
    "y": 160,
    "cote": "d",
-   "question": "Mon employeur ne m’a pas payé : que faire ?",
-   "definition": "On demande d’abord le paiement à l’employeur, par écrit. S’il refuse, on peut porter plainte à la CNESST. Elle peut faire enquête et poursuivre l’employeur pour récupérer l’argent.",
+   "question": "Mon employeur ne m’a pas payé : que faire ?",
+   "definition": "Demandez d’abord votre argent par écrit. Si l’employeur refuse, portez plainte à la CNESST. C’est gratuit, et elle peut le poursuivre pour vous.",
    "points": [
-    "L’employeur doit payer à intervalles réguliers, au plus tous les 16 jours. Il remet un bulletin de paie détaillé.",
-    "Pour la plupart des salariés, chaque heure au-delà de 40 par semaine est payée une fois et demie le salaire habituel.",
-    "Un essai de travail doit être payé, au moins au salaire minimum : 16,60 $ l’heure, ou 13,30 $ pour un salarié au pourboire.",
-    "Il est interdit de punir ou de congédier quelqu’un parce qu’il réclame ce que la loi lui accorde."
+    "Notez vos heures, jour par jour. Gardez l’horaire et les messages.",
+    "Calculez ce qu’on vous doit : heures, taux, vacances.",
+    "Écrivez à l’employeur : le montant, les dates et le jour où vous voulez être payé.",
+    "Pas de paiement ? Portez plainte. N’attendez pas : la CNESST parle d’un an à partir du jour où l’argent était dû."
    ],
    "reperes": {
-    "preuves": "Les bulletins de paie, l’horaire, ses propres notes d’heures et les messages.",
-    "delai": "Agir vite : un délai s’applique, et la CNESST peut le confirmer. Après une sanction ou un congédiement interdit : en général 45 jours.",
-    "contact": "La CNESST, ou son syndicat si on en a un.",
-    "cout": null
+    "preuves": "Les bulletins de paie, l’horaire, vos notes d’heures, les messages et le contrat.",
+    "delai": "Salaire impayé : 1 an. Sanction ou congédiement interdit : en général 45 jours. Emploi fédéral : 6 mois pour le salaire.",
+    "contact": "La CNESST, ou votre syndicat si vous en avez un.",
+    "cout": "La plainte est gratuite."
    },
    "complet": {
-    "etapes": [
-     "Vérifier le bulletin de paie : heures, taux, heures supplémentaires, retenues.",
-     "Noter ses heures jour par jour. Garder l’horaire et les messages.",
-     "Écrire à l’employeur : le montant, les dates et ce qu’on demande.",
-     "S’il ne paie pas, porter plainte à la CNESST.",
-     "La CNESST peut faire enquête. Elle peut aussi poursuivre l’employeur pour récupérer les sommes."
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "calcul",
-      "titre": "Une semaine de 45 heures",
-      "sous": "Exemple inventé, à 20 $ l’heure",
-      "lignes": [
+      "titre": "Quelles règles pour mon emploi ?",
+      "sous": "Québec, fédéral ou autonome",
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "À qui s’adresser ?",
+        "colonnes": [
+         "Mon travail",
+         "Les règles",
+         "Où aller"
+        ],
+        "lignes": [
+         [
+          "La plupart des emplois au Québec",
+          "Loi sur les normes du travail",
+          "La CNESST"
+         ],
+         [
+          "Banque, télécommunications, transport entre provinces, gouvernement fédéral",
+          "Règles fédérales",
+          "Le gouvernement du Canada"
+         ],
+         [
+          "Emploi avec un syndicat",
+          "La convention collective",
+          "Votre syndicat"
+         ],
+         [
+          "Travail autonome",
+          "Le contrat avec le client",
+          "Les petites créances"
+         ]
+        ]
+       }
+      ],
+      "faire": [
        [
-        "800 $",
-        "40 heures à 20 $"
+        "Vous êtes en télétravail, à temps partiel ou étudiant ?",
+        "Ces règles vous protègent aussi, en général. Il y a quelques exceptions."
        ],
        [
-        "150 $",
-        "5 heures à 30 $, soit une fois et demie"
+        "On vous appelle « travailleur autonome », mais vous avez un patron ?",
+        "Le titre ne suffit pas. Si on décide de votre horaire et de votre façon de travailler, parlez-en à la CNESST."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire que « payé comptant » veut dire « sans droits »",
+        "Un salarié reste un salarié, même sans contrat écrit."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Ce qui doit être payé",
+      "sous": "Tout le temps que l’employeur demande",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Payé ou non ?",
+        "colonnes": [
+         "La situation",
+         "Payé ?"
+        ],
+        "lignes": [
+         [
+          "Un essai avant l’embauche",
+          "Oui"
+         ],
+         [
+          "Une formation demandée par l’employeur",
+          "Oui"
+         ],
+         [
+          "Un déplacement demandé pendant le travail",
+          "Oui"
+         ],
+         [
+          "Attendre du travail sur place",
+          "Oui"
+         ],
+         [
+          "La pause-café, si elle est accordée",
+          "Oui"
+         ],
+         [
+          "Le repas de 30 minutes, si vous êtes libre",
+          "Non"
+         ],
+         [
+          "Le repas, si vous devez rester à votre poste",
+          "Oui"
+         ],
+         [
+          "Arriver plus tôt parce que c’est exigé",
+          "Oui"
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Écrire l’heure de début et de fin, chaque jour",
+        "Un carnet ou le calendrier du téléphone suffit."
        ],
        [
-        "950 $",
-        "Salaire de la semaine, avant les retenues"
+        "Demander le remboursement des frais",
+        "Si la formation exigée vous coûte de l’argent, l’employeur rembourse les frais raisonnables."
+       ]
+      ],
+      "pieges": [
+       [
+        "Accepter « deux soirs gratuits pour voir »",
+        "Le bénévolat obligatoire n’existe pas dans un emploi."
        ]
       ]
      },
      {
-      "type": "tableau",
-      "titre": "À qui s’adresser ?",
-      "colonnes": [
-       "Mon travail",
-       "Les règles",
-       "Où demander de l’aide"
+      "titre": "Le salaire minimum",
+      "sous": "Et les pourboires",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Les taux depuis le 1er mai 2026",
+        "colonnes": [
+         "Le salarié",
+         "Par heure"
+        ],
+        "lignes": [
+         [
+          "Taux général",
+          "16,60 $"
+         ],
+         [
+          "Salarié au pourboire",
+          "13,30 $"
+         ]
+        ],
+        "note": "Les taux changent en général le 1er mai de chaque année."
+       }
       ],
-      "lignes": [
+      "avantages": [
+       "Vos pourboires sont à vous. L’employeur doit quand même payer le salaire minimum.",
+       "Le partage des pourboires est un choix des salariés. L’employeur ne peut pas l’imposer.",
+       "L’employeur ne peut pas vous faire payer les frais de carte de crédit sur un pourboire."
+      ],
+      "faire": [
+       [
+        "Vérifier l’uniforme",
+        "S’il montre le nom de l’entreprise, il est gratuit. Au salaire minimum, tout vêtement exigé est gratuit."
+       ]
+      ],
+      "pieges": [
+       [
+        "Payer ses outils ou son uniforme avec un petit salaire",
+        "Ces achats ne peuvent pas faire descendre votre paie sous le salaire minimum."
+       ]
+      ]
+     },
+     {
+      "titre": "Les heures supplémentaires",
+      "sous": "Après 40 heures par semaine",
+      "schemas": [
+       {
+        "type": "calcul",
+        "titre": "Une semaine de 45 heures",
+        "lignes": [
+         [
+          "800 $",
+          "40 heures à 20 $"
+         ],
+         [
+          "150 $",
+          "5 heures à 30 $, soit une fois et demie"
+         ],
+         [
+          "950 $",
+          "Salaire de la semaine, avant les retenues"
+         ]
+        ],
+        "sous": "Exemple inventé, à 20 $ l’heure"
+       }
+      ],
+      "avantages": [
+       "On compte par semaine, pas par jour.",
+       "Vous pouvez demander un congé au lieu de l’argent : 1 h 30 de congé pour chaque heure."
+      ],
+      "faire": [
+       [
+        "Refuser quand la loi le permet",
+        "Par exemple, plus de 2 heures après vos heures habituelles, ou plus de 14 heures de travail en 24 heures."
+       ]
+      ],
+      "pieges": [
+       [
+        "Accepter « on te donnera une journée » sans l’avoir demandé",
+        "L’employeur ne peut pas imposer un congé, sauf si une convention collective le prévoit."
+       ],
+       [
+        "Penser que tout le monde y a droit",
+        "Des exceptions existent, comme les cadres et certains emplois agricoles."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Lire son bulletin de paie",
+      "sous": "Trouver l’erreur",
+      "texte": [
+       "L’employeur doit vous payer au plus tous les 16 jours, avec un bulletin détaillé."
+      ],
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Vérifier en quatre étapes",
+        "etapes": [
+         [
+          "Les heures",
+          "Comparez avec vos notes."
+         ],
+         [
+          "Le taux",
+          "Est-ce celui promis, et au moins le minimum ?"
+         ],
+         [
+          "Les heures supplémentaires",
+          "Sont-elles payées une fois et demie ?"
+         ],
+         [
+          "Les retenues",
+          "Impôt, assurance-emploi, retraite : c’est normal. Pour le reste, avez-vous signé ?"
+         ]
+        ]
+       }
+      ],
+      "pieges": [
+       [
+        "Laisser l’employeur enlever de l’argent pour une assiette cassée ou une caisse courte",
+        "En général, il ne peut pas. Une clause du contrat qui le permet n’a aucun effet."
+       ],
+       [
+        "Croire qu’une autorisation signée est pour toujours",
+        "Vous pouvez la retirer par écrit, en tout temps."
+       ]
+      ],
+      "faire": [
+       [
+        "Demander une explication par écrit",
+        "« Bonjour. Sur ma paie du 12 mai, je vois une retenue de 60 $. Je n’ai rien signé. Pouvez-vous la corriger ? »"
+       ]
+      ],
+      "liens": [
+       [
+        "F:impots",
+        "Comprendre les retenues d’impôt."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Écrire à l’employeur",
+      "sous": "Un modèle à copier",
+      "schemas": [
+       {
+        "type": "calcul",
+        "titre": "Combien me doit-on ?",
+        "lignes": [
+         [
+          "256 $",
+          "16 heures à 16 $"
+         ],
+         [
+          "+ 9,60 $",
+          "Les 0,60 $ manquants par heure"
+         ],
+         [
+          "265,60 $",
+          "16 heures au salaire minimum"
+         ]
+        ],
+        "sous": "Exemple inventé : 16 heures jamais payées, et un taux trop bas"
+       }
+      ],
+      "faire": [
+       [
+        "Rester simple et poli",
+        "C’est souvent une erreur. Donnez une chance de corriger."
+       ],
+       [
+        "Le message",
+        "« Bonjour. J’ai travaillé 16 heures les 4 et 5 mai. Je n’ai pas été payé. À 16,60 $ l’heure, cela fait 265,60 $, avant les retenues. Merci de me payer d’ici le 20 mai. »"
+       ],
+       [
+        "Envoyer par courriel ou par texto",
+        "Vous gardez une preuve avec la date."
+       ],
+       [
+        "Copier vos preuves chez vous",
+        "L’horaire et les messages du travail peuvent disparaître après votre départ."
+       ]
+      ],
+      "pieges": [
+       [
+        "Se payer soi-même dans la caisse",
+        "C’est risqué, même si on vous doit de l’argent."
+       ],
+       [
+        "Attendre des mois par gentillesse",
+        "Le délai avance quand même."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Porter plainte à la CNESST",
+      "sous": "Gratuit, sur Internet",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Le chemin de la plainte",
+        "etapes": [
+         [
+          "Remplir la plainte",
+          "Sur le site de la CNESST. Des questions vous guident."
+         ],
+         [
+          "La vérification",
+          "La CNESST regarde si la plainte est dans les délais et de sa compétence."
+         ],
+         [
+          "L’enquête",
+          "Elle parle avec vous et avec l’employeur."
+         ],
+         [
+          "La réclamation",
+          "Si vous avez raison, elle demande à l’employeur de payer."
+         ],
+         [
+          "La cour, si nécessaire",
+          "Elle peut poursuivre l’employeur pour vous, sans frais."
+         ]
+        ]
+       }
+      ],
+      "avantages": [
+       "Vous pouvez vous entendre avec l’employeur en chemin.",
+       "Pour réclamer un salaire, la CNESST peut vous représenter gratuitement."
+      ],
+      "faire": [
+       [
+        "Porter plainte même si vous avez quitté l’emploi",
+        "Ce qu’on vous devait vous est encore dû."
+       ],
+       [
+        "Joindre vos preuves",
+        "Contrat, bulletins, horaire, notes, messages."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre que l’année soit presque finie",
+        "Chaque paie a son propre délai d’un an. Les plus vieilles se perdent d’abord."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "L’employeur se venge",
+      "sous": "C’est interdit",
+      "texte": [
+       "On ne peut pas vous congédier, couper vos heures ou vous punir parce que vous réclamez votre paie."
+      ],
+      "avantages": [
+       "C’est à l’employeur de prouver qu’il avait une autre raison.",
+       "Le tribunal peut vous redonner votre emploi ou une somme d’argent."
+      ],
+      "faire": [
+       [
+        "Porter plainte vite",
+        "En général, vous avez 45 jours après la sanction ou le congédiement."
+       ],
+       [
+        "Noter les dates",
+        "Le jour où vous avez réclamé, et le jour où la sanction est arrivée."
+       ],
+       [
+        "Plainte refusée ?",
+        "Vous avez 30 jours pour demander une révision."
+       ]
+      ],
+      "pieges": [
+       [
+        "Signer une lettre de démission sous la pression",
+        "Demandez du temps, et parlez à la CNESST avant."
+       ]
+      ],
+      "liens": [
+       [
+        "D:harcelement-au-travail",
+        "Si on vous humilie ou si on vous menace."
+       ]
+      ]
+     },
+     {
+      "titre": "Je perds ou je quitte mon emploi",
+      "sous": "Ce que l’employeur doit encore",
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "L’avis écrit de fin d’emploi",
+        "colonnes": [
+         "Temps chez l’employeur",
+         "Avis minimum"
+        ],
+        "lignes": [
+         [
+          "Moins de 3 mois",
+          "Aucun"
+         ],
+         [
+          "De 3 mois à moins d’un an",
+          "1 semaine"
+         ],
+         [
+          "De 1 an à moins de 5 ans",
+          "2 semaines"
+         ],
+         [
+          "De 5 ans à moins de 10 ans",
+          "4 semaines"
+         ],
+         [
+          "10 ans ou plus",
+          "8 semaines"
+         ]
+        ],
+        "note": "Sans avis, l’employeur paie ces semaines. Pas d’avis en cas de faute grave ou à la fin d’un contrat à durée fixe."
+       }
+      ],
+      "faire": [
+       [
+        "Demander tout ce qui reste",
+        "Dernière paie, heures supplémentaires, vacances et avis de fin d’emploi."
+       ],
+       [
+        "Demander le relevé d’emploi",
+        "Il sert pour l’assurance-emploi."
+       ],
+       [
+        "Vous aviez 2 ans ou plus dans cet emploi ?",
+        "L’employeur doit avoir une raison sérieuse. Sinon, une plainte est possible à la CNESST."
+       ]
+      ],
+      "pieges": [
+       [
+        "Signer une quittance trop vite",
+        "Vous pourriez renoncer à de l’argent. Faites lire le papier avant."
+       ]
+      ],
+      "liens": [
+       [
+        "F:perte-de-revenu",
+        "Assurance-emploi et autres revenus."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Vacances et jours fériés",
+      "sous": "De l’argent qu’on oublie",
+      "schemas": [
+       {
+        "type": "calcul",
+        "titre": "Mes vacances en quittant",
+        "lignes": [
+         [
+          "18 000 $",
+          "Gagné depuis le 1er mai"
+         ],
+         [
+          "× 4 %",
+          "Moins de 3 ans de service"
+         ],
+         [
+          "720 $",
+          "Vacances à payer au départ"
+         ]
+        ],
+        "sous": "Exemple inventé"
+       },
+       {
+        "type": "tableau",
+        "titre": "Les vacances",
+        "colonnes": [
+         "Temps de service, le 30 avril",
+         "Durée",
+         "Argent"
+        ],
+        "lignes": [
+         [
+          "Moins d’un an",
+          "1 jour par mois, 2 semaines au plus",
+          "4 %"
+         ],
+         [
+          "De 1 an à moins de 3 ans",
+          "2 semaines",
+          "4 %"
+         ],
+         [
+          "3 ans ou plus",
+          "3 semaines",
+          "6 %"
+         ]
+        ]
+       }
+      ],
+      "paires": [
+       [
+        "Les 8 jours fériés",
+        "1er janvier, Vendredi saint ou lundi de Pâques, Journée des patriotes, 24 juin, 1er juillet, fête du Travail, Action de grâces, 25 décembre."
+       ],
+       [
+        "L’argent d’un jour férié",
+        "1/20 de ce que vous avez gagné dans les 4 semaines d’avant, sans les heures supplémentaires."
+       ],
+       [
+        "Vous travaillez un jour férié ?",
+        "Votre salaire normal, plus cette somme ou un congé payé."
+       ]
+      ],
+      "pieges": [
+       [
+        "Penser que le temps partiel n’y a pas droit",
+        "Les vacances et les jours fériés comptent aussi à temps partiel."
+       ],
+       [
+        "S’absenter sans raison la veille ou le lendemain",
+        "Vous pourriez perdre l’argent du jour férié."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "L’employeur fait faillite",
+      "sous": "Un programme peut vous payer",
+      "dabord": true,
+      "texte": [
+       "Le Programme de protection des salariés du Canada peut payer le salaire, les vacances et l’avis de fin d’emploi. Maximum : 9 275 $ en 2026, et 9 530,78 $ en 2027."
+      ],
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Quoi faire",
+        "etapes": [
+         [
+          "Trouver le syndic",
+          "C’est lui qui s’occupe de la faillite. Il doit recevoir votre preuve de créance."
+         ],
+         [
+          "Remplir la preuve de créance",
+          "Le montant qu’on vous doit, avec vos papiers."
+         ],
+         [
+          "Faire la demande en ligne",
+          "À Service Canada, dans les 56 jours après la faillite ou la fin de votre emploi. On compte à partir de la date la plus tardive."
+         ],
+         [
+          "Attendre la réponse",
+          "Service Canada vise 35 jours après avoir tout reçu."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Appeler la ligne du programme",
+        "1 866 683‑6516, du lundi au vendredi."
+       ]
+      ],
+      "pieges": [
+       [
+        "Penser que l’entreprise fermée est toujours en faillite",
+        "Une porte fermée ne suffit pas. Sans faillite, portez plainte à la CNESST."
+       ],
+       [
+        "Dépasser 56 jours",
+        "Envoyez quand même la demande, et expliquez le retard."
+       ]
+      ]
+     },
+     {
+      "titre": "Des situations particulières",
+      "sous": "Fédéral, permis fermé, stage",
+      "paires": [
+       [
+        "Un emploi de compétence fédérale",
+        "6 mois pour réclamer un salaire impayé. 90 jours pour un congédiement injuste, après 12 mois dans l’emploi."
+       ],
+       [
+        "Un permis de travail fermé",
+        "Vous avez les mêmes normes du travail. En cas de violence ou d’abus, y compris si on prend votre argent, vous pouvez demander un permis ouvert pour travailleurs vulnérables."
+       ],
+       [
+        "Un stage",
+        "Certains stages non payés sont permis pendant les études. D’autres règles vous protègent."
+       ],
+       [
+        "Un travail à votre compte",
+        "Envoyez une mise en demeure au client. Puis, jusqu’à 15 000 $, allez aux petites créances."
+       ]
+      ],
+      "pieges": [
+       [
+        "Laisser son passeport ou son permis à l’employeur",
+        "Ces papiers sont à vous. Gardez-les."
+       ]
+      ],
+      "liens": [
+       [
+        "D:stagiaire",
+        "Les droits pendant un stage."
+       ],
+       [
+        "D:petites-creances",
+        "Réclamer jusqu’à 15 000 $."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "Selon votre emploi",
+      "paires": [
        [
         "La plupart des emplois au Québec",
-        "Loi sur les normes du travail",
-        "La CNESST"
+        "La CNESST : cnesst.gouv.qc.ca."
        ],
        [
-        "Banque, télécommunications, transport entre provinces, gouvernement fédéral",
-        "Code canadien du travail",
-        "Le gouvernement du Canada"
+        "Un emploi fédéral",
+        "Le Programme du travail, sur canada.ca."
        ],
        [
-        "Travail autonome",
-        "Le contrat avec le client",
-        "Un centre Info Justice, ou les petites créances"
+        "L’employeur est en faillite",
+        "Programme de protection des salariés : 1 866 683‑6516."
+       ],
+       [
+        "Comprendre un papier ou une offre",
+        "Un centre Info Justice, gratuit."
+       ]
+      ],
+      "liens": [
+       [
+        "D:information-juridique",
+        "Poser une question de droit sans payer."
        ]
       ]
      }
-    ],
-    "exemple": "Amir fait deux soirs d’essai dans un restaurant. On ne l’engage pas et on ne le paie pas. Il a noté ses heures : huit en tout. Il écrit au patron pour demander son salaire. Deux semaines plus tard, toujours rien. Il porte plainte à la CNESST avec ses notes et ses messages.",
-    "confondre": [
-     [
-      "Salaire et pourboire",
-      "Les pourboires appartiennent au salarié. L’employeur doit payer au moins le salaire minimum sans en tenir compte."
-     ],
-     [
-      "Argent et congé",
-      "L’employeur ne peut pas imposer un congé à la place des heures supplémentaires. C’est au salarié de le demander, sauf si une convention collective le prévoit."
-     ],
-     [
-      "Salarié et travailleur autonome",
-      "Les normes du travail protègent les salariés, même en télétravail. Elles ne protègent pas les travailleurs autonomes."
-     ]
     ],
     "mots": [
      [
@@ -398,8 +992,16 @@
       "Le document remis à chaque paie. Il montre le salaire, les retenues et le montant reçu."
      ],
      [
+      "Convention collective",
+      "Le contrat entre un employeur et un syndicat."
+     ],
+     [
       "Plainte pécuniaire",
       "Une plainte pour de l’argent que l’employeur doit encore."
+     ],
+     [
+      "Preuve de créance",
+      "Le formulaire qui dit au syndic combien l’employeur vous doit."
      ]
     ]
    },
@@ -409,7 +1011,18 @@
     "salaire-minimum",
     "heures-supplementaires",
     "sanctions-interdites",
-    "normes-rapport"
+    "normes-rapport",
+    "cnesst-plainte-salaire",
+    "educaloi-uniforme",
+    "educaloi-formation",
+    "educaloi-erreurs-travail",
+    "educaloi-vacances",
+    "educaloi-feries",
+    "educaloi-fin-emploi",
+    "protection-salaries",
+    "plainte-federale",
+    "emplois-federaux",
+    "travailleurs-vulnerables"
    ]
   },
   {
@@ -671,118 +1284,821 @@
    "id": "dettes-et-recouvrement",
    "nom": "Dettes et recouvrement",
    "ligne": 1,
-   "motsCles": "agence huissier saisie faillite créancier appels harcèlement salaire dépôt volontaire proposition de consommateur ACEF budget",
+   "motsCles": "agence de recouvrement, huissier, saisie, faillite, créancier, appels, harcèlement, salaire, dépôt volontaire, proposition de consommateur, ACEF, budget, carte de crédit impayée, facture, syndic, prescription, consolidation",
    "x": 250,
    "y": 130,
    "cote": "h",
-   "question": "On me réclame une dette : quels sont mes droits ?",
-   "definition": "Une agence de recouvrement peut réclamer une dette, mais elle doit suivre des règles. Avoir des dettes ne mène pas en prison. Et même en cas de saisie, la loi protège une partie du salaire et des biens.",
+   "question": "On me réclame une dette : que faire ?",
+   "definition": "Vérifiez d’abord que la dette est la vôtre et que le montant est juste. Ensuite, choisissez une solution avec une aide gratuite. On ne va pas en prison pour une facture ou une carte de crédit impayée.",
    "points": [
-    "De l’aide gratuite existe : les associations de consommateurs et les ACEF aident à faire un budget et à régler ses dettes.",
-    "L’agence doit écrire avant de téléphoner. Elle peut appeler du lundi au samedi, de 8 à 20 heures, sauf les jours fériés.",
-    "Les menaces et le harcèlement sont interdits. L’agence ne peut pas non plus ajouter ses propres frais.",
-    "Si on reçoit un papier du tribunal ou d’un huissier, il ne faut pas l’ignorer."
+    "Ne payez pas sous la pression. Demandez les détails par écrit.",
+    "Appelez une ACEF ou une association de consommateurs. L’aide pour le budget est gratuite.",
+    "Payez d’abord le loyer, la nourriture et l’électricité. Puis faites un plan pour le reste.",
+    "Un papier du tribunal ou d’un huissier ? Répondez à temps. C’est ce qui évite le pire."
    ],
    "reperes": {
     "preuves": "L’avis de l’agence, les factures, les reçus, et la date de chaque appel.",
-    "delai": "15 jours pour s’opposer à une saisie. 3 ans pour poursuivre une agence qui ne respecte pas la loi.",
+    "delai": "15 jours pour s’opposer à une saisie. En général, on a 3 ans pour vous poursuivre pour une dette.",
     "contact": "Une ACEF pour le budget. L’Office de la protection du consommateur pour une plainte contre une agence.",
-    "cout": "La consultation budgétaire est gratuite."
+    "cout": "La consultation budgétaire et le dépôt volontaire sont gratuits. Les frais d’un syndic sont compris dans l’entente."
    },
    "complet": {
-    "etapes": [
-     "Ne pas payer tout de suite. Vérifier que la dette est bien la sienne.",
-     "Vérifier que l’agence a un permis de l’Office.",
-     "Demander par écrit les détails de la dette. L’agence a 10 jours pour répondre.",
-     "Demander aussi les preuves, comme les factures. L’agence a 30 jours.",
-     "Si les appels dérangent, demander par écrit que tout se fasse par écrit. C’est valable 3 mois, et on peut recommencer.",
-     "Parler de son budget avec une ACEF avant de choisir une solution."
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "etapes",
+      "titre": "Vérifier la dette",
+      "sous": "Avant de payer un seul dollar",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Dans l’ordre",
+        "etapes": [
+         [
+          "Est-ce bien ma dette ?",
+          "Le nom, le créancier, la date et le montant."
+         ],
+         [
+          "Ai-je déjà payé ?",
+          "Cherchez vos relevés et vos reçus."
+         ],
+         [
+          "Qui me la réclame ?",
+          "Le créancier lui-même, ou une agence avec un permis."
+         ],
+         [
+          "La dette est-elle vieille ?",
+          "Après un certain temps, on ne peut plus vous poursuivre."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Vérifier le permis de l’agence",
+        "Sur le site de l’Office de la protection du consommateur, avec l’outil « Se renseigner sur un commerçant »."
+       ],
+       [
+        "Ce n’est pas votre dette ?",
+        "Dites-le par écrit. L’agence doit arrêter si elle s’est trompée de personne."
+       ]
+      ],
+      "pieges": [
+       [
+        "Donner sa carte de crédit à quelqu’un qui appelle",
+        "Un fraudeur peut se faire passer pour une agence. Raccrochez et vérifiez."
+       ],
+       [
+        "Dire « oui, je la dois » trop vite",
+        "Reconnaître une dette fait recommencer le délai pour vous poursuivre."
+       ]
+      ],
+      "liens": [
+       [
+        "D:vol-d-identite",
+        "Si la dette vient d’une fraude."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Une agence vous appelle",
+      "sous": "Ce qu’elle peut faire, et ne pas faire",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "colonnes",
+        "titre": "Les règles d’une agence de recouvrement",
+        "colonnes": [
+         {
+          "titre": "Elle doit",
+          "lignes": [
+           [
+            "Écrire d’abord",
+            "Un avis de réclamation, puis attendre 5 jours avant de téléphoner."
+           ],
+           [
+            "Se nommer",
+            "Son nom, son permis, le créancier et le montant."
+           ],
+           [
+            "Respecter les heures",
+            "Du lundi au samedi, de 8 h à 20 h. Jamais un jour férié."
+           ]
+          ]
+         },
+         {
+          "titre": "Elle ne peut pas",
+          "lignes": [
+           [
+            "Menacer de prison ou d’arrestation",
+            "C’est interdit."
+           ],
+           [
+            "Ajouter ses frais",
+            "Vous devez la dette, pas le travail de l’agence."
+           ],
+           [
+            "Appeler vos proches ou vos voisins",
+            "Sauf la personne qui s’est portée garante, ou une seule fois pour trouver votre adresse."
+           ],
+           [
+            "Vous appeler sans arrêt au travail",
+            "Une seule fois, si elle ne vous trouve pas à la maison."
+           ],
+           [
+            "Parler de la dette dans un message vocal",
+            "C’est votre vie privée."
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Noter chaque appel",
+        "Date, heure, nom et mots utilisés."
+       ],
+       [
+        "Demander que tout se fasse par écrit",
+        "La demande est valable 3 mois. On peut recommencer."
+       ],
+       [
+        "Porter plainte à l’Office",
+        "Vous avez aussi 3 ans pour poursuivre une agence qui ne respecte pas la loi."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire que l’agence peut saisir votre paie",
+        "Non. Il faut un jugement, puis un huissier."
+       ]
+      ]
+     },
+     {
+      "titre": "Demander les preuves",
+      "sous": "Deux modèles à copier",
+      "faire": [
+       [
+        "Pour avoir les détails",
+        "« Bonjour. Je demande les détails de la dette numéro 1234 : le créancier, la date et le calcul du montant. » L’agence a 10 jours pour répondre."
+       ],
+       [
+        "Pour voir les factures et le contrat",
+        "« Je demande une copie des documents qui prouvent cette dette. » L’agence a 30 jours. C’est gratuit."
+       ],
+       [
+        "Pour arrêter les appels",
+        "« Je vous demande de communiquer avec moi seulement par écrit, à l’adresse suivante. »"
+       ],
+       [
+        "Pour contester",
+        "« Je conteste cette dette, car je l’ai payée le 12 avril. » L’agence doit alors arrêter. Pour aller plus loin, on doit s’adresser au tribunal."
+       ]
+      ],
+      "pieges": [
+       [
+        "Envoyer l’original d’un reçu",
+        "Envoyez une copie, et gardez la preuve d’envoi."
+       ]
+      ]
+     },
+     {
+      "titre": "Faire un plan",
+      "sous": "Ce qu’on paie en premier",
+      "schemas": [
+       {
+        "type": "calcul",
+        "titre": "Combien reste‑t‑il pour les dettes ?",
+        "lignes": [
+         [
+          "2 400 $",
+          "Revenu net du mois"
+         ],
+         [
+          "− 1 050 $",
+          "Loyer et électricité"
+         ],
+         [
+          "− 600 $",
+          "Nourriture"
+         ],
+         [
+          "− 450 $",
+          "Transport, téléphone, assurances, médicaments"
+         ],
+         [
+          "300 $",
+          "Ce qui reste pour les dettes"
+         ]
+        ],
+        "sous": "Un exemple inventé"
+       }
+      ],
+      "faire": [
+       [
+        "Écrire toutes vos dettes sur une feuille",
+        "À qui, combien, à quel taux, et le paiement minimum."
+       ],
+       [
+        "Garder d’abord l’essentiel",
+        "Loyer, électricité, nourriture, médicaments."
+       ],
+       [
+        "Appeler une ACEF",
+        "Une conseillère ou un conseiller fait le budget avec vous et explique vos choix. C’est gratuit."
+       ],
+       [
+        "Arrêter d’utiliser les cartes",
+        "Le temps de reprendre le contrôle."
+       ]
+      ],
+      "pieges": [
+       [
+        "Emprunter pour rembourser, sans changer le budget",
+        "Les dettes reviennent, avec une de plus."
+       ],
+       [
+        "Payer une entreprise qui promet d’« effacer » vos dettes",
+        "Elle doit avoir un permis, et un permis n’est pas une garantie. L’aide gratuite existe."
+       ]
+      ],
+      "liens": [
+       [
+        "F:budget",
+        "Faire son budget pas à pas."
+       ],
+       [
+        "F:credit",
+        "Comprendre l’intérêt et le paiement minimum."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "S’entendre avec le créancier",
+      "sous": "Souvent la solution la plus simple",
+      "avantages": [
+       "Un créancier peut accepter des paiements plus petits, un délai ou un taux plus bas.",
+       "Vous évitez la cour et une agence."
+      ],
+      "faire": [
+       [
+        "Appeler avant de manquer un paiement",
+        "On vous écoute mieux à ce moment-là."
+       ],
+       [
+        "Proposer un montant que vous pouvez tenir",
+        "« Je ne peux pas payer 900 $ d’un coup. Je peux payer 75 $ le 15 de chaque mois, pendant 12 mois. »"
+       ],
+       [
+        "Demander l’entente par écrit",
+        "Avant de faire le premier paiement."
+       ],
+       [
+        "Garder tous les reçus",
+        "À la fin, demandez une quittance : elle prouve que tout est payé."
+       ],
+       [
+        "Regarder son dossier de crédit après",
+        "La dette payée doit y être notée comme payée."
+       ]
+      ],
+      "pieges": [
+       [
+        "Promettre trop",
+        "Un paiement manqué peut annuler l’entente."
+       ],
+       [
+        "Payer comptant sans reçu",
+        "Vous n’aurez aucune preuve."
+       ]
+      ]
+     },
+     {
+      "titre": "Comparer les solutions",
+      "sous": "De la plus légère à la plus lourde",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Quelle solution pour moi ?",
+        "colonnes": [
+         "La solution",
+         "Pour qui",
+         "Ce qu’il faut savoir"
+        ],
+        "lignes": [
+         [
+          "Entente avec le créancier",
+          "Une ou deux dettes",
+          "Gratuit. Rien n’oblige le créancier à accepter."
+         ],
+         [
+          "Prêt de consolidation",
+          "Un revenu stable et un crédit encore bon",
+          "Un seul paiement. Utile si le taux est plus bas."
+         ],
+         [
+          "Dépôt volontaire",
+          "Un salaire, plusieurs dettes",
+          "Gratuit. On paie toute la dette, avec 5 % d’intérêt au plus."
+         ],
+         [
+          "Proposition de consommateur",
+          "Trop de dettes pour tout payer",
+          "On rembourse une partie, en 5 ans au plus. Protège de la saisie du salaire."
+         ],
+         [
+          "Faillite",
+          "Aucune autre solution ne marche",
+          "Efface la plupart des dettes. On peut perdre des biens."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Voir une ACEF avant un syndic",
+        "Elle ne vend rien. Elle vous dit quelles solutions vont avec votre budget."
+       ]
+      ],
+      "pieges": [
+       [
+        "Choisir la faillite par honte ou par fatigue",
+        "Une solution plus légère existe peut-être."
+       ]
+      ]
+     },
+     {
+      "titre": "Le dépôt volontaire",
+      "sous": "Payer par la cour, sans saisie",
+      "texte": [
+       "Vous versez vous-même une partie de votre revenu au palais de justice. Le greffe la partage entre vos créanciers."
+      ],
+      "avantages": [
+       "C’est gratuit, et il n’y a pas de limite de dette.",
+       "Les créanciers inscrits ne peuvent plus saisir, vous poursuivre ni passer par une agence.",
+       "L’intérêt est limité à 5 % par année.",
+       "Votre employeur ne peut pas vous congédier pour cette raison."
+      ],
+      "faire": [
+       [
+        "S’inscrire au palais de justice",
+        "Apportez la liste de vos dettes et vos bulletins de paie."
+       ],
+       [
+        "Payer à chaque paie, sans oubli",
+        "Au moins la part de votre salaire qu’on pourrait saisir."
+       ],
+       [
+        "Annoncer tout changement",
+        "Emploi, salaire, adresse. Et mettre à jour votre déclaration chaque année."
+       ]
+      ],
+      "pieges": [
+       [
+        "Manquer un paiement",
+        "Vous avez 30 jours pour corriger. Sinon, la protection s’arrête."
+       ],
+       [
+        "Penser que tout est protégé",
+        "Le dépôt ne protège pas la personne garante. Il n’empêche pas de couper un service, ni de suspendre un permis pour une amende."
+       ],
+       [
+        "Oublier que c’est public",
+        "Le dossier peut être consulté."
+       ]
+      ]
+     },
+     {
+      "titre": "La proposition de consommateur",
+      "sous": "Rembourser une partie, avec un syndic",
+      "texte": [
+       "Un syndic autorisé en insolvabilité propose un montant à vos créanciers. S’ils acceptent, vous payez ce montant par mois."
+      ],
+      "schemas": [
+       {
+        "type": "calcul",
+        "titre": "Un exemple de proposition",
+        "lignes": [
+         [
+          "24 000 $",
+          "Total des dettes"
+         ],
+         [
+          "9 600 $",
+          "Montant accepté par les créanciers"
+         ],
+         [
+          "÷ 60",
+          "Mois, soit 5 ans"
+         ],
+         [
+          "160 $",
+          "Paiement par mois"
+         ]
+        ],
+        "sous": "Des chiffres inventés"
+       }
+      ],
+      "avantages": [
+       "Vous remboursez seulement une partie de ce que vous devez.",
+       "Elle protège de la saisie du salaire par vos créanciers.",
+       "Les frais du syndic sont compris dans les paiements."
+      ],
+      "faire": [
+       [
+        "Vérifier que vous y avez droit",
+        "Au moins 1 000 $ de dettes, et 250 000 $ au plus, sans compter l’hypothèque de votre maison."
+       ],
+       [
+        "Demander une première rencontre à un syndic",
+        "Demandez le prix avant. Comparez avec un autre."
+       ]
+      ],
+      "pieges": [
+       [
+        "Manquer trois paiements",
+        "De suite ou non : l’entente peut être annulée, et les dettes reviennent."
+       ],
+       [
+        "Oublier l’effet sur le crédit",
+        "Elle reste au dossier pendant les paiements, et quelques années après."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "La faillite",
+      "sous": "Le dernier recours",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "colonnes",
+        "titre": "Ce que la faillite change",
+        "colonnes": [
+         {
+          "titre": "Ce qui s’efface",
+          "lignes": [
+           [
+            "Les cartes et les marges de crédit",
+            "Même chez plusieurs prêteurs."
+           ],
+           [
+            "Les prêts personnels",
+            "Mais la personne garante, elle, reste engagée."
+           ],
+           [
+            "Les impôts dus",
+            "Et les dettes passées à une agence."
+           ]
+          ]
+         },
+         {
+          "titre": "Ce qui reste",
+          "lignes": [
+           [
+            "La pension alimentaire",
+            "On continue de la payer."
+           ],
+           [
+            "Les amendes d’un tribunal",
+            "Comme une amende au criminel."
+           ],
+           [
+            "Les dettes nées d’une fraude",
+            "Par exemple, un faux chèque."
+           ],
+           [
+            "Prêt étudiant",
+            "Si les études ont fini il y a moins de 7 ans. Une exception existe après 5 ans."
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      "paires": [
+       [
+        "La fin des dettes",
+        "Première faillite : en général 9 ou 21 mois. Deuxième : 24 ou 36 mois."
+       ],
+       [
+        "Le dossier de crédit",
+        "La faillite y reste de 6 à 7 ans après la libération. Deuxième faillite : jusqu’à 14 ans."
+       ],
+       [
+        "Ce que vous gardez",
+        "Des meubles et objets jusqu’à 7 000 $. Les REER aussi, sauf l’argent mis dans les 12 derniers mois."
+       ]
+      ],
+      "faire": [
+       [
+        "Rencontrer un syndic autorisé",
+        "Lui seul peut faire une faillite. Demandez les coûts et ce que vous perdriez."
+       ],
+       [
+        "Aller aux deux rencontres obligatoires",
+        "Sans elles, la libération n’est pas automatique."
+       ]
+      ],
+      "pieges": [
+       [
+        "Donner ou cacher des biens avant",
+        "Le syndic pose des questions sur le passé. Dites tout."
+       ],
+       [
+        "Oublier la personne garante",
+        "Le créancier peut se tourner vers elle."
+       ]
+      ]
+     },
+     {
       "titre": "De la dette à la saisie",
-      "etapes": [
+      "sous": "Où êtes-vous sur ce chemin ?",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Les étapes",
+        "etapes": [
+         [
+          "La réclamation",
+          "Le créancier ou une agence demande l’argent."
+         ],
+         [
+          "La poursuite",
+          "Vous recevez un papier de la cour. Répondez : 20 jours aux petites créances, 15 jours ailleurs."
+         ],
+         [
+          "Le jugement",
+          "Le juge décide si vous devez payer, et combien."
+         ],
+         [
+          "L’avis d’exécution",
+          "Un huissier vous le remet si vous ne payez pas."
+         ],
+         [
+          "La saisie",
+          "Salaire, compte de banque ou biens."
+         ]
+        ],
+        "note": "On peut demander de l’aide à chaque étape."
+       }
+      ],
+      "faire": [
        [
-        "La réclamation",
-        "Le créancier ou une agence demande l’argent."
+        "Aller à l’audience, même si vous devez l’argent",
+        "Vous pouvez corriger le montant et parler de paiements."
        ],
        [
-        "Le tribunal",
-        "Le créancier peut demander un jugement qui oblige à payer."
-       ],
-       [
-        "L’avis de l’huissier",
-        "Si on ne paie toujours pas, un huissier remet un avis."
-       ],
-       [
-        "La saisie",
-        "Une partie du revenu ou certains biens peuvent être pris."
+        "Parler à l’huissier",
+        "Payer la somme et les frais avant la vente arrête la saisie."
        ]
       ],
-      "note": "On peut demander de l’aide à chaque étape."
-     },
-     {
-      "type": "calcul",
-      "titre": "Quelle part de la paie peut être saisie ?",
-      "sous": "Exemple inventé : une personne seule, payée aux 2 semaines",
-      "lignes": [
+      "pieges": [
        [
-        "1 200,00 $",
-        "Salaire brut pour 2 semaines"
-       ],
-       [
-        "− 760,38 $",
-        "Part protégée, sans personne à charge"
-       ],
-       [
-        "439,62 $",
-        "Reste"
-       ],
-       [
-        "131,89 $",
-        "Part qui peut être saisie : 30 % du reste"
+        "Vendre ou cacher un bien saisi",
+        "C’est interdit. Vous devez en prendre soin."
        ]
       ],
-      "note": "Montant protégé du 1er avril 2026 au 31 mars 2027. Il monte avec le nombre de personnes à charge. Les règles changent pour une pension alimentaire."
+      "liens": [
+       [
+        "D:repondre-a-un-avis",
+        "Répondre à une poursuite, à temps."
+       ]
+      ],
+      "dabord": true
      },
      {
-      "type": "tableau",
-      "titre": "Trois façons de s’en sortir",
-      "colonnes": [
-       "La solution",
-       "En bref"
+      "titre": "La saisie du salaire",
+      "sous": "Une partie est toujours protégée",
+      "schemas": [
+       {
+        "type": "calcul",
+        "titre": "Combien peut-on me prendre ?",
+        "lignes": [
+         [
+          "1 200,00 $",
+          "Salaire brut pour 2 semaines"
+         ],
+         [
+          "− 760,38 $",
+          "Part protégée, sans personne à charge"
+         ],
+         [
+          "439,62 $",
+          "Reste"
+         ],
+         [
+          "131,89 $",
+          "Part saisissable : 30 % du reste"
+         ]
+        ],
+        "sous": "Exemple inventé"
+       },
+       {
+        "type": "tableau",
+        "titre": "La part protégée",
+        "colonnes": [
+         "Ma situation",
+         "Par semaine",
+         "Aux 2 semaines",
+         "Par mois"
+        ],
+        "lignes": [
+         [
+          "Aucune personne à charge",
+          "380,19 $",
+          "760,38 $",
+          "1 647,50 $"
+         ],
+         [
+          "1 personne à charge",
+          "532,27 $",
+          "1 064,54 $",
+          "2 306,50 $"
+         ],
+         [
+          "2 personnes à charge",
+          "608,31 $",
+          "1 216,62 $",
+          "2 636,00 $"
+         ],
+         [
+          "3 personnes à charge",
+          "684,35 $",
+          "1 368,69 $",
+          "2 965,50 $"
+         ],
+         [
+          "4 personnes à charge",
+          "760,38 $",
+          "1 520,77 $",
+          "3 295,00 $"
+         ]
+        ],
+        "note": "Du 1er avril 2026 au 31 mars 2027."
+       }
       ],
-      "lignes": [
+      "faire": [
        [
-        "Le dépôt volontaire",
-        "On verse régulièrement une partie de son revenu à la cour, qui paie les créanciers. Cela peut éviter la saisie."
+        "Vérifier le calcul",
+        "Avec le tableau et votre bulletin de paie."
        ],
        [
-        "La proposition de consommateur",
-        "Une solution à regarder avant la faillite. Le Bureau du surintendant des faillites peut l’expliquer."
+        "Déclarer vos personnes à charge",
+        "La part protégée monte."
+       ]
+      ],
+      "pieges": [
+       [
+        "Oublier la pension alimentaire",
+        "Pour elle, on peut saisir jusqu’à 30 % du salaire brut, sans part protégée."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Ce qu’on ne peut pas vous prendre",
+      "sous": "Et comment s’opposer",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "colonnes",
+        "titre": "Protégé ou non ?",
+        "colonnes": [
+         {
+          "titre": "En général protégé",
+          "lignes": [
+           [
+            "Nourriture, vêtements, produits de santé",
+            "Ce dont vous avez besoin."
+           ],
+           [
+            "Meubles et objets personnels",
+            "Jusqu’à 7 000 $, au choix."
+           ],
+           [
+            "Outils de travail",
+            "S’ils servent à gagner votre vie."
+           ],
+           [
+            "Animaux et papiers de famille",
+            "Et les objets religieux."
+           ]
+          ]
+         },
+         {
+          "titre": "Pas toujours protégé",
+          "lignes": [
+           [
+            "La voiture",
+            "Protégée dans certains cas, par exemple pour le travail."
+           ],
+           [
+            "La maison",
+            "Protégée si le jugement est de moins de 20 000 $. Mais pas pour l’hypothèque ni la pension alimentaire."
+           ],
+           [
+            "L’argent à la banque",
+            "Il peut être saisi."
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "S’opposer dans les 15 jours",
+        "Par exemple : le bien est protégé, il n’est pas à vous, ou vous avez déjà payé. Les frais sont de 121 $ en 2026."
        ],
        [
-        "La faillite",
-        "Le dernier recours. Elle efface la plupart des dettes, mais des biens peuvent être pris."
+        "Montrer les preuves à l’huissier",
+        "Une facture au nom de votre coloc, un reçu, un relevé."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre la vente",
+        "Le délai pour s’opposer sera passé."
+       ]
+      ]
+     },
+     {
+      "titre": "Une vieille dette",
+      "sous": "Le délai pour vous poursuivre",
+      "dabord": true,
+      "texte": [
+       "En général, un créancier a 3 ans pour aller en cour. Le compte commence le jour où il pouvait exiger l’argent. Après un jugement, le délai est en général de 10 ans."
+      ],
+      "paires": [
+       [
+        "Ce qui fait recommencer le délai",
+        "Reconnaître la dette, même au téléphone. Une poursuite ou une saisie arrête aussi le compte."
+       ],
+       [
+        "Ce qui ne change rien",
+        "Une simple lettre ou une mise en demeure."
+       ]
+      ],
+      "faire": [
+       [
+        "Chercher la date du dernier paiement",
+        "Avant de répondre à l’agence."
+       ],
+       [
+        "Le dire au juge",
+        "Il ne peut pas soulever ce point à votre place. C’est à vous d’écrire que le délai est passé."
+       ],
+       [
+        "Vérifier avec un centre Info Justice",
+        "Certaines dettes ont un autre délai."
+       ]
+      ],
+      "pieges": [
+       [
+        "Faire un petit paiement « pour être tranquille »",
+        "Il peut faire repartir le délai de 3 ans."
+       ]
+      ]
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "Gratuitement, d’abord",
+      "paires": [
+       [
+        "Le budget et les dettes",
+        "Une ACEF ou une association de consommateurs. La liste est sur le site Tout bien calculé."
+       ],
+       [
+        "Une agence qui ne respecte pas les règles",
+        "L’Office de la protection du consommateur."
+       ],
+       [
+        "Une saisie ou un dépôt volontaire",
+        "Le palais de justice de votre région."
+       ],
+       [
+        "Une proposition ou une faillite",
+        "Un syndic autorisé. La liste est au Bureau du surintendant des faillites."
+       ],
+       [
+        "Un avocat",
+        "L’aide juridique, ou un centre Info Justice pour comprendre."
+       ]
+      ],
+      "liens": [
+       [
+        "F:perte-de-revenu",
+        "Si les dettes viennent d’une perte de travail."
+       ],
+       [
+        "S:sante-mentale",
+        "Les dettes pèsent lourd : parlez-en."
        ]
       ]
      }
-    ],
-    "exemple": "Une agence téléphone à Karim un dimanche pour une facture de 600 $. Il n’a jamais reçu de lettre. Il note la date et donne son adresse. Il demande par écrit les détails et la facture. Il découvre qu’il avait déjà payé 400 $. Il s’entend pour payer le reste. Il porte aussi plainte à l’Office pour l’appel du dimanche.",
-    "confondre": [
-     [
-      "Agence et huissier",
-      "L’agence demande un paiement. Elle ne peut pas saisir. L’huissier, lui, agit après une décision du tribunal."
-     ],
-     [
-      "Dette et prison",
-      "Un agent qui menace de faire arrêter quelqu’un pour une dette ne respecte pas la loi."
-     ],
-     [
-      "Ce qui est à moi et ce qu’on peut prendre",
-      "La nourriture, les vêtements nécessaires et les animaux de compagnie sont protégés. On peut aussi garder des meubles et des objets personnels, jusqu’à 7 000 $."
-     ]
     ],
     "mots": [
      [
@@ -800,6 +2116,14 @@
      [
       "ACEF",
       "Association coopérative d’économie familiale. Elle aide gratuitement pour le budget et les dettes."
+     ],
+     [
+      "Syndic autorisé en insolvabilité",
+      "Le professionnel qui prépare une proposition de consommateur ou une faillite."
+     ],
+     [
+      "Quittance",
+      "Un papier qui prouve qu’une dette est payée au complet."
      ]
     ]
    },
@@ -816,7 +2140,13 @@
     "saisie-exemptions",
     "saisie-opposition",
     "depot-volontaire",
-    "faillite"
+    "faillite",
+    "educaloi-proposition",
+    "educaloi-faillite",
+    "educaloi-prescription",
+    "delai-poursuite",
+    "opc-reglement-dettes",
+    "dettes-consolidation"
    ]
   },
   {
@@ -2166,111 +3496,705 @@
    "id": "repondre-a-un-avis",
    "nom": "Répondre à un avis",
    "ligne": 4,
-   "motsCles": "hausse de loyer augmentation refuser reprise éviction propriétaire TAL silence un mois petites créances poursuite 20 jours jugement par défaut lettre",
+   "motsCles": "hausse de loyer, augmentation, refuser, reprise, éviction, propriétaire, TAL, silence, un mois, petites créances, poursuite, 20 jours, 15 jours, 30 jours, jugement par défaut, lettre, mise en demeure, huissier, avis d’assignation, contravention, constat d’infraction, amende, délai",
    "pourquoi": "L’avis du propriétaire arrive chez vous, et le temps commence à compter ce jour-là.",
-   "question": "Et si je ne réponds pas ?",
-   "definition": "Ça dépend de l’avis. Pour une hausse de loyer, le silence vaut une acceptation. Pour une reprise de logement, il vaut un refus. Pour une poursuite, le silence peut faire perdre.",
+   "question": "J’ai reçu un avis : dois-je répondre ?",
+   "definition": "Oui, presque toujours. Chaque avis a son délai. Parfois, ne rien dire veut dire « j’accepte ». Parfois, ne rien dire fait perdre.",
    "x": 210,
    "y": 480,
    "cote": "h",
    "points": [
-    "En général, on peut refuser une hausse et garder son logement.",
-    "Exceptions : certaines coopératives, et les immeubles construits ou transformés depuis cinq ans ou moins, si le bail l’indique. Refuser oblige alors à partir.",
-    "Une reprise est en principe interdite si la personne a 65 ans ou plus, habite là depuis au moins 10 ans et a un revenu modeste. Il existe des exceptions."
+    "Écrivez tout de suite la date où vous avez reçu le papier.",
+    "Cherchez trois choses : qui l’envoie, ce qu’on demande, et le délai.",
+    "Répondez par écrit, avant la fin du délai. Gardez une copie.",
+    "Vous ne comprenez pas ? Montrez-le à un centre Info Justice. C’est gratuit."
    ],
    "reperes": {
-    "preuves": "L’avis reçu, la date de réception et une copie de votre réponse écrite.",
-    "delai": "Un mois pour un avis du propriétaire. 20 jours pour une demande aux petites créances.",
-    "contact": "Pour un logement, le Tribunal administratif du logement : 1 800 683-2245. Sinon, un centre Info Justice.",
-    "cout": "Répondre au propriétaire ne coûte rien, sauf l’envoi. Contester aux petites créances : 121 $, 223 $ ou 241 $ en 2026."
+    "preuves": "L’avis et son enveloppe, la date de réception et une copie de votre réponse.",
+    "delai": "Avis du propriétaire : 1 mois. Petites créances : 20 jours. Autre poursuite : 15 jours. Contravention : 30 jours.",
+    "contact": "Un centre Info Justice. Pour un logement, le Tribunal administratif du logement : 1 800 683‑2245.",
+    "cout": "Répondre à un propriétaire ou à une lettre ne coûte rien, sauf l’envoi. Contester aux petites créances : 121 $, 223 $ ou 241 $ en 2026."
    },
    "complet": {
-    "etapes": [
-     "Noter tout de suite la date où on a reçu l’avis.",
-     "Chercher qui l’envoie, ce qu’il demande et le délai pour répondre.",
-     "En cas de doute, appeler le Tribunal administratif du logement ou un centre Info Justice.",
-     "Répondre par écrit, avant la fin du délai.",
-     "Garder une copie et une preuve de l’envoi."
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "tableau",
-      "titre": "Si je ne réponds pas",
-      "colonnes": [
-       "L’avis",
-       "Mon délai",
-       "Mon silence veut dire"
+      "titre": "Quel papier avez-vous reçu ?",
+      "sous": "Le délai et l’effet du silence",
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Si je ne réponds pas",
+        "colonnes": [
+         "Le papier",
+         "Mon délai",
+         "Mon silence veut dire"
+        ],
+        "lignes": [
+         [
+          "Hausse de loyer ou autre changement au bail",
+          "1 mois",
+          "J’accepte"
+         ],
+         [
+          "Reprise du logement",
+          "1 mois",
+          "Je refuse"
+         ],
+         [
+          "Éviction",
+          "1 mois",
+          "Je refuse"
+         ],
+         [
+          "Mise en demeure",
+          "Celui écrit dans la lettre",
+          "On peut me poursuivre"
+         ],
+         [
+          "Demande aux petites créances",
+          "20 jours",
+          "Un jugement peut être rendu contre moi"
+         ],
+         [
+          "Autre poursuite, remise par huissier",
+          "15 jours",
+          "Un jugement peut être rendu contre moi"
+         ],
+         [
+          "Contravention (constat d’infraction)",
+          "30 jours",
+          "Un jugement peut être rendu contre moi"
+         ]
+        ]
+       }
       ],
-      "lignes": [
+      "faire": [
        [
-        "Hausse de loyer ou autre changement au bail",
-        "1 mois",
-        "J’accepte"
+        "Lire tout le papier, même le verso",
+        "Le délai et la façon de répondre y sont souvent écrits."
        ],
        [
-        "Reprise du logement",
-        "1 mois",
-        "Je refuse"
-       ],
-       [
-        "Éviction",
-        "1 mois",
-        "Je refuse"
-       ],
-       [
-        "Demande aux petites créances",
-        "20 jours",
-        "Un jugement peut être rendu contre moi"
+        "Demander de l’aide le jour même",
+        "Un centre Info Justice explique le papier et vos choix."
        ]
       ],
-      "note": "Une simple lettre qui demande « Restez-vous l’an prochain ? » n’est pas un avis. On n’est pas obligé d’y répondre."
+      "pieges": [
+       [
+        "Laisser l’enveloppe fermée",
+        "Le délai court quand même."
+       ]
+      ],
+      "dabord": true
      },
      {
-      "type": "etapes",
-      "titre": "Après mon refus d’une hausse",
-      "etapes": [
+      "titre": "Compter les jours",
+      "sous": "Le délai commence le lendemain",
+      "texte": [
+       "Dans une poursuite civile, on compte tous les jours, même la fin de semaine. Le premier jour est le lendemain de la réception."
+      ],
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Des exemples",
+        "colonnes": [
+         "Je reçois le papier",
+         "Le délai",
+         "Dernier jour"
+        ],
+        "lignes": [
+         [
+          "Une poursuite, le 1er mars",
+          "15 jours",
+          "Le 16 mars"
+         ],
+         [
+          "Une demande aux petites créances, le 1er mars",
+          "20 jours",
+          "Le 21 mars"
+         ],
+         [
+          "Une hausse de loyer, le 15 janvier",
+          "1 mois",
+          "Le 15 février"
+         ]
+        ],
+        "sous": "Des dates inventées"
+       }
+      ],
+      "faire": [
        [
-        "Je refuse par écrit",
-        "Dans le mois qui suit l’avis. Je garde mon logement."
+        "Écrire le dernier jour dans votre agenda",
+        "Et une alerte une semaine avant."
        ],
        [
-        "Le propriétaire a un mois",
-        "Il peut demander au Tribunal de fixer le loyer."
+        "Répondre bien avant",
+        "La poste, un site en panne ou une question peuvent vous retarder."
+       ]
+      ],
+      "pieges": [
+       [
+        "Compter seulement les jours de semaine",
+        "Les samedis, les dimanches et les jours fériés comptent. Mais si le dernier jour d’un délai de cour tombe un de ces jours-là, il passe au prochain jour ouvrable."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Une hausse de loyer",
+      "sous": "Ne pas répondre, c’est accepter",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Après mon refus",
+        "etapes": [
+         [
+          "Je refuse par écrit",
+          "Dans le mois qui suit l’avis. Je garde mon logement."
+         ],
+         [
+          "Le propriétaire a un mois",
+          "Il peut demander au Tribunal de fixer le loyer."
+         ],
+         [
+          "S’il ne fait rien",
+          "Le bail continue au même prix."
+         ],
+         [
+          "S’il va au Tribunal",
+          "Le Tribunal décide du loyer. Il peut être plus haut ou plus bas que le prix proposé."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Choisir une des trois réponses",
+        "J’accepte. Je refuse et je reste. Ou je pars à la fin du bail."
        ],
        [
-        "S’il ne fait rien",
-        "Le bail continue au même prix."
+        "Écrire les deux idées si vous refusez",
+        "« Je refuse la hausse et je renouvelle mon bail. »"
+       ]
+      ],
+      "pieges": [
+       [
+        "Oublier les exceptions",
+        "Dans certaines coopératives et certains immeubles de cinq ans ou moins, refuser oblige à partir. Regardez la section F du bail."
        ],
        [
-        "S’il va au Tribunal",
-        "Le Tribunal décide du loyer. Il peut être plus haut que le prix proposé."
+        "Prendre une simple question pour un avis",
+        "« Restez-vous l’an prochain ? » n’est pas un avis. Vous n’êtes pas obligé d’y répondre."
+       ]
+      ],
+      "liens": [
+       [
+        "L:hausse-de-loyer",
+        "Vérifier si la hausse est juste, avec un calcul."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Une reprise de logement",
+      "sous": "Ne pas répondre, c’est refuser",
+      "texte": [
+       "Le propriétaire veut le logement pour lui ou pour un proche. Il doit avertir 6 mois avant la fin d’un bail de plus de 6 mois."
+      ],
+      "avantages": [
+       "Vous pouvez refuser. Le propriétaire doit alors demander la permission au Tribunal, dans le mois.",
+       "Il doit prouver qu’il veut vraiment loger la personne nommée dans l’avis.",
+       "Si la reprise est permise, le Tribunal peut l’obliger à payer votre déménagement.",
+       "À 65 ans ou plus, après 10 ans dans le logement et avec un revenu modeste, la reprise est en principe interdite. Il y a des exceptions."
+      ],
+      "faire": [
+       [
+        "Répondre par écrit, même pour refuser",
+        "C’est plus clair, et c’est conseillé par le Tribunal."
+       ],
+       [
+        "Vérifier l’avis",
+        "Il doit nommer la personne à loger, son lien avec le propriétaire et la date."
+       ],
+       [
+        "Demander plus de temps à l’audience",
+        "Le Tribunal peut permettre de partir plus tard."
+       ]
+      ],
+      "pieges": [
+       [
+        "Partir trop vite, sur une simple parole",
+        "Attendez un avis écrit, et la décision du Tribunal si vous refusez."
+       ],
+       [
+        "Laisser passer une fausse reprise",
+        "Si le propriétaire a menti, vous pouvez demander de l’argent au Tribunal, même si vous aviez accepté."
+       ]
+      ]
+     },
+     {
+      "titre": "Une éviction",
+      "sous": "Ne pas répondre, c’est refuser",
+      "dabord": true,
+      "texte": [
+       "Une éviction sert à diviser le logement, à l’agrandir beaucoup ou à changer son usage. Selon le Tribunal, elles sont interdites jusqu’au 6 juin 2029, sauf exceptions."
+      ],
+      "schemas": [
+       {
+        "type": "calcul",
+        "titre": "L’indemnité, si l’éviction est permise",
+        "lignes": [
+         [
+          "900 $",
+          "Le loyer par mois"
+         ],
+         [
+          "× 7",
+          "Années dans le logement"
+         ],
+         [
+          "6 300 $",
+          "Indemnité, plus le déménagement"
+         ]
+        ],
+        "sous": "Un exemple inventé",
+        "note": "Un mois de loyer par année, au moins 3 mois et au plus 24 mois. On peut demander plus au Tribunal si la perte est plus grande."
+       }
+      ],
+      "faire": [
+       [
+        "Appeler le Tribunal",
+        "Demandez si l’interdiction s’applique à votre logement : 1 800 683‑2245."
+       ],
+       [
+        "Refuser par écrit, dans le mois",
+        "Le propriétaire doit alors s’adresser au Tribunal."
+       ]
+      ],
+      "pieges": [
+       [
+        "Signer une entente de départ sous la pression",
+        "Prenez le temps de la faire lire. Un comité logement peut aider : 1 866 521‑7114."
+       ],
+       [
+        "Attendre trop pour dénoncer une fausse éviction",
+        "Vous avez 3 ans à partir du jour où vous découvrez les faits."
+       ]
+      ],
+      "liens": [
+       [
+        "L:tribunal-du-logement",
+        "Se préparer à l’audience."
+       ]
+      ]
+     },
+     {
+      "titre": "Une mise en demeure",
+      "sous": "Un dernier avertissement avant la cour",
+      "texte": [
+       "C’est une lettre qui demande de payer ou de faire quelque chose. Ce n’est pas encore une poursuite."
+      ],
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Vos choix",
+        "colonnes": [
+         "Vous pensez que…",
+         "Vous pouvez"
+        ],
+        "lignes": [
+         [
+          "La demande est juste",
+          "Payer ou faire ce qui est demandé, et garder la preuve."
+         ],
+         [
+          "Une partie est juste",
+          "Proposer une entente ou une médiation, par écrit."
+         ],
+         [
+          "La demande est fausse",
+          "Répondre que vous refusez, et dire pourquoi."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Rester poli et court",
+        "Votre lettre pourrait être montrée à un juge."
+       ],
+       [
+        "Avertir votre assureur",
+        "Si la lettre parle d’un dommage ou d’un accident, faites-le vite."
+       ],
+       [
+        "Votre réponse, si vous n’êtes pas d’accord",
+        "« J’ai reçu votre lettre du 3 mai. Je ne suis pas d’accord, car j’ai payé cette facture le 12 avril. Voici le reçu. »"
+       ]
+      ],
+      "pieges": [
+       [
+        "Ne rien répondre",
+        "La loi ne vous oblige pas à répondre. Mais le silence peut mener à une poursuite."
+       ],
+       [
+        "Écrire « je vais vous payer plus tard » sans réfléchir",
+        "C’est reconnaître la dette."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Une demande aux petites créances",
+      "sous": "Vous avez 20 jours",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Vos choix",
+        "colonnes": [
+         "Je veux",
+         "Ce que je fais"
+        ],
+        "lignes": [
+         [
+          "Contester",
+          "Remplir le formulaire de réponse en ligne et payer les frais. Puis déposer mes preuves dans les 10 jours."
+         ],
+         [
+          "Réclamer aussi",
+          "Ajouter ma propre demande dans la réponse, si elle vient du même conflit. Maximum : 15 000 $."
+         ],
+         [
+          "M’entendre",
+          "Négocier, puis déposer l’entente au palais de justice."
+         ],
+         [
+          "Payer",
+          "Payer la somme et les frais de cour de l’autre personne. Garder le reçu."
+         ]
+        ]
+       },
+       {
+        "type": "tableau",
+        "titre": "Les frais pour contester, en 2026",
+        "colonnes": [
+         "La somme réclamée",
+         "Une personne",
+         "Une entreprise"
+        ],
+        "lignes": [
+         [
+          "5 000 $ ou moins",
+          "121 $",
+          "191 $"
+         ],
+         [
+          "De 5 000,01 $ à 10 000 $",
+          "223 $",
+          "318 $"
+         ],
+         [
+          "De 10 000,01 $ à 15 000 $",
+          "241 $",
+          "382 $"
+         ]
+        ],
+        "note": "Gratuit avec l’aide sociale ou une attestation d’aide juridique. Les frais changent chaque 1er janvier."
+       }
+      ],
+      "faire": [
+       [
+        "Répondre même si vous négociez",
+        "Si l’entente arrive ensuite, le dossier s’arrête. Sinon, vous êtes protégé."
+       ],
+       [
+        "Vous êtes en retard ?",
+        "Déposez quand même votre réponse. Tant qu’il n’y a pas de jugement, on doit la recevoir. Le juge décidera."
+       ],
+       [
+        "Demander la médiation",
+        "Des heures sont gratuites, et beaucoup de conflits se règlent ainsi."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre le 21e jour",
+        "Un jugement peut être rendu sans vous dès ce jour-là."
+       ]
+      ],
+      "liens": [
+       [
+        "D:petites-creances",
+        "Le déroulement, du début à la fin."
+       ]
+      ]
+     },
+     {
+      "titre": "Une poursuite remise par huissier",
+      "sous": "Vous avez 15 jours",
+      "texte": [
+       "Le papier s’appelle « avis d’assignation ». Il ne vous demande pas de vous présenter tout de suite. Il vous demande de déposer une réponse écrite."
+      ],
+      "faire": [
+       [
+        "Déposer votre réponse au palais de justice dans les 15 jours",
+        "Vous pouvez écrire que vous voulez régler, faire une médiation ou contester."
+       ],
+       [
+        "Parler vite à un avocat",
+        "L’aide juridique ou un centre Info Justice peuvent vous guider."
+       ],
+       [
+        "Demander un transfert aux petites créances",
+        "Si on vous réclame 15 000 $ ou moins, c’est parfois possible. Il existe un formulaire."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire que la première étape est l’audience",
+        "Si vous ne répondez pas, un jugement peut être rendu sans vous."
+       ]
+      ],
+      "liens": [
+       [
+        "D:aide-juridique",
+        "Avoir un avocat gratuitement ou presque."
+       ]
+      ]
+     },
+     {
+      "titre": "Une contravention",
+      "sous": "Vous avez 30 jours",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "colonnes",
+        "titre": "Coupable ou non coupable ?",
+        "colonnes": [
+         {
+          "titre": "Je plaide coupable",
+          "lignes": [
+           [
+            "Je paie tout",
+            "Payer, c’est se dire coupable. Le dossier se ferme."
+           ],
+           [
+            "Je ne peux pas tout payer",
+            "Je plaide coupable, puis je demande une entente de paiement."
+           ]
+          ]
+         },
+         {
+          "titre": "Je plaide non coupable",
+          "lignes": [
+           [
+            "J’envoie ma réponse à temps",
+            "En ligne, ou comme c’est écrit sur le constat."
+           ],
+           [
+            "Je reçois une date",
+            "Un juge entend le dossier là où l’infraction a eu lieu."
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Appeler si vous avez perdu le constat",
+        "Bureau des infractions et amendes : 1 866 536‑5140."
+       ],
+       [
+        "Dire que vous avez déménagé",
+        "Sinon, les lettres vont à la mauvaise adresse, et les frais montent."
+       ],
+       [
+        "Demander une entente",
+        "Après le jugement, on peut payer en plusieurs fois. Parfois, on peut faire des travaux à la place."
+       ]
+      ],
+      "pieges": [
+       [
+        "Cliquer sur un texto qui parle d’une amende",
+        "C’est une fraude. Le ministère de la Justice n’envoie jamais de texto pour une amende."
+       ],
+       [
+        "Ne pas payer après le jugement",
+        "Frais ajoutés, permis suspendu, saisie : cela peut même aller jusqu’à la prison."
+       ],
+       [
+        "Dire que ce n’était pas vous, pour un radar photo",
+        "Le propriétaire du véhicule est responsable, même s’il ne conduisait pas."
+       ]
+      ]
+     },
+     {
+      "titre": "Une convocation comme témoin",
+      "sous": "Il faut y aller",
+      "texte": [
+       "La citation à comparaître s’adresse à une personne qui sait quelque chose. Vous n’êtes pas accusé."
+      ],
+      "faire": [
+       [
+        "Appeler la personne qui vous convoque",
+        "Demandez pourquoi, et combien de temps prévoir. Vous avez le droit de le savoir."
+       ],
+       [
+        "Avertir votre employeur",
+        "Montrez-lui le document."
+       ],
+       [
+        "Garder vos reçus",
+        "Des dépenses peuvent être remboursées."
+       ]
+      ],
+      "pieges": [
+       [
+        "Ne pas se présenter",
+        "Le juge peut envoyer quelqu’un vous chercher, et vous faire payer des frais."
+       ]
+      ]
+     },
+     {
+      "titre": "Un jugement déjà rendu",
+      "sous": "On peut parfois l’annuler",
+      "dabord": true,
+      "texte": [
+       "Un avis demande une réponse. Un jugement est déjà une décision. S’il a été rendu sans vous, agissez tout de suite."
+      ],
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Demander d’annuler",
+        "colonnes": [
+         "Le jugement",
+         "Quoi faire"
+        ],
+        "lignes": [
+         [
+          "Petites créances",
+          "Demander une rétractation dans les 30 jours après l’avoir appris. Au plus tard 6 mois après le jugement."
+         ],
+         [
+          "Tribunal du logement",
+          "Demander une rétractation dans les 10 jours, si vous n’avez pas pu venir pour une bonne raison."
+         ],
+         [
+          "Contravention",
+          "Appeler le palais de justice qui a rendu le jugement."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Donner une bonne raison",
+        "Par exemple, vous étiez à l’hôpital ou vous n’avez jamais reçu le papier. Joignez une preuve."
+       ],
+       [
+        "Expliquer aussi votre défense",
+        "Dites pourquoi vous ne devez pas cette somme."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre la saisie pour réagir",
+        "Le délai pour annuler sera peut-être passé."
+       ]
+      ],
+      "liens": [
+       [
+        "D:dettes-et-recouvrement",
+        "Ce qu’un huissier peut saisir, et ce qui est protégé."
+       ]
+      ]
+     },
+     {
+      "titre": "Écrire sa réponse",
+      "sous": "Un modèle à copier",
+      "faire": [
+       [
+        "Mettre la date, les noms et l’adresse",
+        "Et le numéro du dossier, s’il y en a un."
+       ],
+       [
+        "Dire votre réponse dès la première phrase",
+        "« Bonjour. J’ai reçu votre avis le 15 janvier. Je refuse la hausse de loyer et je renouvelle mon bail. »"
+       ],
+       [
+        "Ajouter la raison, si elle aide",
+        "Une ou deux phrases suffisent."
+       ],
+       [
+        "Envoyer avec une preuve",
+        "Courrier recommandé, huissier, ou remise en main propre avec une signature."
+       ],
+       [
+        "Garder une copie",
+        "Avec la preuve d’envoi, au même endroit que l’avis."
+       ]
+      ],
+      "pieges": [
+       [
+        "Répondre seulement au téléphone",
+        "Sans écrit, vous ne pourrez pas prouver votre réponse."
+       ],
+       [
+        "Écrire sous la colère",
+        "Attendez une heure, relisez, puis envoyez."
+       ]
+      ]
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "Pour comprendre et pour répondre",
+      "paires": [
+       [
+        "Vous ne comprenez pas le papier",
+        "Un centre Info Justice. C’est gratuit."
+       ],
+       [
+        "Un avis du propriétaire",
+        "Tribunal administratif du logement : 1 800 683‑2245."
+       ],
+       [
+        "Un avocat",
+        "Le bureau d’aide juridique de votre région."
+       ],
+       [
+        "Une contravention du Québec",
+        "Bureau des infractions et amendes : 1 866 536‑5140. Pour une contravention de votre ville, regardez le numéro sur le constat."
+       ]
+      ],
+      "liens": [
+       [
+        "D:information-juridique",
+        "Poser une question de droit sans payer."
        ]
       ]
      }
     ],
-    "exemple": "Le 15 janvier, Inès reçoit un avis : son loyer va augmenter de 90 $. Elle a jusqu’au 15 février pour répondre. Le 2 février, elle écrit : « Je refuse la hausse et je renouvelle mon bail. » Elle garde une copie et la preuve d’envoi. Elle peut rester dans son logement.",
-    "confondre": [
-     [
-      "Refuser la hausse et partir",
-      "En général, on peut dire non à la hausse et rester. Partir est un autre choix, et il faut l’écrire aussi."
-     ],
-     [
-      "Reprise et éviction",
-      "Une reprise sert à loger le propriétaire ou un proche. Une éviction sert à diviser, à agrandir ou à changer l’usage du logement. Les évictions sont interdites jusqu’au 6 juin 2029, sauf exceptions."
-     ],
-     [
-      "Avis et jugement",
-      "Un avis demande une réponse. Un jugement est déjà une décision. Après un jugement rendu sans vous, vous avez 30 jours pour demander de l’annuler, si vous aviez un motif valable."
-     ]
-    ],
     "mots": [
      [
-      "Reconduction du bail",
-      "Le renouvellement automatique du bail."
+      "Mise en demeure",
+      "Une lettre officielle qui demande de payer ou d’agir avant une date."
+     ],
+     [
+      "Avis d’assignation",
+      "Le papier qui annonce une poursuite et dit combien de temps on a pour répondre."
+     ],
+     [
+      "Constat d’infraction",
+      "Le nom officiel d’une contravention."
      ],
      [
       "Jugement par défaut",
       "Une décision rendue quand la personne poursuivie n’a pas répondu ou ne s’est pas présentée."
+     ],
+     [
+      "Rétractation",
+      "Une demande pour annuler un jugement rendu sans vous."
      ]
     ]
    },
@@ -2281,7 +4205,14 @@
     "tal-eviction",
     "creances-reponse",
     "creances-defaut",
-    "creances-retractation"
+    "creances-retractation",
+    "delais-civils",
+    "etapes-civil",
+    "educaloi-demeure-recue",
+    "payer-amende",
+    "creances-tarif",
+    "creances-mediation-detail",
+    "tal-contestation"
    ]
   },
   {
@@ -2595,74 +4526,631 @@
    "id": "information-juridique",
    "nom": "Information juridique gratuite",
    "ligne": 4,
-   "motsCles": "centre Info Justice centre de justice de proximité juriste avocat notaire conseil arrestation gratuit téléphone question de droit",
+   "motsCles": "centre Info Justice, centre de justice de proximité, juriste, avocat, notaire, conseil, arrestation, gratuit, téléphone, question de droit, honoraires, clinique juridique, Juripop, Barreau, médiation, aide juridique",
    "pourquoi": "Des juristes sont embauchés pour desservir des organismes communautaires, partout au Québec.",
-   "question": "Où poser une question de droit sans payer ?",
-   "definition": "Les centres Info Justice, auparavant centres de justice de proximité, offrent un premier soutien juridique gratuit et confidentiel, quel que soit le revenu.",
+   "question": "Où poser une question de droit sans payer ?",
+   "definition": "Dans un centre Info Justice. C’est gratuit, confidentiel et ouvert à tous, peu importe le revenu. On vous explique vos droits et vos choix.",
    "x": 770,
    "y": 480,
    "cote": "b",
    "points": [
-    "Il y a un centre dans toutes les régions du Québec. Le site info-justice.ca aide à trouver le sien.",
-    "En cas d’arrestation, on peut parler gratuitement à un avocat, jour et nuit : 1 800 842-2213.",
-    "Depuis juillet 2026, Québec paie 19 juristes pour aider des organismes communautaires. Demandez si celui de votre coin est desservi."
+    "Notez votre question en une phrase, et les dates importantes.",
+    "Trouvez votre centre sur info-justice.ca.",
+    "Si vous avez besoin d’un avocat, vérifiez si vous avez droit à l’aide juridique.",
+    "Arrêté par la police ? Un avocat gratuit répond jour et nuit : 1 800 842‑2213."
    ],
    "reperes": {
-    "preuves": "Les documents liés à votre question : contrat, lettre, avis.",
-    "delai": "Le plus tôt possible : plusieurs droits se perdent avec le temps.",
-    "contact": "Le centre Info Justice de votre région.",
+    "preuves": "Les documents liés à votre question : contrat, lettre, avis, messages.",
+    "delai": "Le plus tôt possible. En général, on a 3 ans pour poursuivre, mais plusieurs délais sont bien plus courts.",
+    "contact": "Le centre Info Justice de votre région : info-justice.ca.",
     "cout": "Gratuit."
    },
    "complet": {
-    "etapes": [
-     "Écrire sa question en une ou deux phrases.",
-     "Rassembler les papiers : contrat, lettre, avis. Noter les dates importantes.",
-     "Trouver son centre sur info-justice.ca. Les heures changent d’un centre à l’autre.",
-     "Demander : « Quels sont mes choix ? Quel est mon délai ? Qui peut m’aider ensuite ? »"
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "tableau",
-      "titre": "À qui poser ma question ?",
-      "colonnes": [
-       "Ma question",
-       "À qui parler"
+      "titre": "Information ou conseil ?",
+      "sous": "Deux aides différentes",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "colonnes",
+        "titre": "Quelle aide me faut-il ?",
+        "colonnes": [
+         {
+          "titre": "L’information juridique",
+          "lignes": [
+           [
+            "Elle explique la règle",
+            "« Voici le délai pour refuser une hausse de loyer. »"
+           ],
+           [
+            "Elle montre les choix",
+            "Vous décidez vous-même."
+           ],
+           [
+            "Elle est souvent gratuite",
+            "Info Justice, Éducaloi, le 211."
+           ]
+          ]
+         },
+         {
+          "titre": "Le conseil juridique",
+          "lignes": [
+           [
+            "Il dit quoi faire dans votre cas",
+            "« Je vous conseille de refuser cette offre. »"
+           ],
+           [
+            "Il vient d’un avocat ou d’un notaire",
+            "Eux seuls peuvent le donner, en général."
+           ],
+           [
+            "Il est payant ou subventionné",
+            "L’aide juridique peut le payer."
+           ]
+          ]
+         }
+        ]
+       }
       ],
-      "lignes": [
+      "faire": [
        [
-        "Je ne sais pas par où commencer",
-        "Un centre Info Justice"
+        "Commencer par l’information",
+        "Souvent, elle suffit pour régler le problème."
        ],
        [
-        "Mon logement",
-        "Tribunal administratif du logement : 1 800 683-2245"
-       ],
-       [
-        "Une arrestation",
-        "Un avocat de garde, jour et nuit : 1 800 842-2213"
-       ],
-       [
-        "Je suis accusé, sans aide juridique",
-        "Info-Droit criminel, du Barreau : 1 888 954-9447"
-       ],
-       [
-        "Une violence sexuelle ou conjugale",
-        "Rebâtir : 1 833 732-2847"
+        "Voir un avocat si l’enjeu est grand",
+        "Accusation criminelle, garde d’enfants, expulsion, grosse somme."
        ]
       ],
-      "note": "Info-Droit criminel répond du lundi au vendredi, de 9 à 17 heures."
+      "pieges": [
+       [
+        "Suivre l’avis d’un ami dont « c’était pareil »",
+        "Un détail ou une date change la réponse."
+       ]
+      ]
+     },
+     {
+      "titre": "Les centres Info Justice",
+      "sous": "La première porte",
+      "avantages": [
+       "Il y en a dans toutes les régions du Québec.",
+       "Aucune limite de revenu.",
+       "Un juriste vous parle, en privé.",
+       "On vous aide à comprendre un papier et à trouver le bon formulaire.",
+       "Il y a des séances gratuites pour se préparer aux petites créances."
+      ],
+      "faire": [
+       [
+        "Trouver votre centre",
+        "Sur info-justice.ca. Les heures changent d’un centre à l’autre."
+       ],
+       [
+        "Demander s’il faut un rendez-vous",
+        "Et si on peut vous parler au téléphone."
+       ],
+       [
+        "Apporter vos papiers",
+        "Même en désordre."
+       ]
+      ],
+      "pieges": [
+       [
+        "S’attendre à être représenté en cour",
+        "Le centre informe et oriente. Il ne plaide pas pour vous."
+       ],
+       [
+        "Chercher l’ancien nom",
+        "Ces centres s’appelaient « centres de justice de proximité ». C’est la même chose."
+       ]
+      ]
+     },
+     {
+      "titre": "Préparer sa question",
+      "sous": "Gagner du temps et être mieux aidé",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Avant d’appeler",
+        "etapes": [
+         [
+          "Écrire la question en une phrase",
+          "« Mon propriétaire veut reprendre mon logement. Puis-je refuser ? »"
+         ],
+         [
+          "Faire une ligne du temps",
+          "Une date, un fait. Sans commentaire."
+         ],
+         [
+          "Rassembler les papiers",
+          "Contrat, lettres, avis, photos, messages."
+         ],
+         [
+          "Écrire ce que vous voulez",
+          "Rester, être payé, annuler, comprendre."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Poser ces quatre questions",
+        "« Quels sont mes choix ? Quel est mon délai ? Combien ça coûte ? Qui peut m’aider ensuite ? »"
+       ],
+       [
+        "Prendre des notes",
+        "Et répéter dans vos mots, pour vérifier que vous avez compris."
+       ],
+       [
+        "Dire si le français est difficile",
+        "Demandez si un interprète peut vous aider, ou venez avec quelqu’un."
+       ]
+      ],
+      "pieges": [
+       [
+        "Cacher ce qui vous nuit",
+        "L’aide sera moins bonne. La rencontre est confidentielle."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "L’aide juridique",
+      "sous": "Un avocat gratuit ou presque",
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Ai-je droit au service gratuit ?",
+        "colonnes": [
+         "La situation",
+         "Réponse"
+        ],
+        "lignes": [
+         [
+          "Moins de 18 ans",
+          "Oui"
+         ],
+         [
+          "Je reçois l’aide sociale",
+          "Oui"
+         ],
+         [
+          "Personne seule, 30 212 $ ou moins par année",
+          "Oui"
+         ],
+         [
+          "Couple avec deux enfants, 49 546 $ ou moins",
+          "Oui"
+         ],
+         [
+          "Un peu au-dessus de ces montants",
+          "Peut-être, avec une contribution de 100 $ à 800 $"
+         ]
+        ],
+        "note": "Les biens et les économies comptent aussi. Les limites sont plus hautes dans certaines régions éloignées."
+       }
+      ],
+      "avantages": [
+       "Il couvre souvent la famille, le logement, la jeunesse et plusieurs refus d’aide du gouvernement.",
+       "La contribution ne change pas, même si le dossier est long."
+      ],
+      "faire": [
+       [
+        "Prendre rendez-vous au bureau de votre région",
+        "Dites la date de votre audience, si vous en avez une."
+       ],
+       [
+        "Apporter vos preuves de revenu",
+        "Dernier bulletin de paie, relevé d’assurance-emploi ou carnet d’aide sociale."
+       ]
+      ],
+      "pieges": [
+       [
+        "Penser que tout est couvert",
+        "Par exemple, une poursuite en diffamation ne l’est jamais."
+       ],
+       [
+        "Laisser tomber après un refus",
+        "Vous avez 30 jours pour demander une révision."
+       ]
+      ],
+      "liens": [
+       [
+        "D:aide-juridique",
+        "Les seuils et la demande, en détail."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "D’autres services gratuits ou à petit prix",
+      "sous": "Si l’aide juridique dit non",
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Où essayer",
+        "colonnes": [
+         "Le service",
+         "Ce qu’il offre"
+        ],
+        "lignes": [
+         [
+          "Clinique juridique du Barreau",
+          "Consultation sur rendez-vous : 1 833 997‑2527"
+         ],
+         [
+          "Cliniques des universités",
+          "Information juridique, à Montréal, Québec, Sherbrooke et Ottawa"
+         ],
+         [
+          "Juripop",
+          "Un avocat à prix réduit, si le revenu dépasse un peu les seuils : 60 $ l’heure"
+         ],
+         [
+          "Référence du Barreau",
+          "Une première consultation à prix réduit : environ 50 $ à 60 $"
+         ],
+         [
+          "Justice Pro Bono",
+          "Aide gratuite dans certains domaines : 514 904‑1076"
+         ]
+        ],
+        "note": "Prix selon une fiche d’Éducaloi d’avril 2025. Demandez le prix avant."
+       }
+      ],
+      "faire": [
+       [
+        "Regarder vos assurances",
+        "Votre assurance habitation a peut-être une assistance juridique. Votre syndicat aussi."
+       ],
+       [
+        "Demander à l’organisme communautaire de votre quartier",
+        "Depuis juillet 2026, Québec finance 19 juristes, à travers Info Justice, pour aider des organismes partout au Québec."
+       ]
+      ],
+      "pieges": [
+       [
+        "Confondre « première consultation » et dossier complet",
+        "Le prix réduit couvre seulement la première rencontre."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Arrêté ou accusé",
+      "sous": "Parler à un avocat avant tout",
+      "dabord": true,
+      "texte": [
+       "Si la police vous arrête, vous pouvez parler tout de suite à un avocat, en privé. C’est gratuit, peu importe votre revenu."
+      ],
+      "paires": [
+       [
+        "Arrestation, jour et nuit",
+        "1 800 842‑2213, partout au Québec."
+       ],
+       [
+        "Accusé, sans avocat et sans aide juridique",
+        "Info-Droit criminel : 1 888 954‑9447. Du lundi au vendredi, de 9 h à 17 h. Un seul appel par dossier."
+       ]
+      ],
+      "faire": [
+       [
+        "Donner votre nom et votre adresse",
+        "Puis dire : « Je veux parler à un avocat. »"
+       ],
+       [
+        "Garder le papier remis par la police",
+        "Il dit où et quand aller devant le juge."
+       ],
+       [
+        "Demander l’aide juridique",
+        "Elle ne couvre pas toutes les accusations. Vérifiez vite."
+       ]
+      ],
+      "pieges": [
+       [
+        "Tout raconter avant d’avoir parlé à l’avocat",
+        "Ce que vous dites peut servir de preuve."
+       ],
+       [
+        "Oublier la date de la cour",
+        "Ne pas y aller est grave. Notez-la à deux endroits."
+       ]
+      ]
+     },
+     {
+      "titre": "Payer un avocat",
+      "sous": "Savoir le prix avant de dire oui",
+      "schemas": [
+       {
+        "type": "calcul",
+        "titre": "Un exemple de facture",
+        "lignes": [
+         [
+          "600 $",
+          "4 heures à 150 $"
+         ],
+         [
+          "+ 89,85 $",
+          "TPS et TVQ"
+         ],
+         [
+          "689,85 $",
+          "Total, sans les frais de cour"
+         ]
+        ],
+        "sous": "Des chiffres inventés"
+       }
+      ],
+      "faire": [
+       [
+        "Demander avant la première rencontre",
+        "« Combien coûte la rencontre ? Quel est votre taux ? Travaillez-vous souvent dans ce domaine ? »"
+       ],
+       [
+        "Demander une convention d’honoraires écrite",
+        "Elle dit le taux, l’avance et ce qui n’est pas compris."
+       ],
+       [
+        "Demander un mandat partiel",
+        "L’avocat vous conseille ou relit vos papiers, et vous faites le reste vous-même. C’est moins cher."
+       ],
+       [
+        "Grouper vos questions",
+        "Chaque appel et chaque courriel peut être facturé."
+       ]
+      ],
+      "paires": [
+       [
+        "L’avocat",
+        "Il conseille, négocie et plaide."
+       ],
+       [
+        "Le notaire",
+        "Il conseille et prépare des actes : testament, mandat de protection, achat d’une maison. Il ne plaide pas de procès."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire qu’on ne peut plus changer d’avocat",
+        "Vous pouvez changer en tout temps. Vous payez le travail déjà fait."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Se représenter soi-même",
+      "sous": "Permis, mais exigeant",
+      "avantages": [
+       "C’est possible dans presque toutes les causes.",
+       "Aux petites créances, c’est même la règle : pas d’avocat à l’audience.",
+       "Le juge doit vous expliquer le déroulement et vous guider un peu."
+      ],
+      "faire": [
+       [
+        "Consulter un avocat au moins une fois",
+        "Même si vous parlez vous-même devant le juge."
+       ],
+       [
+        "Assister à une audience avant la vôtre",
+        "La plupart sont publiques."
+       ],
+       [
+        "Suivre une séance gratuite",
+        "Info Justice en offre sur les petites créances."
+       ]
+      ],
+      "pieges": [
+       [
+        "Compter sur le juge pour vous défendre",
+        "Il n’est pas votre avocat. Les règles et les délais sont les mêmes pour vous."
+       ]
+      ],
+      "liens": [
+       [
+        "D:petites-creances",
+        "Réclamer ou se défendre jusqu’à 15 000 $."
+       ],
+       [
+        "L:tribunal-du-logement",
+        "Une audience sur le logement."
+       ]
+      ]
+     },
+     {
+      "titre": "Régler sans procès",
+      "sous": "Négocier ou faire une médiation",
+      "texte": [
+       "La médiation est une rencontre avec une personne neutre. Elle aide les deux côtés à trouver une entente."
+      ],
+      "avantages": [
+       "C’est en général plus rapide et moins cher qu’un procès.",
+       "Vous gardez le contrôle du résultat."
+      ],
+      "paires": [
+       [
+        "Un conflit entre voisins",
+        "La médiation citoyenne."
+       ],
+       [
+        "Un achat ou un service",
+        "L’outil en ligne Parle consommation, de l’Office de la protection du consommateur."
+       ],
+       [
+        "Les petites créances",
+        "Des heures de médiation sont gratuites."
+       ],
+       [
+        "Un logement",
+        "La conciliation du Tribunal administratif du logement est gratuite."
+       ]
+      ],
+      "pieges": [
+       [
+        "Signer une entente sans la comprendre",
+        "Demandez du temps pour la faire lire."
+       ],
+       [
+        "Accepter une médiation quand on a peur de l’autre",
+        "En cas de violence, parlez d’abord au CAVAC : 1 866 532‑2822."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Les délais à ne pas manquer",
+      "sous": "Ils passent vite",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Quelques délais",
+        "colonnes": [
+         "La situation",
+         "Le délai"
+        ],
+        "lignes": [
+         [
+          "Répondre à une poursuite remise par huissier",
+          "15 jours"
+         ],
+         [
+          "Avertir une ville d’un dommage à vos biens",
+          "15 jours, puis 6 mois pour poursuivre"
+         ],
+         [
+          "Répondre aux petites créances",
+          "20 jours"
+         ],
+         [
+          "Répondre à une contravention",
+          "30 jours"
+         ],
+         [
+          "Répondre à une hausse de loyer",
+          "1 mois"
+         ],
+         [
+          "Congédiement interdit, plainte à la CNESST",
+          "En général 45 jours"
+         ],
+         [
+          "Atteinte à la réputation",
+          "1 an"
+         ],
+         [
+          "La plupart des poursuites, comme une dette ou un contrat",
+          "3 ans"
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Appeler même si vous pensez être en retard",
+        "Il y a des exceptions, par exemple si vous étiez incapable d’agir."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire qu’une mise en demeure arrête le temps",
+        "Non. Seule une démarche en cour, ou l’autre personne qui reconnaît la dette, l’arrête."
+       ]
+      ],
+      "liens": [
+       [
+        "D:repondre-a-un-avis",
+        "Quoi répondre, papier par papier."
+       ]
+      ]
+     },
+     {
+      "titre": "Chercher par soi-même",
+      "sous": "Trouver une information fiable",
+      "faire": [
+       [
+        "Commencer par Éducaloi",
+        "Des textes simples sur le droit du Québec : educaloi.qc.ca."
+       ],
+       [
+        "Vérifier sur le site officiel",
+        "Québec.ca, le Tribunal administratif du logement, la CNESST."
+       ],
+       [
+        "Regarder l’endroit et la date",
+        "Le droit de la France ou de l’Ontario n’est pas celui du Québec."
+       ]
+      ],
+      "pieges": [
+       [
+        "Copier une lettre trouvée en ligne",
+        "Elle vient peut-être d’un autre pays."
+       ],
+       [
+        "Se fier à une réponse de l’intelligence artificielle",
+        "Elle peut inventer une loi ou un délai. Vérifiez toujours à la source."
+       ]
+      ]
+     },
+     {
+      "titre": "Le bon service selon le sujet",
+      "sous": "Gardez cette liste",
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "À qui poser ma question ?",
+        "colonnes": [
+         "Ma question",
+         "À qui parler"
+        ],
+        "lignes": [
+         [
+          "Je ne sais pas par où commencer",
+          "Un centre Info Justice"
+         ],
+         [
+          "Mon logement",
+          "Tribunal administratif du logement : 1 800 683‑2245"
+         ],
+         [
+          "Mon travail",
+          "La CNESST"
+         ],
+         [
+          "Un achat, une garantie",
+          "L’Office de la protection du consommateur"
+         ],
+         [
+          "Une discrimination",
+          "Commission des droits de la personne : 1 800 361‑6477"
+         ],
+         [
+          "Un crime que j’ai subi",
+          "CAVAC : 1 866 532‑2822"
+         ],
+         [
+          "Une violence sexuelle ou conjugale",
+          "Rebâtir, 4 heures gratuites avec un avocat : 1 833 732‑2847"
+         ],
+         [
+          "Une arrestation",
+          "1 800 842‑2213, jour et nuit"
+         ]
+        ]
+       }
+      ],
+      "liens": [
+       [
+        "D:protecteur-du-citoyen",
+        "Se plaindre d’un service du gouvernement."
+       ],
+       [
+        "D:discrimination",
+        "Porter plainte pour discrimination."
+       ]
+      ],
+      "dabord": true
      }
-    ],
-    "exemple": "Rosa reçoit une lettre d’un avocat qui lui réclame 2 000 $. Elle ne comprend pas tout et a peur. Elle apporte la lettre à son centre Info Justice. Une juriste lui explique ce que la lettre veut dire et quels sont ses choix. Rosa ne paie rien pour cette rencontre.",
-    "confondre": [
-     [
-      "Info Justice et aide juridique",
-      "Info Justice explique, à tout le monde, sans regarder le revenu. L’aide juridique donne un avocat aux personnes admissibles."
-     ],
-     [
-      "Info Justice et centre de justice de proximité",
-      "C’est la même chose. Le nom a changé."
-     ]
     ],
     "mots": [
      [
@@ -2672,6 +5160,18 @@
      [
       "Info Justice",
       "Un réseau de centres qui donnent de l’information juridique gratuite."
+     ],
+     [
+      "Convention d’honoraires",
+      "L’entente écrite sur le prix du travail d’un avocat."
+     ],
+     [
+      "Médiation",
+      "Une rencontre avec une personne neutre, pour trouver une entente."
+     ],
+     [
+      "Barreau du Québec",
+      "L’ordre professionnel des avocats."
      ]
     ]
    },
@@ -2682,7 +5182,15 @@
     "creances-seances",
     "services-gratuits",
     "violence-conjugale-aide",
-    "creances-mediation-detail"
+    "creances-mediation-detail",
+    "educaloi-services",
+    "educaloi-avocat",
+    "educaloi-rdv-aide",
+    "aide-juridique-cout",
+    "agir-seul",
+    "mediation-prd",
+    "educaloi-prescription",
+    "delais-civils"
    ]
   },
   {
@@ -2847,122 +5355,664 @@
    "id": "victimes-d-un-crime",
    "nom": "Victimes d’un crime",
    "ligne": 4,
-   "motsCles": "IVAC indemnisation police agression CAVAC violence conjugale sexuelle témoin plainte menace voie de fait SOS",
+   "motsCles": "IVAC, indemnisation, police, agression, CAVAC, violence conjugale, violence sexuelle, viol, témoin, témoigner, plainte, porter plainte, menace, voie de fait, SOS, 810, interdiction de contact, procureur, trousse",
    "x": 1145,
    "y": 480,
    "cote": "h",
    "pourquoi": "L’aide existe même si on ne va pas à la police.",
-   "question": "J’ai été victime d’un crime : qui peut m’aider ?",
-   "definition": "Une personne victime a droit à de l’aide, à du respect et à de l’information. C’est vrai aussi pour ses proches et pour les témoins.",
+   "question": "J’ai été victime d’un crime : qui peut m’aider ?",
+   "definition": "Le CAVAC vous aide gratuitement, même si vous n’allez pas à la police. Vos proches et les témoins ont droit à cette aide aussi.",
    "points": [
-    "En danger maintenant : 911. Pour de l’aide gratuite et confidentielle, le CAVAC : 1 866 532-2822.",
-    "On peut recevoir de l’aide même sans porter plainte à la police.",
-    "L’IVAC peut payer certains frais, même si l’agresseur n’est pas trouvé ou condamné."
+    "En danger maintenant ? Appelez le 911.",
+    "Appelez le CAVAC : 1 866 532‑2822. C’est gratuit et confidentiel.",
+    "Gardez les preuves : messages, photos, vêtements, reçus. Notez les dates.",
+    "Vous décidez à votre rythme. Porter plainte à la police est un choix, pas une condition pour être aidé."
    ],
    "reperes": {
-    "preuves": "Le numéro du dossier de police, les reçus et les papiers du médecin.",
-    "delai": "IVAC : en général, 3 ans après avoir compris les conséquences du crime. Aucune limite pour la violence conjugale, sexuelle ou vécue dans l’enfance.",
-    "contact": "Le CAVAC : 1 866 532-2822. L’IVAC : 1 800 561-4822.",
-    "cout": "Les services du CAVAC sont gratuits."
+    "preuves": "Le numéro du dossier de police, les messages, les photos, les reçus et les papiers du médecin.",
+    "delai": "IVAC : en général, 3 ans après avoir compris les conséquences du crime. Aucune limite pour la violence conjugale, sexuelle ou vécue dans l’enfance.",
+    "contact": "Le CAVAC : 1 866 532‑2822. L’IVAC : 1 800 561‑4822.",
+    "cout": "Le CAVAC, l’IVAC et la plainte à la police sont gratuits."
    },
    "complet": {
-    "etapes": [
-     "En danger, appeler le 911.",
-     "Appeler le CAVAC, ou une ligne d’aide du tableau. On peut le faire sans avoir pris de décision.",
-     "Décider si on veut porter plainte à la police. Un proche peut venir, mais il attend dehors pendant la déclaration.",
-     "Garder le numéro du dossier donné par la police. Il sert à suivre l’enquête.",
-     "Faire une demande à l’IVAC si on a été blessé, dans son corps ou dans sa tête. Le CAVAC peut aider à remplir le formulaire."
-    ],
-    "schemas": [
+    "chapitres": [
      {
-      "type": "tableau",
-      "titre": "Qui peut m’aider ?",
-      "colonnes": [
-       "La situation",
-       "À qui parler"
+      "titre": "Qui appeler",
+      "sous": "Le bon numéro selon la situation",
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "À qui parler ?",
+        "colonnes": [
+         "La situation",
+         "Le numéro"
+        ],
+        "lignes": [
+         [
+          "Un danger, maintenant",
+          "911"
+         ],
+         [
+          "Tous les crimes, toutes les victimes",
+          "CAVAC : 1 866 532‑2822"
+         ],
+         [
+          "Violence conjugale",
+          "SOS violence conjugale, jour et nuit : 1 800 363‑9010"
+         ],
+         [
+          "Violence sexuelle",
+          "Info-aide violence sexuelle, jour et nuit : 1 888 933‑9007"
+         ],
+         [
+          "Une personne aînée maltraitée",
+          "Ligne Aide Maltraitance Adultes Aînés : 1 888 489‑2287"
+         ],
+         [
+          "Un jeune",
+          "Tel-jeunes : 1 800 263‑2266"
+         ]
+        ]
+       }
       ],
-      "lignes": [
+      "faire": [
        [
-        "Un danger",
-        "911"
+        "Appeler même si vous doutez",
+        "Vous n’avez pas besoin de savoir si c’est « un vrai crime ». La personne au bout du fil vous aide à y voir clair."
        ],
        [
-        "Tous les crimes, toutes les victimes",
-        "CAVAC : 1 866 532-2822"
+        "Vous ne pouvez pas parler ?",
+        "SOS violence conjugale répond aussi par texto et par clavardage."
        ],
        [
-        "Violence conjugale",
-        "1 800 363-9010, jour et nuit : SOS violence conjugale"
+        "Appeler pour quelqu’un d’autre",
+        "Les proches et les témoins peuvent demander de l’aide, pour eux aussi."
+       ]
+      ],
+      "pieges": [
+       [
+        "Croire qu’il faut d’abord aller à la police",
+        "Non. Le CAVAC vous aide même sans plainte."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Porter plainte ou non",
+      "sous": "Peser le pour et le contre",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "colonnes",
+        "titre": "Ce que la plainte change",
+        "colonnes": [
+         {
+          "titre": "Elle peut",
+          "lignes": [
+           [
+            "Vous protéger",
+            "La police peut arrêter la personne ou lui interdire de vous approcher."
+           ],
+           [
+            "Lancer une enquête",
+            "Votre témoignage seul peut suffire comme preuve."
+           ],
+           [
+            "Protéger d’autres personnes",
+            "Si le crime risque de se répéter."
+           ]
+          ]
+         },
+         {
+          "titre": "À savoir avant",
+          "lignes": [
+           [
+            "C’est parfois long",
+            "Le processus peut durer longtemps, et vous devrez peut-être témoigner."
+           ],
+           [
+            "Vous ne contrôlez pas tout",
+            "Le procureur décide des accusations. Une victime ne peut pas arrêter le dossier toute seule."
+           ],
+           [
+            "Le résultat n’est pas garanti",
+            "Pas d’accusation ne veut pas dire qu’on ne vous croit pas."
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      "texte": [
+       "On peut dénoncer un crime en tout temps, même des années plus tard. Mais pour certains crimes, une accusation doit être portée dans les 12 mois."
+      ],
+      "faire": [
+       [
+        "En parler avant de décider",
+        "Le CAVAC explique le processus. Pour une violence sexuelle ou conjugale, la ligne d’information des procureurs aussi : 1 877 547‑3727."
        ],
        [
-        "Violence sexuelle",
-        "Info-aide, jour et nuit : 1 888 933-9007"
+        "Écrire ce qui s’est passé",
+        "Date, heure, lieu, paroles, témoins. On oublie vite les détails."
+       ]
+      ],
+      "pieges": [
+       [
+        "Dénoncer la personne sur les réseaux sociaux",
+        "Ce que vous publiez peut être utilisé au procès."
        ],
        [
-        "Un conseil d’avocat, après une violence sexuelle ou conjugale",
-        "Rebâtir, 4 heures gratuites : 1 833 732-2847"
+        "Effacer les messages",
+        "Ce sont peut-être des preuves. Faites des captures d’écran."
        ]
       ]
      },
      {
-      "type": "colonnes",
-      "titre": "L’aide de l’IVAC",
-      "colonnes": [
+      "titre": "Au poste de police",
+      "sous": "Comment se passe la déclaration",
+      "schemas": [
        {
-        "titre": "Peut être couvert",
-        "lignes": [
+        "type": "etapes",
+        "titre": "La déclaration, étape par étape",
+        "etapes": [
          [
-          "Une perte de revenu",
-          "Si on ne peut plus travailler"
+          "Appeler ou se présenter",
+          "Allez au poste le plus proche. Vous n’avez pas besoin d’avocat."
          ],
          [
-          "Des soins",
-          "Médicaments, psychothérapie"
+          "Demander ce qui vous aide",
+          "Par exemple, parler à une policière plutôt qu’à un policier, ou l’inverse."
          ],
          [
-          "Certains frais",
-          "Par exemple, un déménagement"
+          "Raconter dans vos mots",
+          "Dites aussi ce dont vous n’êtes pas sûr. C’est normal de ne pas se souvenir de tout."
          ],
          [
-          "Les proches et les témoins",
-          "Eux aussi peuvent faire une demande"
-         ]
-        ]
-       },
-       {
-        "titre": "Pas couvert",
-        "lignes": [
-         [
-          "Un bien volé",
-          "L’IVAC vise les crimes contre une personne"
+          "Relire, puis signer",
+          "Faites corriger ce qui n’est pas exact."
          ],
          [
-          "Une fraude",
-          "Mais on peut la dénoncer à la police"
+          "Repartir avec le numéro du dossier",
+          "Et le nom de la personne qui s’en occupe."
          ]
         ]
        }
+      ],
+      "faire": [
+       [
+        "Apporter ce que vous avez",
+        "Messages, photos, noms des témoins, papiers du médecin."
+       ],
+       [
+        "Venir avec quelqu’un",
+        "La personne attend dehors pendant la déclaration, mais elle vous soutient avant et après."
+       ],
+       [
+        "Rappeler si un détail revient",
+        "On peut ajouter une information plus tard, avec le numéro du dossier."
+       ]
+      ],
+      "pieges": [
+       [
+        "Cacher un détail gênant",
+        "S’il sort plus tard, il peut nuire au dossier. La police a besoin de l’histoire complète."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Après une agression sexuelle",
+      "sous": "Des soins d’abord, à votre rythme",
+      "texte": [
+       "Un centre désigné offre des soins, de l’écoute et des examens. Vous choisissez chaque étape. Vous pouvez dire oui aux soins et non au reste."
+      ],
+      "faire": [
+       [
+        "Appeler pour trouver le centre le plus proche",
+        "Info-aide violence sexuelle, jour et nuit : 1 888 933‑9007. Ou le 811."
+       ],
+       [
+        "Y aller le plus vite possible",
+        "Certains soins et certains prélèvements marchent mieux tôt."
+       ],
+       [
+        "Apporter les vêtements portés",
+        "Ils peuvent servir de preuve. Le centre peut les garder."
+       ],
+       [
+        "Demander les prélèvements, même si vous hésitez",
+        "On peut les faire sans avoir décidé d’aller à la police."
+       ]
+      ],
+      "avantages": [
+       "Rebâtir offre 4 heures gratuites avec un avocat : 1 833 732‑2847. Du lundi au vendredi, de 8 h 30 à 16 h 30.",
+       "Les CALACS accompagnent surtout les femmes et les filles : 1 877 717‑5252. Il existe aussi des organismes pour les hommes."
+      ],
+      "pieges": [
+       [
+        "Penser qu’il est trop tard",
+        "Même des années après, il y a de l’aide. L’IVAC n’a pas de limite de temps pour une violence sexuelle."
+       ]
+      ],
+      "liens": [
+       [
+        "S:sante-mentale",
+        "Trouver du soutien psychologique."
+       ],
+       [
+        "D:violences-campus",
+        "Si c’est arrivé au cégep ou à l’université."
+       ]
+      ]
+     },
+     {
+      "titre": "Se protéger",
+      "sous": "Plusieurs protections existent",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "tableau",
+        "titre": "Les protections possibles",
+        "colonnes": [
+         "La protection",
+         "Ce qu’elle fait"
+        ],
+        "lignes": [
+         [
+          "Les conditions imposées à l’accusé",
+          "Par exemple, ne pas vous parler et ne pas aller chez vous. La police ou un juge les impose."
+         ],
+         [
+          "L’engagement « 810 »",
+          "La personne promet devant un juge de respecter des conditions, 12 mois au maximum. Dans certains cas, jusqu’à 2 ans."
+         ],
+         [
+          "L’ordonnance civile de protection",
+          "Un juge de la Cour supérieure interdit des gestes. On peut la demander sans plainte à la police."
+         ],
+         [
+          "La fin du bail",
+          "Une victime de violence conjugale ou sexuelle peut quitter son logement avant la fin du bail."
+         ],
+         [
+          "L’adresse confidentielle",
+          "Dans un dossier civil ou familial, on peut demander de cacher son adresse."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Demander un « 810 » au poste de police",
+        "Il faut craindre pour sa sécurité. Il n’est pas nécessaire qu’un crime ait été commis."
+       ],
+       [
+        "Appeler la police si la personne désobéit",
+        "Ne pas respecter ces conditions est un crime."
+       ],
+       [
+        "Préparer un plan de départ",
+        "SOS violence conjugale vous aide à le faire : 1 800 363‑9010."
+       ]
+      ],
+      "avantages": [
+       "En cas de violence conjugale ou sexuelle, une aide d’urgence peut payer les frais pour quitter un lieu dangereux, comme le transport vers une maison d’hébergement. Une intervenante ou la police en fait la demande pour vous."
+      ],
+      "pieges": [
+       [
+        "Confondre « 810 » et condamnation",
+        "C’est une promesse. La personne n’a pas de casier judiciaire à cause d’elle."
+       ],
+       [
+        "Répondre à la personne à qui on interdit de vous parler",
+        "Gardez plutôt le message et appelez la police."
+       ]
+      ],
+      "liens": [
+       [
+        "L:bail",
+        "Quitter son logement."
+       ],
+       [
+        "D:residence-familiale",
+        "Rester dans la maison familiale."
+       ]
+      ]
+     },
+     {
+      "titre": "Après la plainte",
+      "sous": "De l’enquête au verdict",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "Le chemin d’un dossier",
+        "etapes": [
+         [
+          "L’enquête",
+          "La police cherche des preuves. La durée varie beaucoup."
+         ],
+         [
+          "La décision du procureur",
+          "Il étudie le dossier et décide s’il y a une accusation."
+         ],
+         [
+          "La comparution",
+          "Si la personne est détenue, elle voit un juge dans les 24 heures."
+         ],
+         [
+          "Le procès, ou un plaidoyer de culpabilité",
+          "Si la personne se dit coupable, il n’y a pas de procès."
+         ],
+         [
+          "La peine",
+          "Le juge peut tenir compte de votre déclaration."
+         ]
+        ]
+       }
+      ],
+      "faire": [
+       [
+        "Suivre votre dossier",
+        "Appelez la police ou le CAVAC avec le numéro du dossier."
+       ],
+       [
+        "Dire si vous avez peur",
+        "Le procureur en tient compte pour demander des conditions."
+       ],
+       [
+        "Écrire la déclaration de la victime",
+        "Vous y décrivez les conséquences du crime sur votre vie. Le juge la lit avant de donner la peine."
+       ]
+      ],
+      "pieges": [
+       [
+        "Prendre le procureur pour votre avocat",
+        "Il représente l’État. Pour un conseil personnel, voyez un avocat, l’aide juridique ou Rebâtir."
+       ]
+      ],
+      "liens": [
+       [
+        "D:aide-juridique",
+        "Avoir un avocat gratuitement ou presque."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Témoigner",
+      "sous": "Ce qui peut vous aider",
+      "texte": [
+       "Si vous recevez une citation à comparaître, vous devez y aller. En général, elle arrive au moins 15 jours avant."
+      ],
+      "avantages": [
+       "Une personne de confiance ou un chien d’assistance peut être près de vous.",
+       "Vous pouvez demander un écran, ou de témoigner par vidéo.",
+       "Le juge peut parfois fermer la salle au public ou interdire de publier votre nom.",
+       "Vos dépenses pour témoigner sont remboursées. Gardez vos reçus."
+      ],
+      "faire": [
+       [
+        "Rencontrer le procureur avant",
+        "Posez vos questions et demandez les mesures qui vous aident."
+       ],
+       [
+        "Relire votre déclaration",
+        "Demandez-la avant le procès."
+       ],
+       [
+        "Dire « je ne sais pas » si c’est vrai",
+        "On vous demande la vérité, pas une réponse à tout."
+       ]
+      ],
+      "pieges": [
+       [
+        "Ne pas se présenter",
+        "Le juge peut ordonner qu’on vienne vous chercher. Si vous ne pouvez pas y aller, appelez vite la personne indiquée sur le document."
+       ]
+      ]
+     },
+     {
+      "titre": "L’IVAC : qui est couvert",
+      "sous": "De l’argent et des soins payés",
+      "dabord": true,
+      "schemas": [
+       {
+        "type": "colonnes",
+        "titre": "L’aide de l’IVAC",
+        "colonnes": [
+         {
+          "titre": "Peut être couvert",
+          "lignes": [
+           [
+            "Une perte de revenu",
+            "Si vous ne pouvez plus travailler."
+           ],
+           [
+            "Des soins",
+            "Médicaments, psychothérapie, suivi psychosocial."
+           ],
+           [
+            "Certains frais",
+            "Un déménagement, la garde des enfants, le nettoyage des lieux."
+           ],
+           [
+            "Les proches et les témoins",
+            "Eux aussi peuvent faire une demande."
+           ]
+          ]
+         },
+         {
+          "titre": "Pas couvert",
+          "lignes": [
+           [
+            "Un bien volé ou brisé",
+            "L’IVAC vise les crimes contre une personne."
+           ],
+           [
+            "Une fraude",
+            "Voyez plutôt votre banque et la police."
+           ],
+           [
+            "Un crime au travail",
+            "Adressez-vous d’abord à la CNESST."
+           ],
+           [
+            "Un crime commis avec un véhicule",
+            "Adressez-vous d’abord à la SAAQ."
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      "avantages": [
+       "Aucune plainte à la police n’est exigée.",
+       "La demande est possible même si l’agresseur est inconnu ou n’est pas condamné.",
+       "À partir de 14 ans, on peut faire sa demande seul.",
+       "Un crime commis hors du Québec peut être couvert, à certaines conditions."
+      ],
+      "pieges": [
+       [
+        "Penser que l’aide est seulement pour les blessures visibles",
+        "Une blessure psychologique compte aussi."
+       ]
+      ]
+     },
+     {
+      "titre": "Faire sa demande à l’IVAC",
+      "sous": "Les étapes et les délais",
+      "schemas": [
+       {
+        "type": "etapes",
+        "titre": "De la demande à la réponse",
+        "etapes": [
+         [
+          "Remplir le formulaire",
+          "Il est sur le site de l’IVAC. Le CAVAC peut vous aider."
+         ],
+         [
+          "Joindre ce que vous avez",
+          "Papiers du médecin, reçus, preuve de salaire. Le numéro de police aussi, si vous en avez un."
+         ],
+         [
+          "Garder une copie",
+          "De tout ce que vous envoyez."
+         ],
+         [
+          "Recevoir la décision",
+          "Elle arrive par écrit."
+         ],
+         [
+          "Vous n’êtes pas d’accord ?",
+          "Vous avez 90 jours pour demander une révision, par écrit."
+         ]
+        ]
+       }
+      ],
+      "paires": [
+       [
+        "La plupart des crimes",
+        "3 ans, à partir du jour où vous comprenez les conséquences du crime. Après un décès : 3 ans après le décès."
+       ],
+       [
+        "Violence conjugale, sexuelle ou vécue dans l’enfance",
+        "Aucune limite de temps."
+       ],
+       [
+        "Un crime d’avant le 13 octobre 2021",
+        "Les règles de l’ancienne loi s’appliquent. Appelez l’IVAC : 1 800 561‑4822."
+       ]
+      ],
+      "faire": [
+       [
+        "Vous êtes en retard ?",
+        "Faites la demande quand même. Expliquez pourquoi : un motif raisonnable peut être accepté."
+       ],
+       [
+        "Garder tous les reçus",
+        "Même les petits : médicaments, transport, taxis."
+       ]
+      ],
+      "pieges": [
+       [
+        "Attendre la fin du procès",
+        "Le délai de l’IVAC n’attend pas la cour."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "L’argent et le travail",
+      "sous": "Les autres aides possibles",
+      "paires": [
+       [
+        "Être absent du travail",
+        "La loi protège votre emploi. Violence conjugale ou sexuelle : jusqu’à 26 semaines par 12 mois. Blessure grave causée par un crime : jusqu’à 104 semaines."
+       ],
+       [
+        "Des jours payés",
+        "Après 3 mois chez le même employeur, 2 jours peuvent être payés. Ils sont partagés avec d’autres raisons d’absence dans l’année."
+       ],
+       [
+        "Un dédommagement",
+        "Porte brisée, téléphone cassé : demandez au procureur que l’accusé vous rembourse. Ce n’est pas offert si l’accusé avait de 12 à 17 ans."
+       ],
+       [
+        "Une poursuite civile",
+        "Vous pouvez réclamer de l’argent à l’agresseur, même s’il n’est pas condamné. Jusqu’à 15 000 $, c’est aux petites créances."
+       ]
+      ],
+      "faire": [
+       [
+        "Avertir l’employeur le plus tôt possible",
+        "Dites la raison de l’absence. Il peut demander un document. Vous n’avez pas à raconter les détails."
+       ],
+       [
+        "Vérifier vos droits à la CNESST",
+        "Elle confirme le nombre de semaines et de jours payés dans votre cas."
+       ]
+      ],
+      "pieges": [
+       [
+        "Démissionner dans l’urgence",
+        "Demandez d’abord un congé protégé."
+       ]
+      ],
+      "liens": [
+       [
+        "F:perte-de-revenu",
+        "Remplacer son revenu pendant une absence."
+       ],
+       [
+        "D:petites-creances",
+        "Réclamer jusqu’à 15 000 $."
+       ]
+      ],
+      "dabord": true
+     },
+     {
+      "titre": "Vos droits comme victime",
+      "sous": "Et quoi faire s’ils ne sont pas respectés",
+      "avantages": [
+       "Être traité avec compassion et courtoisie.",
+       "Être informé de vos droits et de l’aide offerte.",
+       "Être informé de la suite du dossier, si vous le demandez.",
+       "Dire vos craintes pour votre sécurité.",
+       "Ravoir vos biens pris pour l’enquête, dès qu’on n’en a plus besoin."
+      ],
+      "faire": [
+       [
+        "Se plaindre d’un service",
+        "Le Bureau de soutien aux personnes victimes répond aux personnes mal servies : 1 888 483‑2778."
+       ]
+      ],
+      "pieges": [
+       [
+        "Rester seul après une mauvaise expérience",
+        "Un mauvais accueil ne veut pas dire que vous avez tort. Rappelez, ou demandez une autre personne."
+       ]
+      ]
+     },
+     {
+      "titre": "Où trouver de l’aide",
+      "sous": "Les bons numéros",
+      "paires": [
+       [
+        "Écoute et accompagnement",
+        "CAVAC : 1 866 532‑2822."
+       ],
+       [
+        "L’argent et les soins",
+        "IVAC : 1 800 561‑4822."
+       ],
+       [
+        "Un avocat, après une violence sexuelle ou conjugale",
+        "Rebâtir, 4 heures gratuites : 1 833 732‑2847."
+       ],
+       [
+        "Une question sur le processus criminel",
+        "Ligne d’information des procureurs, violence conjugale et sexuelle : 1 877 547‑3727. Du lundi au vendredi, de 8 h 30 à midi et de 13 h à 16 h 30."
+       ],
+       [
+        "Du harcèlement sexuel au travail",
+        "Juripop offre une aide juridique gratuite."
+       ]
+      ],
+      "liens": [
+       [
+        "D:harcelement-au-travail",
+        "Agir contre le harcèlement au travail."
+       ],
+       [
+        "D:maltraitance",
+        "Aider une personne aînée ou vulnérable."
+       ],
+       [
+        "D:vol-d-identite",
+        "Si on a volé votre identité ou votre argent."
+       ]
       ]
      }
-    ],
-    "exemple": "Marc se fait frapper dans la rue par un inconnu. La police ne trouve pas l’agresseur. Marc dort mal et ne peut plus travailler. Il appelle le CAVAC, qui l’écoute et l’aide à remplir la demande à l’IVAC. Il peut faire cette demande même si personne n’est arrêté.",
-    "confondre": [
-     [
-      "CAVAC et IVAC",
-      "Le CAVAC écoute et accompagne. L’IVAC étudie la demande et peut verser de l’argent."
-     ],
-     [
-      "Plainte à la police et demande à l’IVAC",
-      "Ce sont deux démarches. On peut faire l’une sans l’autre."
-     ],
-     [
-      "Aucune limite et accusation",
-      "On peut dénoncer un crime à la police en tout temps. Mais pour certains crimes, le procureur a seulement 12 mois pour accuser quelqu’un. Mieux vaut parler tôt."
-     ],
-     [
-      "Un crime au travail",
-      "Il faut avertir son employeur et s’adresser à la CNESST."
-     ]
     ],
     "mots": [
      [
@@ -2976,6 +6026,18 @@
      [
       "Procureur",
       "L’avocat de l’État. Il décide si une personne est accusée."
+     ],
+     [
+      "Citation à comparaître",
+      "Un document qui oblige un témoin à venir au tribunal. On dit aussi « subpoena »."
+     ],
+     [
+      "Centre désigné",
+      "Un hôpital ou une clinique qui reçoit les victimes d’agression sexuelle."
+     ],
+     [
+      "CALACS",
+      "Un centre d’aide et de lutte contre les agressions à caractère sexuel."
      ]
     ]
    },
@@ -2988,7 +6050,21 @@
     "victimes-droits",
     "ivac-explique",
     "aide-agression",
-    "violence-conjugale-aide"
+    "violence-conjugale-aide",
+    "victimes-810",
+    "victimes-temoigner",
+    "victimes-detention",
+    "victimes-declaration",
+    "victimes-remboursement",
+    "victimes-centre-designe",
+    "victimes-securite",
+    "victimes-civil",
+    "victimes-mesures-temoignage",
+    "victimes-adresse",
+    "victimes-accusations",
+    "tal-resiliation-violence",
+    "cnesst-violence",
+    "cnesst-victimes"
    ]
   },
   {
