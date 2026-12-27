@@ -1598,7 +1598,7 @@
    "points": [
     "Pour un bail de plus de 6 mois, l’avis est donné au moins 6 mois avant la fin du bail.",
     "Si le locataire refuse ou ne répond pas, le propriétaire doit s’adresser au Tribunal et prouver que son projet est réel.",
-    "Les évictions pour subdiviser, agrandir ou changer l’usage d’un logement sont interdites jusqu’au 6 juin 2029, sauf exceptions prévues par la loi. L’interdiction pourrait finir plus tôt si 3 % des logements à louer sont libres au Québec.",
+    "Les évictions pour subdiviser, agrandir ou changer l’usage d’un logement sont interdites jusqu’au 6 juin 2029, sauf exceptions prévues par la loi. Elle pourrait finir plus tôt si, en décembre 2027 ou 2028, on annonce que 3 % des logements à louer sont libres au Québec.",
     "Quand une éviction est permise, la loi prévoit des frais raisonnables de déménagement et un mois de loyer par année de location, avec un minimum de 3 mois et un maximum de 24.",
     "Certains locataires de 65 ans ou plus ont une protection supplémentaire."
    ],
@@ -3108,7 +3108,102 @@
    "ligne": 5,
    "x": 600,
    "y": 680,
-   "cote": "b"
+   "cote": "b",
+   "motsCles": "crise du logement taux d’inoccupation logements libres rareté construction 2026 schl",
+   "question": "Manque-t-il encore de logements ?",
+   "definition": "Il y a pénurie quand trop peu de logements sont libres pour les gens qui en cherchent. En 2026, la situation s’est améliorée dans plusieurs villes. Mais les logements les moins chers restent rares.",
+   "points": [
+    "Dans les villes de 10 000 habitants et plus du Québec, 1,3 % des logements à louer étaient libres en 2023, puis 2,7 % en 2025.",
+    "À l’automne 2026, ce taux atteint 5 % dans la région de Montréal. C’est le plus haut niveau en près de 30 ans.",
+    "La détente profite surtout aux loyers élevés. À Gatineau, 13 % des logements les plus chers sont libres, contre 0,8 % des moins chers."
+   ],
+   "complet": {
+    "etapes": [
+     "Peu de logements sont libres. Les gens qui cherchent sont nombreux pour chaque logement.",
+     "Les loyers montent, surtout quand un logement change de locataire.",
+     "Les gens restent chez eux, même si leur logement ne leur convient plus.",
+     "On construit davantage, mais bâtir prend du temps : les immeubles finis en 2026 ont été lancés quand la demande était plus forte.",
+     "Quand les logements neufs arrivent et que la population augmente moins vite, le choix revient peu à peu."
+    ],
+    "schemas": [
+     {
+      "type": "barres",
+      "titre": "Combien de logements sont libres ?",
+      "sous": "Part des logements à louer, automne 2026, par région",
+      "lignes": [
+       {
+        "nom": "Gatineau",
+        "valeur": 6.5,
+        "affiche": "6,5 %"
+       },
+       {
+        "nom": "Montréal",
+        "valeur": 5,
+        "affiche": "5,0 %"
+       },
+       {
+        "nom": "Québec",
+        "valeur": 2.8,
+        "affiche": "2,8 %"
+       }
+      ],
+      "note": "À Québec, 2,8 % est dans le bas de ce qui est jugé équilibré."
+     },
+     {
+      "type": "colonnes",
+      "titre": "Pourquoi ça change en 2026 ?",
+      "colonnes": [
+       {
+        "titre": "Plus de logements",
+        "lignes": [
+         [
+          "Construction",
+          "Beaucoup d’immeubles commencés il y a quelques années sont maintenant terminés."
+         ]
+        ]
+       },
+       {
+        "titre": "Moins de demande",
+        "lignes": [
+         [
+          "Population",
+          "Elle augmente moins vite. Il y a moins de nouveaux étudiants et travailleurs venus d’autres pays."
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "exemple": "Sam cherche un logement à Gatineau. Les annonces sont nombreuses à 2 000 $ par mois. Mais à 900 $, Sam trouve une seule annonce, et vingt personnes ont déjà écrit. Il y a plus de logements libres, mais pas pour le budget de Sam.",
+    "confondre": [
+     [
+      "Abordabilité",
+      "La pénurie parle du nombre de logements libres. L’abordabilité parle de leur prix."
+     ],
+     [
+      "Logement vide",
+      "Un logement vide n’est pas toujours à louer. Il peut être en travaux ou servir de chalet."
+     ]
+    ],
+    "mots": [
+     [
+      "Taux d’inoccupation",
+      "La part des logements à louer qui sont libres. S’il est de 3 %, 3 logements sur 100 sont libres."
+     ],
+     [
+      "Marché équilibré",
+      "Un marché où ni les locataires ni les propriétaires n’ont un grand avantage."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "schl-marche-locatif",
+    "moratoire-evictions",
+    "schl-filtrage",
+    "projets-derogatoires",
+    "aide-recherche-logement"
+   ]
   },
   {
    "id": "financiarisation",
@@ -3116,7 +3211,104 @@
    "ligne": 5,
    "x": 745,
    "y": 680,
-   "cote": "h"
+   "cote": "h",
+   "motsCles": "investisseurs fonds fpi fiducie placement immobilier rendement spéculation propriétaire immeuble vendu",
+   "question": "Que se passe-t-il quand le logement devient un placement ?",
+   "definition": "On parle de financiarisation quand le logement est vu surtout comme un placement qui doit rapporter de l’argent. Certains investisseurs sont de grandes entreprises, qui possèdent beaucoup d’immeubles.",
+   "points": [
+    "Le sujet est discuté. Pour certains, la recherche de profits rend le logement moins accessible. L’effet sur les loyers est encore étudié.",
+    "À Montréal, la Société canadienne d’hypothèques et de logement a trouvé des loyers 25 % plus élevés dans les immeubles de fiducies de placement. La différence disparaît en grande partie quand on compare des immeubles semblables, dans les mêmes quartiers.",
+    "Les droits du locataire sont les mêmes, que l’immeuble appartienne à une personne ou à un grand fonds."
+   ],
+   "complet": {
+    "etapes": [
+     "Des investisseurs mettent leur argent ensemble, par exemple dans une fiducie de placement.",
+     "La fiducie achète des immeubles à logements, souvent dans des quartiers bien situés.",
+     "Les loyers rapportent un revenu, qui est partagé entre les investisseurs.",
+     "Pour rapporter plus, le propriétaire peut chercher à augmenter les loyers ou à revendre plus cher.",
+     "Pour les locataires, la loi ne change pas : avis écrit pour une hausse, droit de refuser, recours au Tribunal."
+    ],
+    "schemas": [
+     {
+      "type": "chemins",
+      "titre": "Où va l’argent du loyer ?",
+      "depart": [
+       "Le locataire",
+       "Il paie son loyer."
+      ],
+      "voies": [
+       [
+        "Petit propriétaire",
+        "Il paie les frais de l’immeuble et garde le reste."
+       ],
+       [
+        "Fiducie de placement",
+        "Elle paie les frais de l’immeuble et partage le reste entre ses investisseurs."
+       ]
+      ],
+      "arrivee": [
+       "Les mêmes règles",
+       "Le bail et la loi s’appliquent dans les deux cas."
+      ]
+     },
+     {
+      "type": "colonnes",
+      "titre": "Ce que dit l’étude sur les fiducies",
+      "sous": "Montréal, Toronto et Vancouver",
+      "colonnes": [
+       {
+        "titre": "Leur place",
+        "lignes": [
+         [
+          "Immeubles locatifs",
+          "De 6 à 12 % selon les années et la ville."
+         ]
+        ]
+       },
+       {
+        "titre": "Leur effet",
+        "lignes": [
+         [
+          "Loyers",
+          "Semblables à ceux d’autres propriétaires du même genre, dans le même secteur."
+         ],
+         [
+          "Quartiers",
+          "Acheter dans des quartiers en transformation joue un plus grand rôle dans la hausse."
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "exemple": "L’immeuble de Louise est vendu à une grande entreprise. On lui dit que son loyer montera le mois prochain. Louise vérifie : son bail dure encore huit mois. Le nouveau propriétaire doit attendre le renouvellement et envoyer un avis dans les délais. Louise pourra refuser la hausse et rester.",
+    "confondre": [
+     [
+      "Investisseur",
+      "Toute personne qui achète pour louer ou revendre, même un seul duplex."
+     ],
+     [
+      "Financiarisation",
+      "Un mouvement plus large : le logement est traité comme un produit financier."
+     ]
+    ],
+    "mots": [
+     [
+      "Fiducie de placement immobilier",
+      "Une entreprise qui possède des immeubles et partage les revenus entre ses investisseurs. On dit aussi FPI."
+     ],
+     [
+      "Rendement",
+      "Ce qu’un placement rapporte, par rapport à la somme investie."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "schl-financiarisation",
+    "schl-fpi",
+    "tal-acquerir"
+   ]
   },
   {
    "id": "abordabilite",
@@ -3124,7 +3316,92 @@
    "ligne": 5,
    "x": 860,
    "y": 680,
-   "cote": "sd"
+   "cote": "sd",
+   "motsCles": "logement abordable 30 % revenu loyer trop cher coût besoins impérieux",
+   "question": "Quand un logement est-il trop cher ?",
+   "definition": "Un logement est dit abordable si le ménage consacre moins de 30 % de son revenu, avant impôt, à ses frais de logement. Le même loyer peut donc être abordable pour une personne, et pas pour une autre.",
+   "points": [
+    "Déménager coûte souvent plus cher que rester. Dans la région de Montréal, un logement de deux chambres se loue en moyenne 1 590 $ à un nouveau locataire, contre 1 332 $ si le locataire n’a pas changé.",
+    "Au Québec, les loyers ont augmenté de 7,3 % en moyenne en 2025. En 2026, la hausse ralentit : 3,4 % dans la région de Montréal, pour un logement de deux chambres.",
+    "Dans la région de Montréal, seulement 12 % des logements à louer sont abordables pour les ménages les plus pauvres, soit un ménage sur cinq."
+   ],
+   "complet": {
+    "etapes": [
+     "Noter le revenu total du ménage par mois, avant impôt.",
+     "Additionner les frais de logement : le loyer et, s’ils ne sont pas compris, le chauffage et l’électricité.",
+     "Diviser les frais par le revenu, puis multiplier par 100.",
+     "Si le résultat est de 30 % ou plus, le logement pèse lourd dans le budget.",
+     "Vérifier alors les aides : l’allocation-logement, le supplément au loyer, un HLM ou une coopérative."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Mon logement est-il abordable ?",
+      "sous": "Exemple inventé, par mois",
+      "lignes": [
+       [
+        "4 000 $",
+        "Revenu du ménage, avant impôt"
+       ],
+       [
+        "1 500 $",
+        "Loyer, chauffage et électricité"
+       ],
+       [
+        "37,5 %",
+        "Part du revenu qui va au logement"
+       ]
+      ],
+      "note": "C’est plus que 30 %. Pour ce revenu, il faudrait payer moins de 1 200 $."
+     },
+     {
+      "type": "barres",
+      "titre": "Rester ou déménager à Montréal",
+      "sous": "Loyer moyen, deux chambres, automne 2026",
+      "lignes": [
+       {
+        "nom": "Nouveau locataire",
+        "valeur": 1590,
+        "affiche": "1 590 $"
+       },
+       {
+        "nom": "Locataire en place",
+        "valeur": 1332,
+        "affiche": "1 332 $"
+       }
+      ]
+     }
+    ],
+    "exemple": "Rosa et Karim paient le même loyer : 1 100 $, tout compris. Rosa gagne 5 000 $ par mois. Son logement prend 22 % de son revenu. Karim gagne 2 750 $. Le sien en prend 40 %. Le logement est abordable pour Rosa, mais pas pour Karim.",
+    "confondre": [
+     [
+      "Logement abordable",
+      "On compare le coût du logement avec le revenu du ménage."
+     ],
+     [
+      "Logement à loyer modique",
+      "Un logement subventionné, comme un HLM. Le loyer est calculé selon le revenu."
+     ]
+    ],
+    "mots": [
+     [
+      "Besoins impérieux",
+      "La situation d’un ménage dont le logement est trop cher, trop petit ou en mauvais état, et qui devrait payer au moins 30 % de son revenu pour trouver mieux près de chez lui."
+     ],
+     [
+      "Filtrage",
+      "Quand des ménages plus riches partent vers du neuf, leurs anciens logements peuvent se libérer pour d’autres. L’effet prend du temps."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "logement-abordable",
+    "besoins-imperieux",
+    "schl-marche-locatif",
+    "moratoire-evictions",
+    "schl-filtrage"
+   ]
   },
   {
    "id": "location-a-court-terme",
@@ -3133,7 +3410,127 @@
    "x": 945,
    "y": 635,
    "cote": "d",
-   "motsCles": "Airbnb"
+   "motsCles": "Airbnb Vrbo touristes hébergement touristique citq numéro d’enregistrement résidence principale amende chalet",
+   "question": "Peut-on louer son logement à des touristes ?",
+   "definition": "Oui, mais il faut d’abord l’enregistrer. La règle vise toute location à des touristes, contre de l’argent, pour 31 jours ou moins. Cela comprend une chambre, un condo ou un chalet.",
+   "points": [
+    "Le numéro d’enregistrement doit être visible sur chaque annonce. Le certificat doit aussi être affiché à l’entrée principale.",
+    "Un locataire a besoin de l’autorisation de son propriétaire. Dans un condo, il faut celle du syndicat.",
+    "Ces locations peuvent déranger les voisins et réduire le nombre de logements disponibles. La municipalité peut limiter les endroits où elles sont permises."
+   ],
+   "reperes": {
+    "preuves": "Le certificat d’enregistrement, la preuve d’assurance, l’autorisation écrite et le document de la municipalité.",
+    "delai": "S’enregistrer avant de louer. L’enregistrement se renouvelle chaque année.",
+    "contact": "La municipalité d’abord. Ensuite, la Corporation de l’industrie touristique du Québec (CITQ).",
+    "cout": "En 2026 : 54 $ pour une résidence principale, 156 $ pour un établissement général."
+   },
+   "complet": {
+    "etapes": [
+     "Demander à la municipalité si c’est permis à cette adresse, et obtenir son document officiel.",
+     "Obtenir l’autorisation du propriétaire ou du syndicat de condo, s’il y a lieu.",
+     "Prendre une assurance responsabilité civile d’au moins 2 millions de dollars.",
+     "Prendre des photos et préparer les preuves de résidence, si on loue sa résidence principale.",
+     "Envoyer la demande d’enregistrement et payer les droits.",
+     "Mettre le numéro sur chaque annonce, et déclarer les revenus."
+    ],
+    "schemas": [
+     {
+      "type": "colonnes",
+      "titre": "Deux façons de louer",
+      "colonnes": [
+       {
+        "titre": "Ma résidence principale",
+        "lignes": [
+         [
+          "Où ?",
+          "Là où je vis d’habitude."
+         ],
+         [
+          "Comment ?",
+          "À une personne ou à un seul groupe à la fois, sans servir de repas."
+         ],
+         [
+          "La ville",
+          "Elle ne peut l’interdire qu’en suivant une procédure spéciale, avec registre et possibilité de référendum."
+         ]
+        ]
+       },
+       {
+        "titre": "Un autre logement",
+        "lignes": [
+         [
+          "Où ?",
+          "Un chalet, un condo ou un appartement où je ne vis pas."
+         ],
+         [
+          "Comment ?",
+          "Dans la catégorie d’hébergement touristique général."
+         ],
+         [
+          "La ville",
+          "Elle peut l’interdire dans certaines zones ou en limiter le nombre."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Les amendes pour une personne",
+      "colonnes": [
+       "Faute",
+       "Amende"
+      ],
+      "lignes": [
+       [
+        "Louer sans enregistrement",
+        "De 2 500 $ à 25 000 $"
+       ],
+       [
+        "Mettre un faux numéro",
+        "De 2 500 $ à 25 000 $"
+       ],
+       [
+        "Oublier le numéro sur une annonce",
+        "De 1 000 $ à 10 000 $"
+       ],
+       [
+        "Ne pas avoir l’assurance exigée",
+        "De 1 000 $ à 10 000 $"
+       ]
+      ],
+      "note": "Pour une entreprise, les montants sont doublés."
+     }
+    ],
+    "exemple": "Noémie est locataire et part deux semaines en été. Noémie veut louer son logement à des touristes. Son propriétaire accepte et signe le formulaire. La ville confirme que c’est permis. Noémie reçoit son numéro, puis publie son annonce.",
+    "confondre": [
+     [
+      "Sous-location",
+      "Un locataire loue son logement à quelqu’un qui y habitera, pour une période de son bail. Ce n’est pas une location à des touristes."
+     ],
+     [
+      "Location meublée de plus de 31 jours",
+      "Elle n’est pas visée par l’enregistrement touristique."
+     ]
+    ],
+    "mots": [
+     [
+      "Numéro d’enregistrement",
+      "Un numéro de six chiffres. Il montre que la location est enregistrée."
+     ],
+     [
+      "Établissement de résidence principale",
+      "La catégorie pour louer à des touristes le logement où l’on vit d’habitude."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "tourisme-enregistrement",
+    "tourisme-affichage",
+    "tourisme-amendes",
+    "tourisme-municipalites"
+   ]
   },
   {
    "id": "climat-et-inondations",
@@ -3141,7 +3538,122 @@
    "ligne": 5,
    "x": 980,
    "y": 553,
-   "cote": "d"
+   "cote": "d",
+   "motsCles": "zone inondable inondation crue rivière sous-sol assurance carte sinistre changements climatiques",
+   "question": "Ma maison est-elle en zone inondable ?",
+   "definition": "On peut le vérifier avec une adresse, sur la carte interactive du gouvernement. Avec les changements climatiques, le Québec a revu ses règles. Les nouvelles sont en vigueur depuis le 1er mars 2026.",
+   "points": [
+    "De nouvelles cartes sont publiées peu à peu. Elles classent le risque en quatre niveaux : faible, modéré, élevé et très élevé.",
+    "On peut garder, entretenir et réparer une maison déjà en zone inondable. Pour de gros travaux, comme refaire les fondations, il y a des exigences.",
+    "L’assurance habitation de base ne couvre généralement pas les inondations. Il faut le vérifier avec son assureur."
+   ],
+   "reperes": {
+    "preuves": "Des photos ou des vidéos des dommages, les factures et la réponse écrite de l’assureur.",
+    "delai": "Nettoyer et assécher dans les 24 à 48 heures. Pour l’aide financière, la date limite dépend du sinistre.",
+    "contact": "Sa municipalité et son assureur. En danger : 911. Si l’eau envahit le sous-sol, Hydro-Québec : 1 800 790-2424.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Avant d’acheter ou de louer, chercher l’adresse sur la carte interactive. Si la carte est ancienne, confirmer avec la municipalité.",
+     "Demander à l’assureur ce qui est couvert : débordement, refoulement d’égout, infiltration.",
+     "S’abonner aux alertes de sa municipalité et préparer une trousse d’urgence.",
+     "Si l’eau menace, monter ses biens à l’étage. Si le sous-sol est déjà envahi, ne toucher à rien et appeler Hydro-Québec.",
+     "Après, s’identifier comme personne sinistrée auprès de la municipalité et appeler son assureur.",
+     "Si l’assurance ne suffit pas, demander l’aide financière du gouvernement. Les locataires y ont droit aussi."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Peut-on y bâtir une nouvelle maison ?",
+      "colonnes": [
+       "Niveau de risque",
+       "Nouvelle maison"
+      ],
+      "lignes": [
+       [
+        "Très élevé",
+        "Interdite"
+       ],
+       [
+        "Élevé",
+        "Interdite"
+       ],
+       [
+        "Modéré",
+        "Interdite"
+       ],
+       [
+        "Faible",
+        "Possible, à certaines conditions"
+       ]
+      ],
+      "note": "Avec les anciennes cartes : c’est interdit en zone de grand courant, et possible à certaines conditions en zone de faible courant."
+     },
+     {
+      "type": "colonnes",
+      "titre": "Protéger sa maison",
+      "sous": "L’aide maximale de Rénoclimat pour les propriétaires",
+      "colonnes": [
+       {
+        "titre": "Empêcher l’eau d’entrer",
+        "lignes": [
+         [
+          "Clapet antiretour",
+          "Il empêche l’eau d’égout de remonter. Jusqu’à 700 $."
+         ],
+         [
+          "Batardeau",
+          "Une barrière devant une porte. Jusqu’à 800 $."
+         ]
+        ]
+       },
+       {
+        "titre": "Évacuer l’eau",
+        "lignes": [
+         [
+          "Pompe",
+          "Jusqu’à 1 000 $."
+         ]
+        ]
+       }
+      ],
+      "note": "Des conditions s’appliquent. En décembre 2026, le portail pour demander cette aide n’est pas encore ouvert."
+     }
+    ],
+    "exemple": "Yan veut acheter une maison près d’une rivière. La carte indique un risque élevé. Yan appelle la ville pour savoir quels travaux sont permis, puis son assureur pour connaître le prix d’une protection contre les inondations. Yan décide ensuite, en connaissant le risque.",
+    "confondre": [
+     [
+      "Refoulement d’égout",
+      "L’eau remonte par les tuyaux. Elle demande souvent une protection à part dans l’assurance."
+     ],
+     [
+      "Débordement",
+      "L’eau d’une rivière ou d’un lac sort de son lit et atteint les maisons."
+     ]
+    ],
+    "mots": [
+     [
+      "Zone inondable",
+      "Un endroit qui peut être couvert d’eau quand un lac ou une rivière déborde."
+     ],
+     [
+      "Embâcle",
+      "Un amas de glace qui bloque une rivière et peut la faire déborder."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "zones-inondables",
+    "zones-inondables-cartes",
+    "zones-inondables-verifier",
+    "zones-inondables-travaux",
+    "inondation-preparer",
+    "inondation-apres",
+    "inondation-aide",
+    "renoclimat-guide"
+   ]
   },
   {
    "id": "densite",
@@ -3149,7 +3661,113 @@
    "ligne": 5,
    "x": 980,
    "y": 470,
-   "cote": "g"
+   "cote": "g",
+   "motsCles": "densification logements par hectare hauteur étages quartier immeuble étalement voisinage",
+   "question": "Pourquoi construire plus de logements au même endroit ?",
+   "definition": "La densité dit combien de logements il y a sur un terrain ou dans un quartier. On la mesure souvent en logements par hectare. Un hectare est un carré de 100 mètres de côté.",
+   "points": [
+    "Ajouter des logements en ville permet de mieux utiliser les rues, les égouts et les autobus qui existent déjà.",
+    "Les commerces et les services sont plus proches. On peut plus souvent marcher, rouler à vélo ou prendre l’autobus.",
+    "Dense ne veut pas toujours dire haut. On peut ajouter un petit logement dans une maison ou au fond d’une cour."
+   ],
+   "complet": {
+    "etapes": [
+     "La région fixe ses cibles dans un plan qui couvre plusieurs municipalités.",
+     "La municipalité inscrit des densités minimales dans son plan d’urbanisme.",
+     "Le zonage donne les règles de chaque secteur : nombre de logements, hauteur, espace occupé sur le terrain.",
+     "Pour un projet d’au moins trois logements, le conseil municipal peut accepter une exception à ses règles. Il doit d’abord consulter la population.",
+     "Les gens du quartier peuvent poser leurs questions : hauteur, soleil, arbres, stationnement."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Calculer la densité",
+      "sous": "Exemple inventé",
+      "lignes": [
+       [
+        "60",
+        "Logements dans le secteur"
+       ],
+       [
+        "3 hectares",
+        "Terrain réservé aux habitations"
+       ],
+       [
+        "20",
+        "Logements par hectare"
+       ]
+      ],
+      "note": "Dans le guide du gouvernement, un secteur de 10 à 35 logements par hectare est un exemple de moyenne densité."
+     },
+     {
+      "type": "colonnes",
+      "titre": "Ce qu’il faut mettre en balance",
+      "colonnes": [
+       {
+        "titre": "Ce qu’on peut gagner",
+        "lignes": [
+         [
+          "Le choix",
+          "Plus de logements près des services."
+         ],
+         [
+          "Les coûts",
+          "Des rues et des tuyaux mieux utilisés, et moins de frais de transport."
+         ],
+         [
+          "La nature",
+          "Moins besoin de bâtir sur de nouveaux terrains."
+         ]
+        ]
+       },
+       {
+        "titre": "Ce qu’il faut surveiller",
+        "lignes": [
+         [
+          "La lumière",
+          "Un immeuble plus haut peut réduire le soleil chez les voisins."
+         ],
+         [
+          "L’espace",
+          "Il y a moins de distance entre les bâtiments."
+         ],
+         [
+          "Le style",
+          "Le nouveau bâtiment doit bien s’intégrer au quartier."
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "exemple": "Dans la rue de Béa, il y a dix maisons. Trois propriétaires ajoutent un petit logement : un au sous-sol, deux au fond de la cour. La rue compte maintenant treize logements. Elle a presque le même aspect qu’avant.",
+    "confondre": [
+     [
+      "Densité",
+      "Le nombre de logements sur une surface donnée."
+     ],
+     [
+      "Surpeuplement",
+      "Trop de personnes dans un même logement. Un quartier dense peut avoir de grands logements confortables."
+     ]
+    ],
+    "mots": [
+     [
+      "Densification douce",
+      "Ajouter peu à peu des logements dans un quartier déjà bâti, en gardant son caractère."
+     ],
+     [
+      "Densité nette",
+      "Le calcul qui compte seulement les terrains d’habitation, sans les rues ni les parcs."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "densite-sol",
+    "pourquoi-densifier",
+    "projets-derogatoires"
+   ]
   }
  ],
  "liens": [
@@ -3248,7 +3866,8 @@
   ],
   [
    "abordabilite",
-   "hausse-de-loyer"
+   "hausse-de-loyer",
+   "Une hausse de loyer peut rendre un logement trop cher. On peut la refuser et garder son logement."
   ],
   [
    "penurie-de-logements",
@@ -3275,7 +3894,8 @@
   ],
   [
    "reprise-et-eviction",
-   "financiarisation"
+   "financiarisation",
+   "Quand un immeuble est vendu à un investisseur, les règles sur la reprise et l’éviction s’appliquent toujours."
   ],
   [
    "inspection",
@@ -3383,6 +4003,46 @@
    "efficacite-energetique",
    "renover-et-adapter",
    "Isoler, réparer, adapter : chaque type de travaux a son propre programme d’aide."
+  ],
+  [
+   "penurie-de-logements",
+   "abordabilite",
+   "Il y a plus de logements libres en 2026, mais les moins chers restent rares."
+  ],
+  [
+   "penurie-de-logements",
+   "location-a-court-terme",
+   "Un logement loué à des touristes n’est plus offert aux gens qui cherchent où vivre."
+  ],
+  [
+   "penurie-de-logements",
+   "densite",
+   "Bâtir plus de logements dans les quartiers existants est une façon de répondre au manque."
+  ],
+  [
+   "penurie-de-logements",
+   "reprise-et-eviction",
+   "Parce que les logements abordables sont rares, la loi interdit certaines évictions jusqu’en 2029."
+  ],
+  [
+   "financiarisation",
+   "abordabilite",
+   "Des chercheurs étudient l’effet des grands investisseurs sur le prix des loyers."
+  ],
+  [
+   "climat-et-inondations",
+   "assurance-habitation",
+   "L’assurance de base ne couvre généralement pas les inondations. On vérifie avec son assureur."
+  ],
+  [
+   "climat-et-inondations",
+   "permis",
+   "En zone inondable, on parle à la municipalité avant de faire des travaux."
+  ],
+  [
+   "climat-et-inondations",
+   "efficacite-energetique",
+   "Rénoclimat aide aussi à protéger une maison contre l’eau."
   ]
  ]
 };

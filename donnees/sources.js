@@ -1534,5 +1534,131 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/reglementation/reglement-permis-certificats-urbanisme",
   "relue": true
+ },
+ "schl-marche-locatif": {
+  "titre": "Rapport sur le marché locatif, automne 2026",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www.cmhc-schl.gc.ca/professionnels/marche-du-logement-donnees-et-recherche/marches-de-lhabitation/rapports-sur-le-marche-locatif",
+  "relue": true
+ },
+ "logement-abordable": {
+  "titre": "Portraits régionaux de l’habitation : définitions",
+  "organisme": "Société d’habitation du Québec",
+  "url": "https://www.quebec.ca/gouvernement/ministeres-organismes/societe-habitation/publications/portraits-regionaux-de-lhabitation/portraits-regionaux-habitation-shq-definitions",
+  "relue": true
+ },
+ "besoins-imperieux": {
+  "titre": "Déterminer les besoins impérieux en matière de logement",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www.cmhc-schl.gc.ca/professionnels/marche-du-logement-donnees-et-recherche/recherche-sur-le-logement/les-besoins-imperieux-en-matiere-de-logement/determiner-les-besoins-imperieux-en-matiere-de-logement",
+  "relue": true
+ },
+ "schl-filtrage": {
+  "titre": "Logements neufs et abordabilité : le filtrage",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www.cmhc-schl.gc.ca/professionnels/marche-du-logement-donnees-et-recherche/recherche-sur-le-logement/rapports-de-recherche-en-habitation/accroitre-loffre-de-logements/filtrage-strategie-long-terme-logements-neufs-abordabilite",
+  "relue": true
+ },
+ "schl-financiarisation": {
+  "titre": "La financiarisation du logement",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www.cmhc-schl.gc.ca/strategie-nationale-sur-le-logement/profils-de-projets-de-la-strategie-nationale-sur-le-logement/2019-nhs-projects/la-financiarisation-du-logement",
+  "relue": true
+ },
+ "schl-fpi": {
+  "titre": "Les fiducies de placement immobilier et les loyers",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www.cmhc-schl.gc.ca/professionnels/marche-du-logement-donnees-et-recherche/recherche-sur-le-logement/rapports-de-recherche-en-habitation/accroitre-loffre-de-logements/les-fpi-sont-elles-cause-loyers-eleves",
+  "relue": true
+ },
+ "tal-acquerir": {
+  "titre": "Acquérir un immeuble à logements locatifs (PDF)",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/sites/default/files/Acquerir.pdf",
+  "relue": true
+ },
+ "projets-derogatoires": {
+  "titre": "Projets d’habitation dérogatoires : pouvoir des municipalités",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/reglementation/pouvoir-autoriser-projets-habitation-derogatoires",
+  "relue": true
+ },
+ "tourisme-enregistrement": {
+  "titre": "Enregistrer un établissement d’hébergement touristique",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/tourisme-loisirs-sport/hebergement-touristique/enregistrement",
+  "relue": true
+ },
+ "tourisme-affichage": {
+  "titre": "Afficher le numéro d’enregistrement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/tourisme-loisirs-sport/hebergement-touristique/affichage",
+  "relue": true
+ },
+ "tourisme-amendes": {
+  "titre": "Hébergement touristique : infractions et amendes",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/tourisme-loisirs-sport/hebergement-touristique/infractions-et-amendes",
+  "relue": true
+ },
+ "tourisme-municipalites": {
+  "titre": "Encadrement des activités d’hébergement touristique",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/enjeux/encadrement-activites-hebergement-touristique",
+  "relue": true
+ },
+ "zones-inondables": {
+  "titre": "Gestion des milieux hydriques, dont les zones inondables",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/eau/zones-inondables-mobilite-rives-littoral/gestion",
+  "relue": true
+ },
+ "zones-inondables-cartes": {
+  "titre": "Cartographies des zones inondables en vigueur",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/eau/zones-inondables-mobilite-rives-littoral/cartographies/en-vigueur",
+  "relue": true
+ },
+ "zones-inondables-verifier": {
+  "titre": "Vérifier si une propriété est en zone inondable",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/eau/zones-inondables-mobilite-rives-littoral/verifier-propriete",
+  "relue": true
+ },
+ "zones-inondables-travaux": {
+  "titre": "Réaliser des travaux en zone inondable",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/amenagement-protection-rives-littoral-zones-inondables/realiser-travaux",
+  "relue": true
+ },
+ "inondation-preparer": {
+  "titre": "Se préparer à une inondation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/securite-situations-urgence/urgences-sinistres-risques-naturels/quoi-faire-avant-pendant-apres-urgence-sinistre/inondation/se-preparer",
+  "relue": true
+ },
+ "inondation-apres": {
+  "titre": "Actions à entreprendre après une inondation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/securite-situations-urgence/urgences-sinistres-risques-naturels/quoi-faire-avant-pendant-apres-urgence-sinistre/inondation/actions-apres-inondation",
+  "relue": true
+ },
+ "inondation-aide": {
+  "titre": "Aide financière après un sinistre : propriétaires et locataires",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/securite-situations-urgence/urgences-sinistres-risques-naturels/obtenir-aide-sinistre/aide-financiere-proprietaires-locataires",
+  "relue": true
+ },
+ "densite-sol": {
+  "titre": "Densité d’occupation du sol",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/planification/densite-occupation-sol",
+  "relue": true
+ },
+ "pourquoi-densifier": {
+  "titre": "Pourquoi densifier ? Stratégies et études de cas (PDF)",
+  "organisme": "Ministère des Affaires municipales et de l’Habitation",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/affaires-municipales/publications/amenagement_territoire/documentation/FIC_pourquoi_densifier.pdf",
+  "relue": true
  }
 };
