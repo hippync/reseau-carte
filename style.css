@@ -108,6 +108,7 @@ div.complet { display: grid; margin-top: 4px; border-top: 2px solid var(--texte)
 .voisins > summary { min-height: 48px; padding: 13px 0 11px; font: 700 17px/1.4 var(--titre); }
 
 /* Mots soulignés : la définition s'ouvre sur place */
+.colle { white-space: nowrap; } .colle > * { white-space: normal; }
 .mot { display: inline; padding: 0; font: inherit; color: inherit; text-align: inherit; text-decoration: underline dotted 2px; text-underline-offset: 3px; cursor: pointer; } .mot:hover, .mot[aria-expanded=true] { background: #FFF6A8; } .def { display: block; margin: 8px 0; padding: 10px 14px; border-radius: 8px; background: #FFF6A8; color: var(--texte); font-size: 15px; line-height: 1.45; font-weight: 400; }
 
 /* Pages */

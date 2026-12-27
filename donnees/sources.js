@@ -2932,5 +2932,161 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/ressources-outils-reseau-scolaire/eleves-handicapes-difficultes-adaptation-apprentissage",
   "relue": true
+ },
+ "tal-audience": {
+  "titre": "Déroulement d’une audience",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/audience/deroulement-d-une-audience",
+  "relue": true
+ },
+ "tal-visioconference": {
+  "titre": "Audience par visioconférence",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/audience/audience-par-visioconference",
+  "relue": true
+ },
+ "tal-contestation": {
+  "titre": "Contestation d’une décision",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/decision/contestation-d-une-decision",
+  "relue": true
+ },
+ "tal-execution": {
+  "titre": "Exécution d’une décision",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/decision/execution-d-une-decision",
+  "relue": true
+ },
+ "tal-delai-decision": {
+  "titre": "Délai pour rendre une décision",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/decision/delai-pour-rendre-une-decision",
+  "relue": true
+ },
+ "tal-notification": {
+  "titre": "Notification d’une demande à l’autre partie",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/depot-d-une-demande/notification-d-une-demande-a-l-autre-partie",
+  "relue": true
+ },
+ "tal-seance": {
+  "titre": "Déroulement de la conciliation",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/conciliation-entre-locateur-et-locataire/deroulement-de-la-conciliation",
+  "relue": true
+ },
+ "tal-joindre": {
+  "titre": "Nous joindre",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/nous-joindre",
+  "relue": true
+ },
+ "tal-depot-loyer": {
+  "titre": "Dépôt de loyer",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/etre-locataire/depot-de-loyer",
+  "relue": true
+ },
+ "tal-bruit": {
+  "titre": "Bruit",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/le-logement/bruit",
+  "relue": true
+ },
+ "tal-non-merci": {
+  "titre": "Aide-mémoire : Merci, mais non merci. Je reste ici.",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/actualites/detail?code=merci-non-merci",
+  "relue": true
+ },
+ "tal-bail-distance": {
+  "titre": "Conclure un bail sans se rencontrer",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/conclure-un-bail-sans-se-rencontrer",
+  "relue": true
+ },
+ "tal-resiliation-hlm": {
+  "titre": "Résiliation : attribution d’un logement à loyer modique",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/resiliation-d-un-bail/attribution-d-un-logement-a-loyer-modique",
+  "relue": true
+ },
+ "tal-resiliation-violence": {
+  "titre": "Résiliation : violence conjugale, sexuelle ou envers un enfant",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/resiliation-d-un-bail/violence-conjugale-violence-sexuelle-ou-violence-envers-un-enfant",
+  "relue": true
+ },
+ "tal-outil": {
+  "titre": "Outil de calcul 2026",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/calcul-pour-l-augmentation-de-loyer",
+  "relue": true
+ },
+ "tal-formulaire-rn": {
+  "titre": "Renseignements nécessaires à la fixation du loyer",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/reconduction-du-bail-et-fixation-de-loyer/renseignements-necessaires-a-la-fixation-du-loyer",
+  "relue": true
+ },
+ "tal-modifications": {
+  "titre": "Modifications réglementaires, décembre 2025 (PDF)",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/sites/all/themes/rdl/assets/img/Modifications-reglementaires.pdf",
+  "relue": true
+ },
+ "droits-locataires": {
+  "titre": "Droits et obligations des locateurs et des locataires",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/droits-et-obligations-des-locateurs-et-des-locataires",
+  "relue": true
+ },
+ "logement-aide-memoire": {
+  "titre": "Aide-mémoire pour la recherche d’un logement permanent (PDF)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/immigration/publications/fr/DOC_Aide_memoire_logement.pdf",
+  "relue": true
+ },
+ "cdpdj-faq-logement": {
+  "titre": "Foire aux questions : logement, locataires",
+  "organisme": "Commission des droits de la personne et des droits de la jeunesse",
+  "url": "https://www.cdpdj.qc.ca/fr/foire-aux-questions/logement-locataires",
+  "relue": true
+ },
+ "fraude-logement": {
+  "titre": "Fraudes liées au logement : pas de place à l’erreur (2018)",
+  "organisme": "Bureau de la concurrence du Canada",
+  "url": "https://www.canada.ca/fr/bureau-concurrence/nouvelles/2018/08/fraudes-liees-au-logement-pas-de-place-a-lerreur.html",
+  "relue": true
+ },
+ "educaloi-avant-bail": {
+  "titre": "À savoir avant de signer un bail",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/a-savoir-avant-de-signer-un-bail/",
+  "relue": true
+ },
+ "educaloi-bail": {
+  "titre": "Le bail de logement",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-bail/",
+  "relue": true
+ },
+ "educaloi-obligations": {
+  "titre": "Les obligations du locataire",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/les-obligations-du-locataire/",
+  "relue": true
+ },
+ "educaloi-audience": {
+  "titre": "Se préparer pour une audience au Tribunal administratif du logement",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/se-preparer-pour-une-audience-au-tribunal-administratif-du-logement/",
+  "relue": true
+ },
+ "panne-monoxyde": {
+  "titre": "Que faire en cas de panne de courant ?",
+  "organisme": "Société d’habitation du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/espace-partenaires-informations-habitation/expertise-technique-habitation/fiches-dinformation-technique/que-faire-en-cas-de-panne-de-courant-partenaires-en-habitation",
+  "relue": true
  }
 };
