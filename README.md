@@ -41,7 +41,7 @@ Un mouvement dit d'où vient une chose ou ce qui vient de changer. Il n'est jama
 | Santé | 36 sur 36 |
 | Logement | 35 sur 35 |
 | Éducation | 36 sur 36 |
-| Droits | 19 sur 26 |
+| Droits | 21 sur 26 |
 
 Un sujet sans fiche est en pointillé, « prévue ».
 

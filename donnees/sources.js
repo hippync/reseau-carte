@@ -1876,5 +1876,65 @@
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/mariage-union/union-de-fait/protections/rupture/residence-familiale",
   "relue": true
+ },
+ "normes-travail": {
+  "titre": "Les normes du travail au Québec",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/les-normes-du-travail-au-quebec/",
+  "relue": true
+ },
+ "heures-supplementaires": {
+  "titre": "Les heures supplémentaires",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/les-heures-supplementaires/",
+  "relue": true
+ },
+ "salaire-minimum": {
+  "titre": "Le salaire minimum",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-salaire-minimum/",
+  "relue": true
+ },
+ "sanctions-interdites": {
+  "titre": "Sanctions et congédiement : pratiques interdites",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/les-motifs-interdits-de-congediement-et-de-sanctions/",
+  "relue": true
+ },
+ "normes-rapport": {
+  "titre": "Rapport 2025 sur l’application de la Loi sur les normes du travail (PDF)",
+  "organisme": "Ministère du Travail",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/travail/publications-adm/rapports/RAP_APP_LNT_VF.pdf",
+  "relue": true
+ },
+ "harcelement-psychologique": {
+  "titre": "Le harcèlement psychologique au travail",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-harcelement-psychologique-au-travail/",
+  "relue": true
+ },
+ "harcelement-sexuel": {
+  "titre": "Le harcèlement sexuel au travail",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/le-harcelement-sexuel-au-travail/",
+  "relue": true
+ },
+ "harcelement-rapport": {
+  "titre": "Mettre fin au harcèlement sexuel dans le cadre du travail (PDF)",
+  "organisme": "Ministère du Travail",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/travail/publications-adm/rapports/RAP_Mettre_Fin_Harcelement_Sexuel_TRAV.pdf",
+  "relue": true
+ },
+ "stagiaires-memoire": {
+  "titre": "Protection des stagiaires : mémoire sur le projet de loi (PDF)",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/gouvernement/MCE/dossiers-soumis-conseil-ministres/protection_stagiaires_travail_memoire.pdf",
+  "relue": true
+ },
+ "stages-etudiants": {
+  "titre": "Stages étudiants",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/education/accompagnement-etudiants/soutien-etablissements/stages-etudiants",
+  "relue": true
  }
 };

@@ -189,45 +189,348 @@
    "id": "stagiaire",
    "nom": "Droits du stagiaire",
    "ligne": 0,
-   "motsCles": "stage étudiant CNESST harcèlement congé absence",
+   "motsCles": "stage étudiant étudiante non payé CNESST harcèlement congé absence maladie échec convention de stage",
    "pourquoi": "Un programme d’études peut comprendre un stage.",
    "question": "En stage, ai-je des droits ?",
-   "definition": "Une loi protège les stagiaires. Elle permet des congés de courte durée, par exemple en cas de maladie ou de deuil, et protège contre le harcèlement et les représailles.",
+   "definition": "Oui. Depuis août 2022, une loi protège les stagiaires, payés ou non. Elle permet de courtes absences et protège contre le harcèlement et les représailles.",
+   "x": 820,
+   "y": 330,
+   "cote": "d",
    "points": [
-    "L’employeur et l’établissement doivent prendre des moyens raisonnables pour que l’exercice d’un droit ne compromette pas la réussite du stage.",
+    "On peut s’absenter par exemple pour un jour férié, une maladie, un enfant malade ou un deuil.",
+    "L’employeur et l’école doivent prendre des moyens raisonnables pour que cette absence ne fasse pas échouer le stage.",
     "Une association étudiante peut porter plainte au nom d’un stagiaire."
    ],
    "reperes": {
     "preuves": "La convention de stage, l’horaire et les échanges écrits.",
-    "delai": null,
-    "contact": "La CNESST, ou l’association étudiante.",
+    "delai": "Agir vite : des délais s’appliquent aux plaintes. La CNESST peut les confirmer.",
+    "contact": "L’école, l’association étudiante ou la CNESST.",
     "cout": null
    },
+   "complet": {
+    "etapes": [
+     "Lire la convention de stage : les heures, les tâches, la personne à appeler.",
+     "En cas d’absence, avertir le milieu de stage le plus tôt possible. Avertir aussi l’école.",
+     "Garder une preuve, comme un message ou un billet. L’employeur peut parfois la demander.",
+     "S’il y a un problème, noter les faits et en parler à l’école.",
+     "Si rien ne change, écrire une plainte à la CNESST. L’association étudiante peut aider."
+    ],
+    "schemas": [
+     {
+      "type": "tableau",
+      "titre": "Quand peut-on s’absenter ?",
+      "colonnes": [
+       "La raison",
+       "Par exemple"
+      ],
+      "lignes": [
+       [
+        "Un jour férié",
+        "La fête nationale"
+       ],
+       [
+        "La santé",
+        "Une maladie, un examen de grossesse"
+       ],
+       [
+        "La famille",
+        "Un enfant ou un proche malade"
+       ],
+       [
+        "Un grand événement",
+        "Un décès, des funérailles, un mariage, une naissance"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "Qui fait quoi ?",
+      "colonnes": [
+       "Qui ?",
+       "Son rôle"
+      ],
+      "lignes": [
+       [
+        "Le milieu de stage",
+        "Prévenir le harcèlement, montrer sa politique, accepter les absences permises"
+       ],
+       [
+        "L’école",
+        "Protéger la réussite et aider quand il y a un problème"
+       ],
+       [
+        "La CNESST",
+        "Recevoir les plaintes"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Maya fait un stage non payé dans une garderie. Son fils est malade pendant deux jours. Elle avertit tout de suite la garderie et son cégep. À son retour, on lui dit que son stage est compromis à cause de l’absence. Elle en parle à son association étudiante, qui l’aide à porter plainte.",
+    "confondre": [
+     [
+      "Stage payé et stage non payé",
+      "La loi sur les stagiaires protège dans les deux cas. Un stagiaire payé peut avoir des droits de plus, grâce aux normes du travail."
+     ],
+     [
+      "Stage et bénévolat",
+      "Le stage dont on parle ici fait partie des études, ou il est exigé par un ordre professionnel."
+     ]
+    ],
+    "mots": [
+     [
+      "Convention de stage",
+      "L’entente entre l’école, le milieu de stage et l’étudiant."
+     ],
+     [
+      "Représailles",
+      "Une punition donnée à quelqu’un parce qu’il a utilisé un droit."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
    "sources": [
-    "stagiaires"
-   ],
-   "verifie": "2026-12-26",
-   "x": 820,
-   "y": 330,
-   "cote": "d"
+    "stagiaires",
+    "stagiaires-memoire",
+    "normes-rapport",
+    "violences-campus",
+    "stages-etudiants"
+   ]
   },
   {
    "id": "salaire-impaye",
    "nom": "Salaire impayé",
    "ligne": 0,
-   "motsCles": "paye employeur normes travail CNESST heures supplémentaires",
+   "motsCles": "paye paie employeur patron normes du travail CNESST heures supplémentaires essai pourboire salaire minimum plainte réclamer",
    "x": 870,
    "y": 160,
-   "cote": "d"
+   "cote": "d",
+   "question": "Mon employeur ne m’a pas payé : que faire ?",
+   "definition": "On demande d’abord le paiement à l’employeur, par écrit. S’il refuse, on peut porter plainte à la CNESST. Elle peut faire enquête et poursuivre l’employeur pour récupérer l’argent.",
+   "points": [
+    "L’employeur doit payer à intervalles réguliers, au plus tous les 16 jours. Il remet un bulletin de paie détaillé.",
+    "Pour la plupart des salariés, chaque heure au-delà de 40 par semaine est payée une fois et demie le salaire habituel.",
+    "Un essai de travail doit être payé, au moins au salaire minimum : 16,60 $ l’heure, ou 13,30 $ pour un salarié au pourboire.",
+    "Il est interdit de punir ou de congédier quelqu’un parce qu’il réclame ce que la loi lui accorde."
+   ],
+   "reperes": {
+    "preuves": "Les bulletins de paie, l’horaire, ses propres notes d’heures et les messages.",
+    "delai": "Agir vite : un délai s’applique, et la CNESST peut le confirmer. Après une sanction ou un congédiement interdit : en général 45 jours.",
+    "contact": "La CNESST, ou son syndicat si on en a un.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Vérifier le bulletin de paie : heures, taux, heures supplémentaires, retenues.",
+     "Noter ses heures jour par jour. Garder l’horaire et les messages.",
+     "Écrire à l’employeur : le montant, les dates et ce qu’on demande.",
+     "S’il ne paie pas, porter plainte à la CNESST.",
+     "La CNESST peut faire enquête. Elle peut aussi poursuivre l’employeur pour récupérer les sommes."
+    ],
+    "schemas": [
+     {
+      "type": "calcul",
+      "titre": "Une semaine de 45 heures",
+      "sous": "Exemple inventé, à 20 $ l’heure",
+      "lignes": [
+       [
+        "800 $",
+        "40 heures à 20 $"
+       ],
+       [
+        "150 $",
+        "5 heures à 30 $, soit une fois et demie"
+       ],
+       [
+        "950 $",
+        "Salaire de la semaine, avant les retenues"
+       ]
+      ]
+     },
+     {
+      "type": "tableau",
+      "titre": "À qui s’adresser ?",
+      "colonnes": [
+       "Mon travail",
+       "Les règles",
+       "Où demander de l’aide"
+      ],
+      "lignes": [
+       [
+        "La plupart des emplois au Québec",
+        "Loi sur les normes du travail",
+        "La CNESST"
+       ],
+       [
+        "Banque, télécommunications, transport entre provinces, gouvernement fédéral",
+        "Code canadien du travail",
+        "Le gouvernement du Canada"
+       ],
+       [
+        "Travail autonome",
+        "Le contrat avec le client",
+        "Un centre Info Justice, ou les petites créances"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Amir fait deux soirs d’essai dans un restaurant. On ne l’engage pas et on ne le paie pas. Il a noté ses heures : huit en tout. Il écrit au patron pour demander son salaire. Deux semaines plus tard, toujours rien. Il porte plainte à la CNESST avec ses notes et ses messages.",
+    "confondre": [
+     [
+      "Salaire et pourboire",
+      "Les pourboires appartiennent au salarié. L’employeur doit payer au moins le salaire minimum sans en tenir compte."
+     ],
+     [
+      "Argent et congé",
+      "L’employeur ne peut pas imposer un congé à la place des heures supplémentaires. C’est au salarié de le demander, sauf si une convention collective le prévoit."
+     ],
+     [
+      "Salarié et travailleur autonome",
+      "Les normes du travail protègent les salariés, même en télétravail. Elles ne protègent pas les travailleurs autonomes."
+     ]
+    ],
+    "mots": [
+     [
+      "CNESST",
+      "La Commission des normes, de l’équité, de la santé et de la sécurité du travail. Elle reçoit les plaintes des salariés."
+     ],
+     [
+      "Bulletin de paie",
+      "Le document remis à chaque paie. Il montre le salaire, les retenues et le montant reçu."
+     ],
+     [
+      "Plainte pécuniaire",
+      "Une plainte pour de l’argent que l’employeur doit encore."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "normes-travail",
+    "salaire-minimum",
+    "heures-supplementaires",
+    "sanctions-interdites",
+    "normes-rapport"
+   ]
   },
   {
    "id": "harcelement-au-travail",
    "nom": "Harcèlement au travail",
    "ligne": 0,
-   "motsCles": "psychologique sexuel employeur CNESST",
+   "motsCles": "psychologique sexuel intimidation patron collègue client employeur CNESST politique plainte télétravail",
    "x": 1120,
    "y": 130,
-   "cote": "b"
+   "cote": "b",
+   "question": "À partir de quand est-ce du harcèlement ?",
+   "definition": "Ce sont des paroles ou des gestes blessants et non désirés, en général répétés. Ils portent atteinte à la dignité et rendent le milieu de travail néfaste. Un seul geste grave peut suffire.",
+   "points": [
+    "En danger ? Appeler le 911. Info-aide violence sexuelle répond jour et nuit, gratuitement : 1 888 933-9007.",
+    "L’employeur doit prévenir le harcèlement et le faire cesser dès qu’il le sait. C’est vrai aussi en télétravail, et même si l’auteur est un client.",
+    "Dire « c’était une blague » n’est pas une excuse : l’intention ne compte pas. Et se taire ne veut pas dire qu’on était d’accord."
+   ],
+   "reperes": {
+    "preuves": "Des notes datées, les messages, le nom des témoins et la politique de l’employeur.",
+    "delai": "2 ans après le dernier événement pour porter plainte.",
+    "contact": "La CNESST ou son syndicat. Juripop et le GAIHST sont des organismes qui peuvent aider.",
+    "cout": null
+   },
+   "complet": {
+    "etapes": [
+     "Se mettre en sécurité et en parler à quelqu’un de confiance.",
+     "Noter chaque événement : la date, le lieu, les paroles, les témoins.",
+     "Lire la politique de l’employeur. Elle dit à qui parler et comment porter plainte.",
+     "Avertir l’employeur ou le syndicat. L’employeur doit agir.",
+     "Si on n’est pas syndiqué, porter plainte à la CNESST. Elle analyse la plainte et peut faire enquête.",
+     "Si l’enquête est favorable, la CNESST représente gratuitement la personne devant le Tribunal administratif du travail."
+    ],
+    "schemas": [
+     {
+      "type": "etapes",
+      "titre": "Cinq questions à se poser",
+      "etapes": [
+       [
+        "Est-ce blessant ?",
+        "Des paroles ou des gestes humiliants, abusifs ou offensants."
+       ],
+       [
+        "Est-ce répété ?",
+        "Ou bien une seule fois, mais très grave."
+       ],
+       [
+        "Est-ce non désiré ?",
+        "La personne ne le veut pas, même si elle n’a rien dit."
+       ],
+       [
+        "Est-ce que cela blesse la personne ?",
+        "Dans sa dignité, son corps ou son esprit."
+       ],
+       [
+        "Le travail devient-il pénible ?",
+        "Le milieu de travail est devenu néfaste."
+       ]
+      ],
+      "note": "Si on répond oui aux cinq questions, il est possible que ce soit du harcèlement."
+     },
+     {
+      "type": "tableau",
+      "titre": "Est-ce du harcèlement ?",
+      "colonnes": [
+       "La situation",
+       "En général"
+      ],
+      "lignes": [
+       [
+        "Des surnoms ou des commentaires blessants, encore et encore",
+        "Possible"
+       ],
+       [
+        "Des avances ou des remarques sexuelles non désirées",
+        "Possible"
+       ],
+       [
+        "Une agression sexuelle ou des menaces de mort",
+        "Oui, une seule fois peut suffire"
+       ],
+       [
+        "Un collègue de mauvaise humeur, une remarque désagréable",
+        "Non"
+       ]
+      ]
+     }
+    ],
+    "exemple": "Chaque semaine, un client régulier fait des remarques sexuelles à Sofia, serveuse dans un café. Elle les note, avec les dates. Elle avertit sa patronne, qui lui répond : « C’est un bon client. » Or, la patronne doit agir. Sofia porte plainte à la CNESST huit mois après la dernière remarque. Elle est dans les délais.",
+    "confondre": [
+     [
+      "Harcèlement et discrimination",
+      "La discrimination vise ce qu’une personne est : son origine, son âge, son handicap. Les deux peuvent se produire ensemble."
+     ],
+     [
+      "Avertir l’employeur et porter plainte",
+      "Avertir l’employeur lui permet d’agir. La plainte à la CNESST est une autre démarche, avec un délai."
+     ],
+     [
+      "Salarié et travailleur autonome",
+      "La plupart des salariés sont protégés par ces règles. Les travailleurs autonomes ne le sont pas."
+     ]
+    ],
+    "mots": [
+     [
+      "Conduite vexatoire",
+      "Un comportement humiliant, abusif ou offensant."
+     ],
+     [
+      "Tribunal administratif du travail",
+      "Le tribunal qui règle les conflits entre salariés et employeurs."
+     ]
+    ]
+   },
+   "verifie": "2026-12-27",
+   "sources": [
+    "harcelement-psychologique",
+    "harcelement-sexuel",
+    "violence-conjugale-aide",
+    "harcelement-rapport",
+    "sanctions-interdites"
+   ]
   },
   {
    "id": "vol-d-identite",
@@ -1281,6 +1584,26 @@
    "separation",
    "information-juridique",
    "Un centre Info Justice peut expliquer gratuitement les démarches de séparation."
+  ],
+  [
+   "salaire-impaye",
+   "petites-creances",
+   "Un travailleur autonome n’est pas protégé par les normes du travail. Il peut réclamer son argent aux petites créances."
+  ],
+  [
+   "salaire-impaye",
+   "stagiaire",
+   "Un stagiaire payé peut avoir les deux protections : la loi sur les stagiaires et les normes du travail."
+  ],
+  [
+   "harcelement-au-travail",
+   "stagiaire",
+   "Un stagiaire a aussi droit à un milieu de stage sans harcèlement."
+  ],
+  [
+   "harcelement-au-travail",
+   "violences-campus",
+   "Un étudiant en stage peut s’adresser à son établissement et à la CNESST."
   ]
  ]
 };
