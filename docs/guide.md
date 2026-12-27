@@ -1,0 +1,103 @@
+# Guide de contribution
+
+[Retour à la présentation](../README.md) · [Voir le site](https://hippync.github.io/reseau-carte/)
+
+Le site est fait de fichiers simples : aucune dépendance, aucun serveur, aucune étape de construction. On modifie un fichier, on ouvre `index.html`, on regarde.
+
+- [L’idée : trois gestes](#lidée--trois-gestes)
+- [Règles de contenu](#règles-de-contenu)
+- [Écrire une fiche](#écrire-une-fiche)
+- [Écrire une station essentielle](#écrire-une-station-essentielle)
+- [Placer une station](#placer-une-station)
+- [Vérifier et publier](#vérifier-et-publier)
+- [Organisation des fichiers](#organisation-des-fichiers)
+- [Règles de design](#règles-de-design)
+
+## L’idée : trois gestes
+
+1. **L’accueil** : un immeuble fermé, un étage par carte. Viser un étage l’ouvre : son plancher est la vraie carte, vue en biais. On entre, et ce plancher se redresse pour devenir la carte. Le bouton « Immeuble », ou dézoomer jusqu’au bout, fait le chemin inverse. D’une carte à l’autre, on prend l’ascenseur, dans l’ordre des étages.
+2. **La carte** : six lignes, une station par sujet. Un trait blanc bordé de noir est une correspondance : on change de ligne.
+3. **La fiche** : la réponse courte, puis « Tout lire ». Une station essentielle montre des chapitres à la place.
+
+Avant d’ajouter une page, un bouton ou un réglage, se demander s’il tient dans ces trois gestes.
+
+## Règles de contenu
+
+- Un fait vient d’une page officielle ou d’Éducaloi, avec sa date de vérification.
+- Une source qu’on n’a pas pu ouvrir soi-même est marquée `relue: false`.
+- Un délai n’est écrit que si la page le donne.
+- Un exemple est inventé, et présenté comme tel.
+- Les phrases sont courtes. Un mot difficile est expliqué dans `mots`.
+- Un sujet non rédigé porte la mention « prévue » et apparaît en pointillé.
+
+## Écrire une fiche
+
+Les sujets sont dans `donnees/<carte>.js`. Pour remplir « Tout lire », ajouter `complet` :
+
+| Champ | Contenu |
+| --- | --- |
+| `etapes` | Quoi faire, dans l’ordre |
+| `exemple` | Une petite histoire inventée |
+| `confondre` | Des paires : ce qu’on mélange souvent, et la différence |
+| `mots` | Des paires : le mot, puis son explication |
+
+Pour Finance et Santé, cette suite est dans `donnees/fiches-finance.js` et `donnees/fiches-sante.js`. `interface/schemas.js` liste les sections et les schémas possibles.
+
+## Écrire une station essentielle
+
+Une station essentielle a `chapitres` et `mots`, dans `complet` ou, pour Finance et Santé, dans le fichier de fiches. La carte la reconnaît seule : plus gros point, nom en gras. Il y en a cinq par carte.
+
+Un chapitre a un `titre` et un `sous` (une courte phrase). Le reste est au besoin :
+
+| Champ | Contenu |
+| --- | --- |
+| `texte` | L’explication |
+| `avantages` | Ce qu’on y gagne |
+| `faire` | Quoi faire, dans l’ordre |
+| `pieges` | Ce qui peut mal tourner |
+| `schemas` | Un tableau, un chemin ou un exemple chiffré |
+| `paires` | Un titre, puis son texte |
+| `liens` | D’autres fiches à lire |
+| `dabord: true` | Les schémas et les paires passent avant les conseils |
+
+Le modèle à suivre est `credit`, dans `donnees/fiches-finance.js`.
+
+## Placer une station
+
+Un sujet a sa ligne (`ligne`), sa position (`x`, `y`, dans un monde d’environ 1690 sur 985) et le côté préféré de son nom (`cote` : `d` droite, `g` gauche, `h` haut, `b` bas).
+
+Un lien s’écrit `[un, autre, raison]`. La raison s’affiche dans la fiche. Avec un `1` à la fin, `[un, autre, raison, 1]`, il devient une correspondance dessinée. Elle relie deux lignes différentes, et chaque ligne en a au moins une.
+
+## Vérifier et publier
+
+```bash
+node outils/verifier.mjs
+```
+
+La commande dit si tout est cohérent. Regarder ensuite la page sur ordinateur et sur téléphone. Ce qui est fusionné dans `main` est mis en ligne automatiquement, en quelques minutes.
+
+## Organisation des fichiers
+
+| Fichier | Rôle |
+| --- | --- |
+| `donnees/` | Le contenu seulement. `couches.js` liste les cartes, dans l’ordre des étages. `portes.js` remplit « Où consulter ? ». `sources.js` liste les sources. |
+| `noyau/registre.js` | Relie les sujets, les lignes et les correspondances. |
+| `noyau/glossaire.js` | Souligne et explique les mots difficiles dans les fiches. |
+| `carte/dessin.js`, `carte/etages.js` | Les formes en relief, puis l’immeuble de l’accueil. Ses planchers viennent de `champ.js` : modifier une carte change son étage. |
+| `carte/champ.js`, `carte/carte.js` | Le dessin d’une carte et le placement des noms, puis la caméra. |
+| `interface/` | La fiche, les pages « Où consulter ? » et « Sources », les schémas, la recherche, le confort de lecture. |
+| `app.js` | Les adresses et les gestes. |
+| `outils/verifier.mjs` | La vérification du contenu. |
+| `finance/`, `sante/` | Redirections des anciennes adresses. |
+
+Les adresses : `#finance` (une carte), `#finance-2` (une ligne), `#finance-liste` (la liste), `#f-budget` (un sujet).
+
+## Règles de design
+
+**Lisible.** Chaque carte a une couleur, un nom et un pictogramme, les mêmes partout. Sur l’accueil, les noms sont une liste à côté du dessin, jamais posés dessus. Le site reste clair même sur un appareil en mode sombre : toute nouvelle fenêtre doit avoir sa couleur de fond.
+
+**Accessible.** Tout se fait au clavier : la carte suit la station choisie. « Affichage » offre un texte plus grand, un contraste plus fort et « Sans animation ».
+
+**Calme.** Un mouvement dit d’où vient une chose ou ce qui vient de changer. Il n’est jamais un décor et ne fait jamais attendre. Si l’appareil demande moins d’animations, tout déplacement devient un fondu, et « Sans animation » retire aussi le fondu. Pas de confettis, de secousses ni de reflets : on lit ici des sujets sérieux.
+
+La version d’avant (ville dessinée, régions, parcours) est dans l’historique, au commit `e599acd`.
