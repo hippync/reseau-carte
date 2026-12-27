@@ -179,18 +179,6 @@
   "url": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/72310-charpentiers-menuisiers-charpentieres-menuisieres",
   "relue": true
  },
- "renoclimat-apercu": {
-  "titre": "Aperçu du programme Rénoclimat",
-  "organisme": "Gouvernement du Québec",
-  "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/apercu-programme-renoclimat",
-  "relue": true
- },
- "renoclimat-conditions": {
-  "titre": "Conditions d’admissibilité au programme Rénoclimat",
-  "organisme": "Gouvernement du Québec",
-  "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/conditions",
-  "relue": true
- },
  "renoclimat-evaluation": {
   "titre": "Évaluations énergétiques Rénoclimat",
   "organisme": "Gouvernement du Québec",
@@ -1239,6 +1227,450 @@
   "titre": "Reconnaître les signes de détresse et prévenir le suicide",
   "organisme": "Gouvernement du Québec",
   "url": "https://www.quebec.ca/sante/sante-mentale/s-informer-sur-sante-mentale-et-troubles-mentaux/reconnaitre-signes-detresse-et-prevenir-suicide",
+  "relue": true
+ },
+ "tal-formulaire-bail": {
+  "titre": "Qu’est-ce qu’un bail ?",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/qu-est-ce-qu-un-bail",
+  "relue": true
+ },
+ "tal-nouveau-locataire": {
+  "titre": "Avis au nouveau locataire",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/avis-au-nouveau-locataire",
+  "relue": true
+ },
+ "tal-cession": {
+  "titre": "Cession de bail et sous-location",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/cession-d-un-bail-ou-sous-location/contrat-de-cession-de-bail-et-avis-de-sous-location",
+  "relue": true
+ },
+ "tal-renseignements": {
+  "titre": "Bail et protection des renseignements personnels",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/bail-et-protection-des-renseignements-personnels",
+  "relue": true
+ },
+ "tal-mise-en-demeure": {
+  "titre": "Mise en demeure",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/le-logement/mise-en-demeure",
+  "relue": true
+ },
+ "tal-chauffage": {
+  "titre": "Problèmes de chauffage",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/le-logement/problemes-de-chauffage",
+  "relue": true
+ },
+ "tal-travaux": {
+  "titre": "Travaux majeurs",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/le-logement/travaux-majeurs",
+  "relue": true
+ },
+ "tal-acces": {
+  "titre": "Accès au logement et visite",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/le-logement/acces-au-logement-et-visite",
+  "relue": true
+ },
+ "tal-insalubrite": {
+  "titre": "Insalubrité",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/le-logement/insalubrite",
+  "relue": true
+ },
+ "moisissures-maison": {
+  "titre": "Reconnaître et éliminer les moisissures dans la maison",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/reconnaitre-et-eliminer-les-moisissures-chez-soi",
+  "relue": true
+ },
+ "moratoire-evictions": {
+  "titre": "Prolongation du moratoire sur les évictions (PDF)",
+  "organisme": "Société d’habitation du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/org/shq/Documents/SHQ/feuillet-moratoire-eviction-2026.pdf",
+  "relue": true
+ },
+ "loi-evictions": {
+  "titre": "Loi limitant le droit d’éviction des locateurs (PDF)",
+  "organisme": "Éditeur officiel du Québec",
+  "url": "https://www.tal.gouv.qc.ca/sites/default/files/projet_loi_65.pdf",
+  "relue": true
+ },
+ "educaloi-locataires": {
+  "titre": "Droits des locataires : mini-guide (PDF)",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/wp-content/uploads/mini-guide_droits-des-locataires_fr_web-2.pdf",
+  "relue": true
+ },
+ "educaloi-services": {
+  "titre": "Services juridiques gratuits ou à faible coût (PDF)",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/wp-content/uploads/fiche-2-services_juridiques_gratuits_ou_faible_coutv3.pdf",
+  "relue": true
+ },
+ "acheter-maison": {
+  "titre": "Acheter une maison",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/acheter-maison.html",
+  "relue": true
+ },
+ "preparer-hypotheque": {
+  "titre": "Se préparer à obtenir une hypothèque",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/preparer-hypotheque.html",
+  "relue": true
+ },
+ "preapprobation": {
+  "titre": "Préapprobation et admissibilité à une hypothèque",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/preautorisation-qualifier-hypotheque.html",
+  "relue": true
+ },
+ "renouveler-hypotheque": {
+  "titre": "Renouveler son hypothèque",
+  "organisme": "Agence de la consommation en matière financière du Canada",
+  "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/renouveler-hypotheque.html",
+  "relue": true
+ },
+ "credit-acces-propriete": {
+  "titre": "Crédit d’impôt remboursable pour l’accès à la propriété (PDF)",
+  "organisme": "Ministère des Finances du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-2.pdf",
+  "relue": true
+ },
+ "credit-acces-explique": {
+  "titre": "Crédit pour l’accès à la propriété : document explicatif (PDF)",
+  "organisme": "Ministère des Finances du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BI_Explication_technique.pdf",
+  "relue": true
+ },
+ "educaloi-inspection": {
+  "titre": "L’inspection préachat",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/inspection-preachat/",
+  "relue": true
+ },
+ "financement-taxes": {
+  "titre": "Financement et taxes",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/achat-vente/financement-et-taxes",
+  "relue": true
+ },
+ "revision-fonciere": {
+  "titre": "Demander une révision de l’évaluation foncière",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/information-fonciere/evaluation-fonciere/demander-revision",
+  "relue": true
+ },
+ "evaluation-propriete": {
+  "titre": "L’évaluation foncière d’une propriété (PDF)",
+  "organisme": "Ministère des Affaires municipales et de l’Habitation",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/affaires-municipales/publications/evaluation_fonciere/documentation/evaluation_fonciere_propriete.pdf",
+  "relue": true
+ },
+ "fiscalite-municipale": {
+  "titre": "Le financement et la fiscalité des organismes municipaux (PDF)",
+  "organisme": "Ministère des Affaires municipales et de l’Habitation",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/affaires-municipales/publications/finances_indicateurs_fiscalite/fiscalite/fiscalite_organismes_municipaux.pdf",
+  "relue": true
+ },
+ "aide-recherche-logement": {
+  "titre": "Hébergement temporaire et aide à la recherche de logement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/location/aides-financieres-au-logement/programme-hebergement-temporaire-aide-recherche-logement",
+  "relue": true
+ },
+ "denombrement-2025": {
+  "titre": "Dénombrement de l’itinérance visible 2025 : résultats préliminaires (PDF)",
+  "organisme": "Ministère de la Santé et des Services sociaux",
+  "url": "https://publications.msss.gouv.qc.ca/msss/fichiers/2025/25-846-07W.pdf",
+  "relue": true
+ },
+ "itinerance-prolongation": {
+  "titre": "Plan d’action en itinérance : prolongation d’un an",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/pour-assurer-la-continuite-des-actions-en-itinerance-les-soins-de-sante-et-les-services-sociaux-offerts-dans-le-cadre-du-plan-daction-interministeriel-en-itinerance-sont-reconduits-67676",
+  "relue": true
+ },
+ "tal-rpa": {
+  "titre": "Bail avec une résidence privée pour aînés",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/bail-avec-une-residence-privee-pour-aines",
+  "relue": true
+ },
+ "rbq-choisir": {
+  "titre": "Choisir un entrepreneur pour vos rénovations",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/travaux-de-renovation/choisir-un-entrepreneur-pour-vos-renovations/",
+  "relue": true
+ },
+ "rbq-contrat": {
+  "titre": "Signer un contrat de rénovation",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/travaux-de-renovation/signer-un-contrat-de-renovation/",
+  "relue": true
+ },
+ "rbq-soi-meme": {
+  "titre": "Travaux que vous pouvez faire vous-même",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/travaux-de-renovation/travaux-que-vous-pouvez-faire-vous-meme/",
+  "relue": true
+ },
+ "rbq-reclamation": {
+  "titre": "Effectuer une réclamation au cautionnement",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/problemes-avec-un-entrepreneur/effectuer-une-reclamation/",
+  "relue": true
+ },
+ "rbq-recours": {
+  "titre": "Connaître vos recours",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/problemes-avec-un-entrepreneur/connaitre-vos-recours/",
+  "relue": true
+ },
+ "rbq-neuf": {
+  "titre": "Acheter ou faire construire une maison ou un condo neuf",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/achat-ou-construction-dune-propriete/acheter-ou-faire-construire-une-maison-ou-un-condo-neuf/",
+  "relue": true
+ },
+ "rbq-garantie": {
+  "titre": "Plan de garantie des bâtiments résidentiels neufs",
+  "organisme": "Régie du bâtiment du Québec",
+  "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/achat-ou-construction-dune-propriete/plan-de-garantie-des-batiments-residentiels-neufs/",
+  "relue": true
+ },
+ "educaloi-condo-plan": {
+  "titre": "Acheter un condo sur plan",
+  "organisme": "Éducaloi",
+  "url": "https://educaloi.qc.ca/capsules/acheter-condo-sur-plan/",
+  "relue": true
+ },
+ "renoclimat-nouveau": {
+  "titre": "Nouveautés du programme Rénoclimat",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/nouveautes-adaptation-inondations",
+  "relue": true
+ },
+ "renoclimat-guide": {
+  "titre": "Guide du participant Rénoclimat, octobre 2026 (PDF)",
+  "organisme": "Ministère de l’Environnement du Québec",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/environnement/transition-energetique/residentiel-renoclimat/renoclimat-guide-participant.pdf",
+  "relue": true
+ },
+ "aides-ecoenergetiques": {
+  "titre": "Aides pour la rénovation écoénergétique",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique",
+  "relue": true
+ },
+ "econologis": {
+  "titre": "Services gratuits Éconologis",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/services-gratuits-econologis",
+  "relue": true
+ },
+ "logisvert-modeste": {
+  "titre": "LogisVert : travaux gratuits pour des ménages à revenu modeste",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/nouvelles/actualites/details/efficacite-energetique-un-meilleur-acces-aux-thermopompes-et-a-des-travaux-en-efficacite-energetique-pour-les-quebecois-a-revenu-modeste-71490",
+  "relue": true
+ },
+ "pad-1": {
+  "titre": "Adaptation de domicile, option 1 : accompagnement professionnel",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/construction-renovation/adapter-etablissement-domicile-personnes-handicapees/programme-adaptation-domicile/pad-option-1-accompagnement-professionnel",
+  "relue": true
+ },
+ "pad-2": {
+  "titre": "Adaptation de domicile, option 2 : travaux autodéterminés",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/construction-renovation/adapter-etablissement-domicile-personnes-handicapees/programme-adaptation-domicile/pad-option-2-besoins-travaux-autodetermines",
+  "relue": true
+ },
+ "renoregion": {
+  "titre": "Programme RénoRégion",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/construction-renovation/renovation-residentielle/programme-renoregion",
+  "relue": true
+ },
+ "zonage": {
+  "titre": "Règlement de zonage",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/reglementation/reglement-zonage",
+  "relue": true
+ },
+ "plan-urbanisme": {
+  "titre": "Plan d’urbanisme",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/planification/plan-urbanisme",
+  "relue": true
+ },
+ "derogation-mineure": {
+  "titre": "Dérogations mineures",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/reglementation/reglement-derogations-mineures",
+  "relue": true
+ },
+ "referendum-urbanisme": {
+  "titre": "Approbation référendaire en urbanisme",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/procedures/processus-approbation-referendaire",
+  "relue": true
+ },
+ "logement-accessoire": {
+  "titre": "Logements accessoires : autorisation temporaire",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/reglementation/autorisation-plein-droit-logements-accessoires",
+  "relue": true
+ },
+ "permis-certificats": {
+  "titre": "Permis et certificats d’urbanisme",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/reglementation/reglement-permis-certificats-urbanisme",
+  "relue": true
+ },
+ "schl-marche-locatif": {
+  "titre": "Rapport sur le marché locatif, automne 2026",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www.cmhc-schl.gc.ca/professionnels/marche-du-logement-donnees-et-recherche/marches-de-lhabitation/rapports-sur-le-marche-locatif",
+  "relue": true
+ },
+ "schl-inoccupation": {
+  "titre": "Taux d’inoccupation au Québec, 1990 à 2026",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www03.cmhc-schl.gc.ca/hmip-pimh/fr/TableMapChart/TableMatchingCriteria?GeographyType=Province&GeographyId=24&CategoryLevel1=March%C3%A9%20locatif%20primaire&CategoryLevel2=Taux%20d%27inoccupation%20%28%25%29&ColumnField=2&RowField=TIMESERIES",
+  "relue": true
+ },
+ "schl-inoccupation-loyers": {
+  "titre": "Taux d’inoccupation au Québec selon le loyer, 2026",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www03.cmhc-schl.gc.ca/hmip-pimh/fr/TableMapChart/TableMatchingCriteria?GeographyType=Province&GeographyId=24&CategoryLevel1=March%C3%A9%20locatif%20primaire&CategoryLevel2=Taux%20d%27inoccupation%20%28%25%29&ColumnField=RENTQUARTILE&RowField=20",
+  "relue": true
+ },
+ "logement-abordable": {
+  "titre": "Portraits régionaux de l’habitation : définitions",
+  "organisme": "Société d’habitation du Québec",
+  "url": "https://www.quebec.ca/gouvernement/ministeres-organismes/societe-habitation/publications/portraits-regionaux-de-lhabitation/portraits-regionaux-habitation-shq-definitions",
+  "relue": true
+ },
+ "besoins-imperieux": {
+  "titre": "Déterminer les besoins impérieux en matière de logement",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www.cmhc-schl.gc.ca/professionnels/marche-du-logement-donnees-et-recherche/recherche-sur-le-logement/les-besoins-imperieux-en-matiere-de-logement/determiner-les-besoins-imperieux-en-matiere-de-logement",
+  "relue": true
+ },
+ "schl-filtrage": {
+  "titre": "Logements neufs et abordabilité : le filtrage",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www.cmhc-schl.gc.ca/professionnels/marche-du-logement-donnees-et-recherche/recherche-sur-le-logement/rapports-de-recherche-en-habitation/accroitre-loffre-de-logements/filtrage-strategie-long-terme-logements-neufs-abordabilite",
+  "relue": true
+ },
+ "schl-financiarisation": {
+  "titre": "La financiarisation du logement",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www.cmhc-schl.gc.ca/strategie-nationale-sur-le-logement/profils-de-projets-de-la-strategie-nationale-sur-le-logement/2019-nhs-projects/la-financiarisation-du-logement",
+  "relue": true
+ },
+ "schl-fpi": {
+  "titre": "Les fiducies de placement immobilier et les loyers",
+  "organisme": "Société canadienne d’hypothèques et de logement",
+  "url": "https://www.cmhc-schl.gc.ca/professionnels/marche-du-logement-donnees-et-recherche/recherche-sur-le-logement/rapports-de-recherche-en-habitation/accroitre-loffre-de-logements/les-fpi-sont-elles-cause-loyers-eleves",
+  "relue": true
+ },
+ "tal-acquerir": {
+  "titre": "Acquérir un immeuble à logements locatifs (PDF)",
+  "organisme": "Tribunal administratif du logement",
+  "url": "https://www.tal.gouv.qc.ca/sites/default/files/Acquerir.pdf",
+  "relue": true
+ },
+ "projets-derogatoires": {
+  "titre": "Projets d’habitation dérogatoires : pouvoir des municipalités",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/reglementation/pouvoir-autoriser-projets-habitation-derogatoires",
+  "relue": true
+ },
+ "tourisme-enregistrement": {
+  "titre": "Enregistrer un établissement d’hébergement touristique",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/tourisme-loisirs-sport/hebergement-touristique/enregistrement",
+  "relue": true
+ },
+ "tourisme-affichage": {
+  "titre": "Afficher le numéro d’enregistrement",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/tourisme-loisirs-sport/hebergement-touristique/affichage",
+  "relue": true
+ },
+ "tourisme-amendes": {
+  "titre": "Hébergement touristique : infractions et amendes",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/tourisme-loisirs-sport/hebergement-touristique/infractions-et-amendes",
+  "relue": true
+ },
+ "tourisme-municipalites": {
+  "titre": "Encadrement des activités d’hébergement touristique",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/enjeux/encadrement-activites-hebergement-touristique",
+  "relue": true
+ },
+ "zones-inondables": {
+  "titre": "Gestion des milieux hydriques, dont les zones inondables",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/eau/zones-inondables-mobilite-rives-littoral/gestion",
+  "relue": true
+ },
+ "zones-inondables-cartes": {
+  "titre": "Cartographies des zones inondables en vigueur",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/eau/zones-inondables-mobilite-rives-littoral/cartographies/en-vigueur",
+  "relue": true
+ },
+ "zones-inondables-verifier": {
+  "titre": "Vérifier si une propriété est en zone inondable",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/eau/zones-inondables-mobilite-rives-littoral/verifier-propriete",
+  "relue": true
+ },
+ "zones-inondables-travaux": {
+  "titre": "Réaliser des travaux en zone inondable",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/amenagement-protection-rives-littoral-zones-inondables/realiser-travaux",
+  "relue": true
+ },
+ "inondation-preparer": {
+  "titre": "Se préparer à une inondation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/securite-situations-urgence/urgences-sinistres-risques-naturels/quoi-faire-avant-pendant-apres-urgence-sinistre/inondation/se-preparer",
+  "relue": true
+ },
+ "inondation-apres": {
+  "titre": "Actions à entreprendre après une inondation",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/securite-situations-urgence/urgences-sinistres-risques-naturels/quoi-faire-avant-pendant-apres-urgence-sinistre/inondation/actions-apres-inondation",
+  "relue": true
+ },
+ "inondation-aide": {
+  "titre": "Aide financière après un sinistre : propriétaires et locataires",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/securite-situations-urgence/urgences-sinistres-risques-naturels/obtenir-aide-sinistre/aide-financiere-proprietaires-locataires",
+  "relue": true
+ },
+ "densite-sol": {
+  "titre": "Densité d’occupation du sol",
+  "organisme": "Gouvernement du Québec",
+  "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/planification/densite-occupation-sol",
+  "relue": true
+ },
+ "pourquoi-densifier": {
+  "titre": "Pourquoi densifier ? Stratégies et études de cas (PDF)",
+  "organisme": "Ministère des Affaires municipales et de l’Habitation",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/affaires-municipales/publications/amenagement_territoire/documentation/FIC_pourquoi_densifier.pdf",
   "relue": true
  }
 };
