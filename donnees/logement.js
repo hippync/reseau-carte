@@ -625,7 +625,7 @@
    "reperes": {
     "preuves": "Une lettre d’un ancien propriétaire, ou la preuve de paiements réguliers, comme un compte d’électricité.",
     "delai": null,
-    "contact": "Le service d’aide de votre office d’habitation. Si c’est urgent et que vous l’avez déjà appelé : 1 800 463-4315, à la Société d’habitation du Québec.",
+    "contact": "Le service d’aide de votre office d’habitation. Si c’est urgent et que vous l’avez déjà appelé : la Société d’habitation du Québec au 1 800 463-4315.",
     "cout": "Le service est gratuit."
    },
    "complet": {
