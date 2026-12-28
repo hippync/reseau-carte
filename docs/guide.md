@@ -80,6 +80,23 @@ node outils/verifier.mjs
 
 La commande dit si tout est cohérent. Regarder ensuite la page sur ordinateur et sur téléphone. Ce qui est fusionné dans `main` est mis en ligne automatiquement, en quelques minutes.
 
+## Mettre à jour « Près de moi »
+
+```bash
+node outils/lieux.mjs ../sources-lieux
+```
+
+La commande télécharge les fichiers officiels dans le dossier donné (environ 120 Mo, à garder hors du dépôt), puis réécrit `donnees/pres/`. Pour des données plus récentes, vider d’abord ce dossier. Elle s’arrête si une urgence n’a pas d’adresse. Augmenter ensuite `VERSION` dans `pres/pres.js`, pour que les navigateurs relisent les fichiers.
+
+| Donnée | Source |
+| --- | --- |
+| CLSC, urgences, Aires ouvertes | [Installations M02](https://www.donneesquebec.ca/recherche/dataset/fichiers-cartographiques-m02-des-installations-et-etablissements), ministère de la Santé, CC-BY 4.0 |
+| Quels hôpitaux ont une urgence | [Relevé horaire des urgences](https://www.donneesquebec.ca/recherche/dataset/fichier-horaire-des-donnees-de-la-situation-a-l-urgence), ministère de la Santé, CC-BY 4.0 |
+| Le CLSC d’un code postal | Codes postaux et territoires, Institut de la statistique du Québec, CC-BY 4.0 |
+| Fond de carte | [OpenFreeMap](https://openfreemap.org), données OpenStreetMap |
+
+Ces fichiers ne donnent ni les heures ni les téléphones : le site le dit, et n’invente rien. Sans fond de carte ou sans carte, la liste marche quand même.
+
 ## Organisation des fichiers
 
 | Fichier | Rôle |
@@ -90,11 +107,14 @@ La commande dit si tout est cohérent. Regarder ensuite la page sur ordinateur e
 | `carte/dessin.js`, `carte/etages.js` | Les formes en relief, puis l’immeuble de l’accueil. Ses planchers viennent de `champ.js` : modifier une carte change son étage. |
 | `carte/champ.js`, `carte/carte.js` | Le dessin d’une carte et le placement des noms, puis la caméra. |
 | `interface/` | La fiche, les pages « Où consulter ? » et « Sources », les schémas, la recherche, le confort de lecture. |
+| `pres/` | L’écran « Près de moi ». `pres.js` : la recherche, la liste et le détail d’un lieu. `carte.js` : la carte géographique. `maplibre/` : la bibliothèque de carte, chargée seulement sur cet écran. |
+| `donnees/pres/` | Les lieux, les territoires, les villes et les codes postaux. Fichiers produits par `outils/lieux.mjs` : ne pas les modifier à la main. |
 | `app.js` | Les adresses et les gestes. |
-| `outils/verifier.mjs` | La vérification du contenu. |
+| `outils/verifier.mjs` | La vérification du contenu et des lieux. |
+| `outils/lieux.mjs` | La mise à jour des lieux de « Près de moi ». |
 | `finance/`, `sante/` | Redirections des anciennes adresses. |
 
-Les adresses : `#finance` (une carte, ou sa liste au téléphone), `#finance-carte` (la carte, même au téléphone), `#finance-liste` (la liste), `#finance-2` (une ligne), `#f-budget` (un sujet).
+Les adresses : `#finance` (une carte, ou sa liste au téléphone), `#finance-carte` (la carte, même au téléphone), `#finance-liste` (la liste), `#finance-2` (une ligne), `#f-budget` (un sujet), `#pres-de-moi` (la carte des services), `#pres-de-moi/clsc-12345678` (un lieu).
 
 ## Règles de design
 

@@ -10,6 +10,7 @@
 <meta name="darkreader-lock">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pres/pres.css">
 </head>
 <body>
 <a class="saut" href="#contenu" data-saut>Aller au contenu</a>
@@ -28,6 +29,7 @@
   <section class="accueil" id="accueil">
     <div class="intro"><h1 tabindex="-1">Comprendre la vie au Québec</h1><p>Des réponses simples, dans vos mots.</p>
       <button type="button" class="demande" data-act="recherche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><span>Quelle est votre question ?</span></button>
+      <a class="porte-pres" href="#pres-de-moi"><svg viewBox="0 0 84 60" aria-hidden="true"><path d="M42 6 82 26 42 46 2 26Z" fill="#fff"/><path d="M22 16 62 36M62 16 22 36" stroke="#D9CCE3" stroke-width="4"/><path d="M20 18l10 5-10 5-10-5z" fill="#6D9FEF"/><path d="M10 23l10 5v9l-10-5z" fill="#2468D8"/><path d="M30 23l-10 5v9l10-5z" fill="#184C9F"/><path d="M60 22l8 4-8 4-8-4z" fill="#E0636B"/><path d="M52 26l8 4v8l-8-4z" fill="#B3151F"/><path d="M68 26l-8 4v8l8-4z" fill="#7E0C14"/><path d="M42 34C35 25 32 21 32 15a10 10 0 0 1 20 0c0 6-3 10-10 19z" fill="#241330"/><circle cx="42" cy="15" r="4" fill="#FFF35C"/></svg><span><b>Trouver un service près de moi</b>CLSC, urgence, services pour les jeunes</span><svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
       <ol class="mode">
         <li><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M8 33l26 10v-8L8 25z" fill="#C8441B"/><path d="M34 43l20-8v-8l-20 8z" fill="#97330F"/><path d="M4 23l26 10v-8L4 15z" fill="#2468D8"/><path d="M30 33l20-8v-8l-20 8z" fill="#184C9F"/><path d="M8 13l26 10v-8L8 5z" fill="#14805E" /><path d="M34 23l20-8V7l-20 8z" fill="#0D5C43"/><path d="M8 5l20-4 26 6-20 8z" fill="#D9CCE3"/></svg><span><b>1.</b> Choisissez un thème</span></li>
         <li><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M2 17H62" stroke="#2468D8" stroke-width="8"/><circle cx="29" cy="17" r="9.500" fill="#FFF35C" stroke="#241330" stroke-width="5"/><path d="M29 20c0-4 6-4 6 0v9l10 2.500c3 .8 4 2.500 3.600 5L47 45H32l-7-9c-2-3 1.500-5.500 4-3z" fill="#fff" stroke="#241330" stroke-width="2.500" stroke-linejoin="round"/></svg><span><b>2.</b> Touchez un sujet</span></li>
@@ -51,6 +53,21 @@
       <div class="corps-fiche" id="corps-fiche"></div>
     </section>
   </div>
+  <section class="pres" id="pres" aria-label="Près de moi" hidden>
+    <div id="pres-carte"></div>
+    <div id="pres-gauche">
+      <div class="pres-tete">
+        <div class="pres-marque"><a class="marque" href="#accueil" aria-label="La municipalité, accueil"><svg viewBox="0 0 40 32" width="36" height="29" aria-hidden="true"><path d="M20 19 37 25 20 31 3 25Z" fill="#D2502B"/><path d="M20 13.5 37 19.5 20 25.5 3 19.5Z" fill="#2468D8"/><path d="M20 8 37 14 20 20 3 14Z" fill="#F2B705"/><path d="M20 1.5 37 7.5 20 13.5 3 7.5Z" fill="#14805E"/></svg><span>La municipalité</span></a><a class="pres-retour" href="#accueil">Accueil</a><button type="button" class="bouton" data-act="confort" aria-label="Affichage : taille du texte, contraste, animations">Aa</button></div>
+        <form id="pres-form" autocomplete="off"><label class="lecteur" for="pres-champ">Votre ville ou votre code postal</label><div class="pres-barre"><span id="pres-loupe"></span><input id="pres-champ" type="text" placeholder="Ville ou code postal" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="submit">Chercher</button></div><ul id="pres-propositions" hidden></ul></form>
+        <button type="button" id="pres-ici" data-pres="ici">Utiliser ma position</button><p id="pres-avis" role="alert" hidden></p>
+        <nav class="pres-portes" aria-label="Deux façons de chercher"><a href="#pres-de-moi" aria-current="page">Près de moi</a><a href="#accueil">Comprendre</a></nav>
+      </div>
+      <div id="pres-liste"></div>
+    </div>
+    <div id="pres-sortes" role="group" aria-label="Lieux à montrer"></div>
+    <aside id="pres-fiche" aria-label="Détails du lieu" hidden></aside>
+    <div class="pres-outils"><button type="button" class="bouton" data-pres="quebec">Tout le Québec</button><span><button type="button" data-zoomer="1" aria-label="Zoomer">+</button><button type="button" data-zoomer="-1" aria-label="Dézoomer">−</button></span></div>
+  </section>
   <div class="page" id="page" hidden></div>
 </main>
 
@@ -93,6 +110,7 @@
 <script src="interface/fiche.js"></script>
 <script src="interface/pages.js"></script>
 <script src="interface/recherche.js"></script>
+<script src="pres/pres.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

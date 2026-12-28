@@ -43,5 +43,5 @@ const ouvrirRecherche = () => { if (dialogue.open) return; dialogue.showModal();
 champ.addEventListener('input', majRecherche);
 champ.addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); choisir(rang+(e.key === 'ArrowDown' ? 1 : -1)); } if (e.key === 'Enter') { e.preventDefault(); resultats.querySelectorAll('[role=option]')[Math.max(0, rang)]?.click(); } });
 dialogue.addEventListener('click', e => { if (e.target === dialogue) dialogue.close(); });
-return { ouvrir: ouvrirRecherche, dialogue };
+return { ouvrir: ouvrirRecherche, dialogue, chercher, simple };
 })();

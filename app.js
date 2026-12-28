@@ -1,14 +1,14 @@
-/* L'application : adresses et gestes. Trois écrans : l'accueil (les étages), une carte, une page.
-   Adresses : #finance (la carte), #finance-2 (une ligne), #finance-liste, #finance-carte, #f-budget (un sujet), #consulter, #sources. Tout le reste mène à l'accueil.
+/* L'application : adresses et gestes. Quatre écrans : l'accueil (les étages), une carte, une page, et « Près de moi ».
+   Adresses : #finance (la carte), #finance-2 (une ligne), #finance-liste, #finance-carte, #f-budget (un sujet), #consulter, #sources, #pres-de-moi. Tout le reste mène à l'accueil.
    Au téléphone, #finance montre la liste des sujets, et #finance-carte la carte. Sur un écran plus grand, les deux montrent la carte. */
 (() => {
-const { COUCHES, parCouche, N, ref, cleDe } = Registre, $ = id => document.getElementById(id), scene = $('scene'), fiche = $('fiche'), ECRANS = { accueil: $('accueil'), plan: $('plan'), page: $('page') };
+const { COUCHES, parCouche, N, ref, cleDe } = Registre, $ = id => document.getElementById(id), scene = $('scene'), fiche = $('fiche'), ECRANS = { accueil: $('accueil'), plan: $('plan'), page: $('page'), pres: $('pres') };
 let carte = null, premiere = true, surCarte = false;             /* carte : celle qui est affichée. surCarte : au téléphone, on a choisi de voir la carte */
 const aller = h => { location.hash = h; };
 
 function lireAdresse() {
   let h; try { h = decodeURIComponent(location.hash.slice(1)); } catch { h = ''; }
-  if (Object.hasOwn(Pages, h)) return { page: h };
+  if (Object.hasOwn(Pages, h)) return { page: h }; const p = /^pres-de-moi(?:\/([a-z]+-\d+))?$/.exec(h); if (p) return { pres: p[1] || true };
   if (h === 'l-discrimination') h = 'd-discrimination'; const k = cleDe(h.replace(/^carte-/, '')); if (k) return { C: parCouche[k[0]], k };      /* anciennes adresses */
   const [, cle, n, mode] = /^([a-z]+)(?:-(\d)|-(liste|carte))?$/.exec(h) || [], C = COUCHES.find(q => q.cle === cle); return C && (!n || C.lignes[n-1]) ? { C, i: n && n-1, liste: !n && (mode === 'liste' || !mode && UI.petit()) } : {};
 }
@@ -19,7 +19,7 @@ function marger() {
   scene.classList.toggle('serre', w-m.r < 1150 || h < 720); scene.style.setProperty('--libre', m.r+'px'); Carte.marger(m);
 }
 function aiguiller() {
-  const { page, C, k, i, liste } = lireAdresse(), ecran = page ? 'page' : C ? 'plan' : 'accueil'; if (location.hash === '#contenu') return; if (Recherche.dialogue.open) Recherche.dialogue.close();
+  const { page, pres, C, k, i, liste } = lireAdresse(), ecran = page ? 'page' : pres ? 'pres' : C ? 'plan' : 'accueil'; if (location.hash === '#contenu') return; if (Recherche.dialogue.open) Recherche.dialogue.close();
   Etages.finir(); const deja = !ECRANS.plan.hidden, part = C && !premiere && !ECRANS.accueil.hidden && !UI.calme() && !UI.etroit(), retour = ecran === 'accueil' && deja && carte && !UI.calme() && !UI.etroit() && [carte.id, Carte.ecran()], haut = $('contenu').getBoundingClientRect().top;      /* de l'immeuble à la carte, et retour */
   for (const [nom, e] of Object.entries(ECRANS)) e.hidden = nom !== ecran && !(part && nom === 'accueil');
   document.body.dataset.ecran = ecran; if (retour) Etages.revenir(...retour);
@@ -27,6 +27,7 @@ function aiguiller() {
   document.body.classList.toggle('fiche-ouverte', sujet || !!liste && !petit); document.body.classList.toggle('plein', !!C && petit && !surCarte); if (!C) Fiche.oublier(); let titre = '', cible = $('accueil').querySelector('h1');
   if (!C) Fiche.fermer(true);
   if (page) { const [t, f] = Pages[page]; titre = t; ECRANS.page.innerHTML = `<div class="feuille">${f()}</div>`; ECRANS.page.scrollTop = 0; cible = ECRANS.page.querySelector('h1'); }
+  if (pres) { titre = 'Près de moi'; cible = Pres.montrer(pres) || cible; }
   if (C) {
     if (carte !== C) { carte = C; scene.className = 'scene '+C.id; const n = C.stations.filter(s => s.definition).length; $('tete').innerHTML = `<a class="retour" href="#accueil">Accueil</a><h1 tabindex="-1">${C.nom}</h1><p class="aide">Touchez un rond pour lire la réponse. Zoomez pour voir plus de noms.${n < C.stations.length ? ' En pointillé : les sujets à venir.' : ''}</p>${C.id === 'S' ? '<a class="bouton" href="#consulter">Où consulter ?</a>' : ''}<a class="bouton bascule"></a>`; }
     const b = $('tete').querySelector('.bascule'), versCarte = petit && !surCarte; b.href = `#${C.cle}${versCarte ? '-carte' : petit ? '' : '-liste'}`; b.textContent = versCarte ? 'Voir la carte' : 'Voir la liste';
@@ -35,7 +36,7 @@ function aiguiller() {
     if (part) { const d = $('contenu').getBoundingClientRect().top-haut, a = ECRANS.accueil.style; if (d) { a.top = -d+'px'; a.clipPath = `inset(${d}px 0 0)`; }      /* le menu apparaît au téléphone : l'immeuble ne bouge pas */
       scene.classList.add('attend'); Etages.partir(C.id, Carte.ecran(), () => { a.top = a.clipPath = ''; ECRANS.accueil.hidden = !ECRANS.plan.hidden; scene.classList.remove('attend'); }); }
   }
-  const onglet = C ? '#'+C.cle : page ? '' : '#accueil'; for (const a of $('onglets').children) { if (a.hash === onglet) { a.setAttribute('aria-current', 'page'); $('onglets').scrollLeft = a.offsetLeft-60; } else a.removeAttribute('aria-current'); }
+  const onglet = C ? '#'+C.cle : page ? '' : pres ? '#pres-de-moi' : '#accueil'; for (const a of $('onglets').children) { if (a.hash === onglet) { a.setAttribute('aria-current', 'page'); $('onglets').scrollLeft = a.offsetLeft-60; } else a.removeAttribute('aria-current'); }
   document.title = titre ? `${titre} · La municipalité` : 'La municipalité'; if (!premiere) cible.focus({ preventScroll: true }); premiere = false;
 }
 const fermer = () => aller(['#'+carte.cle, '#'+carte.cle+'-carte'].includes(location.hash) ? 'accueil' : carte.cle+(surCarte ? '-carte' : ''));      /* la fiche d'abord, puis la carte */
@@ -55,7 +56,7 @@ addEventListener('keydown', e => {
   else if (e.key === 'Escape') fermer(); else if (e.key === '+' || e.key === '=') Carte.zoomer(1.3); else if (e.key === '-') Carte.zoomer(1/1.3); else if (e.key === '0') Carte.recentrer();
 });
 Object.assign(Carte.sur, { route: (c, i) => aller(parCouche[c].cle+'-'+(i+1)), fond() { if (Fiche.ouverte) fermer(); }, sortir: () => aller('accueil'), camera() { $('recentrer').disabled = !Carte.libre; } });
-$('onglets').innerHTML = `<a href="#accueil">Accueil</a>${COUCHES.map(C => `<a class="${C.id}" href="#${C.cle}"><i>${UI.signe(C.id)}</i>${C.nom}</a>`).join('')}`;
+$('onglets').innerHTML = `<a href="#accueil">Accueil</a><a href="#pres-de-moi">Près de moi</a>${COUCHES.map(C => `<a class="${C.id}" href="#${C.cle}"><i>${UI.signe(C.id)}</i>${C.nom}</a>`).join('')}`;
 $('cas').innerHTML = RESEAU.situations.map(([t, k]) => `<li><a href="#${ref(k)}">${UI.embleme(k[0])}${UI.esc(t)}</a></li>`).join('');
 Etages.peindre($('tour'), $('etages')); matchMedia('(max-width: 760px)').addEventListener('change', aiguiller); addEventListener('resize', () => { if (!ECRANS.plan.hidden) marger(); }); aiguiller(); addEventListener('hashchange', aiguiller);
 })();

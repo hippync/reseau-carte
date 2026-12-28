@@ -32,6 +32,10 @@ Les **170 sujets** sont écrits et montrent leurs sources, avec la date de véri
 
 On peut aussi écrire sa question comme on la dirait : « j’ai perdu mon job », « mon loyer augmente ».
 
+### Près de moi (version 2, en préparation)
+
+Écrivez votre ville ou votre code postal. Une carte montre votre CLSC, les urgences les plus proches et les services pour les 12 à 25 ans. Les adresses viennent des fichiers officiels du Québec.
+
 <div align="center">
 <img src="docs/images/carte.webp" width="860" alt="La carte Éducation : six lignes de couleur. Cinq stations ont un plus gros point et un nom en gras.">
 </div>
@@ -57,7 +61,7 @@ Cinq par carte. Elles ont un plus gros point et un nom en gras. Leur fiche est p
 - **Simple à lire** : phrases courtes, et les mots difficiles sont expliqués sur place.
 - **Réglable** : texte plus grand, contraste plus fort, sans animation.
 - **Accessible** : tout se fait aussi au clavier.
-- **Privé** : pas de compte, pas de publicité, pas de suivi. Vos réglages restent dans votre navigateur.
+- **Privé** : pas de compte, pas de publicité, pas de suivi. Vos réglages restent dans votre navigateur. Sur « Près de moi », le fond de carte vient d’OpenFreeMap : ce serveur voit la région affichée.
 
 ## À savoir
 
@@ -74,5 +78,7 @@ node outils/verifier.mjs
 ```
 
 Le [guide de contribution](docs/guide.md) explique comment écrire une fiche, placer une station et respecter les règles de contenu.
+
+Carte géographique : [MapLibre GL JS](pres/maplibre/LICENCE.txt) (BSD), fond [OpenFreeMap](https://openfreemap.org) et © [OpenStreetMap](https://www.openstreetmap.org/copyright). Lieux et codes postaux : Données Québec, [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr).
 
 Polices : [Overpass](polices/LICENCE-overpass.txt) et [Inter](polices/LICENCE.txt), sous licence SIL Open Font License 1.1.
