@@ -27,6 +27,8 @@ L’accueil répond à trois besoins, un bloc par besoin :
 
 Sur un ordinateur, tout tient sans défiler. Sous 1240 pixels de large, l’immeuble disparaît et les situations deviennent une liste. Au téléphone, les blocs se suivent dans cet ordre.
 
+Le retour à l’accueil est le même partout : le logo et « Accueil » dans le menu, ou le bouton « ‹ Accueil » quand l’écran est trop étroit pour le menu complet. On retrouve l’accueil où on l’avait laissé.
+
 Avant d’ajouter une page, un bouton ou un réglage, se demander s’il tient dans ces trois gestes.
 
 ## Règles de contenu
@@ -118,7 +120,7 @@ Les écoles en prison ou dans un hôpital, l’enseignement à distance et les b
 | `carte/dessin.js`, `carte/etages.js` | Les formes en relief, puis l’immeuble de l’accueil. Ses planchers viennent de `champ.js` : modifier une carte change son étage. |
 | `carte/champ.js`, `carte/carte.js` | Le dessin d’une carte et le placement des noms, puis la caméra. |
 | `interface/` | La fiche, les pages « Où consulter ? » et « Sources », les schémas, la recherche, le confort de lecture. |
-| `pres/` | L’écran « Près de moi ». `pres.js` : la recherche, la liste et le détail d’un lieu. `carte.js` : la carte géographique. `ville.js` : la petite ville dessinée de l’accueil. `maplibre/` : la bibliothèque de carte, chargée seulement sur cet écran. |
+| `pres/` | L’écran « Près de moi ». `pres.js` : la recherche, la liste et le détail d’un lieu. `carte.js` : la carte géographique. `ville.js` : la petite ville dessinée de l’accueil, qui s’agrandit pour devenir la carte. `maplibre/` : la bibliothèque de carte, chargée seulement sur cet écran. |
 | `donnees/pres/` | Les lieux, les territoires, les villes et les codes postaux. Fichiers produits par `outils/lieux.mjs` : ne pas les modifier à la main. |
 | `app.js` | Les adresses et les gestes. |
 | `outils/verifier.mjs` | La vérification du contenu et des lieux. |

@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="pres/pres.css">
 </head>
-<body>
+<body class="debut">
 <a class="saut" href="#contenu" data-saut>Aller au contenu</a>
 
 <header class="entete">
@@ -61,10 +61,9 @@
     <div id="pres-carte"></div>
     <div id="pres-gauche">
       <div class="pres-tete">
-        <div class="pres-marque"><a class="marque" href="#accueil" aria-label="La municipalité, accueil"><svg viewBox="0 0 40 32" width="36" height="29" aria-hidden="true"><path d="M20 19 37 25 20 31 3 25Z" fill="#D2502B"/><path d="M20 13.5 37 19.5 20 25.5 3 19.5Z" fill="#2468D8"/><path d="M20 8 37 14 20 20 3 14Z" fill="#F2B705"/><path d="M20 1.5 37 7.5 20 13.5 3 7.5Z" fill="#14805E"/></svg><span>La municipalité</span></a><a class="pres-retour" href="#accueil">Accueil</a><button type="button" class="bouton" data-act="confort" aria-label="Affichage : taille du texte, contraste, animations">Aa</button></div>
-        <form id="pres-form" autocomplete="off"><label class="lecteur" for="pres-champ">Votre ville ou votre code postal</label><div class="pres-barre"><span id="pres-loupe"></span><input id="pres-champ" type="text" placeholder="Ville ou code postal" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="submit">Chercher</button></div><ul id="pres-propositions" hidden></ul></form>
+        <a class="retour" href="#accueil">Accueil</a>
+        <form id="pres-form" autocomplete="off"><label class="lecteur" for="pres-champ">Votre ville ou votre code postal</label><div class="pres-barre"><span id="pres-loupe"></span><input id="pres-champ" type="text" placeholder="Ville ou code postal" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="submit"><span>Trouver</span></button></div><ul id="pres-propositions" hidden></ul></form>
         <button type="button" id="pres-ici" data-pres="ici">Utiliser ma position</button><p id="pres-avis" role="alert" hidden></p>
-        <nav class="pres-portes" aria-label="Deux façons de chercher"><a href="#pres-de-moi" aria-current="page">Près de moi</a><a href="#accueil">Comprendre</a></nav>
       </div>
       <div id="pres-liste"></div>
     </div>

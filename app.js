@@ -3,7 +3,7 @@
    Au téléphone, #finance montre la liste des sujets, et #finance-carte la carte. Sur un écran plus grand, les deux montrent la carte. */
 (() => {
 const { COUCHES, parCouche, N, ref, cleDe } = Registre, $ = id => document.getElementById(id), scene = $('scene'), fiche = $('fiche'), ECRANS = { accueil: $('accueil'), plan: $('plan'), page: $('page'), pres: $('pres') };
-let carte = null, premiere = true, surCarte = false;             /* carte : celle qui est affichée. surCarte : au téléphone, on a choisi de voir la carte */
+let carte = null, premiere = true, surCarte = false, defile = 0;             /* carte : celle qui est affichée. surCarte : au téléphone, on a choisi de voir la carte. defile : où en était l'accueil quand on l'a quitté */
 const aller = h => { location.hash = h; };
 
 function lireAdresse() {
@@ -20,9 +20,10 @@ function marger() {
 }
 function aiguiller() {
   const { page, pres, C, k, i, liste } = lireAdresse(), ecran = page ? 'page' : pres ? 'pres' : C ? 'plan' : 'accueil'; if (location.hash === '#contenu') return; if (Recherche.dialogue.open) Recherche.dialogue.close();
-  Etages.finir(); const deja = !ECRANS.plan.hidden, part = C && !premiere && !ECRANS.accueil.hidden && !UI.calme() && !UI.etroit(), retour = ecran === 'accueil' && deja && carte && !UI.calme() && !UI.etroit() && [carte.id, Carte.ecran()], haut = $('contenu').getBoundingClientRect().top;      /* de l'immeuble à la carte, et retour */
-  for (const [nom, e] of Object.entries(ECRANS)) e.hidden = nom !== ecran && !(part && nom === 'accueil');
-  document.body.dataset.ecran = ecran; if (retour) Etages.revenir(...retour);
+  Etages.finir(); Ville.finir(); const avant = document.body.dataset.ecran, plonge = !premiere && !UI.calme() && (avant === 'accueil' && ecran === 'pres' || avant === 'pres' && ecran === 'accueil'); if (!ECRANS.accueil.hidden) defile = ECRANS.accueil.scrollTop;      /* de la petite ville à la carte, et retour */
+  const deja = !ECRANS.plan.hidden, part = C && !premiere && !ECRANS.accueil.hidden && !UI.calme() && !UI.etroit(), retour = ecran === 'accueil' && deja && carte && !UI.calme() && !UI.etroit() && [carte.id, Carte.ecran()], haut = $('contenu').getBoundingClientRect().top;      /* de l'immeuble à la carte, et retour */
+  for (const [nom, e] of Object.entries(ECRANS)) e.hidden = nom !== ecran && !(part && nom === 'accueil') && !(plonge && nom === avant);
+  document.body.dataset.ecran = ecran; if (ecran === 'accueil') ECRANS.accueil.scrollTop = defile; if (retour) Etages.revenir(...retour);
   const petit = UI.petit(), sujet = !!C && !!(k || i !== undefined); if (!sujet) surCarte = !!C && petit && !liste;
   document.body.classList.toggle('fiche-ouverte', sujet || !!liste && !petit); document.body.classList.toggle('plein', !!C && petit && !surCarte); if (!C) Fiche.oublier(); let titre = '', cible = $('accueil').querySelector('h1');
   if (!C) Fiche.fermer(true);
@@ -37,6 +38,7 @@ function aiguiller() {
       scene.classList.add('attend'); Etages.partir(C.id, Carte.ecran(), () => { a.top = a.clipPath = ''; ECRANS.accueil.hidden = !ECRANS.plan.hidden; scene.classList.remove('attend'); }); }
   }
   const onglet = C ? '#'+C.cle : page ? '' : pres ? '#pres-de-moi' : '#accueil'; for (const a of $('onglets').children) { if (a.hash === onglet) { a.setAttribute('aria-current', 'page'); $('onglets').scrollLeft = a.offsetLeft-60; } else a.removeAttribute('aria-current'); }
+  if (plonge) { const cacher = () => { ECRANS[avant].hidden = true; }; if (Math.abs($('contenu').getBoundingClientRect().top-haut) < 1) Ville.plonger(ecran === 'pres', ECRANS.pres, cacher); else cacher(); }
   document.title = titre ? `${titre} · La municipalité` : 'La municipalité'; if (!premiere) cible.focus({ preventScroll: true }); premiere = false;
 }
 const fermer = () => aller(['#'+carte.cle, '#'+carte.cle+'-carte'].includes(location.hash) ? 'accueil' : carte.cle+(surCarte ? '-carte' : ''));      /* la fiche d'abord, puis la carte */
@@ -58,5 +60,5 @@ addEventListener('keydown', e => {
 Object.assign(Carte.sur, { route: (c, i) => aller(parCouche[c].cle+'-'+(i+1)), fond() { if (Fiche.ouverte) fermer(); }, sortir: () => aller('accueil'), camera() { $('recentrer').disabled = !Carte.libre; } });
 $('onglets').innerHTML = `<a href="#accueil">Accueil</a><a href="#pres-de-moi">Près de moi</a>${COUCHES.map(C => `<a class="${C.id}" href="#${C.cle}"><i>${UI.signe(C.id)}</i>${C.nom}</a>`).join('')}`;
 $('cas').innerHTML = RESEAU.situations.map(([t, k]) => `<li><a href="#${ref(k)}">${UI.embleme(k[0])}${UI.esc(t)}</a></li>`).join('');
-Etages.peindre($('tour'), $('etages')); matchMedia('(max-width: 760px)').addEventListener('change', aiguiller); addEventListener('resize', () => { if (!ECRANS.plan.hidden) marger(); }); aiguiller(); addEventListener('hashchange', aiguiller);
+Etages.peindre($('tour'), $('etages')); matchMedia('(max-width: 760px)').addEventListener('change', aiguiller); addEventListener('resize', () => { if (!ECRANS.plan.hidden) marger(); }); aiguiller(); addEventListener('hashchange', aiguiller); setTimeout(() => document.body.classList.remove('debut'), 1200);
 })();

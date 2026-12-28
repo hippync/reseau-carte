@@ -3,7 +3,7 @@
 window.PRES = { codes: {} };
 const Pres = (() => {
 const { ref, N, parCouche } = Registre, { esc, NET, jour, embleme, petit } = UI, { simple } = Recherche, $ = id => document.getElementById(id), ecran = $('pres');
-const VERSION = '2', DQ = 'https://www.donneesquebec.ca/recherche/dataset/';
+const VERSION = '3', DQ = 'https://www.donneesquebec.ca/recherche/dataset/';
 /* Deux thèmes, jamais mélangés sur la carte. teinte : la zone et son bord. */
 const THEMES = {
   sante: { c: 'S', adresse: '#pres-de-moi', fichiers: ['sante'], teinte: ['#2468D8', '#1A54B5'], source: ['installations de santé, ministère de la Santé', DQ+'fichiers-cartographiques-m02-des-installations-et-etablissements'], accueil: 'Vous verrez votre CLSC et les services les plus proches.' },
@@ -47,7 +47,7 @@ async function charger(t = theme) {
   await (carte ||= ouvrirCarte());
 }
 async function ouvrirCarte() {
-  let ok = false; try { await Promise.all([feuille('pres/maplibre/maplibre-gl.css'), script('pres/maplibre/maplibre-gl.js')]); await script('pres/carte.js'); ok = CartePres.monter($('pres-carte'), SORTES); } catch { /* pas de carte : la liste suffit */ }
+  let ok = false; try { await Promise.all([feuille('pres/maplibre/maplibre-gl.css'), script('pres/maplibre/maplibre-gl.js')]); await script('pres/carte.js'); await Ville.vol(); ok = CartePres.monter($('pres-carte'), SORTES); } catch { /* pas de carte : la liste suffit */ }
   ecran.classList.toggle('sans-carte', !ok); if (ok) CartePres.sur.choisir = l => { location.hash = 'pres-de-moi/'+l.cle; };
 }
 
@@ -138,30 +138,39 @@ function detail(l) {
   <h3>Pour comprendre</h3><ul class="liens">${[...s.fiches, ...(l.marques.includes('p') && /aire$/.test(l.type) ? ['E:ecole-publique-ou-privee'] : [])].filter(k => N[k]).map(k => `<li><a href="#${ref(k)}">${esc(N[k].nom)}<span>Lire la fiche</span></a></li>`).join('')}</ul>
   <p class="second petit">Source : ${lien(T.source[1], T.source[0])}, ${jour(PRES[theme].maj)}.</p>`;
 }
+/* Un contenu qui vient de changer entre en bougeant. Le même contenu, repeint, ne bouge pas. */
+const entrer = e => { e.classList.remove('entre'); e.getBoundingClientRect(); e.classList.add('entre'); }; let part = 0;
+function fermerFiche(net) { const f = $('pres-fiche'), cacher = () => { clearTimeout(part); part = 0; f.hidden = true; f.inert = false; f.innerHTML = f.dataset.vue = ''; f.classList.remove('sort', 'entre'); }; if (net || UI.calme()) cacher(); else if (!f.hidden && !part) { f.classList.add('sort'); f.inert = true; part = setTimeout(cacher, 220); } }
 function peindre() {
   const T = THEMES[theme], blocs = depart ? AUTOUR[theme]() : [], liste = $('pres-liste'), fiche = $('pres-fiche'), haut = liste.scrollTop; ecran.classList.toggle('choisi', !!choix); ecran.classList.toggle('situe', !!depart);
   liste.innerHTML = depart ? `${themes()}<h2 tabindex="-1">Près ${esc(depart.sorte === 'position' ? 'de vous' : de(depart.nom))}</h2>${blocs.map((b, i) => `<h3>${b.titre}</h3>${b.html || ''}${b.lieux.length ? `<ul class="lieux">${b.lieux.map(ligne).join('')}</ul>` : ''}${b.note ? `<p class="second petit">${esc(b.note)}</p>` : ''}${b.plus ? plus(b.plus, i) : ''}`).join('') || '<p>Choisissez au moins une sorte de lieu.</p>'}${theme === 'sante' ? '<p class="second petit">Danger immédiat : <b>911</b>. Un doute sur votre santé : <b>811</b>.</p>' : ''}` : ACCUEIL();
-  if (choix) liste.scrollTop = haut; fiche.hidden = !choix; fiche.innerHTML = choix ? detail(choix) : ''; fiche.scrollTop = 0;
+  const cle = theme+(depart ? depart.nom+depart.lon : 'q'), neuve = liste.dataset.vue !== cle; liste.dataset.vue = cle; if (choix || !neuve) liste.scrollTop = haut; const vueFiche = choix ? choix.cle+cle : '', fraiche = choix && fiche.dataset.vue !== vueFiche, glisse = fraiche && (fiche.hidden || part);
+  if (!choix) fermerFiche(); else if (fraiche) { clearTimeout(part); part = 0; fiche.hidden = fiche.inert = false; fiche.classList.remove('sort', 'entre', 'change'); fiche.dataset.vue = vueFiche; fiche.innerHTML = detail(choix); fiche.scrollTop = 0; }
   if ($('pres-sortes').dataset.theme !== theme) { $('pres-sortes').dataset.theme = theme; $('pres-sortes').innerHTML = Object.entries(SORTES).filter(([, s]) => s.theme === theme).map(([t, s]) => `<button type="button" data-sorte="${t}" style="--c:${s.couleur};--t:${s.sur || '#fff'}"><i>${s.signe}</i>${s.pluriel}</button>`).join(''); }
   for (const b of $('pres-sortes').children) b.setAttribute('aria-pressed', montres.has(b.dataset.sorte));
-  if (typeof CartePres === 'undefined') return; marger();
+  if (typeof CartePres !== 'undefined') cadrer(blocs); if (neuve) entrer(liste); if (fraiche) { fiche.classList.toggle('change', !glisse); entrer(fiche); }      /* on mesure d'abord, on bouge ensuite */
+}
+function cadrer(blocs) {
+  marger(); const T = THEMES[theme];
   const autourDe = blocs.flatMap(b => b.lieux.map(q => q[0])), tous = lieux.filter(l => SORTES[l.type].theme === theme && montres.has(l.type) || l === choix).sort((a, b) => depart ? km(depart, a)-km(depart, b) : 0), scolaire = theme === 'education', miennes = depart && (scolaire ? centresDe(depart) : depart.clsc);
   const zones = miennes?.length === 1 && (scolaire ? montres.has('primaire') || montres.has('secondaire') : montres.has('clsc')) ? miennes : choix?.type === 'clsc' ? [choix.clsc] : [];
-  CartePres.montrer({ lieux: tous, choisi: choix?.cle, liste: autourDe.map(l => l.cle), zones, traces: scolaire ? PRES.tracesCentres : null, teinte: T.teinte, depart });
+  CartePres.montrer({ lieux: tous, choisi: choix?.cle, liste: autourDe.map(l => l.cle), zones, theme, traces: scolaire ? PRES.tracesCentres : null, teinte: T.teinte, depart });
   const vue = choix ? choix.cle : theme+(depart ? 'd'+depart.nom+[...montres] : 'q'); if (vue === cadre) return; cadre = vue; if (choix) CartePres.vers(choix.lon, choix.lat); else if (depart) CartePres.cadrer([[depart.lon, depart.lat], ...(petit() ? blocs.map(b => b.lieux[0]?.[0]).filter(Boolean).slice(0, 2) : autourDe.slice(0, 4)).filter((l, i) => !i || km(depart, l) < 60).map(l => [l.lon, l.lat])]); else CartePres.quebec();
 }
 function marger() {
-  if (typeof CartePres === 'undefined' || !CartePres.prete) return; const r = ecran.getBoundingClientRect(), g = $('pres-gauche').getBoundingClientRect(), f = $('pres-fiche'), v = f.getBoundingClientRect(), gauche = !f.hidden && v.left-r.left < 60, bas = (choix ? f : $('pres-liste')).getBoundingClientRect(), cote = bas.width < r.width*.7;
-  CartePres.taille(); CartePres.marger(petit() ? { top: 116, bottom: cote ? 0 : Math.max(0, r.bottom-bas.top), left: 0, right: cote ? bas.width : 0 } : { top: 70, bottom: 0, left: (gauche ? v : g).right-r.left, right: f.hidden || gauche ? 0 : r.right-v.left });
+  if (typeof CartePres === 'undefined' || !CartePres.prete) return; const r = ecran.getBoundingClientRect(), g = $('pres-gauche').getBoundingClientRect(), f = $('pres-fiche'), v = f.getBoundingClientRect(), gauche = !!choix && v.left-r.left < 60, bas = (choix ? f : $('pres-liste')).getBoundingClientRect(), cote = bas.width < r.width*.7;
+  CartePres.taille(); CartePres.marger(petit() ? { top: 116, bottom: cote ? 0 : Math.max(0, r.bottom-bas.top), left: 0, right: cote ? bas.width : 0 } : { top: 70, bottom: 0, left: (gauche ? v : g).right-r.left, right: !choix || gauche ? 0 : r.right-v.left });
 }
 /* app.js appelle ceci quand l'adresse est #pres-de-moi. Rend le titre de l'écran. */
 function montrer(cle) {
-  const [debut] = String(cle).split('-'); theme = THEMES[debut] ? debut : SORTES[debut]?.theme || 'sante'; choix = null; if (!THEMES[theme].pret) { $('pres-liste').innerHTML = depart ? themes()+'<p>Un instant…</p>' : ACCUEIL(); $('pres-fiche').hidden = true; ecran.classList.remove('choisi'); ecran.classList.add('charge'); }
+  const [debut] = String(cle).split('-'); theme = THEMES[debut] ? debut : SORTES[debut]?.theme || 'sante'; choix = null; if (!THEMES[theme].pret) { $('pres-liste').innerHTML = depart ? themes()+'<p>Un instant…</p>' : ACCUEIL(); $('pres-liste').dataset.vue = depart ? '' : theme+'q'; fermerFiche(true); ecran.classList.remove('choisi'); ecran.classList.add('charge'); }
   const voulu = theme; charger().then(() => { if (voulu !== theme) return; ecran.classList.remove('charge'); if (ecran.hidden) return; choix = parCle[cle] || null; if (choix) montres.add(choix.type);
-    peindre(); document.title = (choix ? choix.nom : 'Près de moi')+' · La municipalité'; if (choix) $('pres-fiche').querySelector('h2').focus({ preventScroll: true }); }, () => { if (voulu !== theme) return; ecran.classList.remove('charge'); $('pres-liste').innerHTML = themes()+'<h2 tabindex="-1">Ça n’a pas chargé</h2><p>Vérifiez votre connexion, puis réessayez.</p><button type="button" class="bouton" data-pres="recharger">Réessayer</button>'; });
+    peindre(); document.title = (choix ? choix.nom : 'Près de moi')+' · La municipalité'; if (choix) $('pres-fiche').querySelector('h2').focus({ preventScroll: true }); }, () => { if (voulu !== theme) return; ecran.classList.remove('charge'); $('pres-liste').dataset.vue = ''; $('pres-liste').innerHTML = themes()+'<h2 tabindex="-1">Ça n’a pas chargé</h2><p>Vérifiez votre connexion, puis réessayez.</p><button type="button" class="bouton" data-pres="recharger">Réessayer</button>'; });
   return $('pres-liste').querySelector('h2');
 }
 $('pres-liste').addEventListener('toggle', e => { const i = e.target.dataset.plus; if (i) ouverts[e.target.open ? 'add' : 'delete'](i); }, true);
+/* Viser un lieu de la liste le fait sauter sur la carte. */
+for (const g of ['pointerover', 'focusin']) $('pres-liste').addEventListener(g, e => { const a = e.target.closest('.lieux a'); if (a && !a.contains(e.relatedTarget) && (g === 'focusin' || e.pointerType === 'mouse') && typeof CartePres !== 'undefined') CartePres.signaler(a.hash.split('/')[1]); });
 champ.addEventListener('input', chercher); champ.addEventListener('focus', () => { champ.select(); charger().catch(() => {}); });
 $('pres-form').addEventListener('submit', async e => { e.preventDefault(); await chercher(); gestes[0]?.(); });
 ecran.addEventListener('click', e => { const b = e.target.closest('button'); if (!e.target.closest('#pres-form')) fermerListe(); if (!b) return; const d = b.dataset;
@@ -173,6 +182,6 @@ const venir = () => new Promise(ok => { addEventListener('hashchange', ok, { onc
 $('porte-form').addEventListener('submit', async e => { e.preventDefault(); const t = $('porte-champ').value.trim(); $('porte-champ').blur(); fermerListe(); await venir(); if (!t) return champ.focus(); champ.value = t; if (await chercher()) gestes[0]?.(); });
 $('porte-champ').addEventListener('focus', () => { Promise.all(['villes', 'territoires', ...THEMES[theme].fichiers].map(une)).catch(() => {}); }, { once: true });
 $('porte-ici').addEventListener('click', async () => { fermerListe(); await venir(); situer(); });
-Ville.peindre($('porte-ville'), SORTES); $('pres-loupe').innerHTML = LOUPE; $('pres-ici').insertAdjacentHTML('afterbegin', CIBLE);
+Ville.peindre($('porte-ville'), SORTES); $('pres-loupe').innerHTML = LOUPE; $('pres-form').querySelector('button').insertAdjacentHTML('beforeend', LOUPE); $('pres-ici').insertAdjacentHTML('afterbegin', CIBLE);
 return { montrer };
 })();
