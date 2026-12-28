@@ -28,7 +28,7 @@
 @media (min-width: 1181px) { .choisi #pres-sortes { max-width: calc(100% - 840px); } }
 
 /* Un onglet de plus dans l'en-tête : les pictogrammes laissent la place aux noms. */
-@media (min-width: 1366px) and (max-width: 1439px) { .onglets a { padding-inline: 12px; } } @media (min-width: 901px) and (max-width: 1365px) { .onglets i { display: none; } .onglets a { padding-inline: 11px; } } @media (min-width: 761px) and (max-width: 900px) { .onglets a:first-child { display: none; } .onglets a { padding-inline: 4px; } }
+@media (min-width: 1366px) and (max-width: 1439px) { .entete { gap: 14px; } .onglets a { padding-inline: 12px; } } @media (min-width: 901px) and (max-width: 1365px) { .onglets i { display: none; } .onglets a { padding-inline: 11px; } } @media (min-width: 761px) and (max-width: 900px) { .onglets a:first-child { display: none; } .onglets a { padding-inline: 4px; } }
 
 /* Mouvements. L'écran s'ouvre depuis la petite ville de l'accueil (ville.js). Ses panneaux arrivent de leur bord, un contenu nouveau monte, un lieu pousse sur la carte (carte.js). */
 .pres { --vif: cubic-bezier(.2, .8, .3, 1); } .plonge { z-index: 6; will-change: clip-path; } .plongee { z-index: 9; transform-origin: center; will-change: transform, opacity; pointer-events: none; } .ville.plongee { position: absolute; overflow: visible; background: none; min-height: 0; } .ville.plongee span { animation: none; } .ville.plongee > svg { stroke: none; } .quitte { pointer-events: none; } .quitte > :is(#pres-gauche, #pres-sortes, #pres-fiche, .pres-outils) { opacity: 0; transition: opacity .16s; }

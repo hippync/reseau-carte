@@ -123,6 +123,7 @@ Les écoles en prison ou dans un hôpital, l’enseignement à distance et les b
 | `pres/` | L’écran « Près de moi ». `pres.js` : la recherche, la liste et le détail d’un lieu. `carte.js` : la carte géographique. `ville.js` : la petite ville dessinée de l’accueil, qui s’agrandit pour devenir la carte. `maplibre/` : la bibliothèque de carte, chargée seulement sur cet écran. |
 | `donnees/pres/` | Les lieux, les territoires, les villes et les codes postaux. Fichiers produits par `outils/lieux.mjs` : ne pas les modifier à la main. |
 | `app.js` | Les adresses et les gestes. |
+| `icone.svg`, `icone-48.png`, `icone-180.png` | L’icône de l’onglet et de l’écran d’accueil du téléphone. Le logo est un Q pour Québec et une épingle de carte pour repère ; ses cinq couleurs sont celles des thèmes. |
 | `outils/verifier.mjs` | La vérification du contenu et des lieux. |
 | `outils/lieux.mjs` | La mise à jour des lieux de « Près de moi ». `outils/ecoles.mjs` : la partie sur les écoles. |
 | `finance/`, `sante/` | Redirections des anciennes adresses. |

@@ -1,4 +1,4 @@
-/* La municipalité : un accueil (la vue éclatée), cinq cartes et leurs fiches, deux pages.
+/* Québec en repères : un accueil (la vue éclatée), cinq cartes et leurs fiches, deux pages.
    Les couleurs des cartes viennent de donnees/couches.js : --c aplat, --p fond pâle, --t texte posé sur --c. */
 @font-face { font-family: Overpass; src: url(polices/overpass-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: Inter; src: url(polices/inter-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
@@ -183,7 +183,7 @@ dialog { opacity: 0; transform: translateY(-14px) scale(.94); transform-origin: 
   .mode { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; } .mode li { flex-direction: column; gap: 4px; text-align: center; white-space: normal; } .mode svg { width: 44px; } .mode b { display: block; }
 }
 @media (max-width: 760px) {
-  .entete { height: auto; flex-wrap: wrap; gap: 0; padding: 0 12px; } .marque { height: 54px; gap: 7px; font-size: 16px; } .marque svg { width: 32px; height: 26px; } .marque span { display: block; } .entete .bouton { padding-inline: 9px; gap: 5px; font-size: 14px; } .entete .bouton svg { width: 18px; height: 18px; } .confort + .chercher { margin-left: 8px; padding-inline: 9px; } :is([data-ecran=accueil], [data-ecran=pres]) .chercher { display: none; }
+  .entete { height: auto; flex-wrap: wrap; gap: 0; padding: 0 12px; } .marque { height: 54px; gap: 7px; font-size: 16px; } .marque svg { width: 30px; height: 30px; } .marque span { display: block; } .entete .bouton { padding-inline: 9px; gap: 5px; font-size: 14px; } .entete .bouton svg { width: 18px; height: 18px; } .confort + .chercher { margin-left: 8px; padding-inline: 9px; } :is([data-ecran=accueil], [data-ecran=pres]) .chercher { display: none; }
   /* L'accueil : une colonne. */
   .accueil { display: flex; flex-direction: column; gap: 22px; padding: 16px 16px 22px; } .accueil > * { flex: none; } .intro h1 { font-size: clamp(20px, 6.8vw, 30px); } .intro p { font-size: 16px; }
   .comprendre, :root.grand .comprendre { padding: 0; background: none; } .accueil :is(h2, .comprendre h2) { font-size: 21px; } .etages a { min-height: 60px; } .urgence { display: block; line-height: 1.9; } .urgence span { margin-right: 14px; } .urgence small { display: block; margin: 0; }
@@ -204,7 +204,7 @@ dialog { opacity: 0; transform: translateY(-14px) scale(.94); transform-origin: 
   .entete { flex-wrap: nowrap; } .onglets { order: 0; flex: 1; margin: 0 6px; height: 54px; } .onglets i, .aide { display: none; } .onglets a { padding-inline: 8px; } [data-ecran]:not([data-ecran=accueil]) .marque span { display: none; }
   .tete { padding-block: 4px; } .tete [href="#consulter"] { order: 0; flex: none; } .zoom button { height: 44px; } .fiche { height: calc(100% - 24px); }
 }
-@media (max-width: 379px) { .demande { padding-inline: 14px; font-size: 17px; } .tete h1 { font-size: 20px; } .tete .bouton { padding-inline: 10px; } .entete .chercher svg { display: none; } } @media (max-width: 339px) { .marque span { display: none; } }
+@media (max-width: 379px) { .demande { padding-inline: 14px; font-size: 17px; } .tete h1 { font-size: 20px; } .tete .bouton { padding-inline: 10px; } .marque { font-size: 15px; gap: 6px; } .entete .bouton { font-size: 13.5px; padding-inline: 8px; } } @media (max-width: 430px) { .entete .chercher svg { display: none; } } @media (max-width: 359px) { .marque span { display: none; } }      /* le nom et les deux boutons tiennent sur une rangée */
 @media (max-width: 640px) { #recherche { margin: 0; width: 100vw; max-width: none; height: 100dvh; max-height: none; border-radius: 0; } }
 /* L'appareil demande moins de mouvement : rien ne se déplace, un fondu dit seulement que l'écran a changé. « Sans animation », choisi ici, retire aussi le fondu. */
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after, ::backdrop { transition: none !important; animation: none !important; } html:not(.calme) :is(.accueil, .plan, .page, .pres, .corps-fiche > *, .fondu > :is(#dessin, #etiquettes, .tete)) { animation: paraitre .35s both !important; } } .calme *, .calme ::before, .calme ::after, .calme ::backdrop { transition: none !important; animation: none !important; }

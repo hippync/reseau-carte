@@ -39,7 +39,7 @@ function aiguiller() {
   }
   const lieu = () => ORDRE.indexOf([...liens()].find(a => a.hasAttribute('aria-current'))?.hash || '#'), venu = lieu(), onglet = C ? '#'+C.cle : page ? '' : pres ? '#pres-de-moi' : '#accueil'; for (const a of liens()) { if (a.hash === onglet) { a.setAttribute('aria-current', 'page'); $('onglets').scrollLeft = a.offsetLeft-60; } else a.removeAttribute('aria-current'); } souligner(true);
   if (passe && !part && !retour) { const decale = haut-$('contenu').getBoundingClientRect().top, cacher = () => { ECRANS[avant].hidden = true; }; if (!plonge || Math.abs(decale) >= 1 || !Ville.plonger(ecran === 'pres', ECRANS.pres, cacher)) passer(ECRANS[avant], ECRANS[ecran], lieu() < venu ? -1 : 1, decale, cacher); }
-  document.title = titre ? `${titre} · La municipalité` : 'La municipalité'; if (!premiere) cible.focus({ preventScroll: true }); premiere = false;
+  document.title = titre ? `${titre} · Québec en repères` : 'Québec en repères'; if (!premiere) cible.focus({ preventScroll: true }); premiere = false;
 }
 /* D'un écran à l'autre : le nouveau recouvre l'ancien, dans le sens du menu. Vers un onglet plus à droite, il vient de la droite. */
 let finPassage = null; const finirPassage = () => finPassage?.(), ORDRE = ['#accueil', '#pres-de-moi', ...COUCHES.map(C => '#'+C.cle), '#'], liens = () => $('onglets').querySelectorAll('a');

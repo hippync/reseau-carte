@@ -1,6 +1,8 @@
 <div align="center">
 
-# La municipalité
+<img src="icone.svg" width="84" alt="">
+
+# Québec en repères
 
 **Comprendre la vie au Québec, une station à la fois.**
 
