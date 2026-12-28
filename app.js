@@ -8,7 +8,7 @@ const aller = h => { location.hash = h; };
 
 function lireAdresse() {
   let h; try { h = decodeURIComponent(location.hash.slice(1)); } catch { h = ''; }
-  if (Object.hasOwn(Pages, h)) return { page: h }; const p = /^pres-de-moi(?:\/([a-z]+-\d+))?$/.exec(h); if (p) return { pres: p[1] || true };
+  if (Object.hasOwn(Pages, h)) return { page: h }; const p = /^pres-de-moi(?:\/([a-z]+(?:-\d+)?))?$/.exec(h); if (p) return { pres: p[1] || true };
   if (h === 'l-discrimination') h = 'd-discrimination'; const k = cleDe(h.replace(/^carte-/, '')); if (k) return { C: parCouche[k[0]], k };      /* anciennes adresses */
   const [, cle, n, mode] = /^([a-z]+)(?:-(\d)|-(liste|carte))?$/.exec(h) || [], C = COUCHES.find(q => q.cle === cle); return C && (!n || C.lignes[n-1]) ? { C, i: n && n-1, liste: !n && (mode === 'liste' || !mode && UI.petit()) } : {};
 }

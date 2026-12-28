@@ -86,16 +86,21 @@ La commande dit si tout est cohérent. Regarder ensuite la page sur ordinateur e
 node outils/lieux.mjs ../sources-lieux
 ```
 
-La commande télécharge les fichiers officiels dans le dossier donné (environ 120 Mo, à garder hors du dépôt), puis réécrit `donnees/pres/`. Pour des données plus récentes, vider d’abord ce dossier. Elle s’arrête si une urgence n’a pas d’adresse. Augmenter ensuite `VERSION` dans `pres/pres.js`, pour que les navigateurs relisent les fichiers.
+La commande télécharge les fichiers officiels dans le dossier donné (environ 200 Mo, à garder hors du dépôt), puis réécrit `donnees/pres/`. Pour des données plus récentes, vider d’abord ce dossier. Elle s’arrête si une urgence n’a pas d’adresse. Augmenter ensuite `VERSION` dans `pres/pres.js`, pour que les navigateurs relisent les fichiers.
 
 | Donnée | Source |
 | --- | --- |
 | CLSC, urgences, Aires ouvertes | [Installations M02](https://www.donneesquebec.ca/recherche/dataset/fichiers-cartographiques-m02-des-installations-et-etablissements), ministère de la Santé, CC-BY 4.0 |
 | Quels hôpitaux ont une urgence | [Relevé horaire des urgences](https://www.donneesquebec.ca/recherche/dataset/fichier-horaire-des-donnees-de-la-situation-a-l-urgence), ministère de la Santé, CC-BY 4.0 |
 | Le CLSC d’un code postal | Codes postaux et territoires, Institut de la statistique du Québec, CC-BY 4.0 |
+| Écoles, cégeps, universités, centres de services scolaires | [Localisation des établissements d’enseignement](https://www.donneesquebec.ca/recherche/dataset/localisation-des-etablissements-d-enseignement-du-reseau-scolaire-au-quebec), ministère de l’Éducation et ministère de l’Enseignement supérieur, CC-BY 4.0 |
+| Territoires des centres de services scolaires | [Territoires des commissions scolaires](https://www.donneesquebec.ca/recherche/dataset/territoires-des-commissions-scolaires-du-quebec), ministère de l’Éducation, CC-BY 4.0 |
+| Le centre de services scolaire d’un code postal | Codes postaux, Institut de la statistique du Québec, CC-BY 4.0 |
 | Fond de carte | [OpenFreeMap](https://openfreemap.org), données OpenStreetMap |
 
-Ces fichiers ne donnent ni les heures ni les téléphones : le site le dit, et n’invente rien. Sans fond de carte ou sans carte, la liste marche quand même.
+Les fichiers de la santé ne donnent ni les heures ni les téléphones : le site le dit, et n’invente rien. Aucun fichier ne dit quelle école va avec une adresse : le site montre d’abord le centre de services scolaire, qui répond à cette question.
+
+Les écoles en prison ou dans un hôpital, l’enseignement à distance et les bureaux administratifs ne sont pas montrés. Pour les métiers et les adultes, seule l’adresse principale du centre est montrée. Sans fond de carte ou sans carte, la liste marche quand même.
 
 ## Organisation des fichiers
 
@@ -111,7 +116,7 @@ Ces fichiers ne donnent ni les heures ni les téléphones : le site le dit, et n
 | `donnees/pres/` | Les lieux, les territoires, les villes et les codes postaux. Fichiers produits par `outils/lieux.mjs` : ne pas les modifier à la main. |
 | `app.js` | Les adresses et les gestes. |
 | `outils/verifier.mjs` | La vérification du contenu et des lieux. |
-| `outils/lieux.mjs` | La mise à jour des lieux de « Près de moi ». |
+| `outils/lieux.mjs` | La mise à jour des lieux de « Près de moi ». `outils/ecoles.mjs` : la partie sur les écoles. |
 | `finance/`, `sante/` | Redirections des anciennes adresses. |
 
 Les adresses : `#finance` (une carte, ou sa liste au téléphone), `#finance-carte` (la carte, même au téléphone), `#finance-liste` (la liste), `#finance-2` (une ligne), `#f-budget` (un sujet), `#pres-de-moi` (la carte des services), `#pres-de-moi/clsc-12345678` (un lieu).

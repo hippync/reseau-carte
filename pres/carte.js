@@ -1,8 +1,8 @@
-/* La carte de « Près de moi » : le fond, les lieux, la zone du CLSC et le point de départ. Elle ne décide de rien : pres/pres.js lui dit quoi montrer.
+/* La carte de « Près de moi » : le fond, les lieux, la zone (CLSC ou centre de services scolaire) et le point de départ. Elle ne décide de rien : pres/pres.js lui dit quoi montrer.
    Le fond vient d'OpenFreeMap (données OpenStreetMap). Sans réseau, il reste les territoires des CLSC. Sans WebGL, monter() rend false et la liste suffit. */
 const CartePres = (() => {
 const { esc } = UI, FOND = 'https://tiles.openfreemap.org', QUEBEC = [[-79.6, 44.9], [-57.2, 62.2]], SUD = [[-79.6, 44.9], [-57.2, 51.800]], SEUIL = 12.800;      /* SEUIL : en dessous, seuls les lieux de la liste ont un nom, les autres sont des points */
-const sur = {}, marques = new Map(); let carte = null, prete = false, listes = new Set(), marges = { top: 0, right: 0, bottom: 0, left: 0 }, vus = [], choisi = null, depart = null, zones = [], sortes = {};
+const sur = {}, marques = new Map(); let carte = null, prete = false, listes = new Set(), marges = { top: 0, right: 0, bottom: 0, left: 0 }, vus = [], choisi = null, depart = null, zones = [], traces = null, teinte = '', sortes = {};
 const texte = (id, filtre, taille, couleur, plus = {}) => ({ id, type: 'symbol', source: 'fond', 'source-layer': 'place', filter: filtre, layout: { 'text-field': ['coalesce', ['get', 'name:fr'], ['get', 'name']], 'text-font': ['Noto Sans Bold'], 'text-size': taille, 'text-max-width': 8 }, paint: { 'text-color': couleur, 'text-halo-color': '#fff', 'text-halo-width': 1.800 }, ...plus });
 const rue = (id, classes, couleur, bas, haut, plus = {}) => ({ id, type: 'line', source: 'fond', 'source-layer': 'transportation', filter: ['match', ['get', 'class'], classes, true, false], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': couleur, 'line-width': ['interpolate', ['exponential', 1.600], ['zoom'], ...bas, ...haut] }, ...plus });
 const GRANDES = ['motorway', 'trunk', 'primary'], MOYENNES = ['secondary', 'tertiary'], PETITES = ['minor', 'service'];
@@ -28,7 +28,7 @@ const STYLE = () => ({ version: 8, glyphs: FOND+'/fonts/{fontstack}/{range}.pbf'
     { id: 'points', type: 'circle', source: 'lieux', paint: { 'circle-color': ['get', 'k'], 'circle-radius': ['interpolate', ['linear'], ['zoom'], 4, 3.500, 9, 6, 13, 8], 'circle-stroke-color': '#fff', 'circle-stroke-width': 1.500 } }] });
 /* Une marque : le nom, puis un petit immeuble de la couleur de sa sorte. */
 function marquer(l) {
-  const s = sortes[l.type], b = document.createElement('button'); b.type = 'button'; b.className = 'marque-lieu '+l.type; b.innerHTML = `<span class="nom"><i>${s.signe}</i><b>${esc(l.nom)}</b></span><svg viewBox="0 0 52 50" aria-hidden="true"><path d="M26 2 50 14 26 26 2 14Z" fill="${s.toit}"/><path d="M2 14 26 26V48L2 36Z" fill="${s.couleur}"/><path d="M50 14 26 26V48L50 36Z" fill="${s.ombre}"/></svg>`;
+  const s = sortes[l.type], b = document.createElement('button'); b.type = 'button'; b.className = 'marque-lieu'; b.style.setProperty('--k', s.couleur); b.style.setProperty('--s', s.sur || '#fff'); b.innerHTML = `<span class="nom"><i>${s.signe}</i><b>${esc(l.nom)}</b></span><svg viewBox="0 0 52 50" aria-hidden="true"><path d="M26 2 50 14 26 26 2 14Z" fill="${s.toit}"/><path d="M2 14 26 26V48L2 36Z" fill="${s.couleur}"/><path d="M50 14 26 26V48L50 36Z" fill="${s.ombre}"/></svg>`;
   b.setAttribute('aria-label', `${s.nom} : ${l.nom}, ${l.ville}`); b.addEventListener('click', e => { e.stopPropagation(); sur.choisir?.(l); }); return new maplibregl.Marker({ element: b, anchor: 'bottom', offset: [0, 12] }).setLngLat([l.lon, l.lat]);
 }
 /* Les noms sans se cacher : le lieu choisi d'abord, puis les plus proches du départ. Celui qui ne tient pas garde son pictogramme. */
@@ -48,13 +48,14 @@ function monter(boite, s) {
   carte.on('error', e => { if (e.sourceId === 'fond' || /openfreemap/.test(e.error?.url || e.error?.message || '')) boite.classList.add('sans-fond'); }); carte.on('style.load', () => { prete = true; peindre(); }); carte.on('moveend', ranger); carte.on('zoom', () => { boite.classList.toggle('loin', carte.getZoom() < 12); });
   carte.on('click', 'points', e => { const l = vus.find(q => q.cle === e.features[0].properties.cle); if (l) sur.choisir?.(l); }); carte.on('mouseenter', 'points', () => { carte.getCanvas().style.cursor = 'pointer'; }); carte.on('mouseleave', 'points', () => { carte.getCanvas().style.cursor = ''; }); return true;
 }
+let peints = null;
 function peindre() {
-  if (!carte || !prete) return; const f = ['in', ['get', 'c'], ['literal', zones]]; carte.setFilter('zone', f); carte.setFilter('zone-bord', f);
+  if (!carte || !prete) return; const f = ['in', ['get', 'c'], ['literal', zones]]; if (traces !== peints) { carte.getSource('zones').setData(traces || PRES.territoires); peints = traces; } carte.setFilter('zone', f); carte.setFilter('zone-bord', f); if (teinte) { carte.setPaintProperty('zone', 'fill-color', teinte[0]); carte.setPaintProperty('zone', 'fill-opacity', teinte[2] || .16); carte.setPaintProperty('zone-bord', 'line-color', teinte[1]); }
   carte.getSource('lieux').setData({ type: 'FeatureCollection', features: vus.map(l => ({ type: 'Feature', properties: { cle: l.cle, k: sortes[l.type].couleur }, geometry: { type: 'Point', coordinates: [l.lon, l.lat] } })) }); ranger();
 }
 /* Montre des lieux, une zone et un départ. */
 function montrer(q) {
-  vus = q.lieux; listes = new Set(q.liste); choisi = q.choisi; zones = q.zones; if (!carte) return; marques.forEach(m => m.remove()); marques.clear(); depart?.remove(); depart = null;
+  vus = q.lieux; listes = new Set(q.liste); choisi = q.choisi; zones = q.zones; traces = q.traces; teinte = q.teinte; if (!carte) return; marques.forEach(m => m.remove()); marques.clear(); depart?.remove(); depart = null;
   if (q.depart) { const e = document.createElement('div'); e.className = 'depart'; e.innerHTML = `<i></i><span>${esc(q.depart.nom)}</span>`; depart = new maplibregl.Marker({ element: e, anchor: 'top', offset: [0, -10] }).setLngLat([q.depart.lon, q.depart.lat]).addTo(carte); } peindre();
 }
 const glisse = o => ({ ...o, padding: marges, ...(UI.calme() ? { duration: 0 } : { duration: 1400 }) }), PENTE = 52;

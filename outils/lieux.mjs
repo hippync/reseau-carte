@@ -1,13 +1,13 @@
 /* node outils/lieux.mjs <dossier> : prépare « Près de moi » à partir des fichiers officiels (Données Québec, licence CC-BY 4.0).
    Le dossier garde les fichiers téléchargés. Un fichier déjà là n'est pas téléchargé de nouveau : le vider pour une mise à jour.
-   Il écrit donnees/pres/ : sante.js (les lieux), territoires.js (les zones des CLSC), villes.js, et codes/ (un petit fichier par début de code postal). */
+   Il écrit donnees/pres/ : sante.js (les lieux de santé), ecoles.js et centres.js (voir outils/ecoles.mjs), territoires.js (les zones des CLSC), villes.js, et codes/ (un petit fichier par début de code postal). */
 import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, createReadStream } from 'node:fs';
-import { createInterface } from 'node:readline'; import { execFileSync } from 'node:child_process'; import { join } from 'node:path'; import { fileURLToPath } from 'node:url';
+import { createInterface } from 'node:readline'; import { execFileSync } from 'node:child_process'; import { join } from 'node:path'; import { fileURLToPath } from 'node:url'; import { ecoles, FICHIERS_ECOLES, TYPES_ECOLES } from './ecoles.mjs';
 const DQ = 'https://www.donneesquebec.ca/recherche/dataset/', FICHIERS = {
   'installations.csv': DQ+'51998b55-7d4c-4381-8c20-0ac1cd9c1b87/resource/2aa06e66-c1d0-4e2f-bf3c-c2e413c3f84d/download/installationscsv.csv',
   'codes-postaux.csv': DQ+'1a6267da-82ed-4ea0-b35d-9e9618a58ce7/resource/bbd5521c-120f-494b-b2a3-a6a682d8d458/download/cp_territoires.csv',
   'territoires.zip': 'https://publications.msss.gouv.qc.ca/msss/fichiers/statistiques/cartes/territoires_clsc_2026.zip',
-  'urgences.csv': 'https://msss.gouv.qc.ca/professionnels/statistiques/documents/urgences/Releve_horaire_urgences_7jours.csv' };
+  'urgences.csv': 'https://msss.gouv.qc.ca/professionnels/statistiques/documents/urgences/Releve_horaire_urgences_7jours.csv', ...Object.fromEntries(Object.entries(FICHIERS_ECOLES).map(([f, u]) => [f, DQ+u])) };
 const source = process.argv[2]; if (!source) { console.error('Donner un dossier : node outils/lieux.mjs /tmp/lieux'); process.exit(1); }
 const sortie = fileURLToPath(new URL('../donnees/pres/', import.meta.url)), ici = f => join(source, f); mkdirSync(source, { recursive: true });
 await Promise.all(Object.entries(FICHIERS).map(async ([f, url]) => { if (!existsSync(ici(f))) execFileSync('curl', ['-fsSL', '--compressed', '-m', '280', '-o', ici(f), url]); }));
@@ -60,11 +60,13 @@ ecrire('territoires.js', 'Les territoires des CLSC, simplifiés. Source : limite
 const villes = new Map(), debuts = new Map(), tete = []; let n = 0;
 for await (const ligne of createInterface({ input: createReadStream(ici('codes-postaux.csv')) })) {
   const v = champs(ligne.replace(/^\uFEFF/, '')); if (!tete.length) { tete.push(...v); continue; } const l = Object.fromEntries(tete.map((c, i) => [c, v[i]])), lon = +l.LONG, lat = +l.LAT, u = +l.NB_UNITE_AD || 1; if (!lon || !lat || !l.CP) continue; n++;
-  const V = villes.get(l.CO_MUN) || villes.set(l.CO_MUN, { nom: l.NOM_MUN.replace(/'/g, '’').replace('--', '–'), mrc: l.NOM_MRC.replace(/'/g, '’'), pts: [], clsc: {}, u: 0 }).get(l.CO_MUN); V.pts.push([lon, lat, u]); V.u += u; if (l.CO_CLSC) V.clsc[l.CO_CLSC] = (V.clsc[l.CO_CLSC] || 0)+u;
-  const d = l.CP.slice(0, 3), D = debuts.get(d) || debuts.set(d, {}).get(d); (D[l.CP.slice(3)] ||= []).push([l.CO_MUN, l.CO_CLSC, rond(lon, 3), rond(lat, 3), u]);
+  const V = villes.get(l.CO_MUN) || villes.set(l.CO_MUN, { nom: l.NOM_MUN.replace(/'/g, '’').replace('--', '–'), mrc: l.NOM_MRC.replace(/'/g, '’'), pts: [], clsc: {}, css: {}, u: 0 }).get(l.CO_MUN); V.pts.push([lon, lat, u]); V.u += u; if (l.CO_CLSC) V.clsc[l.CO_CLSC] = (V.clsc[l.CO_CLSC] || 0)+u; const css = +(l.CO_CSF || l.CO_CSSP) || 0; if (css) V.css[css] = (V.css[css] || 0)+u;
+  const d = l.CP.slice(0, 3), D = debuts.get(d) || debuts.set(d, {}).get(d); (D[l.CP.slice(3)] ||= []).push([l.CO_MUN, l.CO_CLSC, rond(lon, 3), rond(lat, 3), u, css]);
 }
 const milieu = (pts, i) => { const t = [...pts].sort((a, b) => a[i]-b[i]), m = t.reduce((s, p) => s+p[2], 0)/2; let s = 0; for (const p of t) if ((s += p[2]) >= m) return rond(p[i], 3); };
 const L = [...villes].sort((a, b) => a[1].nom.localeCompare(b[1].nom, 'fr')), rang = Object.fromEntries(L.map(([c], i) => [c, i])), fois = {}; for (const [, v] of L) fois[v.nom] = (fois[v.nom] || 0)+1;
-ecrire('villes.js', 'Les villes : nom, MRC si deux villes ont le même nom, longitude, latitude, territoires de CLSC (le plus peuplé d’abord), nombre d’adresses. Source : CP Territoires, Institut de la statistique du Québec, CC-BY 4.0.', `PRES.villes = [\n${L.map(([, v]) => JSON.stringify([v.nom, fois[v.nom] > 1 ? v.mrc : '', milieu(v.pts, 0), milieu(v.pts, 1), Object.entries(v.clsc).sort((a, b) => b[1]-a[1]).map(q => q[0]), v.u])).join(',\n')}\n];`);
-for (const [d, D] of debuts) writeFileSync(join(sortie, 'codes', d+'.js'), `PRES.codes.${d}=${JSON.stringify(Object.fromEntries(Object.entries(D).map(([k, l]) => [k, l.sort((a, b) => b[4]-a[4]).map(([m, c, x, y]) => [rang[m], c, x, y])])))};\n`);
+ecrire('villes.js', 'Les villes : nom, MRC si deux villes ont le même nom, longitude, latitude, territoires de CLSC (le plus peuplé d’abord), nombre d’adresses, centres de services scolaires (le plus peuplé d’abord). Source : CP Territoires, Institut de la statistique du Québec, CC-BY 4.0.', `PRES.villes = [\n${L.map(([, v]) => JSON.stringify([v.nom, fois[v.nom] > 1 ? v.mrc : '', milieu(v.pts, 0), milieu(v.pts, 1), Object.entries(v.clsc).sort((a, b) => b[1]-a[1]).map(q => q[0]), v.u, Object.entries(v.css).sort((a, b) => b[1]-a[1]).map(q => +q[0])])).join(',\n')}\n];`);
+for (const [d, D] of debuts) writeFileSync(join(sortie, 'codes', d+'.js'), `PRES.codes.${d}=${JSON.stringify(Object.fromEntries(Object.entries(D).map(([k, l]) => [k, l.sort((a, b) => b[4]-a[4]).map(([m, c, x, y, , s]) => [rang[m], c, x, y, s])])))};\n`);
+const E = ecoles({ ici, ecrire, rond });
+console.log(`${E.lignes.length} écoles (${TYPES_ECOLES.map(t => `${E.lignes.filter(l => l[1] === t).length} ${t}`).join(', ')}), ${E.traces} centres de services scolaires, données du ${E.maj}.`);
 console.log(`${lignes.length} lieux (${TYPES.map(t => `${lignes.filter(l => l[1] === t).length} ${t}`).join(', ')}), ${terr.features.length} territoires, ${L.length} villes, ${n} lignes de codes postaux en ${debuts.size} fichiers. Données du ${maj}.`);

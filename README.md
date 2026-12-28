@@ -34,7 +34,12 @@ On peut aussi écrire sa question comme on la dirait : « j’ai perdu mon job �
 
 ### Près de moi (version 2, en préparation)
 
-Écrivez votre ville ou votre code postal. Une carte montre votre CLSC, les urgences les plus proches et les services pour les 12 à 25 ans. Les adresses viennent des fichiers officiels du Québec.
+Écrivez votre ville ou votre code postal. Une carte montre ce qu’il y a autour de vous, en deux thèmes :
+
+- **Santé** : votre CLSC, les urgences et les services pour les 12 à 25 ans ;
+- **Éducation** : votre centre de services scolaire, les écoles, les cégeps, les universités et les centres pour apprendre un métier ou finir son secondaire.
+
+L’école la plus proche n’est pas toujours celle de votre adresse : le site le dit, et donne le téléphone du centre qui répond. Les adresses viennent des fichiers officiels du Québec.
 
 <div align="center">
 <img src="docs/images/carte.webp" width="860" alt="La carte Éducation : six lignes de couleur. Cinq stations ont un plus gros point et un nom en gras.">
