@@ -34,7 +34,7 @@ Les **170 sujets** sont écrits et montrent leurs sources, avec la date de véri
 
 On peut aussi écrire sa question comme on la dirait : « j’ai perdu mon job », « mon loyer augmente ».
 
-### Près de moi (version 2, en préparation)
+### Près de moi
 
 Écrivez votre ville ou votre code postal, dès l’accueil. Une carte montre ce qu’il y a autour de vous, en deux thèmes :
 
