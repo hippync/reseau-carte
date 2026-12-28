@@ -3750,7 +3750,7 @@
      "C’est une aide du Québec pour la nourriture, le logement et les vêtements. On l’appelle aide de dernier recours. Avec des contraintes sévères de santé, c’est plutôt le programme de solidarité sociale."
     ],
     "avantages": [
-     "En 2026, une personne seule et sans contrainte de santé peut recevoir 870 $ par mois.",
+     "À partir de janvier 2027, une personne seule et sans contrainte de santé peut recevoir 870 $ par mois. C’était 845 $ en 2026.",
      "Vous pouvez posséder une maison et une auto, jusqu’à une certaine valeur.",
      "Une personne de votre choix peut vous accompagner dans vos démarches."
     ],
@@ -3779,7 +3779,7 @@
     "pieges": [
      [
       "Avoir trop d’argent le jour de la demande",
-      "En 2026, la limite est de 887 $ pour une personne seule, et de 1 319 $ pour un couple sans enfant."
+      "La limite est de 887 $ pour une personne seule, et de 1 319 $ pour un couple sans enfant."
      ],
      [
       "Donner ses biens pour y avoir droit",
@@ -3797,7 +3797,7 @@
     "schemas": [
      {
       "type": "calcul",
-      "titre": "Une personne seule, en 2026",
+      "titre": "Une personne seule, en 2027",
       "sous": "L’aide sociale pour un mois.",
       "lignes": [
        [
