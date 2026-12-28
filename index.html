@@ -28,17 +28,21 @@
 <main id="contenu" tabindex="-1">
   <section class="accueil" id="accueil">
     <div class="intro"><h1 tabindex="-1">Comprendre la vie au Québec</h1><p>Des réponses simples, dans vos mots.</p>
-      <button type="button" class="demande" data-act="recherche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><span>Quelle est votre question ?</span></button>
-      <a class="porte-pres" href="#pres-de-moi"><svg viewBox="0 0 84 60" aria-hidden="true"><path d="M42 6 82 26 42 46 2 26Z" fill="#fff"/><path d="M22 16 62 36M62 16 22 36" stroke="#D9CCE3" stroke-width="4"/><path d="M20 18l10 5-10 5-10-5z" fill="#6D9FEF"/><path d="M10 23l10 5v9l-10-5z" fill="#2468D8"/><path d="M30 23l-10 5v9l10-5z" fill="#184C9F"/><path d="M60 22l8 4-8 4-8-4z" fill="#E0636B"/><path d="M52 26l8 4v8l-8-4z" fill="#B3151F"/><path d="M68 26l-8 4v8l8-4z" fill="#7E0C14"/><path d="M42 34C35 25 32 21 32 15a10 10 0 0 1 20 0c0 6-3 10-10 19z" fill="#241330"/><circle cx="42" cy="15" r="4" fill="#FFF35C"/></svg><span><b>Trouver un service près de moi</b>CLSC, urgences, écoles, cégeps</span><svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+      <button type="button" class="demande" data-act="recherche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><span>Quelle est votre question ?</span></button></div>
+    <div class="cas"><h2>Ça vous arrive ?</h2><ul id="cas"></ul></div>
+    <section class="porte" aria-labelledby="porte-titre"><a class="ville" id="porte-ville" href="#pres-de-moi" aria-label="Ouvrir la carte « Près de moi »"></a>
+      <div><h2 id="porte-titre">Trouver près de moi</h2><p>CLSC, urgences, écoles, cégeps</p>
+        <form id="porte-form" autocomplete="off"><label class="lecteur" for="porte-champ">Votre ville ou votre code postal</label><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4.500-5.500-7-8.500-7-12a7 7 0 0 1 14 0c0 3.500-2.500 6.500-7 12z"/><circle cx="12" cy="9" r="2.300"/></svg><input id="porte-champ" type="text" placeholder="Ville ou code postal" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="submit">Trouver</button></form>
+        <button type="button" id="porte-ici"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M12 2.500v4M12 17.500v4M2.500 12h4M17.500 12h4"/></svg>Utiliser ma position</button></div></section>
+    <section class="comprendre" aria-labelledby="comprendre-titre"><h2 id="comprendre-titre">Comprendre un sujet</h2>
       <ol class="mode">
         <li><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M8 33l26 10v-8L8 25z" fill="#C8441B"/><path d="M34 43l20-8v-8l-20 8z" fill="#97330F"/><path d="M4 23l26 10v-8L4 15z" fill="#2468D8"/><path d="M30 33l20-8v-8l-20 8z" fill="#184C9F"/><path d="M8 13l26 10v-8L8 5z" fill="#14805E" /><path d="M34 23l20-8V7l-20 8z" fill="#0D5C43"/><path d="M8 5l20-4 26 6-20 8z" fill="#D9CCE3"/></svg><span><b>1.</b> Choisissez un thème</span></li>
         <li><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M2 17H62" stroke="#2468D8" stroke-width="8"/><circle cx="29" cy="17" r="9.500" fill="#FFF35C" stroke="#241330" stroke-width="5"/><path d="M29 20c0-4 6-4 6 0v9l10 2.500c3 .8 4 2.500 3.600 5L47 45H32l-7-9c-2-3 1.500-5.500 4-3z" fill="#fff" stroke="#241330" stroke-width="2.500" stroke-linejoin="round"/></svg><span><b>2.</b> Touchez un sujet</span></li>
         <li><svg viewBox="0 0 64 48" aria-hidden="true"><rect x="14" y="2" width="36" height="44" rx="5" fill="#fff" stroke="#241330" stroke-width="2.500"/><path d="M21 12h16" stroke="#241330" stroke-width="5" stroke-linecap="round"/><path d="M21 22h22M21 29h22M21 36h14" stroke="#9A8AA6" stroke-width="3" stroke-linecap="round"/></svg><span><b>3.</b> Lisez la réponse</span></li>
-      </ol></div>
-    <ul class="etages" id="etages"></ul>
-    <div class="cas"><h2>Ça vous arrive ?</h2><ul id="cas"></ul></div>
-    <div class="tour" id="tour"></div>
-    <p class="urgence"><span>Urgence : <b>911</b></span> <span>Santé : <b>811</b></span> <span>Idées suicidaires : <b>1 866 APPELLE</b> (277-3553)</span><br>Information éducative, projet indépendant. <a href="#sources">Sources et limites</a></p>
+      </ol>
+      <div class="tour" id="tour"></div>
+      <ul class="etages" id="etages"></ul></section>
+    <p class="urgence"><span>Urgence : <b>911</b></span> <span>Santé : <b>811</b></span> <span>Idées suicidaires : <b>1 866 APPELLE</b> (277-3553)</span> <small>Information éducative, projet indépendant. <a href="#sources">Sources et limites</a></small></p>
   </section>
 
   <div class="plan" id="plan" hidden>
@@ -110,6 +114,7 @@
 <script src="interface/fiche.js"></script>
 <script src="interface/pages.js"></script>
 <script src="interface/recherche.js"></script>
+<script src="pres/ville.js"></script>
 <script src="pres/pres.js"></script>
 <script src="app.js"></script>
 </body>

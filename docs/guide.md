@@ -19,7 +19,13 @@ Le site est fait de fichiers simples : aucune dépendance, aucun serveur, aucune
 2. **La carte** : six lignes, une station par sujet. Au repos, seuls les noms des lignes et des stations essentielles sont écrits. Les autres apparaissent en zoomant, en choisissant une ligne ou en survolant un point. Un trait blanc bordé de noir est une correspondance : on change de ligne. Au téléphone, on arrive sur la liste des sujets ; « Voir la carte » montre la carte.
 3. **La fiche** : la réponse courte, le délai et à qui parler, « Quoi faire », puis « Tout lire ». Une station essentielle montre des chapitres à la place. Le coût, les papiers à garder, les sujets liés et les sources sont repliés en bas.
 
-L’accueil commence par la recherche (« Quelle est votre question ? »), puis explique ces trois gestes avec trois dessins : choisissez un thème, touchez un sujet, lisez la réponse. « Ça vous arrive ? » mène à cinq situations courantes.
+L’accueil répond à trois besoins, un bloc par besoin :
+
+- **Demander** : la recherche (« Quelle est votre question ? »), puis « Ça vous arrive ? », qui mène à cinq situations courantes ;
+- **Trouver près de moi** : une ville ou un code postal. Une réponse sûre ouvre tout de suite les résultats ; sinon, l’écran « Près de moi » montre les choix ;
+- **Comprendre un sujet** : les trois gestes en trois dessins, l’immeuble et les cinq thèmes.
+
+Sur un ordinateur, tout tient sans défiler. Sous 1240 pixels de large, l’immeuble disparaît et les situations deviennent une liste. Au téléphone, les blocs se suivent dans cet ordre.
 
 Avant d’ajouter une page, un bouton ou un réglage, se demander s’il tient dans ces trois gestes.
 
@@ -112,7 +118,7 @@ Les écoles en prison ou dans un hôpital, l’enseignement à distance et les b
 | `carte/dessin.js`, `carte/etages.js` | Les formes en relief, puis l’immeuble de l’accueil. Ses planchers viennent de `champ.js` : modifier une carte change son étage. |
 | `carte/champ.js`, `carte/carte.js` | Le dessin d’une carte et le placement des noms, puis la caméra. |
 | `interface/` | La fiche, les pages « Où consulter ? » et « Sources », les schémas, la recherche, le confort de lecture. |
-| `pres/` | L’écran « Près de moi ». `pres.js` : la recherche, la liste et le détail d’un lieu. `carte.js` : la carte géographique. `maplibre/` : la bibliothèque de carte, chargée seulement sur cet écran. |
+| `pres/` | L’écran « Près de moi ». `pres.js` : la recherche, la liste et le détail d’un lieu. `carte.js` : la carte géographique. `ville.js` : la petite ville dessinée de l’accueil. `maplibre/` : la bibliothèque de carte, chargée seulement sur cet écran. |
 | `donnees/pres/` | Les lieux, les territoires, les villes et les codes postaux. Fichiers produits par `outils/lieux.mjs` : ne pas les modifier à la main. |
 | `app.js` | Les adresses et les gestes. |
 | `outils/verifier.mjs` | La vérification du contenu et des lieux. |

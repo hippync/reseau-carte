@@ -69,11 +69,12 @@ const propositions = $('pres-propositions'), champ = $('pres-champ'); let tour =
 function proposer(l, note = '') {
   gestes = l.map(q => q.faire); propositions.innerHTML = l.map((q, i) => `<li><button type="button" data-prop="${i}">${q.signe || ''}<span><b>${esc(q.nom)}</b><span>${esc(q.sous)}</span></span></button></li>`).join('')+(note ? `<li class="note">${esc(note)}</li>` : ''); propositions.hidden = !l.length && !note; $('annonce').textContent = l.length ? UI.nb(l.length, 'choix').replace('choixs', 'choix') : note;
 }
+/* Rend vrai si le premier choix est sûr : un seul endroit pour ce code postal, ou une seule ville de ce nom. */
 async function chercher() {
   const n = ++tour, t = champ.value.trim(), q = simple(t).trim(); if (!t) return proposer([]); try { await charger(); } catch { return proposer([], 'Ça n’a pas chargé. Vérifiez votre connexion, puis réessayez.'); } if (n !== tour) return;
   if (CODE.test(t)) {
     const l = await duCode(t); if (n !== tour) return; if (!l) return proposer([], 'Ce code postal n’est pas dans le fichier officiel. Vérifiez-le, ou écrivez votre ville.');
-    const parVille = [...new Map(l.map(d => [d.ville+d.clsc+d.css, d])).values()]; return proposer(parVille.map(d => ({ nom: d.nom, sous: d.ville+(parVille.length > 1 ? ` : si vous habitez ici` : ''), signe: CIBLE, faire: () => partir(d) })), parVille.length > 1 ? 'Ce code postal couvre plusieurs endroits. Choisissez le vôtre.' : '');
+    const parVille = [...new Map(l.map(d => [d.ville+d.clsc+d.css, d])).values()]; proposer(parVille.map(d => ({ nom: d.nom, sous: d.ville+(parVille.length > 1 ? ` : si vous habitez ici` : ''), signe: CIBLE, faire: () => partir(d) })), parVille.length > 1 ? 'Ce code postal couvre plusieurs endroits. Choisissez le vôtre.' : ''); return parVille.length === 1;
   }
   if (q.length < 2) return proposer([]); if (/\d/.test(t) && DEBUT.test(t)) return proposer([], 'Continuez : un code postal a six caractères, comme G1R 4S9.');
   const mots = t => simple(t).replace(/[^a-z0-9]+/g, ' ').trim(), m = mots(t).replace(/\bst\b/g, 'saint').replace(/\bste\b/g, 'sainte'), note = nom => { const s = mots(nom); return s === m ? 3 : s.startsWith(m) ? 2 : (' '+s).includes(' '+m) ? 1 : 0; };
@@ -84,7 +85,7 @@ async function chercher() {
   const [r, exact] = m.length < 3 ? [[], true] : Recherche.chercher(t), fiches = (exact || !villes.length ? r : []).filter(e => !e.genre).slice(0, villes.length ? 2 : 4).map(e => ({ nom: e.titre, sous: 'À comprendre : '+e.sous, signe: embleme(e.c), faire: () => { location.hash = e.href; } }));
   const l = [...villes, ...secteurs, ...endroits, ...fiches]; proposer(l, l.length ? '' : 'Rien trouvé. Écrivez une ville du Québec ou un code postal.');
   /* On cherche aussi une école depuis la santé, et l'inverse : l'autre thème se charge à ce moment-là. */
-  const autre = m.length > 2 && Object.keys(THEMES).find(t => !THEMES[t].pret); if (autre) charger(autre).then(() => { if (n === tour && !propositions.hidden) chercher(); }, () => {});
+  const autre = m.length > 2 && Object.keys(THEMES).find(t => !THEMES[t].pret); if (autre) charger(autre).then(() => { if (n === tour && !propositions.hidden) chercher(); }, () => {}); return l.length === 1 || PRES.villes.filter(v => note(v[0]) === 3).length === 1;
 }
 const fermerListe = () => { tour++; propositions.hidden = true; };
 function partir(d) { depart = d; champ.value = d.nom; champ.blur(); fermerListe(); cadre = ''; if (location.hash === THEMES[theme].adresse) peindre(); else location.hash = THEMES[theme].adresse; $('annonce').textContent = 'Services près '+(d.sorte === 'position' ? 'de vous' : de(d.nom)); }
@@ -167,6 +168,11 @@ ecran.addEventListener('click', e => { const b = e.target.closest('button'); if 
   if (d.prop) gestes[d.prop](); else if (d.sorte) { montres[montres.has(d.sorte) ? 'delete' : 'add'](d.sorte); if (choix && !montres.has(choix.type)) location.hash = THEMES[theme].adresse; else peindre(); } else if (d.pres === 'ici') situer(); else if (d.pres === 'quebec') { cadre = ''; CartePres.quebec(); } else if (d.pres === 'recharger') montrer(theme); else if (d.zoomer) CartePres.zoomer(+d.zoomer); });
 ecran.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (!propositions.hidden) fermerListe(); else if (choix) location.hash = THEMES[theme].adresse; });
 addEventListener('resize', () => { if (!ecran.hidden) marger(); });
-$('pres-loupe').innerHTML = LOUPE; $('pres-ici').insertAdjacentHTML('afterbegin', CIBLE);
+/* La case de l'accueil. Une réponse sûre s'ouvre tout de suite ; sinon, on montre les choix. */
+const venir = () => new Promise(ok => { addEventListener('hashchange', ok, { once: true }); location.hash = THEMES[theme].adresse; });
+$('porte-form').addEventListener('submit', async e => { e.preventDefault(); const t = $('porte-champ').value.trim(); $('porte-champ').blur(); fermerListe(); await venir(); if (!t) return champ.focus(); champ.value = t; if (await chercher()) gestes[0]?.(); });
+$('porte-champ').addEventListener('focus', () => { Promise.all(['villes', 'territoires', ...THEMES[theme].fichiers].map(une)).catch(() => {}); }, { once: true });
+$('porte-ici').addEventListener('click', async () => { fermerListe(); await venir(); situer(); });
+Ville.peindre($('porte-ville'), SORTES); $('pres-loupe').innerHTML = LOUPE; $('pres-ici').insertAdjacentHTML('afterbegin', CIBLE);
 return { montrer };
 })();

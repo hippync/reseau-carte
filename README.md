@@ -8,7 +8,7 @@ Cinq cartes, comme des plans de métro. Chaque station répond à une question, 
 
 ### [Ouvrir le site : hippync.github.io/reseau-carte](https://hippync.github.io/reseau-carte/)
 
-<a href="https://hippync.github.io/reseau-carte/"><img src="docs/images/accueil.webp" width="860" alt="L’accueil du site : un champ « Quelle est votre question ? », les cinq thèmes, un immeuble de cinq étages et cinq situations courantes."></a>
+<a href="https://hippync.github.io/reseau-carte/"><img src="docs/images/accueil.webp" width="860" alt="L’accueil du site : un champ « Quelle est votre question ? », cinq situations courantes, une case « Trouver près de moi » avec une petite ville dessinée, et à droite les trois gestes, un immeuble de cinq étages et les cinq thèmes."></a>
 
 </div>
 
@@ -34,7 +34,7 @@ On peut aussi écrire sa question comme on la dirait : « j’ai perdu mon job �
 
 ### Près de moi (version 2, en préparation)
 
-Écrivez votre ville ou votre code postal. Une carte montre ce qu’il y a autour de vous, en deux thèmes :
+Écrivez votre ville ou votre code postal, dès l’accueil. Une carte montre ce qu’il y a autour de vous, en deux thèmes :
 
 - **Santé** : votre CLSC, les urgences et les services pour les 12 à 25 ans ;
 - **Éducation** : votre centre de services scolaire, les écoles, les cégeps, les universités et les centres pour apprendre un métier ou finir son secondaire.

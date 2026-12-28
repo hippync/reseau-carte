@@ -29,7 +29,7 @@ function peindre(tour, ul) {
   ul.addEventListener('focusout', () => ouvrir(null)); for (const q of [ul, svg]) q.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') ouvrir(null); });
   /* Les étages bougent sous le pointeur : on n'écoute que ses vrais mouvements, une fois l'immeuble posé. Le vide ne referme rien. */
   svg.addEventListener('pointermove', e => { const c = vise(e); if (e.pointerType === 'mouse' && c && c !== ouvert && performance.now() > verrou) ouvrir(c); });
-  svg.addEventListener('click', e => { const c = vise(e); if (c) entrer(ouvert || c); });
+  svg.addEventListener('click', e => { const c = ouvert || vise(e); if (c) entrer(c); });      /* l'étage ouvert a bougé : le pointeur peut être dans le vide */
   ul.addEventListener('click', e => { if (vise(e) && !(e.ctrlKey || e.metaKey || e.shiftKey)) { e.preventDefault(); entrer(vise(e)); } });
 }
 function ouvrir(id) {
@@ -39,7 +39,7 @@ function ouvrir(id) {
 }
 /* On voit l'étage s'ouvrir avant d'y entrer. S'il est déjà ouvert, on entre tout de suite. */
 function entrer(id) {
-  const deja = ouvert === id && performance.now() > verrou, va = () => { location.hash = COUCHES.find(C => C.id === id).cle; }; if (calme() || etroit()) return va();      /* sur une seule colonne, l'immeuble est souvent hors de l'écran */
+  const deja = ouvert === id && performance.now() > verrou, va = () => { location.hash = COUCHES.find(C => C.id === id).cle; }; if (calme() || etroit()) return va();      /* sur un écran étroit, il n'y a pas d'immeuble */
   ouvrir(id); if (deja) va(); else setTimeout(va, 340);
 }
 /* ---------- De l'immeuble à la carte, et retour ---------- */
