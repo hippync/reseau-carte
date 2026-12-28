@@ -10,8 +10,8 @@ const rond = (c, i) => `<span class="rond" style="--r:${parCouche[c].lignes[i].e
 const signe = c => `<svg class="signe" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="${parCouche[c].signe}"/></svg>`, calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.classList.contains('calme');
 /* Le même, en couleur, avec le nom de la carte pour qui ne voit pas l'image. */
 const embleme = c => `<i class="embleme ${c}">${signe(c)}</i><span class="lecteur">${parCouche[c].nom} : </span>`;
-/* petit : le téléphone. etroit : une seule colonne, l'immeuble n'est plus à côté de la liste. */
-const petit = () => matchMedia('(max-width: 760px)').matches, etroit = () => matchMedia('(max-width: 900px)').matches;
+/* petit : le téléphone. etroit : l'accueil n'a plus la place de montrer l'immeuble. */
+const petit = () => matchMedia('(max-width: 760px)').matches, etroit = () => matchMedia('(max-width: 1239px)').matches;
 /* Met un dessin à jour sans le refaire : ce qui change de couleur le fait en douceur. Un morceau dont la clé (data-cle) change est remplacé. Le style posé par le script reste. */
 function accorder(vieux, neuf) {
   const l = [...neuf.children], garde = n => n.name !== 'style';

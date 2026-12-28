@@ -1,5 +1,5 @@
 /* node outils/verifier.mjs : contrôle que les cartes, les correspondances, les fiches et les sources se répondent. */
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 globalThis.window = globalThis; const lire = f => (0, eval)(readFileSync(new URL('../'+f, import.meta.url), 'utf8'));
 for (const [, f] of readFileSync(new URL('../index.html', import.meta.url), 'utf8').matchAll(/src="(donnees\/[^"]+)"/g)) lire(f);
 const R = RESEAU, mal = [], C = Object.fromEntries(R.couches.map(c => [c.id, R[c.cle]])), ok = k => C[k[0]]?.stations.some(s => s.id === k.slice(2)); let nCor = 0;
@@ -25,4 +25,15 @@ for (const [c, f] of Object.entries(R.fiches)) { const ids = R[c].stations.map(s
 for (const o of [...R.portes, ...R.motsEnPlus]) ok(o.station) || mal.push(`porte ou mot : ${o.station}`);
 for (const [t, k] of R.situations) t && ok(k) || mal.push(`situation : ${t}, ${k}`); for (const c of R.couches) Array.isArray(R.plusLoin[c.id]) && R.plusLoin[c.id].every(i => R[c.cle].lignes[i]) || mal.push(`${c.cle} : plusLoin`);
 for (const [m, l] of Object.entries(R.synonymes)) /^[a-z0-9]+$/.test(m) && l.every(s => /^[a-z0-9 ]+$/.test(s)) || mal.push(`synonyme : ${m}`);
-console.log(mal.length ? mal.join('\n') : `Tout est cohérent : ${R.couches.length} cartes, ${Object.values(C).flatMap(d => d.stations).length} sujets, ${nCor} correspondances, ${R.gares.length} liens entre cartes.`); process.exitCode = mal.length ? 1 : 0;
+/* « Près de moi » : chaque lieu, chaque ville et chaque code postal mène à un territoire connu et à un point au Québec. */
+globalThis.PRES = { codes: {} }; const dossier = 'donnees/pres/'; for (const f of ['sante.js', 'territoires.js', 'villes.js', 'centres.js', 'ecoles.js']) lire(dossier+f); for (const f of readdirSync(new URL('../'+dossier+'codes', import.meta.url))) lire(dossier+'codes/'+f);
+const P = PRES, auQuebec = (lon, lat) => lon > -80 && lon < -57 && lat > 44.900 && lat < 62.700, traces = new Set(P.territoires.features.map(f => f.properties.c)), cles = new Set(), nb = {}; let nCodes = 0;
+for (const [id, type, nom, , adresse, , ville, clsc, lon, lat] of P.sante.lieux) { nb[type] = (nb[type] || 0)+1; !cles.has(type+id) && nom && adresse && ville && traces.has(clsc) && auQuebec(lon, lat) || mal.push(`lieu : ${type} ${id} ${nom}`); cles.add(type+id); }
+nb.clsc > 400 && nb.urgence > 100 && nb.jeunesse > 20 || mal.push(`lieux : il en manque (${JSON.stringify(nb)})`); for (const c of Object.keys(P.noms)) traces.has(c) || mal.push(`territoire sans tracé : ${c}`);
+/* Les écoles : une sorte, un genre et un centre connus ; un territoire tracé pour chaque centre d'une ville ou d'un code postal. */
+const GENRES = { primaire: ['primaire', 'maternelle'], secondaire: ['secondaire'], superieur: ['cegep', 'college', 'specialisee', 'universite'], metier: ['fp', 'adultes'] }, centres = new Set(P.tracesCentres.features.map(f => f.properties.c)), parGenre = {};
+for (const [id, type, genre, nom, , , ville, css, lon, lat, marques = ''] of P.education.lieux) { parGenre[genre] = (parGenre[genre] || 0)+1; !cles.has(type+id) && /^\d+$/.test(id) && GENRES[type]?.includes(genre) && nom && ville && (!css || P.centres[css]) && auQuebec(lon, lat) && /^[ap]*$|^ca?$/.test(marques) || mal.push(`école : ${type} ${id} ${nom}`); cles.add(type+id); }
+parGenre.primaire > 2500 && parGenre.secondaire > 850 && parGenre.cegep > 70 && parGenre.universite > 14 && parGenre.fp > 180 && parGenre.adultes > 150 || mal.push(`écoles : il en manque (${JSON.stringify(parGenre)})`); for (const c of centres) P.centres[c] || mal.push(`centre sans nom : ${c}`);
+for (const [nom, , lon, lat, clsc, , css] of P.villes) nom && auQuebec(lon, lat) && clsc.length && clsc.every(c => traces.has(c)) && css.length && css.every(c => centres.has(c)) || mal.push(`ville : ${nom}`);
+for (const [a, l] of Object.entries(P.codes)) for (const [b, r] of Object.entries(l)) { nCodes++; r.length && r.every(([v, c, lon, lat, s]) => P.villes[v] && traces.has(c) && centres.has(s) && auQuebec(lon, lat)) || mal.push(`code postal : ${a} ${b}`); }
+console.log(mal.length ? mal.join('\n') : `Tout est cohérent : ${R.couches.length} cartes, ${Object.values(C).flatMap(d => d.stations).length} sujets, ${nCor} correspondances, ${R.gares.length} liens entre cartes ; ${P.sante.lieux.length} lieux de santé, ${P.education.lieux.length} écoles, ${P.villes.length} villes, ${nCodes} codes postaux.`); process.exitCode = mal.length ? 1 : 0;

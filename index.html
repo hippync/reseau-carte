@@ -2,22 +2,26 @@
 <html lang="fr-CA">
 <head>
 <meta charset="utf-8">
-<title>La municipalité</title>
+<title>Québec en repères</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Cinq cartes pour comprendre la finance, l’éducation, la santé, le logement et les droits au Québec.">
 <meta name="format-detection" content="telephone=no">
 <meta name="color-scheme" content="only light">
 <meta name="darkreader-lock">
 <meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="icone.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="icone-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="icone-180.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pres/pres.css">
 </head>
-<body>
+<body class="debut">
 <a class="saut" href="#contenu" data-saut>Aller au contenu</a>
 
 <header class="entete">
-  <a class="marque" href="#accueil" aria-label="La municipalité, accueil">
-    <svg viewBox="0 0 40 32" width="40" height="32" aria-hidden="true"><path d="M20 19 37 25 20 31 3 25Z" fill="#D2502B"/><path d="M20 13.5 37 19.5 20 25.5 3 19.5Z" fill="#2468D8"/><path d="M20 8 37 14 20 20 3 14Z" fill="#F2B705"/><path d="M20 1.5 37 7.5 20 13.5 3 7.5Z" fill="#14805E"/></svg>
-    <span>La municipalité</span>
+  <a class="marque" href="#accueil" aria-label="Québec en repères, accueil">
+    <svg viewBox="1 1 30 30" width="36" height="36" aria-hidden="true"><path d="M16 30A14 14 0 0 1 4.67 24.23L10.34 20.11A7 7 0 0 0 16 23Z" fill="#14805E"/><path d="M4.67 24.23A14 14 0 0 1 2.69 11.67L9.34 13.84A7 7 0 0 0 10.34 20.11Z" fill="#F2B705"/><path d="M2.69 11.67A14 14 0 0 1 11.67 2.69L13.84 9.34A7 7 0 0 0 9.34 13.84Z" fill="#C4451F"/><path d="M11.67 2.69A14 14 0 0 1 24.23 4.67L20.11 10.34A7 7 0 0 0 13.84 9.34Z" fill="#8E3BB8"/><path d="M24.23 4.67A14 14 0 0 1 30 16L23 16A7 7 0 0 0 20.11 10.34Z" fill="#2468D8"/><path d="M30 16V27.5A2.500 2.500 0 0 1 27.500 30H16V23A7 7 0 0 0 23 16Z" fill="#241330"/></svg>
+    <span>Québec en repères</span>
   </a>
   <nav class="onglets" id="onglets" aria-label="Les cartes"></nav>
   <button type="button" class="bouton confort" data-act="confort" aria-label="Affichage : taille du texte, contraste, animations"><b>Aa</b><span>Affichage</span></button>
@@ -27,16 +31,21 @@
 <main id="contenu" tabindex="-1">
   <section class="accueil" id="accueil">
     <div class="intro"><h1 tabindex="-1">Comprendre la vie au Québec</h1><p>Des réponses simples, dans vos mots.</p>
-      <button type="button" class="demande" data-act="recherche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><span>Quelle est votre question ?</span></button>
+      <button type="button" class="demande" data-act="recherche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><span>Quelle est votre question ?</span></button></div>
+    <div class="cas"><h2>Ça vous arrive ?</h2><ul id="cas"></ul></div>
+    <section class="porte" aria-labelledby="porte-titre"><a class="ville" id="porte-ville" href="#pres-de-moi" aria-label="Ouvrir la carte « Près de moi »"></a>
+      <div><h2 id="porte-titre">Trouver près de moi</h2><p>CLSC, urgences, écoles, cégeps</p>
+        <form id="porte-form" autocomplete="off"><label class="lecteur" for="porte-champ">Votre ville ou votre code postal</label><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4.500-5.500-7-8.500-7-12a7 7 0 0 1 14 0c0 3.500-2.500 6.500-7 12z"/><circle cx="12" cy="9" r="2.300"/></svg><input id="porte-champ" type="text" placeholder="Ville ou code postal" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="submit">Trouver</button></form>
+        <button type="button" id="porte-ici"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M12 2.500v4M12 17.500v4M2.500 12h4M17.500 12h4"/></svg>Utiliser ma position</button></div></section>
+    <section class="comprendre" aria-labelledby="comprendre-titre"><h2 id="comprendre-titre">Comprendre un sujet</h2>
       <ol class="mode">
         <li><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M8 33l26 10v-8L8 25z" fill="#C8441B"/><path d="M34 43l20-8v-8l-20 8z" fill="#97330F"/><path d="M4 23l26 10v-8L4 15z" fill="#2468D8"/><path d="M30 33l20-8v-8l-20 8z" fill="#184C9F"/><path d="M8 13l26 10v-8L8 5z" fill="#14805E" /><path d="M34 23l20-8V7l-20 8z" fill="#0D5C43"/><path d="M8 5l20-4 26 6-20 8z" fill="#D9CCE3"/></svg><span><b>1.</b> Choisissez un thème</span></li>
         <li><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M2 17H62" stroke="#2468D8" stroke-width="8"/><circle cx="29" cy="17" r="9.500" fill="#FFF35C" stroke="#241330" stroke-width="5"/><path d="M29 20c0-4 6-4 6 0v9l10 2.500c3 .8 4 2.500 3.600 5L47 45H32l-7-9c-2-3 1.500-5.500 4-3z" fill="#fff" stroke="#241330" stroke-width="2.500" stroke-linejoin="round"/></svg><span><b>2.</b> Touchez un sujet</span></li>
         <li><svg viewBox="0 0 64 48" aria-hidden="true"><rect x="14" y="2" width="36" height="44" rx="5" fill="#fff" stroke="#241330" stroke-width="2.500"/><path d="M21 12h16" stroke="#241330" stroke-width="5" stroke-linecap="round"/><path d="M21 22h22M21 29h22M21 36h14" stroke="#9A8AA6" stroke-width="3" stroke-linecap="round"/></svg><span><b>3.</b> Lisez la réponse</span></li>
-      </ol></div>
-    <ul class="etages" id="etages"></ul>
-    <div class="cas"><h2>Ça vous arrive ?</h2><ul id="cas"></ul></div>
-    <div class="tour" id="tour"></div>
-    <p class="urgence"><span>Urgence : <b>911</b></span> <span>Santé : <b>811</b></span> <span>Idées suicidaires : <b>1 866 APPELLE</b> (277-3553)</span><br>Information éducative, projet indépendant. <a href="#sources">Sources et limites</a></p>
+      </ol>
+      <div class="tour" id="tour"></div>
+      <ul class="etages" id="etages"></ul></section>
+    <p class="urgence"><span>Urgence : <b>911</b></span> <span>Santé : <b>811</b></span> <span>Idées suicidaires : <b>1 866 APPELLE</b> (277-3553)</span> <small>Information éducative, projet indépendant. <a href="#sources">Sources et limites</a></small></p>
   </section>
 
   <div class="plan" id="plan" hidden>
@@ -51,6 +60,20 @@
       <div class="corps-fiche" id="corps-fiche"></div>
     </section>
   </div>
+  <section class="pres" id="pres" aria-label="Près de moi" hidden>
+    <div id="pres-carte"></div>
+    <div id="pres-gauche">
+      <div class="pres-tete">
+        <a class="retour" href="#accueil">Accueil</a>
+        <form id="pres-form" autocomplete="off"><label class="lecteur" for="pres-champ">Votre ville ou votre code postal</label><div class="pres-barre"><span id="pres-loupe"></span><input id="pres-champ" type="text" placeholder="Ville ou code postal" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="submit"><span>Trouver</span></button></div><ul id="pres-propositions" hidden></ul></form>
+        <button type="button" id="pres-ici" data-pres="ici">Utiliser ma position</button><p id="pres-avis" role="alert" hidden></p>
+      </div>
+      <div id="pres-liste"></div>
+    </div>
+    <div id="pres-sortes" role="group" aria-label="Lieux à montrer"></div>
+    <aside id="pres-fiche" aria-label="Détails du lieu" hidden></aside>
+    <div class="pres-outils"><button type="button" class="bouton" data-pres="quebec">Tout le Québec</button><span><button type="button" data-zoomer="1" aria-label="Zoomer">+</button><button type="button" data-zoomer="-1" aria-label="Dézoomer">−</button></span></div>
+  </section>
   <div class="page" id="page" hidden></div>
 </main>
 
@@ -93,6 +116,8 @@
 <script src="interface/fiche.js"></script>
 <script src="interface/pages.js"></script>
 <script src="interface/recherche.js"></script>
+<script src="pres/ville.js"></script>
+<script src="pres/pres.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

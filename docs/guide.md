@@ -19,7 +19,17 @@ Le site est fait de fichiers simples : aucune dépendance, aucun serveur, aucune
 2. **La carte** : six lignes, une station par sujet. Au repos, seuls les noms des lignes et des stations essentielles sont écrits. Les autres apparaissent en zoomant, en choisissant une ligne ou en survolant un point. Un trait blanc bordé de noir est une correspondance : on change de ligne. Au téléphone, on arrive sur la liste des sujets ; « Voir la carte » montre la carte.
 3. **La fiche** : la réponse courte, le délai et à qui parler, « Quoi faire », puis « Tout lire ». Une station essentielle montre des chapitres à la place. Le coût, les papiers à garder, les sujets liés et les sources sont repliés en bas.
 
-L’accueil commence par la recherche (« Quelle est votre question ? »), puis explique ces trois gestes avec trois dessins : choisissez un thème, touchez un sujet, lisez la réponse. « Ça vous arrive ? » mène à cinq situations courantes.
+L’accueil répond à trois besoins, un bloc par besoin :
+
+- **Demander** : la recherche (« Quelle est votre question ? »), puis « Ça vous arrive ? », qui mène à cinq situations courantes ;
+- **Trouver près de moi** : une ville ou un code postal. Une réponse sûre ouvre tout de suite les résultats ; sinon, l’écran « Près de moi » montre les choix ;
+- **Comprendre un sujet** : les trois gestes en trois dessins, l’immeuble et les cinq thèmes.
+
+Sur un ordinateur, tout tient sans défiler. Sous 1240 pixels de large, l’immeuble disparaît et les situations deviennent une liste. Au téléphone, les blocs se suivent dans cet ordre.
+
+Le retour à l’accueil est le même partout : le logo et « Accueil » dans le menu, ou le bouton « ‹ Accueil » quand l’écran est trop étroit pour le menu complet. On retrouve l’accueil où on l’avait laissé. D’un écran à l’autre, le nouveau recouvre l’ancien dans le sens du menu : un onglet plus à droite arrive de la droite. « Près de moi » a sa couleur, le rose, dans `style.css` (`.moi`).
+
+**« Sources et limites »** se lit en quatre temps : trois chiffres, ce que le site fait et ne fait pas, quatre questions repliées, puis la recherche dans les pages citées. Les chiffres et la liste sont calculés à partir des fiches (`pages()` dans `interface/pages.js`) : il n’y a rien à mettre à jour à la main, sauf « décembre 2026 », la date de relecture.
 
 Avant d’ajouter une page, un bouton ou un réglage, se demander s’il tient dans ces trois gestes.
 
@@ -80,6 +90,28 @@ node outils/verifier.mjs
 
 La commande dit si tout est cohérent. Regarder ensuite la page sur ordinateur et sur téléphone. Ce qui est fusionné dans `main` est mis en ligne automatiquement, en quelques minutes.
 
+## Mettre à jour « Près de moi »
+
+```bash
+node outils/lieux.mjs ../sources-lieux
+```
+
+La commande télécharge les fichiers officiels dans le dossier donné (environ 200 Mo, à garder hors du dépôt), puis réécrit `donnees/pres/`. Pour des données plus récentes, vider d’abord ce dossier. Elle s’arrête si une urgence n’a pas d’adresse. Augmenter ensuite `VERSION` dans `pres/pres.js`, pour que les navigateurs relisent les fichiers.
+
+| Donnée | Source |
+| --- | --- |
+| CLSC, urgences, Aires ouvertes | [Installations M02](https://www.donneesquebec.ca/recherche/dataset/fichiers-cartographiques-m02-des-installations-et-etablissements), ministère de la Santé, CC-BY 4.0 |
+| Quels hôpitaux ont une urgence | [Relevé horaire des urgences](https://www.donneesquebec.ca/recherche/dataset/fichier-horaire-des-donnees-de-la-situation-a-l-urgence), ministère de la Santé, CC-BY 4.0 |
+| Le CLSC d’un code postal | Codes postaux et territoires, Institut de la statistique du Québec, CC-BY 4.0 |
+| Écoles, cégeps, universités, centres de services scolaires | [Localisation des établissements d’enseignement](https://www.donneesquebec.ca/recherche/dataset/localisation-des-etablissements-d-enseignement-du-reseau-scolaire-au-quebec), ministère de l’Éducation et ministère de l’Enseignement supérieur, CC-BY 4.0 |
+| Territoires des centres de services scolaires | [Territoires des commissions scolaires](https://www.donneesquebec.ca/recherche/dataset/territoires-des-commissions-scolaires-du-quebec), ministère de l’Éducation, CC-BY 4.0 |
+| Le centre de services scolaire d’un code postal | Codes postaux, Institut de la statistique du Québec, CC-BY 4.0 |
+| Fond de carte | [OpenFreeMap](https://openfreemap.org), données OpenStreetMap |
+
+Les fichiers de la santé ne donnent ni les heures ni les téléphones : le site le dit, et n’invente rien. Aucun fichier ne dit quelle école va avec une adresse : le site montre d’abord le centre de services scolaire, qui répond à cette question.
+
+Les écoles en prison ou dans un hôpital, l’enseignement à distance et les bureaux administratifs ne sont pas montrés. Pour les métiers et les adultes, seule l’adresse principale du centre est montrée. Sans fond de carte ou sans carte, la liste marche quand même.
+
 ## Organisation des fichiers
 
 | Fichier | Rôle |
@@ -90,11 +122,15 @@ La commande dit si tout est cohérent. Regarder ensuite la page sur ordinateur e
 | `carte/dessin.js`, `carte/etages.js` | Les formes en relief, puis l’immeuble de l’accueil. Ses planchers viennent de `champ.js` : modifier une carte change son étage. |
 | `carte/champ.js`, `carte/carte.js` | Le dessin d’une carte et le placement des noms, puis la caméra. |
 | `interface/` | La fiche, les pages « Où consulter ? » et « Sources », les schémas, la recherche, le confort de lecture. |
+| `pres/` | L’écran « Près de moi ». `pres.js` : la recherche, la liste et le détail d’un lieu. `carte.js` : la carte géographique. `ville.js` : la petite ville dessinée de l’accueil, qui s’agrandit pour devenir la carte. `maplibre/` : la bibliothèque de carte, chargée seulement sur cet écran. |
+| `donnees/pres/` | Les lieux, les territoires, les villes et les codes postaux. Fichiers produits par `outils/lieux.mjs` : ne pas les modifier à la main. |
 | `app.js` | Les adresses et les gestes. |
-| `outils/verifier.mjs` | La vérification du contenu. |
+| `icone.svg`, `icone-48.png`, `icone-180.png` | L’icône de l’onglet et de l’écran d’accueil du téléphone. Le logo est un Q pour Québec et une épingle de carte pour repère ; ses cinq couleurs sont celles des thèmes. |
+| `outils/verifier.mjs` | La vérification du contenu et des lieux. |
+| `outils/lieux.mjs` | La mise à jour des lieux de « Près de moi ». `outils/ecoles.mjs` : la partie sur les écoles. |
 | `finance/`, `sante/` | Redirections des anciennes adresses. |
 
-Les adresses : `#finance` (une carte, ou sa liste au téléphone), `#finance-carte` (la carte, même au téléphone), `#finance-liste` (la liste), `#finance-2` (une ligne), `#f-budget` (un sujet).
+Les adresses : `#finance` (une carte, ou sa liste au téléphone), `#finance-carte` (la carte, même au téléphone), `#finance-liste` (la liste), `#finance-2` (une ligne), `#f-budget` (un sujet), `#pres-de-moi` (la carte des services), `#pres-de-moi/clsc-12345678` (un lieu).
 
 ## Règles de design
 

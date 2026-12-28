@@ -1,6 +1,8 @@
 <div align="center">
 
-# La municipalité
+<img src="icone.svg" width="84" alt="">
+
+# Québec en repères
 
 **Comprendre la vie au Québec, une station à la fois.**
 
@@ -8,7 +10,7 @@ Cinq cartes, comme des plans de métro. Chaque station répond à une question, 
 
 ### [Ouvrir le site : hippync.github.io/reseau-carte](https://hippync.github.io/reseau-carte/)
 
-<a href="https://hippync.github.io/reseau-carte/"><img src="docs/images/accueil.webp" width="860" alt="L’accueil du site : un champ « Quelle est votre question ? », les cinq thèmes, un immeuble de cinq étages et cinq situations courantes."></a>
+<a href="https://hippync.github.io/reseau-carte/"><img src="docs/images/accueil.webp" width="860" alt="L’accueil du site : un champ « Quelle est votre question ? », cinq situations courantes, une case « Trouver près de moi » avec une petite ville dessinée, et à droite les trois gestes, un immeuble de cinq étages et les cinq thèmes."></a>
 
 </div>
 
@@ -31,6 +33,15 @@ Les **170 sujets** sont écrits et montrent leurs sources, avec la date de véri
 3. **Lisez la réponse.** La réponse courte est en haut. Le reste s’ouvre au besoin.
 
 On peut aussi écrire sa question comme on la dirait : « j’ai perdu mon job », « mon loyer augmente ».
+
+### Près de moi
+
+Écrivez votre ville ou votre code postal, dès l’accueil. Une carte montre ce qu’il y a autour de vous, en deux thèmes :
+
+- **Santé** : votre CLSC, les urgences et les services pour les 12 à 25 ans ;
+- **Éducation** : votre centre de services scolaire, les écoles, les cégeps, les universités et les centres pour apprendre un métier ou finir son secondaire.
+
+L’école la plus proche n’est pas toujours celle de votre adresse : le site le dit, et donne le téléphone du centre qui répond. Les adresses viennent des fichiers officiels du Québec.
 
 <div align="center">
 <img src="docs/images/carte.webp" width="860" alt="La carte Éducation : six lignes de couleur. Cinq stations ont un plus gros point et un nom en gras.">
@@ -57,7 +68,7 @@ Cinq par carte. Elles ont un plus gros point et un nom en gras. Leur fiche est p
 - **Simple à lire** : phrases courtes, et les mots difficiles sont expliqués sur place.
 - **Réglable** : texte plus grand, contraste plus fort, sans animation.
 - **Accessible** : tout se fait aussi au clavier.
-- **Privé** : pas de compte, pas de publicité, pas de suivi. Vos réglages restent dans votre navigateur.
+- **Privé** : pas de compte, pas de publicité, pas de suivi. Vos réglages restent dans votre navigateur. Sur « Près de moi », le fond de carte vient d’OpenFreeMap : ce serveur voit la région affichée.
 
 ## À savoir
 
@@ -74,5 +85,7 @@ node outils/verifier.mjs
 ```
 
 Le [guide de contribution](docs/guide.md) explique comment écrire une fiche, placer une station et respecter les règles de contenu.
+
+Carte géographique : [MapLibre GL JS](pres/maplibre/LICENCE.txt) (BSD), fond [OpenFreeMap](https://openfreemap.org) et © [OpenStreetMap](https://www.openstreetmap.org/copyright). Lieux et codes postaux : Données Québec, [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr).
 
 Polices : [Overpass](polices/LICENCE-overpass.txt) et [Inter](polices/LICENCE.txt), sous licence SIL Open Font License 1.1.
