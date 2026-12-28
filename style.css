@@ -88,7 +88,7 @@ main { flex: 1; min-height: 0; display: flex; position: relative; }
 .arret.loin i::before { border-color: #B4A7BD; border-width: 3px; } .arret.loin > span { color: #6F6079; font-weight: 500; }
 .arret:is(:hover, :focus-visible, [aria-current]) { z-index: 3; } .arret:is(:hover, :focus-visible, [aria-current]) > span { opacity: 1; background: var(--texte); color: #fff; text-shadow: none; padding-inline: 8px; margin-left: -4px; } .arret:is(:hover, [aria-current]) i::before { border-color: var(--texte); background: #FFF35C; inset: 0; }
 .arret:focus-visible { outline: none; } .arret:focus-visible i { outline: 3px solid var(--bleu); outline-offset: 1px; border-radius: 50%; }
-.borne { z-index: 2; } .borne > span { position: absolute; left: 0; top: 0; width: max-content; padding: 6px 10px 4px; border-radius: 9px; background: var(--r); color: #fff; font: 700 14px/1.15 var(--titre); box-shadow: 0 0 0 2px #fff; } .borne.muet { pointer-events: none; } .borne.loin > span { background: #7D6E87; } .borne:is(:hover, :focus-visible) { z-index: 4; } .borne:hover > span { opacity: 1; text-decoration: underline; }
+.borne { z-index: 2; } .borne > span { position: absolute; left: 0; top: 0; width: max-content; white-space: nowrap; padding: 6px 10px 4px; border-radius: 9px; background: var(--r); color: #fff; font: 700 14px/1.15 var(--titre); box-shadow: 0 0 0 2px #fff; } .borne.muet { pointer-events: none; } .borne.loin > span { background: #7D6E87; } .borne:is(:hover, :focus-visible) { z-index: 4; } .borne:hover > span { opacity: 1; text-decoration: underline; }
 .serre :is(.arret, .borne) > span { font-size: 13px; } .serre .arret.majeure > span { font-size: 16px; }
 
 /* La fiche */
