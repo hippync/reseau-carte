@@ -30,8 +30,8 @@ svg { display: block; } :is(.bouton, .barre, .ico, .zoom) svg { width: 20px; hei
 /* Barre du haut */
 .entete { flex: none; height: var(--entete); display: flex; align-items: stretch; gap: 20px; padding-inline: 18px; background: var(--surface); border-bottom: 1px solid var(--filet); z-index: 3; }
 .marque { display: flex; align-items: center; gap: 10px; font: 700 19px var(--titre); letter-spacing: -.02em; text-decoration: none; white-space: nowrap; } .marque span { padding-top: 3px; }
-.onglets { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; } .onglets::-webkit-scrollbar { display: none; }
-.onglets a { flex: none; display: flex; align-items: center; gap: 8px; padding: 3px 14px 0; font: 700 16px/1 var(--titre); text-decoration: none; border-bottom: 3px solid transparent; } .onglets a:hover { background: #F4EFF7; } .onglets a[aria-current] { border-color: var(--c, var(--texte)); background: var(--p, var(--vert)); } .onglets i { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 7px; background: var(--c); color: var(--t); margin-top: -3px; } .onglets .signe { width: 18px; height: 18px; } .onglets a:focus-visible { outline-offset: -3px; }
+.onglets { position: relative; isolation: isolate; display: flex; overflow-x: auto; scrollbar-width: none; } .onglets::-webkit-scrollbar { display: none; }
+.onglets a { flex: none; display: flex; align-items: center; gap: 8px; padding: 3px 14px 0; font: 700 16px/1 var(--titre); text-decoration: none; border-bottom: 3px solid transparent; } .onglets a:not([aria-current]):hover { background: #F4EFF7; } #glisseur { position: absolute; z-index: -1; top: 0; bottom: 0; background: var(--p, var(--vert)); border-bottom: 3px solid var(--c, var(--texte)); transition: left .46s cubic-bezier(.45, .05, .15, 1), width .46s cubic-bezier(.45, .05, .15, 1), background .46s, border-color .46s; } #glisseur[hidden] { display: none; } .moi { --c: #BE2A6B; --p: #FBDCE8; --t: #fff; } .onglets i { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 7px; background: var(--c); color: var(--t); margin-top: -3px; } .onglets .signe { width: 18px; height: 18px; } .onglets a:focus-visible { outline-offset: -3px; }
 .chercher, .confort { align-self: center; min-height: 44px; } .confort { margin-left: auto; } .confort b { font: 700 18px/1 var(--titre); padding-top: 3px; } .confort + .chercher { margin-left: -10px; }
 
 /* Boutons et pastilles */
@@ -42,7 +42,7 @@ svg { display: block; } :is(.bouton, .barre, .ico, .zoom) svg { width: 20px; hei
 .ico { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 8px; } .ico:hover { background: #24133012; }
 
 /* L'accueil : la vue éclatée */
-main { flex: 1; min-height: 0; display: flex; position: relative; }
+main { flex: 1; min-height: 0; display: flex; position: relative; } main:has(> .ancien) { overflow: hidden; } .ancien { position: absolute; inset: 0; pointer-events: none; } .nouveau { z-index: 7; will-change: clip-path; } .page.nouveau { position: relative; background: var(--surface); }
 .accueil { position: absolute; inset: 0; z-index: 5; display: grid; grid-template: "intro comprendre" auto "cas comprendre" auto "porte comprendre" minmax(min-content, 456px) "urgence urgence" 1fr / minmax(0, min(43%, 560px)) minmax(0, 1fr); gap: 16px 34px; padding: 20px max(24px, 3vw, (100vw - 1500px) / 2) 12px; background: #F4EFF8; overflow: auto; transition: background .4s; }
 /* À gauche, on demande ou on cherche un lieu. À droite, on choisit un sujet. */
 .accueil h2 { font-size: 21px; }

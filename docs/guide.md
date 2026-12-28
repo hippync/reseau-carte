@@ -27,7 +27,7 @@ L’accueil répond à trois besoins, un bloc par besoin :
 
 Sur un ordinateur, tout tient sans défiler. Sous 1240 pixels de large, l’immeuble disparaît et les situations deviennent une liste. Au téléphone, les blocs se suivent dans cet ordre.
 
-Le retour à l’accueil est le même partout : le logo et « Accueil » dans le menu, ou le bouton « ‹ Accueil » quand l’écran est trop étroit pour le menu complet. On retrouve l’accueil où on l’avait laissé.
+Le retour à l’accueil est le même partout : le logo et « Accueil » dans le menu, ou le bouton « ‹ Accueil » quand l’écran est trop étroit pour le menu complet. On retrouve l’accueil où on l’avait laissé. D’un écran à l’autre, le nouveau recouvre l’ancien dans le sens du menu : un onglet plus à droite arrive de la droite. « Près de moi » a sa couleur, le rose, dans `style.css` (`.moi`).
 
 Avant d’ajouter une page, un bouton ou un réglage, se demander s’il tient dans ces trois gestes.
 

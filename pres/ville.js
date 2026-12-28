@@ -20,12 +20,12 @@ function peindre(boite, sortes) {
 /* L'écran « Près de moi » est posé sur l'accueil et découpé à la place de la ville. Il s'ouvre, ou se referme. Rien n'attend la fin : on peut toucher l'écran tout de suite. */
 const DUREE = 560, DOUX = 'cubic-bezier(.45, .05, .15, 1)'; let arret = null, vol = Promise.resolve();
 function plonger(versCarte, ecran, apres) {
-  finir(); const porte = document.getElementById('porte-ville'), v = porte.getBoundingClientRect(), r = ecran.getBoundingClientRect(); if (!v.width || v.bottom < r.top+30 || v.top > r.bottom-30) return apres();      /* la ville n'est pas à l'écran */
+  finir(); const porte = document.getElementById('porte-ville'), v = porte.getBoundingClientRect(), r = ecran.getBoundingClientRect(); if (!v.width || v.bottom < r.top+30 || v.top > r.bottom-30) return false;      /* la ville n'est pas à l'écran */
   const image = document.createElement('div'), n = q => Math.max(0, Math.round(q))+'px', trou = `inset(${n(v.top-r.top)} ${n(r.right-v.right)} ${n(r.bottom-v.bottom)} ${n(v.left-r.left)} round 20px)`, plein = 'inset(0px 0px 0px 0px round 0px)', sens = versCarte ? 'normal' : 'reverse';
   image.className = 'ville plongee'; image.innerHTML = porte.innerHTML; image.style.cssText = `left:${v.left-r.left}px;top:${v.top-r.top}px;width:${v.width}px;height:${v.height}px`; ecran.append(image); ecran.classList.add('plonge'); ecran.classList.toggle('quitte', !versCarte);
   const taille = Math.max(r.width/v.width, r.height/v.height), dx = (r.left+r.right-v.left-v.right)/2, dy = (r.top+r.bottom-v.top-v.bottom)/2, o = { duration: DUREE, easing: DOUX, direction: sens, fill: 'both' };
   const jeux = [ecran.animate([{ clipPath: trou }, { clipPath: plein }], o), image.animate([{ transform: 'none', opacity: 1 }, { opacity: 1, offset: .3 }, { transform: `translate(${dx}px, ${dy}px) scale(${taille})`, opacity: 0 }], o)];
-  let fini; vol = new Promise(ok => { fini = ok; }); arret = () => { arret = null; clearTimeout(garde); jeux.forEach(a => a.cancel()); image.remove(); ecran.classList.remove('plonge', 'quitte'); apres(); fini(); }; const garde = setTimeout(() => arret?.(), DUREE+20);
+  let fini; vol = new Promise(ok => { fini = ok; }); arret = () => { arret = null; clearTimeout(garde); jeux.forEach(a => a.cancel()); image.remove(); ecran.classList.remove('plonge', 'quitte'); apres(); fini(); }; const garde = setTimeout(() => arret?.(), DUREE+20); return true;
 }
 const finir = () => arret?.();
 return { peindre, plonger, finir, vol: () => vol };
