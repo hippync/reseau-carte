@@ -29,6 +29,8 @@ Sur un ordinateur, tout tient sans défiler. Sous 1240 pixels de large, l’imme
 
 Le retour à l’accueil est le même partout : le logo et « Accueil » dans le menu, ou le bouton « ‹ Accueil » quand l’écran est trop étroit pour le menu complet. On retrouve l’accueil où on l’avait laissé. D’un écran à l’autre, le nouveau recouvre l’ancien dans le sens du menu : un onglet plus à droite arrive de la droite. « Près de moi » a sa couleur, le rose, dans `style.css` (`.moi`).
 
+**« Sources et limites »** se lit en quatre temps : trois chiffres, ce que le site fait et ne fait pas, quatre questions repliées, puis la recherche dans les pages citées. Les chiffres et la liste sont calculés à partir des fiches (`pages()` dans `interface/pages.js`) : il n’y a rien à mettre à jour à la main, sauf « décembre 2026 », la date de relecture.
+
 Avant d’ajouter une page, un bouton ou un réglage, se demander s’il tient dans ces trois gestes.
 
 ## Règles de contenu

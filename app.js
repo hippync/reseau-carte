@@ -27,7 +27,7 @@ function aiguiller() {
   const petit = UI.petit(), sujet = !!C && !!(k || i !== undefined); if (!sujet) surCarte = !!C && petit && !liste;
   document.body.classList.toggle('fiche-ouverte', sujet || !!liste && !petit); document.body.classList.toggle('plein', !!C && petit && !surCarte); if (!C) Fiche.oublier(); let titre = '', cible = $('accueil').querySelector('h1');
   if (!C) Fiche.fermer(true);
-  if (page) { const [t, f] = Pages[page]; titre = t; ECRANS.page.innerHTML = `<div class="feuille">${f()}</div>`; ECRANS.page.scrollTop = 0; cible = ECRANS.page.querySelector('h1'); }
+  if (page) { const [t, f, suite] = Pages[page]; titre = t; ECRANS.page.innerHTML = `<div class="feuille">${f()}</div>`; ECRANS.page.scrollTop = 0; suite?.(); cible = ECRANS.page.querySelector('h1'); }
   if (pres) { titre = 'Près de moi'; cible = Pres.montrer(pres) || cible; }
   if (C) {
     if (carte !== C) { carte = C; scene.className = 'scene '+C.id; const n = C.stations.filter(s => s.definition).length; $('tete').innerHTML = `<a class="retour" href="#accueil">Accueil</a><h1 tabindex="-1">${C.nom}</h1><p class="aide">Touchez un rond pour lire la réponse. Zoomez pour voir plus de noms.${n < C.stations.length ? ' En pointillé : les sujets à venir.' : ''}</p>${C.id === 'S' ? '<a class="bouton" href="#consulter">Où consulter ?</a>' : ''}<a class="bouton bascule"></a>`; }
